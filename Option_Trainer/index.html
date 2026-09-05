@@ -1,5 +1,14 @@
 <title>ATM by Hand</title>
 <meta name="description" content="Practice pricing at-the-money options by hand: premium, vega, dollar gamma, and daily theta.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a8f80">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="ATM by Hand">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <style>
@@ -290,17 +299,27 @@
   .freebie { font-family: var(--mono); font-size: .76rem; color: var(--muted); margin-top: 14px; }
   .placeholder { font-family: var(--mono); font-size: .82rem; color: var(--muted); padding: 8px 0; }
 
-  /* ---- Reference ------------------------------------------- */
-  details.ref { margin-top: 20px; }
-  details.ref summary {
-    font-family: var(--mono); font-size: .78rem; letter-spacing: .04em; color: var(--accent-ink);
-    cursor: pointer; padding: 8px 0;
+  /* ---- Reference tab -------------------------------------- */
+  .refcard h3 { font-size: 1.12rem; margin-bottom: 3px; }
+  .refcard .sub { font-family: var(--mono); font-size: .73rem; color: var(--muted); margin: 0 0 13px; }
+  .twrap { overflow-x: auto; }
+  .reftable { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: .82rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .reftable th {
+    text-align: right; font-weight: 500; color: var(--muted); font-size: .64rem;
+    letter-spacing: .1em; text-transform: uppercase; padding: 0 0 7px 14px; border-bottom: 1px solid var(--line);
   }
-  details.ref table { border-collapse: collapse; width: 100%; margin-top: 8px; font-family: var(--mono); font-size: .8rem; }
-  details.ref td { border-top: 1px solid var(--line); padding: 8px 10px 8px 0; vertical-align: top; }
-  details.ref td:first-child { color: var(--ink); white-space: nowrap; }
-  details.ref td:last-child { color: var(--muted); }
-  details.ref .conv { font-family: var(--mono); font-size: .74rem; color: var(--muted); margin-top: 12px; line-height: 1.7; }
+  .reftable th:first-child { text-align: left; padding-left: 0; }
+  .reftable td { text-align: right; padding: 7px 0 7px 14px; border-bottom: 1px solid var(--line); color: var(--ink); }
+  .reftable td:first-child { text-align: left; padding-left: 0; color: var(--ink-soft); }
+  .reftable tr:last-child td { border-bottom: 0; }
+  .reftable tr.em td { color: var(--accent-ink); font-weight: 600; }
+  .reftable tr.em td:first-child { color: var(--accent-ink); }
+
+  .formulae { font-family: var(--mono); font-size: .84rem; line-height: 2; color: var(--ink); overflow-x: auto; }
+  .formulae b { color: var(--accent-ink); font-weight: 600; }
+  .formulae .g { color: var(--muted); }
+  .refnote { font-size: .93rem; color: var(--ink-soft); margin: 12px 0 0; max-width: 62ch; }
+  .refnote + .refnote { margin-top: 6px; }
 
   footer { margin-top: 34px; font-family: var(--mono); font-size: .7rem; color: var(--muted); }
 
@@ -320,6 +339,7 @@
       <div class="modes" role="group" aria-label="Mode">
         <button id="m-explore" aria-pressed="true">Explore</button>
         <button id="m-drill" aria-pressed="false">Drill</button>
+        <button id="m-reference" aria-pressed="false">Reference</button>
       </div>
       <span class="notl">
         <label for="fld-notl">Strike notional</label>
@@ -330,24 +350,6 @@
   </header>
 
   <div id="app"></div>
-
-  <details class="ref">
-    <summary>The ATM toolkit &mdash; six lines</summary>
-    <table>
-      <tr><td>v = &sigma;&middot;&radic;(D/252)</td><td>period vol: SD of the log return to expiry</td></tr>
-      <tr><td>Premium &asymp; 0.4 &middot; S &middot; v</td><td>0.4 &asymp; &phi;(0); straddle &asymp; 0.8&middot;S&middot;v</td></tr>
-      <tr><td>Vega(1 pt) &asymp; Premium &divide; vol pts</td><td>also 0.4&middot;S&middot;&radic;T &divide; 100</td></tr>
-      <tr><td>Dollar gamma(1%) &asymp; 0.4 &middot; S &divide; v &middot; 1%</td><td>delta-$ picked up per +1% in spot</td></tr>
-      <tr><td>Daily theta &asymp; &minus;Premium &divide; (2D)</td><td>D = trading days left (252 calendar)</td></tr>
-      <tr><td>|Daily theta| &asymp; gamma P&amp;L of a 1&sigma; day</td><td>the gamma/theta trade, in one line</td></tr>
-      <tr><td>N = strike notional &divide; K</td><td>option count; every $ figure scales by N</td></tr>
-    </table>
-    <p class="conv">Conventions: one option on one share (no &times;100 multiplier). r = q = 0, so ATM strike =
-      spot = forward and call premium = put premium. Year = 252 trading days throughout, including theta.
-      Vega is quoted per 1.0 vol point; dollar gamma is the change in delta-notional for a +1% spot move.
-      Every figure is shown per unit and per chosen strike notional &mdash; N = notional &divide; strike options,
-      and the position is just the per-unit number &times; N.</p>
-  </details>
 
   <footer>v1 &middot; ATM only &middot; OTM strikes and vol skew come next &middot; session stats saved in this browser</footer>
 </div>
@@ -469,7 +471,7 @@
     if (!isFinite(v) || v <= 0) return;
     state.notionalMM = clamp(v, 0.01, 1e6);
     if (state.mode === "explore") refreshExplore();
-    else renderDrill();
+    else render();
   });
 
   /* ---------- derivation (shared by both modes) ---------- */
@@ -772,17 +774,128 @@
     return k === "premium" ? "prem" : k === "dgamma" ? "Γ$" : k === "theta" ? "θ" : "vega";
   }
 
+  /* ---------- reference view ---------- */
+  function refCard(title, sub, body) {
+    return '<div class="panel refcard"><h3>' + title + '</h3><p class="sub">' + sub + '</p>' + body + '</div>';
+  }
+  function refTable(headers, rows) {
+    var h = '<tr>' + headers.map(function (x) { return '<th>' + x + '</th>'; }).join('') + '</tr>';
+    var b = rows.map(function (r) {
+      var last = r[r.length - 1];
+      var em = last === true;
+      var cells = (typeof last === "boolean") ? r.slice(0, -1) : r;
+      return '<tr' + (em ? ' class="em"' : '') + '>' +
+        cells.map(function (c) { return '<td>' + c + '</td>'; }).join('') + '</tr>';
+    }).join('');
+    return '<table class="reftable"><thead>' + h + '</thead><tbody>' + b + '</tbody></table>';
+  }
+  function trimX(x) { return Number(x.toFixed(2)).toString(); }
+
+  function renderReference() {
+    var nMM = state.notionalMM;
+    var gN = nMM * 1e6;                       // treat the notional as $ of dollar gamma
+    var moves = [0.25, 0.5, 1, 2, 3, 5];
+
+    app.innerHTML =
+      refCard("Rule of 16 &amp; &radic;time",
+        "annual vol &divide; &radic;(periods per year) = the one-sigma move over that period",
+        '<div class="twrap">' + refTable(
+          ["Period", "&divide; &radic;", "16% annual &rarr;"],
+          [
+            ["1 day", "15.9", "1.01%", true],
+            ["1 week", "7.21", "2.22%"],
+            ["1 month", "3.46", "4.62%"],
+            ["1 quarter", "2.00", "8.00%"],
+            ["6 months", "1.41", "11.3%"],
+            ["1 year", "1.00", "16.0%"]
+          ]) + '</div>' +
+        '<p class="refnote">&radic;T for common tenors, as a multiple of annual &sigma;: ' +
+        '1w 0.139 &middot; 1m 0.289 &middot; 3m 0.500 &middot; 6m 0.707 &middot; 1y 1.000.</p>') +
+
+      refCard("ATM shortcuts &mdash; the 0.4 family",
+        "v = &sigma;&radic;T &nbsp;&middot;&nbsp; D = trading days to expiry",
+        '<div class="formulae">' +
+          'premium &asymp; <b>0.40 &middot; S &middot; v</b> &nbsp;<span class="g">straddle &asymp; 0.80 &middot; S &middot; v</span><br>' +
+          'vega / vol pt &asymp; <b>0.40 &middot; S &middot; &radic;T &divide; 100</b> &nbsp;<span class="g">= premium &divide; vol points</span><br>' +
+          'dollar gamma / 1% &asymp; <b>0.40 &middot; S &divide; v &middot; 1%</b><br>' +
+          'daily theta &asymp; <b>&minus;premium &divide; (2D)</b><br>' +
+          'call delta &asymp; <b>0.50 + 0.20 &middot; v</b> &nbsp;<span class="g">P(ITM) = N(d2) &asymp; 0.50 &minus; 0.20 &middot; v</span><br>' +
+          '<span class="g">the recurring 0.3989 is &phi;(0) = 1 &divide; &radic;(2&pi;)</span>' +
+        '</div>') +
+
+      refCard("Gamma P&amp;L on $" + fmtMM(nMM) + "mm of dollar gamma",
+        "one-way x% spot move &nbsp;&middot;&nbsp; P&amp;L &asymp; &frac12; &middot; (dollar gamma) &middot; x&sup2; &divide; 100",
+        '<div class="twrap">' + refTable(
+          ["Spot move", "Gamma P&amp;L", "vs 1% move"],
+          moves.map(function (x) {
+            var pnl = 0.5 * gN * x * x / 100;
+            return [x.toFixed(2) + "%", bigMoney(pnl), trimX(x * x) + "&times;", x === 1];
+          })) + '</div>' +
+        '<p class="refnote">Symmetric in &plusmn;x for a static book &mdash; long gamma earns it whether spot rallies or breaks.</p>' +
+        '<p class="refnote">This is what pays the theta: daily decay is covered when the realised move &asymp; &sigma; &divide; 16 (the one-sigma day); over the option&rsquo;s life, when realised vol &ge; implied.</p>') +
+
+      refCard("Theta bleed by tenor",
+        "daily theta as a share of ATM premium &nbsp;&middot;&nbsp; &asymp; 1 &divide; (2D)",
+        '<div class="twrap">' + refTable(
+          ["Trading days", "daily &theta; / premium", "&asymp; calendar"],
+          [
+            ["5", "10.0%", "1 week"],
+            ["10", "5.0%", "2 weeks"],
+            ["21", "2.4%", "1 month", true],
+            ["42", "1.2%", "2 months"],
+            ["63", "0.8%", "3 months"],
+            ["126", "0.4%", "6 months"],
+            ["252", "0.2%", "1 year"]
+          ]) + '</div>' +
+        '<p class="refnote">Premium scales with &radic;T, so the daily bleed rate rises by &radic;2 for every halving of time left, then accelerates into expiry. Vega decays on the same schedule &mdash; 4&times; the tenor is 2&times; the vega.</p>') +
+
+      refCard("Normal-distribution anchors",
+        "for delta, probability of finishing in the money, and strike-from-delta",
+        '<div class="twrap">' + refTable(
+          ["d", "N(d)", "&phi;(d)"],
+          [
+            ["0.00", ".500", ".399", true],
+            ["0.25", ".599", ".387"],
+            ["0.50", ".691", ".352"],
+            ["0.67", ".749", ".319"],
+            ["1.00", ".841", ".242"],
+            ["1.28", ".900", ".176"],
+            ["1.65", ".950", ".103"],
+            ["2.00", ".977", ".054"],
+            ["2.33", ".990", ".026"]
+          ]) + '</div>' +
+        '<div class="formulae" style="margin-top:14px">' +
+          'near zero &nbsp;<b>N(d) &asymp; 0.5 + 0.4 &middot; d</b> &nbsp;<span class="g">within ~1% for |d| &lt; 0.5</span><br>' +
+          'ATM (K = F): d1 = +&frac12;v, d2 = &minus;&frac12;v<br>' +
+          '25&delta; strike &asymp; <b>F &middot; e^(&#8723;0.674v &minus; &frac12;v&sup2;)</b> &nbsp;<span class="g">&asymp; F &middot; (1 &#8723; 0.67v) for small v</span><br>' +
+          '<span class="g">0.674 = N&#8315;&sup1;(0.75) &middot; 1.282 = N&#8315;&sup1;(0.90) &middot; 1.645 = N&#8315;&sup1;(0.95)</span>' +
+        '</div>') +
+
+      refCard("House conventions",
+        "how every figure in this tool is quoted",
+        '<p class="refnote">One option on one share &mdash; no &times;100 contract multiplier. Scale to a book with N = strike notional &divide; strike.</p>' +
+        '<p class="refnote">r = q = 0 in v1, so the ATM strike is spot and forward at once and the ATM call and put are worth the same. Vega is per 1.0 vol point; dollar gamma is the change in delta-notional for a +1% spot move.</p>' +
+        '<p class="refnote">252 trading days per year everywhere, including theta &mdash; a simplification, not the calendar-day convention.</p>');
+  }
+
   /* ---------- mode switching ---------- */
-  function render() { state.mode === "drill" ? renderDrill() : renderExplore(); }
+  var MODES = ["explore", "drill", "reference"];
+  function render() {
+    if (state.mode === "drill") renderDrill();
+    else if (state.mode === "reference") renderReference();
+    else renderExplore();
+  }
   function setMode(mode) {
     state.mode = mode;
-    document.getElementById("m-explore").setAttribute("aria-pressed", String(mode === "explore"));
-    document.getElementById("m-drill").setAttribute("aria-pressed", String(mode === "drill"));
+    MODES.forEach(function (x) {
+      document.getElementById("m-" + x).setAttribute("aria-pressed", String(mode === x));
+    });
     if (mode === "drill") state.phase = "input";
     render();
   }
-  document.getElementById("m-explore").addEventListener("click", function () { setMode("explore"); });
-  document.getElementById("m-drill").addEventListener("click", function () { setMode("drill"); });
+  MODES.forEach(function (x) {
+    document.getElementById("m-" + x).addEventListener("click", function () { setMode(x); });
+  });
 
   document.addEventListener("keydown", function (ev) {
     if (ev.key !== "Enter" || state.mode !== "drill") return;
@@ -794,4 +907,14 @@
 
   render();
 })();
+</script>
+
+<script>
+  /* Offline support when served from a real origin (GitHub Pages, etc.).
+     No-ops on file:// and on hosts without sw.js. */
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js").catch(function () {});
+    });
+  }
 </script>
