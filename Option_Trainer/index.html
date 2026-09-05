@@ -1,0 +1,797 @@
+<title>ATM by Hand</title>
+<meta name="description" content="Practice pricing at-the-money options by hand: premium, vega, dollar gamma, and daily theta.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+  /* ---- Theme tokens: light is the base, dark redefined twice ----------- */
+  :root {
+    --bg:        #eef2f1;
+    --surface:   #fbfcfc;
+    --surface-2: #f2f6f5;
+    --ink:       #14201e;
+    --ink-soft:  #3c4a47;
+    --muted:     #63726e;
+    --line:      #d8e1de;
+    --accent:    #0a8f80;
+    --accent-ink:#07665b;
+    --accent-bg: #dcefec;
+    --good:      #15804a;
+    --bad:       #c23b3b;
+    --shadow:    0 1px 2px rgba(20,32,30,.05), 0 10px 26px -12px rgba(20,32,30,.16);
+
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg:        #0b1110;
+      --surface:   #121b1a;
+      --surface-2: #182221;
+      --ink:       #e7edeb;
+      --ink-soft:  #b6c1be;
+      --muted:     #83938f;
+      --line:      #243230;
+      --accent:    #37d4c4;
+      --accent-ink:#8ee9df;
+      --accent-bg: #0f312d;
+      --good:      #52cd82;
+      --bad:       #f2726f;
+      --shadow:    0 1px 2px rgba(0,0,0,.35), 0 12px 30px -14px rgba(0,0,0,.6);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg:        #0b1110;
+    --surface:   #121b1a;
+    --surface-2: #182221;
+    --ink:       #e7edeb;
+    --ink-soft:  #b6c1be;
+    --muted:     #83938f;
+    --line:      #243230;
+    --accent:    #37d4c4;
+    --accent-ink:#8ee9df;
+    --accent-bg: #0f312d;
+    --good:      #52cd82;
+    --bad:       #f2726f;
+    --shadow:    0 1px 2px rgba(0,0,0,.35), 0 12px 30px -14px rgba(0,0,0,.6);
+  }
+
+  /* ---- Base ----------------------------------------------------------- */
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.5;
+    margin: 0;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: clamp(20px, 4vw, 44px) clamp(16px, 4vw, 28px) 64px;
+  }
+  h1, h2, h3, h4 { font-family: var(--serif); font-weight: 500; text-wrap: balance; margin: 0; }
+  a { color: var(--accent-ink); }
+  .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: .68rem;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* ---- Header -------------------------------------------------------- */
+  header { margin-bottom: 26px; }
+  .brand { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .brand h1 { font-size: clamp(1.9rem, 5vw, 2.5rem); font-style: italic; letter-spacing: -.01em; }
+  .brand .tag { color: var(--muted); font-size: .9rem; font-family: var(--mono); }
+  .lede { color: var(--ink-soft); margin: 10px 0 0; max-width: 60ch; }
+
+  /* ---- Segmented control ------------------------------------------- */
+  .modes {
+    display: inline-flex;
+    margin-top: 20px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    padding: 3px;
+  }
+  .modes button {
+    font-family: var(--mono);
+    font-size: .8rem;
+    letter-spacing: .04em;
+    padding: 7px 18px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .modes button[aria-pressed="true"] {
+    background: var(--accent-bg);
+    color: var(--accent-ink);
+  }
+
+  .headrow { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-top: 20px; }
+  .headrow .modes { margin-top: 0; }
+  .notl { display: inline-flex; align-items: baseline; gap: 7px; font-family: var(--mono); font-size: .74rem; letter-spacing: .04em; color: var(--muted); }
+  .notl label { text-transform: uppercase; letter-spacing: .12em; font-size: .64rem; }
+  .notl input {
+    width: 4.5em; font-family: var(--mono); font-size: .95rem; font-weight: 500;
+    background: transparent; border: 0; border-bottom: 1.5px solid var(--line);
+    color: var(--ink); text-align: right; padding: 1px 0;
+  }
+  .notl input:focus { outline: none; border-bottom-color: var(--accent); }
+
+  .scaletoggle { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); padding: 2px; margin-bottom: 16px; }
+  .scaletoggle button {
+    font-family: var(--mono); font-size: .72rem; letter-spacing: .03em;
+    padding: 5px 13px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer;
+  }
+  .scaletoggle button[aria-pressed="true"] { background: var(--accent-bg); color: var(--accent-ink); }
+  .scalenote { font-family: var(--mono); font-size: .72rem; color: var(--muted); margin-bottom: 14px; }
+
+  .tile .scaled {
+    font-family: var(--mono); font-size: .78rem; font-variant-numeric: tabular-nums;
+    color: var(--accent-ink); margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--line);
+  }
+
+  .position {
+    margin-top: 16px; background: var(--surface-2);
+    border-left: 3px solid var(--line); border-radius: 0 8px 8px 0; padding: 13px 15px;
+  }
+  .position h4 { font-size: 1rem; margin-bottom: 6px; }
+  .position .eq { font-family: var(--mono); font-size: .82rem; line-height: 1.85; color: var(--ink); font-variant-numeric: tabular-nums; overflow-x: auto; }
+  .position .eq b { color: var(--accent-ink); font-weight: 600; }
+  .position p { font-size: .92rem; color: var(--ink-soft); margin: 8px 0 0; max-width: 58ch; }
+
+  /* ---- Cards / sections ------------------------------------------- */
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    padding: clamp(16px, 3vw, 22px);
+    margin-top: 18px;
+  }
+  .panel > .eyebrow { display: block; margin-bottom: 14px; }
+
+  /* ---- Ticket / result tiles ------------------------------------ */
+  .tiles { display: grid; gap: 10px; }
+  .tiles > * { min-width: 0; }
+  .tiles.t3 { grid-template-columns: repeat(3, 1fr); }
+  .tiles.t4 { grid-template-columns: repeat(2, 1fr); }
+  @media (min-width: 620px) { .tiles.t4 { grid-template-columns: repeat(4, 1fr); } }
+  .tile {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 11px 12px;
+  }
+  .tile .k { font-family: var(--mono); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .tile .v { font-family: var(--mono); font-size: 1.24rem; font-weight: 500; margin-top: 4px; letter-spacing: -.01em; }
+  .tile .u { font-family: var(--mono); font-size: .66rem; color: var(--muted); margin-top: 2px; }
+  .tile.flash { animation: flash .5s ease; }
+  @keyframes flash { from { background: var(--accent-bg); } to { background: var(--surface-2); } }
+
+  /* editable ticket inputs */
+  .field label { font-family: var(--mono); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); display: block; }
+  .field .inp { display: flex; align-items: baseline; gap: 5px; margin-top: 5px; }
+  .field input {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-family: var(--mono);
+    font-size: 1.2rem;
+    font-weight: 500;
+    background: transparent;
+    border: 0;
+    border-bottom: 1.5px solid var(--line);
+    color: var(--ink);
+    padding: 2px 0;
+  }
+  .field input:focus { outline: none; border-bottom-color: var(--accent); }
+  .field .suffix { font-family: var(--mono); font-size: .8rem; color: var(--muted); }
+
+  /* ---- Drill answer rows -------------------------------------- */
+  .rows { display: flex; flex-direction: column; gap: 2px; }
+  .row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px 14px;
+    align-items: center;
+    padding: 13px 0;
+    border-top: 1px solid var(--line);
+  }
+  .row:first-child { border-top: 0; }
+  .row .name { font-family: var(--serif); font-size: 1.05rem; }
+  .row .unit { font-family: var(--mono); font-size: .68rem; color: var(--muted); margin-top: 1px; }
+  .row .answer { display: flex; align-items: center; gap: 6px; }
+  .row .answer .pre { font-family: var(--mono); color: var(--muted); }
+  .row input.ans {
+    width: 108px;
+    font-family: var(--mono);
+    font-size: 1rem;
+    text-align: right;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    color: var(--ink);
+    padding: 7px 9px;
+  }
+  .row input.ans:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+  .row .verdict { grid-column: 1 / -1; font-family: var(--mono); font-size: .82rem; margin-top: 2px; }
+  .verdict .hit { color: var(--good); }
+  .verdict .miss { color: var(--bad); }
+  .verdict .skip { color: var(--muted); }
+  .verdict .exact { color: var(--ink-soft); }
+
+  /* ---- Buttons ------------------------------------------------- */
+  .act { margin-top: 18px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  button.go {
+    font-family: var(--mono);
+    font-size: .86rem;
+    letter-spacing: .03em;
+    padding: 10px 20px;
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+  }
+  :root[data-theme="dark"] button.go, :root:not([data-theme="light"]) button.go { color: #06201d; }
+  @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) button.go { color: #fff; } }
+  button.go.ghost { background: transparent; color: var(--accent-ink); }
+  button.go:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+  .act .kb { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
+
+  /* ---- Stats strip ------------------------------------------- */
+  .stats { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; font-family: var(--mono); font-size: .74rem; color: var(--muted); }
+  .stats .session { color: var(--ink-soft); }
+  .stats .chip b { color: var(--ink); font-weight: 500; }
+  .stats .bias-rich { color: var(--bad); }
+  .stats .bias-cheap { color: var(--accent-ink); }
+  .stats button.reset { font-family: var(--mono); font-size: .7rem; background: none; border: 0; color: var(--muted); text-decoration: underline; cursor: pointer; padding: 0; }
+  .studynote { font-family: var(--mono); font-size: .78rem; color: var(--muted); }
+
+  /* ---- Derivation ------------------------------------------- */
+  .deriv .setup {
+    font-family: var(--mono);
+    font-size: .74rem;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 12px;
+    margin-bottom: 4px;
+  }
+  .step { display: grid; grid-template-columns: 26px 1fr; gap: 14px; padding: 15px 0; border-bottom: 1px solid var(--line); }
+  .step:last-of-type { border-bottom: 0; }
+  .step .n {
+    font-family: var(--mono); font-size: .8rem; color: var(--accent-ink);
+    border-right: 2px solid var(--accent-bg); padding-right: 8px; padding-top: 2px;
+  }
+  .step h4 { font-size: 1rem; margin-bottom: 6px; }
+  .step .eq { font-family: var(--mono); font-size: .82rem; color: var(--ink); margin: 3px 0; line-height: 1.7; overflow-x: auto; }
+  .step .eq b { color: var(--accent-ink); font-weight: 600; }
+  .step .eq .ex { color: var(--muted); }
+  .step .note { color: var(--ink-soft); font-size: .92rem; margin: 6px 0 0; max-width: 58ch; }
+
+  .callout {
+    margin-top: 16px;
+    background: var(--accent-bg);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 13px 15px;
+  }
+  .callout h4 { font-size: 1rem; margin-bottom: 5px; }
+  .callout .eq { font-family: var(--mono); font-size: .82rem; line-height: 1.7; color: var(--ink); }
+  .callout .eq b { color: var(--accent-ink); }
+  .callout p { font-size: .92rem; color: var(--ink-soft); margin: 6px 0 0; }
+
+  .freebie { font-family: var(--mono); font-size: .76rem; color: var(--muted); margin-top: 14px; }
+  .placeholder { font-family: var(--mono); font-size: .82rem; color: var(--muted); padding: 8px 0; }
+
+  /* ---- Reference ------------------------------------------- */
+  details.ref { margin-top: 20px; }
+  details.ref summary {
+    font-family: var(--mono); font-size: .78rem; letter-spacing: .04em; color: var(--accent-ink);
+    cursor: pointer; padding: 8px 0;
+  }
+  details.ref table { border-collapse: collapse; width: 100%; margin-top: 8px; font-family: var(--mono); font-size: .8rem; }
+  details.ref td { border-top: 1px solid var(--line); padding: 8px 10px 8px 0; vertical-align: top; }
+  details.ref td:first-child { color: var(--ink); white-space: nowrap; }
+  details.ref td:last-child { color: var(--muted); }
+  details.ref .conv { font-family: var(--mono); font-size: .74rem; color: var(--muted); margin-top: 12px; line-height: 1.7; }
+
+  footer { margin-top: 34px; font-family: var(--mono); font-size: .7rem; color: var(--muted); }
+
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <h1>ATM by Hand</h1>
+      <span class="tag">level one &mdash; at-the-money</span>
+    </div>
+    <p class="lede">Estimate the four numbers that matter for an at-the-money option &mdash; premium, vega,
+      dollar gamma, and daily theta &mdash; then check your work against Black&ndash;Scholes and the
+      mental path that gets you there.</p>
+    <div class="headrow">
+      <div class="modes" role="group" aria-label="Mode">
+        <button id="m-explore" aria-pressed="true">Explore</button>
+        <button id="m-drill" aria-pressed="false">Drill</button>
+      </div>
+      <span class="notl">
+        <label for="fld-notl">Strike notional</label>
+        <input id="fld-notl" type="number" min="1" step="10" inputmode="decimal" value="100">
+        <span>$mm</span>
+      </span>
+    </div>
+  </header>
+
+  <div id="app"></div>
+
+  <details class="ref">
+    <summary>The ATM toolkit &mdash; six lines</summary>
+    <table>
+      <tr><td>v = &sigma;&middot;&radic;(D/252)</td><td>period vol: SD of the log return to expiry</td></tr>
+      <tr><td>Premium &asymp; 0.4 &middot; S &middot; v</td><td>0.4 &asymp; &phi;(0); straddle &asymp; 0.8&middot;S&middot;v</td></tr>
+      <tr><td>Vega(1 pt) &asymp; Premium &divide; vol pts</td><td>also 0.4&middot;S&middot;&radic;T &divide; 100</td></tr>
+      <tr><td>Dollar gamma(1%) &asymp; 0.4 &middot; S &divide; v &middot; 1%</td><td>delta-$ picked up per +1% in spot</td></tr>
+      <tr><td>Daily theta &asymp; &minus;Premium &divide; (2D)</td><td>D = trading days left (252 calendar)</td></tr>
+      <tr><td>|Daily theta| &asymp; gamma P&amp;L of a 1&sigma; day</td><td>the gamma/theta trade, in one line</td></tr>
+      <tr><td>N = strike notional &divide; K</td><td>option count; every $ figure scales by N</td></tr>
+    </table>
+    <p class="conv">Conventions: one option on one share (no &times;100 multiplier). r = q = 0, so ATM strike =
+      spot = forward and call premium = put premium. Year = 252 trading days throughout, including theta.
+      Vega is quoted per 1.0 vol point; dollar gamma is the change in delta-notional for a +1% spot move.
+      Every figure is shown per unit and per chosen strike notional &mdash; N = notional &divide; strike options,
+      and the position is just the per-unit number &times; N.</p>
+  </details>
+
+  <footer>v1 &middot; ATM only &middot; OTM strikes and vol skew come next &middot; session stats saved in this browser</footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var DPY = 252;
+  var LS_KEY = "atm-by-hand-v1";
+
+  /* ---------- math ---------- */
+  function normPDF(x) { return 0.3989422804014327 * Math.exp(-0.5 * x * x); }
+  function normCDF(x) {
+    var t = 1 / (1 + 0.2316419 * Math.abs(x));
+    var d = normPDF(x);
+    var p = d * t * (0.319381530 + t * (-0.356563782 + t * (1.781477937 + t * (-1.821255978 + t * 1.330274429))));
+    return x >= 0 ? 1 - p : p;
+  }
+
+  // S: spot, D: trading days to expiry, sig: annualised vol as a decimal
+  function model(S, D, sig) {
+    var T = D / DPY, sqT = Math.sqrt(T);
+    var v = sig * sqT;                 // period vol
+    var d1 = 0.5 * v, d2 = -0.5 * v;   // ATM, r = q = 0
+    var pd1 = normPDF(d1), Nd1 = normCDF(d1), Nd2 = normCDF(d2);
+
+    var premium = S * (Nd1 - Nd2);
+    var vegaPt = S * pd1 * sqT / 100;              // per 1.0 vol point
+    var gamma = pd1 / (S * v);
+    var dollarGamma = gamma * S * S / 100;         // change in delta-$ per +1% spot
+    var thetaYr = -S * pd1 * sig / (2 * sqT);
+    var thetaDay = thetaYr / DPY;
+
+    var sdDayPct = sig * Math.sqrt(1 / DPY) * 100; // one-sigma daily move, in %
+    var gammaPnl1sd = 0.5 * dollarGamma * sdDayPct * sdDayPct / 100;
+
+    return {
+      S: S, D: D, sig: sig, T: T, sqT: sqT, v: v, d1: d1, d2: d2,
+      Nd1: Nd1, pd1: pd1,
+      premium: premium, vegaPt: vegaPt, dollarGamma: dollarGamma,
+      thetaDay: thetaDay, sdDayPct: sdDayPct, gammaPnl1sd: gammaPnl1sd,
+      // trader approximations
+      premApprox: 0.4 * S * v,
+      vegaApprox: premium / (sig * 100),
+      dgApprox: 0.4 * S / v / 100,
+      thetaApprox: -premium / (2 * D)
+    };
+  }
+
+  var QUANT = [
+    { key: "premium", name: "Premium",      unit: "$ / share",         hint: "4.00",   pre: "$",  get: function (m) { return m.premium; },      tol: 0.08, floor: 0.03,  dp: 2, dir: ["rich", "cheap"] },
+    { key: "vega",    name: "Vega",         unit: "$ per 1 vol point", hint: "0.20",   pre: "$",  get: function (m) { return m.vegaPt; },       tol: 0.10, floor: 0.005, dp: 3, dir: ["rich", "cheap"] },
+    { key: "dgamma",  name: "Dollar gamma", unit: "Δ$ per +1% spot", hint: "4.0", pre: "$",  get: function (m) { return m.dollarGamma; },  tol: 0.10, floor: 0.15,  dp: 2, dir: ["rich", "cheap"] },
+    { key: "theta",   name: "Daily theta",  unit: "$ / day · 252", hint: "-0.032", pre: "",  get: function (m) { return m.thetaDay; },     tol: 0.12, floor: 0.002, dp: 4, dir: ["steep", "shallow"] }
+  ];
+
+  /* ---------- formatting ---------- */
+  function money(x, dp) { return (x < 0 ? "−$" : "$") + Math.abs(x).toFixed(dp); }
+  function bigMoney(x) { return (x < 0 ? "−$" : "$") + Math.round(Math.abs(x)).toLocaleString("en-US"); }
+  function f(x, dp) { return x.toFixed(dp); }
+  function pct(x, dp) { return (x * 100).toFixed(dp === undefined ? 1 : dp) + "%"; }
+
+  /* ---------- notional scaling (ATM: strike = spot) ---------- */
+  function contracts(m) { return state.notionalMM * 1e6 / m.S; }        // options per chosen strike notional
+  function notlLabel() { return "$" + fmtMM(state.notionalMM) + "mm"; }
+  function fmtMM(n) { return Number(n.toFixed(2)).toLocaleString("en-US"); }
+  function fmtQ(q, x, scale) { return scale === "notl" ? bigMoney(x) : money(x, q.dp); }
+
+  function parseNum(s) {
+    if (s == null) return NaN;
+    s = String(s).trim().replace(/[$,\s]/g, "").replace(/%$/, "").replace(/−/g, "-");
+    if (s === "") return NaN;
+    var x = Number(s);
+    return isFinite(x) ? x : NaN;
+  }
+
+  /* ---------- stats ---------- */
+  function zero() { return { n: 0, hits: 0, bias: 0 }; }
+  function freshStats() { return { session: 0, q: { premium: zero(), vega: zero(), dgamma: zero(), theta: zero() } }; }
+  function loadStats() {
+    try {
+      var s = JSON.parse(localStorage.getItem(LS_KEY));
+      if (s && s.q && s.q.premium) return s;
+    } catch (e) {}
+    return freshStats();
+  }
+  function saveStats(s) { try { localStorage.setItem(LS_KEY, JSON.stringify(s)); } catch (e) {} }
+
+  /* ---------- problem generation ---------- */
+  var SPOTS = [25, 40, 50, 60, 75, 80, 90, 100, 110, 120, 140, 150, 175, 200, 240, 300, 400, 500];
+  var DAYS  = [5, 10, 15, 21, 30, 42, 63, 90, 126, 189, 252];
+  var VOLS  = [10, 12, 14, 15, 16, 18, 20, 22, 25, 28, 30, 35, 40, 45, 50, 60];
+  function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
+  function newProblem(prev) {
+    var p;
+    do { p = { S: pick(SPOTS), D: pick(DAYS), sig: pick(VOLS) / 100 }; }
+    while (prev && p.S === prev.S && p.D === prev.D && p.sig === prev.sig);
+    return p;
+  }
+
+  /* ---------- state ---------- */
+  var state = {
+    mode: "explore",
+    explore: { S: 100, D: 63, sig: 0.20 },
+    problem: newProblem(null),
+    phase: "input",          // drill: "input" | "revealed"
+    answers: {},
+    notionalMM: 100,         // strike notional, $mm
+    drillScale: "unit",      // drill answers/grading: "unit" | "notl"
+    answerScale: "unit",     // scale in force at the last Check
+    stats: loadStats()
+  };
+  var app = document.getElementById("app");
+
+  var notlInput = document.getElementById("fld-notl");
+  notlInput.addEventListener("input", function () {
+    var v = parseNum(notlInput.value);
+    if (!isFinite(v) || v <= 0) return;
+    state.notionalMM = clamp(v, 0.01, 1e6);
+    if (state.mode === "explore") refreshExplore();
+    else renderDrill();
+  });
+
+  /* ---------- derivation (shared by both modes) ---------- */
+  function derivation(m) {
+    var s3 = f(m.sig, 3);
+    return '' +
+      '<div class="deriv">' +
+        '<div class="setup">ATM · strike = spot = forward = ' + m.S + ' · r = q = 0 · ' +
+          m.D + ' trading days = ' + f(m.T, 3) + ' yr</div>' +
+
+        step(1, "Period volatility",
+          "v = &sigma;&middot;&radic;(D/252) = " + s3 + " &middot; &radic;(" + m.D + "/252) = <b>" + f(m.v, 4) + "</b>",
+          "The standard deviation of the log return between now and expiry &mdash; " + pct(m.v, 1) + ". Every other number keys off it.") +
+
+        step(2, "Premium",
+          "P &asymp; 0.4 &middot; S &middot; v = 0.4 &middot; " + m.S + " &middot; " + f(m.v, 4) + " = <b>" + money(m.premApprox, 2) + "</b>" +
+          "<br><span class='ex'>exact&nbsp; S&middot;(2N(v/2) &minus; 1) = " + money(m.premium, 2) + "</span>",
+          "0.4 is &phi;(0) &asymp; 0.399. The straddle is twice this, &asymp; " + money(2 * m.premApprox, 2) + ".") +
+
+        step(3, "Vega &mdash; per 1.0 vol point",
+          "&nu; &asymp; P &divide; vol points = " + money(m.premium, 2) + " &divide; " + f(m.sig * 100, 1) + " = <b>" + money(m.vegaApprox, 3) + "</b>" +
+          "<br><span class='ex'>exact&nbsp; S&middot;&phi;(d1)&middot;&radic;T &divide; 100 = " + money(m.vegaPt, 3) + "</span>",
+          "Premium is just vega &times; vol. Bump the vol mark one point and the option is &asymp; " + money(m.vegaPt, 2) + " richer.") +
+
+        step(4, "Dollar gamma &mdash; &Delta;$ per +1% spot",
+          "dollar gamma &asymp; 0.4 &middot; S &divide; v &middot; 1% = 0.4 &middot; " + m.S + " &divide; " + f(m.v, 4) + " &middot; 0.01 = <b>" + money(m.dgApprox, 2) + "</b>" +
+          "<br><span class='ex'>exact&nbsp; &phi;(d1)&middot;S &divide; v &middot; 1% = " + money(m.dollarGamma, 2) + "</span>",
+          "A +1% move in spot adds &asymp; " + money(m.dollarGamma, 2) + " of long delta-notional per share of option. Down 1% takes it off.") +
+
+        step(5, "Daily theta &mdash; 252 calendar",
+          "&theta; &asymp; &minus;P &divide; (2&middot;D) = &minus;" + money(m.premium, 2) + " &divide; (2&middot;" + m.D + ") = <b>" + money(m.thetaApprox, 4) + "</b> /day" +
+          "<br><span class='ex'>exact&nbsp; &minus;S&middot;&phi;(d1)&middot;&sigma; &divide; (2&radic;T) &divide; 252 = " + money(m.thetaDay, 4) + " /day</span>",
+          "Premium scales with &radic;T, so it bleeds over roughly twice the time to expiry &mdash; per day, premium &divide; (2 &times; days left).") +
+
+        '<div class="callout">' +
+          '<h4>Sanity: theta is the gamma P&amp;L of a one-sigma day</h4>' +
+          '<div class="eq">1&sigma; day = &sigma;&middot;&radic;(1/252) = <b>' + f(m.sdDayPct, 2) + '%</b> move' +
+          '<br>gamma P&amp;L = 0.5 &middot; (dollar gamma) &middot; (' + f(m.sdDayPct, 2) + ')&sup2; &divide; 100 = <b>' + money(m.gammaPnl1sd, 4) + '</b>' +
+          '<br>|daily theta| = ' + money(Math.abs(m.thetaDay), 4) + '</div>' +
+          '<p>The decay you pay each day is exactly what you make back scalping a one-sigma move. Long gamma is long realised vol against this line.</p>' +
+        '</div>' +
+
+        positionBlock(m) +
+
+        '<p class="freebie">d1 = +' + f(m.d1, 4) + ' · d2 = −' + f(-m.d2, 4) + ' · N(d1) = ' + f(m.Nd1, 4) +
+          ' → call &delta; &asymp; ' + f(m.Nd1, 3) + ', put &delta; &asymp; ' + f(m.Nd1 - 1, 3) + '</p>' +
+      '</div>';
+  }
+  function positionBlock(m) {
+    var N = contracts(m);
+    return '<div class="position">' +
+      '<h4>Per ' + notlLabel() + ' strike notional</h4>' +
+      '<div class="eq">' +
+        'N = ' + bigMoney(state.notionalMM * 1e6) + ' &divide; ' + m.S + ' = <b>' + Math.round(N).toLocaleString("en-US") + '</b> options' +
+        '<br>premium&emsp; ' + money(m.premium, 2) + ' &times; N = <b>' + bigMoney(m.premium * N) + '</b>' +
+        '<br>vega&emsp; ' + money(m.vegaPt, 3) + ' &times; N = <b>' + bigMoney(m.vegaPt * N) + '</b> &nbsp;per vol pt' +
+        '<br>dollar gamma&emsp; ' + money(m.dollarGamma, 2) + ' &times; N = <b>' + bigMoney(m.dollarGamma * N) + '</b> &nbsp;per +1% spot' +
+        '<br>daily theta&emsp; ' + money(m.thetaDay, 4) + ' &times; N = <b>' + bigMoney(m.thetaDay * N) + '</b> &nbsp;per day' +
+      '</div>' +
+      '<p>Everything is linear in contract count &mdash; the per-unit number is the whole job, notional is just the multiplier N = strike notional &divide; strike.</p>' +
+    '</div>';
+  }
+  function step(n, title, eq, note) {
+    return '<div class="step"><div class="n">' + n + '</div><div class="b">' +
+      '<h4>' + title + '</h4><p class="eq">' + eq + '</p><p class="note">' + note + '</p></div></div>';
+  }
+
+  /* ---------- explore view ---------- */
+  function renderExplore() {
+    var e = state.explore;
+    var m = model(e.S, e.D, e.sig);
+    app.innerHTML = '' +
+      '<div class="panel">' +
+        '<span class="eyebrow">The deal &mdash; edit any field</span>' +
+        '<div class="tiles t3">' +
+          fieldHTML("S", "Spot", e.S, "1", "1") +
+          fieldHTML("D", "Days to expiry", e.D, "1", "1") +
+          fieldHTML("sig", "Volatility %", (e.sig * 100), "0.5", "1") +
+        '</div>' +
+      '</div>' +
+      '<div class="panel">' +
+        '<span class="eyebrow">By hand &rarr; Black&ndash;Scholes</span>' +
+        '<div class="tiles t4" id="results">' + resultTiles(m) + '</div>' +
+        '<p class="studynote" id="scalenote" style="margin-top:14px">' + scaleNoteText(m) + '</p>' +
+        '<p class="studynote" style="margin-top:8px">Study mode &mdash; change spot, days, vol, or notional and watch every number move. Switch to Drill to test yourself.</p>' +
+      '</div>' +
+      '<div class="panel deriv-panel">' +
+        '<span class="eyebrow">The mental path</span>' +
+        '<div id="deriv">' + derivation(m) + '</div>' +
+      '</div>';
+
+    ["S", "D", "sig"].forEach(function (id) {
+      var el = document.getElementById("fld-" + id);
+      el.addEventListener("input", function () {
+        var val = parseNum(el.value);
+        if (!isFinite(val)) return;
+        if (id === "sig") state.explore.sig = clamp(val, 1, 300) / 100;
+        else if (id === "D") state.explore.D = clamp(Math.round(val), 1, 504);
+        else state.explore.S = clamp(val, 0.01, 1e7);
+        refreshExplore();
+      });
+    });
+  }
+  function refreshExplore() {
+    var mm = model(state.explore.S, state.explore.D, state.explore.sig);
+    var r = document.getElementById("results");
+    if (!r) return;
+    r.innerHTML = resultTiles(mm);
+    Array.prototype.forEach.call(r.children, function (c) { c.classList.add("flash"); });
+    document.getElementById("scalenote").innerHTML = scaleNoteText(mm);
+    document.getElementById("deriv").innerHTML = derivation(mm);
+  }
+  function scaleNoteText(m) {
+    return "Lower figure in each tile &rarr; per " + notlLabel() + " strike notional = " +
+      Math.round(contracts(m)).toLocaleString("en-US") + " options (notional &divide; strike).";
+  }
+  function clamp(x, lo, hi) { return Math.min(hi, Math.max(lo, x)); }
+
+  function fieldHTML(id, label, value, step, min) {
+    return '<div class="field"><label for="fld-' + id + '">' + label + '</label>' +
+      '<div class="inp"><input id="fld-' + id + '" type="number" step="' + step + '" min="' + min + '" ' +
+      'inputmode="decimal" value="' + value + '"></div></div>';
+  }
+
+  function resultTiles(m) {
+    var N = contracts(m);
+    return tile("Premium", money(m.premium, 2), "per share", bigMoney(m.premium * N)) +
+      tile("Vega", money(m.vegaPt, 3), "per 1 vol pt", bigMoney(m.vegaPt * N)) +
+      tile("Dollar gamma", money(m.dollarGamma, 2), "Δ$ / +1% spot", bigMoney(m.dollarGamma * N)) +
+      tile("Daily theta", money(m.thetaDay, 4), "per day · 252", bigMoney(m.thetaDay * N));
+  }
+  function tile(k, v, u, scaledStr) {
+    return '<div class="tile"><div class="k">' + k + '</div><div class="v">' + v + '</div><div class="u">' + u + '</div>' +
+      (scaledStr ? '<div class="scaled">' + scaledStr + '</div>' : '') + '</div>';
+  }
+
+  /* ---------- drill view ---------- */
+  function scaleFactor(m, scale) { return scale === "notl" ? contracts(m) : 1; }
+  function drillUnit(q, scale) {
+    if (scale !== "notl") return q.unit;
+    return q.key === "premium" ? "$ / " + notlLabel()
+      : q.key === "vega" ? "$ per 1 vol point"
+      : q.key === "dgamma" ? "Δ$ per +1% spot"
+      : "$ / day · 252";
+  }
+  function hintFor(q, scale) {
+    if (scale !== "notl") return q.hint;
+    // illustrative only — scaled off a nominal S = 100, independent of the problem
+    return Math.round(parseNum(q.hint) * state.notionalMM * 1e4).toLocaleString("en-US");
+  }
+
+  function renderDrill() {
+    var p = state.problem;
+    var m = model(p.S, p.D, p.sig);
+    var revealed = state.phase === "revealed";
+    if (!revealed) snapshotAnswers();
+    var scale = revealed ? state.answerScale : state.drillScale;
+
+    app.innerHTML = '' +
+      '<div class="panel">' + statsStrip() + '</div>' +
+      '<div class="panel">' +
+        '<span class="eyebrow">The deal</span>' +
+        '<div class="tiles t4">' +
+          tile("Spot", f(p.S, 2), "underlier") +
+          tile("Expiry", p.D + "d", f(m.T, 3) + " yr") +
+          tile("Vol", f(p.sig * 100, 1) + "%", "annualised") +
+          tile("Strike notl", "$" + fmtMM(state.notionalMM) + "mm", Math.round(contracts(m)).toLocaleString("en-US") + " opts") +
+        '</div>' +
+      '</div>' +
+      '<div class="panel">' +
+        '<span class="eyebrow">' + (revealed ? "Your call vs the model" : "Estimate all four") + '</span>' +
+        (revealed
+          ? '<p class="scalenote">Graded ' + (scale === "notl" ? "per " + notlLabel() + " strike notional" : "per unit") + '.</p>'
+          : '<div class="scaletoggle" role="group" aria-label="Answer scale">' +
+              '<button data-scale="unit" aria-pressed="' + (scale === "unit") + '">Per unit</button>' +
+              '<button data-scale="notl" aria-pressed="' + (scale === "notl") + '">Per ' + notlLabel() + '</button>' +
+            '</div>') +
+        '<div class="rows">' + QUANT.map(function (q) { return rowHTML(q, m, revealed, scale); }).join("") + '</div>' +
+        '<div class="act">' +
+          (revealed
+            ? '<button class="go" id="next">Next problem</button><span class="kb">&#9166; next</span>'
+            : '<button class="go" id="check">Check</button><span class="kb">&#9166; check</span>') +
+        '</div>' +
+      '</div>' +
+      (revealed
+        ? '<div class="panel"><span class="eyebrow">The mental path</span>' + derivation(m) + '</div>'
+        : '<div class="panel"><span class="eyebrow">The mental path</span><p class="placeholder">Commit to all four numbers, then Check to reveal the worked path and score.</p></div>');
+
+    if (revealed) {
+      document.getElementById("next").addEventListener("click", nextProblem);
+    } else {
+      document.getElementById("check").addEventListener("click", checkDrill);
+      Array.prototype.forEach.call(app.querySelectorAll(".scaletoggle button"), function (b) {
+        b.addEventListener("click", function () {
+          snapshotAnswers();
+          state.drillScale = b.getAttribute("data-scale");
+          renderDrill();
+        });
+      });
+      var first = app.querySelector("input.ans");
+      if (first) first.focus();
+    }
+    var reset = document.getElementById("reset-stats");
+    if (reset) reset.addEventListener("click", function () {
+      state.stats = freshStats(); saveStats(state.stats); renderDrill();
+    });
+  }
+
+  function snapshotAnswers() {
+    QUANT.forEach(function (q) {
+      var el = document.getElementById("ans-" + q.key);
+      if (el && !el.disabled) state.answers[q.key] = el.value;
+    });
+  }
+
+  function rowHTML(q, m, revealed, scale) {
+    var ph = hintFor(q, scale);
+    var shown = "";
+    if (state.answers[q.key] != null && String(state.answers[q.key]).trim() !== "") {
+      shown = String(state.answers[q.key]).trim();
+    }
+    var base = '<div class="row"><div><div class="name">' + q.name + '</div><div class="unit">' + drillUnit(q, scale) + '</div></div>' +
+      '<div class="answer">' + (q.pre ? '<span class="pre">' + q.pre + '</span>' : '') +
+      '<input class="ans" id="ans-' + q.key + '" inputmode="decimal" autocomplete="off" ' +
+      'placeholder="' + ph + '" value="' + shown + '"' + (revealed ? ' disabled' : '') + '></div>';
+    if (!revealed) return base + '</div>';
+
+    var raw = parseNum(state.answers[q.key]);
+    var exact = q.get(m) * scaleFactor(m, scale);
+    return base + '<div class="verdict">' + gradeText(q, raw, exact, scale, m) + '</div></div>';
+  }
+
+  function grade(q, raw, exact, floor) {
+    if (!isFinite(raw)) return { skip: true };
+    var a = Math.abs(raw), e = Math.abs(exact);
+    var rel = (a - e) / e;                       // + => estimate too big
+    var hit = Math.abs(a - e) <= floor || Math.abs(rel) <= q.tol;
+    return { skip: false, hit: hit, rel: rel };
+  }
+  function bothScales(q, m) {
+    var u = q.get(m), N = contracts(m);
+    return '<span class="exact">exact ' + money(u, q.dp) + ' /unit · ' + bigMoney(u * N) + ' per ' + notlLabel() + '</span>';
+  }
+  function gradeText(q, raw, exact, scale, m) {
+    var g = grade(q, raw, exact, q.floor * scaleFactor(m, scale));
+    var ex = bothScales(q, m);
+    if (g.skip) return '<span class="skip">&mdash; skipped</span> ' + ex;
+    var you = ' <span class="exact">· you ' + fmtQ(q, raw, scale) + '</span>';
+    if (g.hit) return '<span class="hit">&#10003; on</span> ' + ex + you;
+    var word = g.rel > 0 ? q.dir[0] : q.dir[1];
+    return '<span class="miss">&#10007; ' + Math.round(Math.abs(g.rel) * 100) + '% ' + word + '</span> ' + ex + you;
+  }
+
+  function checkDrill() {
+    var m = model(state.problem.S, state.problem.D, state.problem.sig);
+    var scale = state.drillScale;
+    var factor = scaleFactor(m, scale);
+    var counted = false;
+    snapshotAnswers();
+    state.answerScale = scale;
+    QUANT.forEach(function (q) {
+      var exact = q.get(m) * factor;
+      var g = grade(q, parseNum(state.answers[q.key]), exact, q.floor * factor);
+      if (g.skip) return;
+      counted = true;
+      var st = state.stats.q[q.key];
+      st.n += 1;
+      st.hits += g.hit ? 1 : 0;
+      st.bias += g.rel;
+    });
+    if (counted) state.stats.session += 1;
+    saveStats(state.stats);
+    state.phase = "revealed";
+    renderDrill();
+  }
+  function nextProblem() {
+    state.problem = newProblem(state.problem);
+    state.phase = "input";
+    state.answers = {};
+    renderDrill();
+  }
+
+  function statsStrip() {
+    var s = state.stats;
+    var chips = QUANT.map(function (q) {
+      var st = s.q[q.key];
+      if (!st.n) return '<span class="chip">' + shortName(q.key) + ' <b>&mdash;</b></span>';
+      var rate = Math.round(100 * st.hits / st.n);
+      var mean = st.bias / st.n;
+      var bias = "";
+      if (mean > 0.02) bias = ' <span class="bias-rich">' + q.dir[0] + ' +' + Math.round(mean * 100) + '%</span>';
+      else if (mean < -0.02) bias = ' <span class="bias-cheap">' + q.dir[1] + ' ' + Math.round(mean * 100) + '%</span>';
+      return '<span class="chip">' + shortName(q.key) + ' <b>' + rate + '%</b>' + bias + '</span>';
+    }).join("");
+    return '<div class="stats">' +
+      '<span class="session">Session ' + s.session + '</span>' + chips +
+      '<button class="reset" id="reset-stats">reset</button></div>';
+  }
+  function shortName(k) {
+    return k === "premium" ? "prem" : k === "dgamma" ? "Γ$" : k === "theta" ? "θ" : "vega";
+  }
+
+  /* ---------- mode switching ---------- */
+  function render() { state.mode === "drill" ? renderDrill() : renderExplore(); }
+  function setMode(mode) {
+    state.mode = mode;
+    document.getElementById("m-explore").setAttribute("aria-pressed", String(mode === "explore"));
+    document.getElementById("m-drill").setAttribute("aria-pressed", String(mode === "drill"));
+    if (mode === "drill") state.phase = "input";
+    render();
+  }
+  document.getElementById("m-explore").addEventListener("click", function () { setMode("explore"); });
+  document.getElementById("m-drill").addEventListener("click", function () { setMode("drill"); });
+
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key !== "Enter" || state.mode !== "drill") return;
+    var tag = (ev.target && ev.target.tagName) || "";
+    if (tag === "BUTTON") return;
+    ev.preventDefault();
+    state.phase === "revealed" ? nextProblem() : checkDrill();
+  });
+
+  render();
+})();
+</script>
