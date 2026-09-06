@@ -211,10 +211,33 @@
   @media (min-width: 620px) { .tiles.t4 { grid-template-columns: repeat(4, 1fr); } }
   @media (min-width: 720px) { .tiles.t5 { grid-template-columns: repeat(5, 1fr); } }
 
-  .dealsub { font-family: var(--mono); font-size: .8rem; color: var(--ink-soft); margin: 12px 0 0; }
+  .dealsub { font-family: var(--mono); font-size: .78rem; color: var(--ink-soft); margin: 10px 0 0; }
   .dealsub b { color: var(--ink); }
   .dealsub .otm { color: var(--accent-ink); }
   .hintline { font-family: var(--mono); font-size: .72rem; color: var(--muted); margin: 6px 0 0; }
+
+  /* ---- Drill deal: compact strip on mobile (sticky), tiles on wider ---- */
+  .deal-facts { display: flex; flex-wrap: wrap; gap: 4px 20px; font-family: var(--mono); }
+  .deal-facts .fact { display: flex; align-items: baseline; gap: 7px; min-width: 0; }
+  .deal-facts .fl { font-size: .6rem; letter-spacing: .11em; text-transform: uppercase; color: var(--muted); }
+  .deal-facts .fv { font-size: 1.02rem; font-weight: 500; color: var(--ink); font-variant-numeric: tabular-nums; }
+  @media (min-width: 560px) {
+    .deal-facts { display: grid; grid-template-columns: repeat(var(--n, 4), 1fr); gap: 10px; }
+    .deal-facts .fact { flex-direction: column; align-items: flex-start; gap: 4px;
+      background: var(--surface-2); border: 1px solid var(--line); border-radius: 9px; padding: 11px 12px; }
+    .deal-facts .fv { font-size: 1.22rem; letter-spacing: -.01em; }
+  }
+  @media (max-width: 559px) {
+    .drilldeal {
+      position: sticky; top: 0; z-index: 8;
+      margin: 8px calc(-1 * clamp(16px, 4vw, 28px)) 10px;
+      border-radius: 0; border-left-width: 0; border-right-width: 0;
+      padding: 9px clamp(16px, 4vw, 28px);
+      box-shadow: 0 4px 12px -6px rgba(0, 0, 0, .22);
+    }
+    .drilldeal > .eyebrow { display: none; }
+    .drilldeal .dealsub { margin-top: 6px; font-size: .72rem; }
+  }
 
   .typetoggle { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
   .typetoggle button {
@@ -378,6 +401,30 @@
   .refnote + .refnote { margin-top: 6px; }
 
   footer { margin-top: 34px; font-family: var(--mono); font-size: .7rem; color: var(--muted); }
+
+  /* ---- Mobile: pack the drill so the deal + all the answer boxes fit ---- */
+  @media (max-width: 559px) {
+    .wrap { padding-top: 14px; }
+    .brand h1 { font-size: 1.55rem; }
+    header { margin-bottom: 12px; }
+    .headrow { margin-top: 12px; gap: 8px 12px; }
+    .panel { padding: 13px 14px; margin-top: 10px; }
+    .panel > .eyebrow { margin-bottom: 9px; }
+    .statspanel { padding: 8px 14px; }
+    .stats { font-size: .68rem; gap: 4px 12px; }
+    .drillctl { gap: 6px; margin-bottom: 10px; }
+    .drillctl .scaletoggle button { padding: 4px 9px; font-size: .68rem; }
+    .rows .rowgroup { padding: 9px 0 3px; }
+    .mcrow { padding: 8px 0; }
+    .mchead { gap: 8px; }
+    .mchead .name { font-size: .95rem; }
+    .mchead .unit { font-size: .64rem; }
+    .mcopts { margin-top: 6px; gap: 5px; }
+    .mcopt { padding: 9px 3px; }
+    .mcrow .verdict { font-size: .76rem; margin-top: 6px; }
+    .row { padding: 10px 0; }
+    .act { margin-top: 12px; }
+  }
 
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
@@ -1041,17 +1088,16 @@
     }
     var scale = revealed ? state.answerScale : state.drillScale;
 
-    var dealTiles = L2
-      ? tile("Spot", f(p.S, 2), "underlier") + tile("Strike", f(p.K, 2), p.type) +
-        tile("Expiry", p.D + "d", f(m.T, 3) + " yr") + tile("Vol", f(p.sig * 100, 1) + "%", "annualised")
-      : tile("Spot", f(p.S, 2), "underlier") + tile("Expiry", p.D + "d", f(m.T, 3) + " yr") +
-        tile("Vol", f(p.sig * 100, 1) + "%", "annualised") +
-        tile("Strike notl", "$" + fmtMM(state.notionalMM) + "mm", Math.round(contracts(m)).toLocaleString("en-US") + " opts");
-    var dealSub = L2
-      ? '<p class="dealsub"><b>' + f(p.K, 2) + ' ' + p.type + '</b>' +
-        (revealed ? ' · <span class="otm">' + f(m.x, 2) + 'σ ' + moneyWord(m) + '</span>' : '') +
-        ' · strike notl $' + fmtMM(state.notionalMM) + 'mm = ' + Math.round(contracts(m)).toLocaleString("en-US") + ' opts</p>'
-      : '';
+    var facts = L2
+      ? [["Spot", f(p.S, 2)], ["Strike", f(p.K, 2) + " " + p.type],
+         ["Expiry", p.D + "d · " + f(m.T, 2) + "y"], ["Vol", f(p.sig * 100, 1) + "%"]]
+      : [["Spot", f(p.S, 2)], ["Expiry", p.D + "d · " + f(m.T, 2) + "y"], ["Vol", f(p.sig * 100, 1) + "%"]];
+    var dealFacts = '<div class="deal-facts" style="--n:' + facts.length + '">' + facts.map(function (x) {
+      return '<div class="fact"><span class="fl">' + x[0] + '</span><span class="fv">' + x[1] + '</span></div>';
+    }).join('') + '</div>';
+    var dealSub = '<p class="dealsub">strike notl $' + fmtMM(state.notionalMM) + 'mm = ' +
+      Math.round(contracts(m)).toLocaleString("en-US") + ' opts' +
+      (L2 && revealed ? ' &middot; <span class="otm">' + f(m.x, 2) + 'σ ' + moneyWord(m) + '</span>' : '') + '</p>';
 
     var groups = L2 ? L2_GROUPS : [[null, L1KEYS]];
     var rowsHtml = groups.map(function (grp) {
@@ -1074,10 +1120,9 @@
         '</div>';
 
     app.innerHTML = '' +
-      '<div class="panel">' + statsStrip() + '</div>' +
-      '<div class="panel">' +
-        '<span class="eyebrow">The deal</span>' +
-        '<div class="tiles t4">' + dealTiles + '</div>' + dealSub +
+      '<div class="panel statspanel">' + statsStrip() + '</div>' +
+      '<div class="panel drilldeal">' +
+        '<span class="eyebrow">The deal</span>' + dealFacts + dealSub +
       '</div>' +
       '<div class="panel">' +
         '<span class="eyebrow">' + (revealed ? "Your call vs the model"
@@ -1092,9 +1137,7 @@
       '</div>' +
       (revealed
         ? '<div class="panel"><span class="eyebrow">The mental path</span>' + derivation(m) + '</div>'
-        : '<div class="panel"><span class="eyebrow">The mental path</span><p class="placeholder">' +
-            (flash ? "Pick a value for each, then Check." : "Commit your numbers, then Check to reveal the worked path and score.") +
-          '</p></div>');
+        : '');
 
     if (revealed) {
       document.getElementById("next").addEventListener("click", nextProblem);
