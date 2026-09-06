@@ -1,10 +1,18 @@
-# ATM by Hand
+# Options by Hand
 
-A single-page tool for practicing at-the-money option pricing by hand:
-premium, vega, dollar gamma, and daily theta. Black–Scholes ground truth,
-r = q = 0, 252-day year. Three tabs — Explore, Drill, Reference.
+A single-page tool for practicing option pricing by hand, checked against
+Black–Scholes (r = q = 0, 252-day year). Three tabs — Explore, Drill,
+Reference — and two levels:
 
-Pure static site, no build step. Installable as an offline PWA.
+- **L1 · ATM** — premium, vega, dollar gamma, daily theta for the
+  at-the-money option. The 0.4·S·σ√T family.
+- **L2 · Moneyness** — OTM/ITM strikes via the Hardy decomposition
+  (`price = intrinsic + ATM price × HardyFactor`, HF from `|x|` sigmas to
+  the strike), plus delta and the greek decay `g = e^(−½x²)`. Trains the
+  mental method from *fermatslastspreadsheet.com/2012/04/05/pricing-options-in-your-head*.
+
+Stats are namespaced per level. Pure static site, no build step. Installable
+as an offline PWA.
 
 ## Files
 
@@ -21,21 +29,25 @@ Service workers need HTTP, not `file://`. Any static server works, e.g.
 `npx serve` or VS Code Live Server. Opening `index.html` directly still runs
 the app (just without offline caching).
 
-## Deploy to GitHub Pages
+## Deploy (GitHub Pages)
 
-1. Create a repo (e.g. `atm-by-hand`) and push the contents of this folder to
-   its root on `main`.
-2. Repo → **Settings → Pages** → Source: *Deploy from a branch*, branch
-   `main`, folder `/ (root)`. Save.
-3. Wait ~1 min. Site is live at
-   `https://<user>.github.io/atm-by-hand/`.
+This folder lives inside the `austinklau/Projects` repo. Pages is enabled on
+that repo (deploy from `main`, root), and because every path in the app is
+**relative** (`./`, `sw.js`, `icon-192.png`), the subfolder just becomes part
+of the URL. No per-folder config, no Actions workflow.
 
-Update the app: bump `CACHE` in `sw.js` (e.g. `-v5`) so installed clients pull
-the new version, commit, push.
+Live at: **https://austinklau.github.io/Projects/Option_Trainer/**
+
+To ship a change: edit files here, bump `CACHE` in `sw.js` (`-v6`, `-v7`, …)
+so installed clients refresh, then `git add`, `commit`, `push`. Pages
+redeploys in ~1 minute.
+
+Never put an `index.html` at the repo root unless you want it to become the
+Pages home page — the app does not depend on it.
 
 ## Install on iPhone
 
-Open the Pages URL in Safari → Share → **Add to Home Screen**. Launches
+Open the URL above in Safari → Share → **Add to Home Screen**. Launches
 standalone; works with no connection after the first load. Drill stats are
-stored per-origin in the browser, so they persist across launches but do not
-sync between devices.
+stored per-origin in the browser (`https://austinklau.github.io`), so they
+persist across launches but do not sync between devices.

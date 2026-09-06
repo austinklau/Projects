@@ -1,6 +1,6 @@
-/* ATM by Hand - offline service worker.
+/* Options by Hand - offline service worker.
    Bump CACHE when index.html or assets change so clients refresh. */
-var CACHE = "atm-by-hand-v4";
+var CACHE = "options-by-hand-v6";
 var CORE = [
   "./",
   "./index.html",

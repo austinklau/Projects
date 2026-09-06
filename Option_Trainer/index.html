@@ -1,12 +1,12 @@
 <meta charset="utf-8">
-<title>ATM by Hand</title>
-<meta name="description" content="Practice pricing at-the-money options by hand: premium, vega, dollar gamma, and daily theta.">
+<title>Options by Hand</title>
+<meta name="description" content="Practice pricing options by hand — premium, greeks, and how they decay away from the strike — checked against Black–Scholes.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a8f80">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="ATM by Hand">
+<meta name="apple-mobile-web-app-title" content="Options by Hand">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -96,7 +96,6 @@
   .brand { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
   .brand h1 { font-size: clamp(1.9rem, 5vw, 2.5rem); font-style: italic; letter-spacing: -.01em; }
   .brand .tag { color: var(--muted); font-size: .9rem; font-family: var(--mono); }
-  .lede { color: var(--ink-soft); margin: 10px 0 0; max-width: 60ch; }
 
   /* ---- Segmented control ------------------------------------------- */
   .modes {
@@ -125,6 +124,16 @@
 
   .headrow { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-top: 20px; }
   .headrow .modes { margin-top: 0; }
+
+  /* level selector — same shape as .modes, its own tint */
+  .levels { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); padding: 3px; }
+  .levels button {
+    font-family: var(--mono); font-size: .78rem; letter-spacing: .03em;
+    padding: 7px 15px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer;
+  }
+  .levels button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+  :root[data-theme="dark"] .levels button[aria-pressed="true"],
+  :root:not([data-theme="light"]) .levels button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
   .notl { display: inline-flex; align-items: baseline; gap: 7px; font-family: var(--mono); font-size: .74rem; letter-spacing: .04em; color: var(--muted); }
   .notl label { text-transform: uppercase; letter-spacing: .12em; font-size: .64rem; }
   .notl input {
@@ -171,8 +180,28 @@
   .tiles { display: grid; gap: 10px; }
   .tiles > * { min-width: 0; }
   .tiles.t3 { grid-template-columns: repeat(3, 1fr); }
-  .tiles.t4 { grid-template-columns: repeat(2, 1fr); }
+  .tiles.t4, .tiles.t5 { grid-template-columns: repeat(2, 1fr); }
+  @media (min-width: 560px) { .tiles.t5 { grid-template-columns: repeat(3, 1fr); } }
   @media (min-width: 620px) { .tiles.t4 { grid-template-columns: repeat(4, 1fr); } }
+  @media (min-width: 720px) { .tiles.t5 { grid-template-columns: repeat(5, 1fr); } }
+
+  .dealsub { font-family: var(--mono); font-size: .8rem; color: var(--ink-soft); margin: 12px 0 0; }
+  .dealsub b { color: var(--ink); }
+  .dealsub .otm { color: var(--accent-ink); }
+  .hintline { font-family: var(--mono); font-size: .72rem; color: var(--muted); margin: 6px 0 0; }
+
+  .typetoggle { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .typetoggle button {
+    font-family: var(--mono); font-size: .8rem; padding: 8px 16px; border: 0; background: var(--surface-2); color: var(--muted); cursor: pointer;
+  }
+  .typetoggle button + button { border-left: 1px solid var(--line); }
+  .typetoggle button[aria-pressed="true"] { background: var(--accent-bg); color: var(--accent-ink); }
+
+  .rowgroup {
+    font-family: var(--mono); font-size: .64rem; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--muted); padding: 14px 0 4px; border-top: 1px solid var(--line); margin-top: 4px;
+  }
+  .rows .rowgroup:first-child { border-top: 0; padding-top: 2px; margin-top: 0; }
   .tile {
     background: var(--surface-2);
     border: 1px solid var(--line);
@@ -330,13 +359,14 @@
 <div class="wrap">
   <header>
     <div class="brand">
-      <h1>ATM by Hand</h1>
-      <span class="tag">level one &mdash; at-the-money</span>
+      <h1>Options by Hand</h1>
+      <span class="tag" id="brand-tag">level one &mdash; at-the-money</span>
     </div>
-    <p class="lede">Estimate the four numbers that matter for an at-the-money option &mdash; premium, vega,
-      dollar gamma, and daily theta &mdash; then check your work against Black&ndash;Scholes and the
-      mental path that gets you there.</p>
     <div class="headrow">
+      <div class="levels" role="group" aria-label="Level">
+        <button id="lv-1" aria-pressed="true">L1 &middot; ATM</button>
+        <button id="lv-2" aria-pressed="false">L2 &middot; Moneyness</button>
+      </div>
       <div class="modes" role="group" aria-label="Mode">
         <button id="m-explore" aria-pressed="true">Explore</button>
         <button id="m-drill" aria-pressed="false">Drill</button>
@@ -352,7 +382,7 @@
 
   <div id="app"></div>
 
-  <footer>v1 &middot; ATM only &middot; OTM strikes and vol skew come next &middot; session stats saved in this browser</footer>
+  <footer>v2 &middot; ATM + moneyness &middot; vol skew comes next &middot; session stats saved in this browser</footer>
 </div>
 
 <script>
@@ -360,7 +390,8 @@
   "use strict";
 
   var DPY = 252;
-  var LS_KEY = "atm-by-hand-v1";
+  var LS_KEY = "atm-by-hand-v2";
+  var LS_KEY_OLD = "atm-by-hand-v1";
 
   /* ---------- math ---------- */
   function normPDF(x) { return 0.3989422804014327 * Math.exp(-0.5 * x * x); }
@@ -371,42 +402,86 @@
     return x >= 0 ? 1 - p : p;
   }
 
-  // S: spot, D: trading days to expiry, sig: annualised vol as a decimal
-  function model(S, D, sig) {
+  function atmPriceTrue(S, v) { return S * (2 * normCDF(0.5 * v) - 1); }  // exact K = F value
+
+  // S spot, D trading days, sig annual vol, K strike (default S), type 'call'|'put'.
+  // r = q = 0 throughout, so forward F = S.
+  function model(S, D, sig, K, type) {
+    if (K == null) K = S;
+    type = type || "call";
+    var isCall = type === "call";
     var T = D / DPY, sqT = Math.sqrt(T);
-    var v = sig * sqT;                 // period vol
-    var d1 = 0.5 * v, d2 = -0.5 * v;   // ATM, r = q = 0
+    var v = sig * sqT;                             // period vol
+    var mny = Math.log(S / K) / v;                 // log-moneyness, in sigmas
+    var d1 = mny + 0.5 * v, d2 = mny - 0.5 * v;
     var pd1 = normPDF(d1), Nd1 = normCDF(d1), Nd2 = normCDF(d2);
 
-    var premium = S * (Nd1 - Nd2);
-    var vegaPt = S * pd1 * sqT / 100;              // per 1.0 vol point
-    var gamma = pd1 / (S * v);
-    var dollarGamma = gamma * S * S / 100;         // change in delta-$ per +1% spot
-    var thetaYr = -S * pd1 * sig / (2 * sqT);
-    var thetaDay = thetaYr / DPY;
+    var callPrice = S * Nd1 - K * Nd2;
+    var putPrice = callPrice - (S - K);            // put-call parity, r = q = 0
+    var callDelta = Nd1, putDelta = Nd1 - 1;
 
-    var sdDayPct = sig * Math.sqrt(1 / DPY) * 100; // one-sigma daily move, in %
+    var gamma = pd1 / (S * v);
+    var dollarGamma = gamma * S * S / 100;         // Δ$ per +1% spot
+    var vegaPt = S * pd1 * sqT / 100;              // per 1.0 vol point
+    var thetaDay = (-S * pd1 * sig / (2 * sqT)) / DPY;  // r = q = 0: call = put
+
+    var sdDayPct = sig * Math.sqrt(1 / DPY) * 100; // one-sigma daily move, %
     var gammaPnl1sd = 0.5 * dollarGamma * sdDayPct * sdDayPct / 100;
 
+    var price = isCall ? callPrice : putPrice;
+    var delta = isCall ? callDelta : putDelta;
+    var intrinsic = Math.max(0, isCall ? S - K : K - S);
+    var timeValue = price - intrinsic;
+
+    // ---- Hardy decomposition (the heuristic) ----
+    var x = Math.abs(mny);                         // sigmas from the strike
+    var atmPrice = 0.4 * S * v;                    // 0.4 ~ phi(0)
+    var atmTrue = atmPriceTrue(S, v);
+    var hardy = Math.max(0, (1 - 0.41 * x) * Math.exp(-x));  // better approx
+    var hardySimple = Math.exp(-1.4 * x);                    // simple approx
+    var hardyTrue = atmTrue > 0 ? timeValue / atmTrue : 0;
+    var gScale = Math.exp(-0.5 * d1 * d1);         // greek vs ATM: phi(d1)/phi(0)
+    // ATM reference greeks (K = F)
+    var atmVega = 0.4 * S * sqT / 100;
+    var atmDG = 0.4 * S / v / 100;
+    var atmTheta = (-0.4 * S * sig / (2 * sqT)) / DPY;
+
     return {
-      S: S, D: D, sig: sig, T: T, sqT: sqT, v: v, d1: d1, d2: d2,
-      Nd1: Nd1, pd1: pd1,
-      premium: premium, vegaPt: vegaPt, dollarGamma: dollarGamma,
-      thetaDay: thetaDay, sdDayPct: sdDayPct, gammaPnl1sd: gammaPnl1sd,
-      // trader approximations
+      S: S, K: K, D: D, sig: sig, T: T, sqT: sqT, v: v, type: type, isCall: isCall,
+      mny: mny, d1: d1, d2: d2, Nd1: Nd1, Nd2: Nd2, pd1: pd1,
+      callPrice: callPrice, putPrice: putPrice, callDelta: callDelta, putDelta: putDelta,
+      price: price, premium: price, delta: delta, intrinsic: intrinsic, timeValue: timeValue,
+      gamma: gamma, dollarGamma: dollarGamma, vegaPt: vegaPt, thetaDay: thetaDay,
+      sdDayPct: sdDayPct, gammaPnl1sd: gammaPnl1sd,
+      x: x, atmPrice: atmPrice, atmTrue: atmTrue,
+      hardy: hardy, hardySimple: hardySimple, hardyTrue: hardyTrue,
+      gScale: gScale, atmVega: atmVega, atmDG: atmDG, atmTheta: atmTheta,
+      // level-1 trader approximations
       premApprox: 0.4 * S * v,
-      vegaApprox: premium / (sig * 100),
+      vegaApprox: price / (sig * 100),
       dgApprox: 0.4 * S / v / 100,
-      thetaApprox: -premium / (2 * D)
+      thetaApprox: -price / (2 * D)
     };
   }
 
-  var QUANT = [
-    { key: "premium", name: "Premium",      unit: "$ / share",         hint: "4.00",   pre: "$",  get: function (m) { return m.premium; },      tol: 0.08, floor: 0.03,  dp: 2, dir: ["rich", "cheap"] },
-    { key: "vega",    name: "Vega",         unit: "$ per 1 vol point", hint: "0.20",   pre: "$",  get: function (m) { return m.vegaPt; },       tol: 0.10, floor: 0.005, dp: 3, dir: ["rich", "cheap"] },
-    { key: "dgamma",  name: "Dollar gamma", unit: "Δ$ per +1% spot", hint: "4.0", pre: "$",  get: function (m) { return m.dollarGamma; },  tol: 0.10, floor: 0.15,  dp: 2, dir: ["rich", "cheap"] },
-    { key: "theta",   name: "Daily theta",  unit: "$ / day · 252", hint: "-0.032", pre: "",  get: function (m) { return m.thetaDay; },     tol: 0.12, floor: 0.002, dp: 4, dir: ["steep", "shallow"] }
+  var Q_L1 = [
+    { key: "premium", name: "Premium",      unit: "$ / share",         hint: "4.00",   pre: "$", get: function (m) { return m.premium; },     tol: 0.08, floor: 0.03,  dp: 2, dir: ["rich", "cheap"] },
+    { key: "vega",    name: "Vega",         unit: "$ per 1 vol point", hint: "0.20",   pre: "$", get: function (m) { return m.vegaPt; },      tol: 0.10, floor: 0.005, dp: 3, dir: ["rich", "cheap"] },
+    { key: "dgamma",  name: "Dollar gamma", unit: "Δ$ per +1% spot",   hint: "4.0",    pre: "$", get: function (m) { return m.dollarGamma; }, tol: 0.10, floor: 0.15,  dp: 2, dir: ["rich", "cheap"] },
+    { key: "theta",   name: "Daily theta",  unit: "$ / day · 252",     hint: "-0.032", pre: "",  get: function (m) { return m.thetaDay; },    tol: 0.12, floor: 0.002, dp: 4, dir: ["steep", "shallow"] }
   ];
+  var Q_L2 = [
+    { key: "sigmas",  name: "Moneyness",    unit: "σ to the strike",      hint: "0.80",  pre: "", noScale: true,                get: function (m) { return m.x; },            tol: 0.12, floor: 0.06,  dp: 2, dir: ["high", "low"] },
+    { key: "hardy",   name: "Hardy factor", unit: "% of ATM time value",  hint: "30",    pre: "", noScale: true, pctInput: true, get: function (m) { return m.hardyTrue * 100; }, tol: 0.18, floor: 4, dp: 0, dir: ["high", "low"] },
+    { key: "premium", name: "Premium",      unit: "$ / share",            hint: "0.70",  pre: "$",                              get: function (m) { return m.price; },         tol: 0.12, floor: 0.03,  dp: 2, dir: ["rich", "cheap"] },
+    { key: "delta",   name: "Delta",        unit: "per unit · N(d1)",     hint: "0.22",  pre: "", noScale: true,                get: function (m) { return m.delta; },         tol: 0.14, floor: 0.03,  dp: 3, dir: ["high", "low"] },
+    { key: "vega",    name: "Vega",         unit: "$ per 1 vol point",    hint: "0.17",  pre: "$",                              get: function (m) { return m.vegaPt; },        tol: 0.14, floor: 0.005, dp: 3, dir: ["rich", "cheap"] },
+    { key: "dgamma",  name: "Dollar gamma", unit: "Δ$ per +1% spot",      hint: "4.0",   pre: "$",                              get: function (m) { return m.dollarGamma; },   tol: 0.14, floor: 0.15,  dp: 2, dir: ["rich", "cheap"] },
+    { key: "theta",   name: "Daily theta",  unit: "$ / day · 252",        hint: "-0.010",pre: "",                               get: function (m) { return m.thetaDay; },      tol: 0.16, floor: 0.002, dp: 4, dir: ["steep", "shallow"] }
+  ];
+  var L2_GROUPS = [["Moneyness", ["sigmas", "hardy"]], ["Price &amp; greeks", ["premium", "delta", "vega", "dgamma", "theta"]]];
+  function currentQuants() { return state.level === 2 ? Q_L2 : Q_L1; }
+  function quantByKey(k) { var a = currentQuants(); for (var i = 0; i < a.length; i++) if (a[i].key === k) return a[i]; }
 
   /* ---------- formatting ---------- */
   function money(x, dp) { return (x < 0 ? "−$" : "$") + Math.abs(x).toFixed(dp); }
@@ -414,11 +489,16 @@
   function f(x, dp) { return x.toFixed(dp); }
   function pct(x, dp) { return (x * 100).toFixed(dp === undefined ? 1 : dp) + "%"; }
 
-  /* ---------- notional scaling (ATM: strike = spot) ---------- */
-  function contracts(m) { return state.notionalMM * 1e6 / m.S; }        // options per chosen strike notional
+  /* ---------- notional scaling ---------- */
+  function contracts(m) { return state.notionalMM * 1e6 / m.K; }        // options per chosen strike notional
   function notlLabel() { return "$" + fmtMM(state.notionalMM) + "mm"; }
   function fmtMM(n) { return Number(n.toFixed(2)).toLocaleString("en-US"); }
-  function fmtQ(q, x, scale) { return scale === "notl" ? bigMoney(x) : money(x, q.dp); }
+  function fmtQ(q, x, scale) {
+    if (!q.noScale && scale === "notl") return bigMoney(x);
+    if (q.pctInput) return f(x, q.dp) + "%";
+    if (q.pre === "$") return money(x, q.dp);
+    return f(x, q.dp);
+  }
 
   function parseNum(s) {
     if (s == null) return NaN;
@@ -428,35 +508,74 @@
     return isFinite(x) ? x : NaN;
   }
 
-  /* ---------- stats ---------- */
+  /* ---------- stats (namespaced by level) ---------- */
+  var L1KEYS = Q_L1.map(function (q) { return q.key; });
+  var L2KEYS = Q_L2.map(function (q) { return q.key; });
   function zero() { return { n: 0, hits: 0, bias: 0 }; }
-  function freshStats() { return { session: 0, q: { premium: zero(), vega: zero(), dgamma: zero(), theta: zero() } }; }
+  function freshLevel(keys) { var q = {}; keys.forEach(function (k) { q[k] = zero(); }); return { session: 0, q: q }; }
+  function freshStats() { return { 1: freshLevel(L1KEYS), 2: freshLevel(L2KEYS) }; }
+  function ensureKeys(s) {
+    [1, 2].forEach(function (lv) {
+      if (!s[lv] || !s[lv].q) s[lv] = { session: (s[lv] && s[lv].session) || 0, q: {} };
+      (lv === 1 ? L1KEYS : L2KEYS).forEach(function (k) { if (!s[lv].q[k]) s[lv].q[k] = zero(); });
+    });
+    return s;
+  }
   function loadStats() {
     try {
-      var s = JSON.parse(localStorage.getItem(LS_KEY));
-      if (s && s.q && s.q.premium) return s;
+      var raw = localStorage.getItem(LS_KEY);
+      if (raw) { var s = JSON.parse(raw); if (s && s[1] && s[2]) return ensureKeys(s); }
+      var old = JSON.parse(localStorage.getItem(LS_KEY_OLD));   // migrate v1 flat shape -> level 1
+      if (old && old.q && old.q.premium) return ensureKeys({ 1: old, 2: freshLevel(L2KEYS) });
     } catch (e) {}
     return freshStats();
   }
   function saveStats(s) { try { localStorage.setItem(LS_KEY, JSON.stringify(s)); } catch (e) {} }
+  function levelStats() { return state.stats[state.level]; }
 
   /* ---------- problem generation ---------- */
   var SPOTS = [25, 40, 50, 60, 75, 80, 90, 100, 110, 120, 140, 150, 175, 200, 240, 300, 400, 500];
   var DAYS  = [5, 10, 15, 21, 30, 42, 63, 90, 126, 189, 252];
   var VOLS  = [10, 12, 14, 15, 16, 18, 20, 22, 25, 28, 30, 35, 40, 45, 50, 60];
+  var XBUCKETS = [0.25, 0.4, 0.55, 0.75, 0.95, 1.2, 1.5];
   function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
-  function newProblem(prev) {
+  function strikeIncr(S) { return S < 25 ? 0.5 : S < 100 ? 1 : S < 250 ? 5 : 10; }
+  function same(a, b) { return a && b && a.S === b.S && a.D === b.D && a.sig === b.sig && a.K === b.K && a.type === b.type; }
+
+  function newProblem(prev) { return state.level === 2 ? newProblemL2(prev) : newProblemL1(prev); }
+  function newProblemL1(prev) {
     var p;
-    do { p = { S: pick(SPOTS), D: pick(DAYS), sig: pick(VOLS) / 100 }; }
+    do { p = { S: pick(SPOTS), D: pick(DAYS), sig: pick(VOLS) / 100, K: null, type: "call" }; }
     while (prev && p.S === prev.S && p.D === prev.D && p.sig === prev.sig);
+    p.K = p.S;
+    return p;
+  }
+  function newProblemL2(prev) {
+    var p, guard = 0;
+    do {
+      var S = pick(SPOTS), D = pick(DAYS), sig = pick(VOLS) / 100;
+      var type = Math.random() < 0.5 ? "call" : "put";
+      var v = sig * Math.sqrt(D / DPY);
+      var x = pick(XBUCKETS);
+      var otm = Math.random() < 0.68;                       // mostly OTM, some ITM
+      var dir = (type === "call" ? 1 : -1) * (otm ? 1 : -1); // +1 => strike above spot
+      var incr = strikeIncr(S);
+      var K = Math.round(S * Math.exp(dir * x * v) / incr) * incr;
+      if (K === S) K += dir * incr;
+      if (K <= 0) K = incr;
+      p = { S: S, D: D, sig: sig, K: K, type: type };
+      guard++;
+    } while (guard < 25 && same(p, prev));
     return p;
   }
 
   /* ---------- state ---------- */
   var state = {
+    level: 1,                // 1 = ATM, 2 = moneyness
     mode: "explore",
-    explore: { S: 100, D: 63, sig: 0.20 },
-    problem: newProblem(null),
+    explore: { S: 100, D: 63, sig: 0.20, K: 105 },
+    optType: "call",         // explore L2 call/put
+    problem: null,
     phase: "input",          // drill: "input" | "revealed"
     answers: {},
     notionalMM: 100,         // strike notional, $mm
@@ -464,6 +583,7 @@
     answerScale: "unit",     // scale in force at the last Check
     stats: loadStats()
   };
+  state.problem = newProblem(null);
   var app = document.getElementById("app");
 
   var notlInput = document.getElementById("fld-notl");
@@ -475,8 +595,10 @@
     else render();
   });
 
-  /* ---------- derivation (shared by both modes) ---------- */
-  function derivation(m) {
+  /* ---------- derivation ---------- */
+  function derivation(m) { return state.level === 2 ? derivationL2(m) : derivationL1(m); }
+
+  function derivationL1(m) {
     var s3 = f(m.sig, 3);
     return '' +
       '<div class="deriv">' +
@@ -521,13 +643,106 @@
           ' → call &delta; &asymp; ' + f(m.Nd1, 3) + ', put &delta; &asymp; ' + f(m.Nd1 - 1, 3) + '</p>' +
       '</div>';
   }
+  // article's memorised Hardy table, linearly interpolated
+  function hardyTable(x) {
+    var pts = [[0, 1], [0.25, 0.70], [0.5, 0.50], [1.0, 0.25], [1.5, 0.12]];
+    if (x >= 1.5) return Math.exp(-1.4 * x);
+    for (var i = 1; i < pts.length; i++) {
+      if (x <= pts[i][0]) {
+        var a = pts[i - 1], b = pts[i];
+        return a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]);
+      }
+    }
+    return 0;
+  }
+  function moneyWord(m) {
+    if (m.K === m.S) return "at the money";
+    var otm = m.isCall ? m.K > m.S : m.K < m.S;
+    return otm ? "out of the money" : "in the money";
+  }
+
+  function derivationL2(m) {
+    var s3 = f(m.sig, 3);
+    var hfT = hardyTable(m.x);
+    var handPrice = m.intrinsic + m.atmPrice * hfT;
+    var g = Math.exp(-0.5 * m.x * m.x);
+    var Sv = m.S * m.v;
+    var word = moneyWord(m);
+    var typ = m.type[0].toUpperCase() + m.type.slice(1);
+
+    return '' +
+      '<div class="deriv">' +
+        '<div class="setup"><b>' + m.D + '-day ' + f(m.K, 2) + ' ' + m.type + '</b> on ' + f(m.S, 2) +
+          ' · vol ' + f(m.sig * 100, 1) + '% · r = q = 0 · F = ' + f(m.S, 2) + '</div>' +
+
+        step(1, "Period volatility",
+          "v = &sigma;&middot;&radic;(D/252) = " + s3 + " &middot; &radic;(" + m.D + "/252) = <b>" + f(m.v, 4) + "</b>",
+          "One sigma of the underlier by expiry is S&middot;v &asymp; " + money(Sv, 2) + ".") +
+
+        step(2, "ATM anchor",
+          "ATM price &asymp; 0.4 &middot; S &middot; v = 0.4 &middot; " + f(m.S, 2) + " &middot; " + f(m.v, 4) + " = <b>" + money(m.atmPrice, 2) + "</b>" +
+          "<br><span class='ex'>exact ATM (K = F)&nbsp; S&middot;(2N(v/2) &minus; 1) = " + money(m.atmTrue, 2) + "</span>",
+          "The at-the-money option for this expiry. Every other strike is a haircut on it.") +
+
+        step(3, "Moneyness &mdash; sigmas to the strike",
+          "x = |ln(K &divide; S)| &divide; v = |ln(" + f(m.K, 2) + " &divide; " + f(m.S, 2) + ")| &divide; " + f(m.v, 4) + " = <b>" + f(m.x, 2) + "</b> &sigma;" +
+          "<br><span class='ex'>quick&nbsp; |K &minus; S| &divide; (S&middot;v) = " + money(Math.abs(m.K - m.S), 2) + " &divide; " + money(Sv, 2) + " = " + f(Math.abs(m.K - m.S) / Sv, 2) + "</span>",
+          "The strike is " + f(m.x, 2) + " standard deviations " + word + ".") +
+
+        step(4, "Hardy factor",
+          "table:&nbsp; x = " + f(m.x, 2) + " &rarr; HF &asymp; <b>" + pct(hfT, 0) + "</b>" +
+          "<br><span class='ex'>(1 &minus; 0.41x)&middot;e<sup>&minus;x</sup> = " + pct(m.hardy, 0) +
+          " &nbsp;·&nbsp; e<sup>&minus;1.4x</sup> = " + pct(m.hardySimple, 0) +
+          " &nbsp;·&nbsp; exact " + pct(m.hardyTrue, 0) + "</span>",
+          "The share of the ATM time value that survives out at this strike. Memorise the table; the formulas are for when you want it sharper.") +
+
+        step(5, "Premium",
+          "P &asymp; intrinsic + ATM price &times; HF = " + money(m.intrinsic, 2) + " + " + money(m.atmPrice, 2) + " &times; " + f(hfT, 2) + " = <b>" + money(handPrice, 2) + "</b>" +
+          "<br><span class='ex'>exact Black&ndash;Scholes " + m.type + " = " + money(m.price, 2) +
+          " &nbsp;(intrinsic " + money(m.intrinsic, 2) + " + time value " + money(m.timeValue, 2) + ")</span>",
+          m.intrinsic > 0
+            ? "In the money: intrinsic carries it, the Hardy term is the cushion on top."
+            : "Out of the money: pure time value, the ATM price knocked down by the Hardy factor.") +
+
+        step(6, "Delta &mdash; the first greek",
+          "d1 &asymp; &frac12;v " + (m.mny < 0 ? "&minus;" : "+") + " x = " + f(0.5 * m.v, 2) + " " + (m.mny < 0 ? "&minus;" : "+") + " " + f(m.x, 2) + " = <b>" + f(m.d1, 2) + "</b>" +
+          "<br>near the money &nbsp;&delta;<sub>call</sub> &asymp; 0.50 " + (m.mny < 0 ? "&minus;" : "+") + " 0.40&middot;x &asymp; <b>" + f(clamp(0.5 + (m.mny < 0 ? -1 : 1) * 0.4 * m.x, 0, 1), 2) + "</b>" +
+          "<br>&delta; = N(d1) &asymp; <b>" + f(m.callDelta, 3) + "</b> call &nbsp;·&nbsp; <b>" + f(m.putDelta, 3) + "</b> put" +
+          "<br><span class='ex'>this option (" + m.type + "): &delta; = " + f(m.delta, 3) + "</span>",
+          "Read N(d1) off the normal table. ATM &delta; = 0.50; every sigma " + word + " peels it toward 0 (toward &minus;1 for the mirror put). 25&Delta; &asymp; 0.67&sigma; out, 16&Delta; &asymp; 1&sigma;.") +
+
+        step(7, "Vega, gamma, theta &mdash; scale off the ATM greek",
+          "g = e<sup>&minus;&frac12;d1&sup2;</sup> &asymp; e<sup>&minus;&frac12;x&sup2;</sup> = e<sup>&minus;" + f(0.5 * m.x * m.x, 2) + "</sup> = <b>" + f(g, 2) + "</b>" +
+          "<br>vega&emsp;&emsp; " + money(m.atmVega, 3) + " &times; g = <b>" + money(m.atmVega * g, 3) + "</b> &nbsp;<span class='ex'>exact " + money(m.vegaPt, 3) + "</span>" +
+          "<br>dollar &gamma;&nbsp; " + money(m.atmDG, 2) + " &times; g = <b>" + money(m.atmDG * g, 2) + "</b> &nbsp;<span class='ex'>exact " + money(m.dollarGamma, 2) + "</span>" +
+          "<br>daily &theta;&nbsp; " + money(m.atmTheta, 4) + " &times; g = <b>" + money(m.atmTheta * g, 4) + "</b> &nbsp;<span class='ex'>exact " + money(m.thetaDay, 4) + "</span>",
+          "vega, gamma and theta are one Gaussian bump measured lower on the curve. They fade slower than the premium &mdash; per dollar of premium an OTM option is richer in all three.") +
+
+        '<div class="callout">' +
+          '<h4>Sanity: theta is still the gamma P&amp;L of a one-sigma day</h4>' +
+          '<div class="eq">1&sigma; day = ' + f(m.sdDayPct, 2) + '% &nbsp;·&nbsp; gamma P&amp;L = 0.5 &middot; ' + money(m.dollarGamma, 2) + ' &middot; (' + f(m.sdDayPct, 2) + ')&sup2; &divide; 100 = <b>' + money(m.gammaPnl1sd, 4) + '</b>' +
+          '<br>|daily theta| = ' + money(Math.abs(m.thetaDay), 4) + '</div>' +
+          '<p>Exact at any strike when r = q = 0 &mdash; theta and dollar gamma are locked together by the realised-vol trade.</p>' +
+        '</div>' +
+
+        positionBlock(m) +
+
+        '<p class="freebie">x = ' + f(m.x, 2) + ' &sigma; · d1 = ' + f(m.d1, 3) + ' · d2 = ' + f(m.d2, 3) +
+          ' · N(d1) = ' + f(m.Nd1, 3) + ' · N(d2) = P(ITM) = ' + f(m.Nd2, 3) + '</p>' +
+      '</div>';
+  }
+
   function positionBlock(m) {
     var N = contracts(m);
+    var deltaLine = state.level === 2
+      ? '<br>delta&emsp; ' + f(m.delta, 3) + ' &times; N = <b>' + bigMoney(m.delta * N) + '</b> shares &nbsp;(' + bigMoney(m.delta * N * m.S) + ' $-delta)'
+      : '';
     return '<div class="position">' +
       '<h4>Per ' + notlLabel() + ' strike notional</h4>' +
       '<div class="eq">' +
-        'N = ' + bigMoney(state.notionalMM * 1e6) + ' &divide; ' + m.S + ' = <b>' + Math.round(N).toLocaleString("en-US") + '</b> options' +
-        '<br>premium&emsp; ' + money(m.premium, 2) + ' &times; N = <b>' + bigMoney(m.premium * N) + '</b>' +
+        'N = ' + bigMoney(state.notionalMM * 1e6) + ' &divide; ' + f(m.K, 2) + ' = <b>' + Math.round(N).toLocaleString("en-US") + '</b> options' +
+        '<br>premium&emsp; ' + money(m.price, 2) + ' &times; N = <b>' + bigMoney(m.price * N) + '</b>' +
+        deltaLine +
         '<br>vega&emsp; ' + money(m.vegaPt, 3) + ' &times; N = <b>' + bigMoney(m.vegaPt * N) + '</b> &nbsp;per vol pt' +
         '<br>dollar gamma&emsp; ' + money(m.dollarGamma, 2) + ' &times; N = <b>' + bigMoney(m.dollarGamma * N) + '</b> &nbsp;per +1% spot' +
         '<br>daily theta&emsp; ' + money(m.thetaDay, 4) + ' &times; N = <b>' + bigMoney(m.thetaDay * N) + '</b> &nbsp;per day' +
@@ -541,49 +756,86 @@
   }
 
   /* ---------- explore view ---------- */
+  function exploreModel() {
+    var e = state.explore;
+    return state.level === 2
+      ? model(e.S, e.D, e.sig, e.K, state.optType)
+      : model(e.S, e.D, e.sig);
+  }
+
   function renderExplore() {
     var e = state.explore;
-    var m = model(e.S, e.D, e.sig);
-    app.innerHTML = '' +
-      '<div class="panel">' +
-        '<span class="eyebrow">The deal &mdash; edit any field</span>' +
-        '<div class="tiles t3">' +
-          fieldHTML("S", "Spot", e.S, "1", "1") +
+    var L2 = state.level === 2;
+    var m = exploreModel();
+
+    var fields = L2
+      ? '<div class="tiles t4">' +
+          fieldHTML("S", "Spot", e.S, "1", "0.01") +
+          fieldHTML("K", "Strike", e.K, "1", "0.01") +
           fieldHTML("D", "Days to expiry", e.D, "1", "1") +
           fieldHTML("sig", "Volatility %", (e.sig * 100), "0.5", "1") +
         '</div>' +
+        '<div style="margin-top:12px"><span class="typetoggle" role="group" aria-label="Option type">' +
+          '<button data-type="call" aria-pressed="' + (state.optType === "call") + '">Call</button>' +
+          '<button data-type="put" aria-pressed="' + (state.optType === "put") + '">Put</button>' +
+        '</span></div>' +
+        '<p class="hintline" id="xhint">' + xHintText(m) + '</p>'
+      : '<div class="tiles t3">' +
+          fieldHTML("S", "Spot", e.S, "1", "0.01") +
+          fieldHTML("D", "Days to expiry", e.D, "1", "1") +
+          fieldHTML("sig", "Volatility %", (e.sig * 100), "0.5", "1") +
+        '</div>';
+
+    app.innerHTML = '' +
+      '<div class="panel">' +
+        '<span class="eyebrow">The deal &mdash; edit any field</span>' + fields +
       '</div>' +
       '<div class="panel">' +
         '<span class="eyebrow">By hand &rarr; Black&ndash;Scholes</span>' +
-        '<div class="tiles t4" id="results">' + resultTiles(m) + '</div>' +
+        '<div class="tiles ' + (L2 ? "t5" : "t4") + '" id="results">' + resultTiles(m) + '</div>' +
         '<p class="studynote" id="scalenote" style="margin-top:14px">' + scaleNoteText(m) + '</p>' +
-        '<p class="studynote" style="margin-top:8px">Study mode &mdash; change spot, days, vol, or notional and watch every number move. Switch to Drill to test yourself.</p>' +
+        '<p class="studynote" style="margin-top:8px">Study mode &mdash; change the deal and watch every number move. Switch to Drill to test yourself.</p>' +
       '</div>' +
       '<div class="panel deriv-panel">' +
         '<span class="eyebrow">The mental path</span>' +
         '<div id="deriv">' + derivation(m) + '</div>' +
       '</div>';
 
-    ["S", "D", "sig"].forEach(function (id) {
+    ["S", "K", "D", "sig"].forEach(function (id) {
       var el = document.getElementById("fld-" + id);
+      if (!el) return;
       el.addEventListener("input", function () {
         var val = parseNum(el.value);
         if (!isFinite(val)) return;
         if (id === "sig") state.explore.sig = clamp(val, 1, 300) / 100;
         else if (id === "D") state.explore.D = clamp(Math.round(val), 1, 504);
+        else if (id === "K") state.explore.K = clamp(val, 0.01, 1e7);
         else state.explore.S = clamp(val, 0.01, 1e7);
         refreshExplore();
       });
     });
+    Array.prototype.forEach.call(app.querySelectorAll(".typetoggle button"), function (b) {
+      b.addEventListener("click", function () {
+        state.optType = b.getAttribute("data-type");
+        renderExplore();
+      });
+    });
   }
   function refreshExplore() {
-    var mm = model(state.explore.S, state.explore.D, state.explore.sig);
+    var mm = exploreModel();
     var r = document.getElementById("results");
     if (!r) return;
     r.innerHTML = resultTiles(mm);
     Array.prototype.forEach.call(r.children, function (c) { c.classList.add("flash"); });
     document.getElementById("scalenote").innerHTML = scaleNoteText(mm);
+    var xh = document.getElementById("xhint");
+    if (xh) xh.innerHTML = xHintText(mm);
     document.getElementById("deriv").innerHTML = derivation(mm);
+  }
+  function xHintText(m) {
+    if (m.K === m.S) return "x = 0.00 &sigma; &mdash; at the money";
+    return "x = |ln(K &divide; S)| &divide; v = <b>" + f(m.x, 2) + " &sigma;</b> " + moneyWord(m) +
+      " &nbsp;·&nbsp; intrinsic " + money(m.intrinsic, 2);
   }
   function scaleNoteText(m) {
     return "Lower figure in each tile &rarr; per " + notlLabel() + " strike notional = " +
@@ -599,10 +851,12 @@
 
   function resultTiles(m) {
     var N = contracts(m);
-    return tile("Premium", money(m.premium, 2), "per share", bigMoney(m.premium * N)) +
-      tile("Vega", money(m.vegaPt, 3), "per 1 vol pt", bigMoney(m.vegaPt * N)) +
+    var t = tile("Premium", money(m.price, 2), "per share", bigMoney(m.price * N));
+    if (state.level === 2) t += tile("Delta", f(m.delta, 3), "N(d1) · per unit", bigMoney(m.delta * N) + " sh");
+    t += tile("Vega", money(m.vegaPt, 3), "per 1 vol pt", bigMoney(m.vegaPt * N)) +
       tile("Dollar gamma", money(m.dollarGamma, 2), "Δ$ / +1% spot", bigMoney(m.dollarGamma * N)) +
       tile("Daily theta", money(m.thetaDay, 4), "per day · 252", bigMoney(m.thetaDay * N));
+    return t;
   }
   function tile(k, v, u, scaledStr) {
     return '<div class="tile"><div class="k">' + k + '</div><div class="v">' + v + '</div><div class="u">' + u + '</div>' +
@@ -610,47 +864,65 @@
   }
 
   /* ---------- drill view ---------- */
-  function scaleFactor(m, scale) { return scale === "notl" ? contracts(m) : 1; }
+  function scaleFactor(q, m, scale) { return (!q.noScale && scale === "notl") ? contracts(m) : 1; }
   function drillUnit(q, scale) {
-    if (scale !== "notl") return q.unit;
+    if (q.noScale || scale !== "notl") return q.unit;
     return q.key === "premium" ? "$ / " + notlLabel()
       : q.key === "vega" ? "$ per 1 vol point"
       : q.key === "dgamma" ? "Δ$ per +1% spot"
-      : "$ / day · 252";
+      : q.key === "theta" ? "$ / day · 252"
+      : q.unit;
   }
   function hintFor(q, scale) {
-    if (scale !== "notl") return q.hint;
+    if (q.noScale || scale !== "notl") return q.hint;
     // illustrative only — scaled off a nominal S = 100, independent of the problem
     return Math.round(parseNum(q.hint) * state.notionalMM * 1e4).toLocaleString("en-US");
+  }
+  function drillModel() {
+    var p = state.problem;
+    return model(p.S, p.D, p.sig, p.K, p.type);
   }
 
   function renderDrill() {
     var p = state.problem;
-    var m = model(p.S, p.D, p.sig);
+    var L2 = state.level === 2;
+    var m = drillModel();
     var revealed = state.phase === "revealed";
     if (!revealed) snapshotAnswers();
     var scale = revealed ? state.answerScale : state.drillScale;
+
+    var dealTiles = L2
+      ? tile("Spot", f(p.S, 2), "underlier") + tile("Strike", f(p.K, 2), p.type) +
+        tile("Expiry", p.D + "d", f(m.T, 3) + " yr") + tile("Vol", f(p.sig * 100, 1) + "%", "annualised")
+      : tile("Spot", f(p.S, 2), "underlier") + tile("Expiry", p.D + "d", f(m.T, 3) + " yr") +
+        tile("Vol", f(p.sig * 100, 1) + "%", "annualised") +
+        tile("Strike notl", "$" + fmtMM(state.notionalMM) + "mm", Math.round(contracts(m)).toLocaleString("en-US") + " opts");
+    var dealSub = L2
+      ? '<p class="dealsub"><b>' + f(p.K, 2) + ' ' + p.type + '</b> · <span class="otm">' + f(m.x, 2) + 'σ ' + moneyWord(m) +
+        '</span> · strike notl $' + fmtMM(state.notionalMM) + 'mm = ' + Math.round(contracts(m)).toLocaleString("en-US") + ' opts</p>'
+      : '';
+
+    var groups = L2 ? L2_GROUPS : [[null, L1KEYS]];
+    var rowsHtml = groups.map(function (grp) {
+      var head = grp[0] ? '<div class="rowgroup">' + grp[0] + '</div>' : '';
+      return head + grp[1].map(function (k) { return rowHTML(quantByKey(k), m, revealed, scale); }).join('');
+    }).join('');
 
     app.innerHTML = '' +
       '<div class="panel">' + statsStrip() + '</div>' +
       '<div class="panel">' +
         '<span class="eyebrow">The deal</span>' +
-        '<div class="tiles t4">' +
-          tile("Spot", f(p.S, 2), "underlier") +
-          tile("Expiry", p.D + "d", f(m.T, 3) + " yr") +
-          tile("Vol", f(p.sig * 100, 1) + "%", "annualised") +
-          tile("Strike notl", "$" + fmtMM(state.notionalMM) + "mm", Math.round(contracts(m)).toLocaleString("en-US") + " opts") +
-        '</div>' +
+        '<div class="tiles t4">' + dealTiles + '</div>' + dealSub +
       '</div>' +
       '<div class="panel">' +
-        '<span class="eyebrow">' + (revealed ? "Your call vs the model" : "Estimate all four") + '</span>' +
+        '<span class="eyebrow">' + (revealed ? "Your call vs the model" : "Your estimates &mdash; skip any you are not drilling") + '</span>' +
         (revealed
           ? '<p class="scalenote">Graded ' + (scale === "notl" ? "per " + notlLabel() + " strike notional" : "per unit") + '.</p>'
           : '<div class="scaletoggle" role="group" aria-label="Answer scale">' +
               '<button data-scale="unit" aria-pressed="' + (scale === "unit") + '">Per unit</button>' +
               '<button data-scale="notl" aria-pressed="' + (scale === "notl") + '">Per ' + notlLabel() + '</button>' +
             '</div>') +
-        '<div class="rows">' + QUANT.map(function (q) { return rowHTML(q, m, revealed, scale); }).join("") + '</div>' +
+        '<div class="rows">' + rowsHtml + '</div>' +
         '<div class="act">' +
           (revealed
             ? '<button class="go" id="next">Next problem</button><span class="kb">&#9166; next</span>'
@@ -659,7 +931,7 @@
       '</div>' +
       (revealed
         ? '<div class="panel"><span class="eyebrow">The mental path</span>' + derivation(m) + '</div>'
-        : '<div class="panel"><span class="eyebrow">The mental path</span><p class="placeholder">Commit to all four numbers, then Check to reveal the worked path and score.</p></div>');
+        : '<div class="panel"><span class="eyebrow">The mental path</span><p class="placeholder">Commit your numbers, then Check to reveal the worked path and score.</p></div>');
 
     if (revealed) {
       document.getElementById("next").addEventListener("click", nextProblem);
@@ -677,12 +949,13 @@
     }
     var reset = document.getElementById("reset-stats");
     if (reset) reset.addEventListener("click", function () {
-      state.stats = freshStats(); saveStats(state.stats); renderDrill();
+      state.stats[state.level] = freshLevel(state.level === 2 ? L2KEYS : L1KEYS);
+      saveStats(state.stats); renderDrill();
     });
   }
 
   function snapshotAnswers() {
-    QUANT.forEach(function (q) {
+    currentQuants().forEach(function (q) {
       var el = document.getElementById("ans-" + q.key);
       if (el && !el.disabled) state.answers[q.key] = el.value;
     });
@@ -701,23 +974,25 @@
     if (!revealed) return base + '</div>';
 
     var raw = parseNum(state.answers[q.key]);
-    var exact = q.get(m) * scaleFactor(m, scale);
+    var exact = q.get(m) * scaleFactor(q, m, scale);
     return base + '<div class="verdict">' + gradeText(q, raw, exact, scale, m) + '</div></div>';
   }
 
   function grade(q, raw, exact, floor) {
     if (!isFinite(raw)) return { skip: true };
     var a = Math.abs(raw), e = Math.abs(exact);
-    var rel = (a - e) / e;                       // + => estimate too big
+    var rel = e > 0 ? (a - e) / e : 0;           // + => estimate too big
     var hit = Math.abs(a - e) <= floor || Math.abs(rel) <= q.tol;
     return { skip: false, hit: hit, rel: rel };
   }
   function bothScales(q, m) {
-    var u = q.get(m), N = contracts(m);
+    var u = q.get(m);
+    if (q.noScale) return '<span class="exact">exact ' + fmtQ(q, u, "unit") + '</span>';
+    var N = contracts(m);
     return '<span class="exact">exact ' + money(u, q.dp) + ' /unit · ' + bigMoney(u * N) + ' per ' + notlLabel() + '</span>';
   }
   function gradeText(q, raw, exact, scale, m) {
-    var g = grade(q, raw, exact, q.floor * scaleFactor(m, scale));
+    var g = grade(q, raw, exact, q.floor * scaleFactor(q, m, scale));
     var ex = bothScales(q, m);
     if (g.skip) return '<span class="skip">&mdash; skipped</span> ' + ex;
     var you = ' <span class="exact">· you ' + fmtQ(q, raw, scale) + '</span>';
@@ -727,23 +1002,24 @@
   }
 
   function checkDrill() {
-    var m = model(state.problem.S, state.problem.D, state.problem.sig);
+    var m = drillModel();
     var scale = state.drillScale;
-    var factor = scaleFactor(m, scale);
     var counted = false;
     snapshotAnswers();
     state.answerScale = scale;
-    QUANT.forEach(function (q) {
+    var ls = levelStats();
+    currentQuants().forEach(function (q) {
+      var factor = scaleFactor(q, m, scale);
       var exact = q.get(m) * factor;
       var g = grade(q, parseNum(state.answers[q.key]), exact, q.floor * factor);
       if (g.skip) return;
       counted = true;
-      var st = state.stats.q[q.key];
+      var st = ls.q[q.key];
       st.n += 1;
       st.hits += g.hit ? 1 : 0;
       st.bias += g.rel;
     });
-    if (counted) state.stats.session += 1;
+    if (counted) ls.session += 1;
     saveStats(state.stats);
     state.phase = "revealed";
     renderDrill();
@@ -756,10 +1032,10 @@
   }
 
   function statsStrip() {
-    var s = state.stats;
-    var chips = QUANT.map(function (q) {
-      var st = s.q[q.key];
-      if (!st.n) return '<span class="chip">' + shortName(q.key) + ' <b>&mdash;</b></span>';
+    var ls = levelStats();
+    var chips = currentQuants().map(function (q) {
+      var st = ls.q[q.key];
+      if (!st || !st.n) return '<span class="chip">' + shortName(q.key) + ' <b>&mdash;</b></span>';
       var rate = Math.round(100 * st.hits / st.n);
       var mean = st.bias / st.n;
       var bias = "";
@@ -768,11 +1044,12 @@
       return '<span class="chip">' + shortName(q.key) + ' <b>' + rate + '%</b>' + bias + '</span>';
     }).join("");
     return '<div class="stats">' +
-      '<span class="session">Session ' + s.session + '</span>' + chips +
+      '<span class="session">L' + state.level + ' &middot; session ' + ls.session + '</span>' + chips +
       '<button class="reset" id="reset-stats">reset</button></div>';
   }
   function shortName(k) {
-    return k === "premium" ? "prem" : k === "dgamma" ? "Γ$" : k === "theta" ? "θ" : "vega";
+    return k === "premium" ? "prem" : k === "dgamma" ? "Γ$" : k === "theta" ? "θ"
+      : k === "sigmas" ? "x" : k === "hardy" ? "HF" : k === "delta" ? "δ" : "vega";
   }
 
   /* ---------- reference view ---------- */
@@ -872,14 +1149,47 @@
           '<span class="g">0.674 = N&#8315;&sup1;(0.75) &middot; 1.282 = N&#8315;&sup1;(0.90) &middot; 1.645 = N&#8315;&sup1;(0.95)</span>' +
         '</div>') +
 
+      refCard("L2 &middot; Hardy decomposition",
+        "option = intrinsic + ATM price &times; Hardy factor &nbsp;&middot;&nbsp; x = |ln(K &divide; F)| &divide; v",
+        '<div class="twrap">' + refTable(
+          ["|x| σ", "Hardy (table)", "e&#8315;&sup1;&#8231;&#8308;&#739;", "(1&minus;0.41x)&middot;e&#8315;&#739;"],
+          [0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5].map(function (x) {
+            return [f(x, 2), pct(hardyTable(x), 0), pct(Math.exp(-1.4 * x), 0),
+              pct(Math.max(0, (1 - 0.41 * x) * Math.exp(-x)), 0), x === 0];
+          })) + '</div>' +
+        '<p class="refnote">ATM price = 0.4 &middot; F &middot; &sigma;&radic;T. The Hardy factor is the share of that time value still standing x sigmas from the strike; in the money, add the intrinsic back on top.</p>' +
+        '<p class="refnote">Quick moneyness: |K &minus; F| &divide; (F&middot;v). One sigma of the underlier is F&middot;v.</p>') +
+
+      refCard("L2 &middot; Delta from moneyness",
+        "&delta;<sub>call</sub> = N(d1),&nbsp; d1 &asymp; &frac12;v &minus; x &nbsp;&middot;&nbsp; x = sigmas to the strike",
+        '<div class="twrap">' + refTable(
+          ["x &sigma;", "OTM call &delta;", "ITM call &delta;", "&asymp; bucket"],
+          [0, 0.25, 0.5, 0.674, 1.0, 1.282, 1.645].map(function (x) {
+            var d = normCDF(-x);
+            return [f(x, 2), f(d, 2), f(1 - d, 2), Math.round(d * 100) + "&Delta;", x === 0];
+          })) + '</div>' +
+        '<p class="refnote">Near the money: <b>&delta; &asymp; 0.50 &minus; 0.40&middot;x</b> for a call. Good to about half a sigma, then read the table. Put &delta; = call &delta; &minus; 1.</p>' +
+        '<p class="refnote">The ladder runs both ways &mdash; 25&Delta; &asymp; 0.67&sigma;, 16&Delta; &asymp; 1&sigma;, 10&Delta; &asymp; 1.28&sigma;, 5&Delta; &asymp; 1.65&sigma; &mdash; so you can read a strike off a delta or a delta off a strike.</p>' +
+        '<p class="refnote">A short-dated &delta; is close to N(d2) = P(finish ITM); the two split by ~v as maturity grows (d1 &minus; d2 = v), so a long-dated call&rsquo;s &delta; sits a few points above its probability of expiring in the money.</p>') +
+
+      refCard("L2 &middot; Vega, gamma, theta away from the money",
+        "per-unit greek &asymp; ATM greek &times; g,&nbsp; g = e&#8315;&#189;&#739;&#178;",
+        '<div class="twrap">' + refTable(
+          ["x &sigma;", "g &mdash; greeks keep", "HF &mdash; price keeps"],
+          [0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5].map(function (x) {
+            return [f(x, 2), f(Math.exp(-0.5 * x * x), 2), pct(hardyTable(x), 0), x === 0];
+          })) + '</div>' +
+        '<p class="refnote">vega, dollar gamma and daily theta all carry the factor g. It fades far slower than the Hardy factor &mdash; at 1&sigma; the premium keeps ~25% but the greeks keep ~60%, which is why an OTM option is convexity per premium dollar.</p>' +
+        '<p class="refnote">theta = gamma P&amp;L of a one-sigma day still holds exactly at any strike when r = q = 0.</p>') +
+
       refCard("House conventions",
         "how every figure in this tool is quoted",
         '<p class="refnote">One option on one share &mdash; no &times;100 contract multiplier. Scale to a book with N = strike notional &divide; strike.</p>' +
-        '<p class="refnote">r = q = 0 in v1, so the ATM strike is spot and forward at once and the ATM call and put are worth the same. Vega is per 1.0 vol point; dollar gamma is the change in delta-notional for a +1% spot move.</p>' +
+        '<p class="refnote">r = q = 0, so the ATM strike is spot and forward at once and the ATM call and put are worth the same. Vega is per 1.0 vol point; dollar gamma is the change in delta-notional for a +1% spot move.</p>' +
         '<p class="refnote">252 trading days per year everywhere, including theta &mdash; a simplification, not the calendar-day convention.</p>');
   }
 
-  /* ---------- mode switching ---------- */
+  /* ---------- mode + level switching ---------- */
   var MODES = ["explore", "drill", "reference"];
   function render() {
     if (state.mode === "drill") renderDrill();
@@ -898,6 +1208,30 @@
     document.getElementById("m-" + x).addEventListener("click", function () { setMode(x); });
   });
 
+  function setLevel(lv) {
+    if (state.level === lv) return;
+    state.level = lv;
+    if (lv === 2) {
+      var S = state.explore.S, inc = strikeIncr(S);
+      if (!(state.explore.K > 0) || Math.abs(Math.log(state.explore.K / S)) > 0.4) {
+        state.explore.K = Math.round(S * 1.05 / inc) * inc;
+      }
+    }
+    [1, 2].forEach(function (n) {
+      document.getElementById("lv-" + n).setAttribute("aria-pressed", String(n === lv));
+    });
+    document.getElementById("brand-tag").innerHTML = lv === 1
+      ? "level one &mdash; at-the-money"
+      : "level two &mdash; moneyness";
+    state.phase = "input";
+    state.answers = {};
+    state.problem = newProblem(null);
+    render();
+  }
+  [1, 2].forEach(function (n) {
+    document.getElementById("lv-" + n).addEventListener("click", function () { setLevel(n); });
+  });
+
   document.addEventListener("keydown", function (ev) {
     if (ev.key !== "Enter" || state.mode !== "drill") return;
     var tag = (ev.target && ev.target.tagName) || "";
@@ -906,6 +1240,12 @@
     state.phase === "revealed" ? nextProblem() : checkDrill();
   });
 
+  // sync header controls to initial state, then draw
+  [1, 2].forEach(function (n) {
+    document.getElementById("lv-" + n).setAttribute("aria-pressed", String(n === state.level));
+  });
+  document.getElementById("brand-tag").innerHTML = state.level === 1
+    ? "level one &mdash; at-the-money" : "level two &mdash; moneyness";
   render();
 })();
 </script>

@@ -1,7 +1,7 @@
 {
-  "name": "ATM by Hand",
-  "short_name": "ATM by Hand",
-  "description": "Practice pricing at-the-money options by hand: premium, vega, dollar gamma, and daily theta.",
+  "name": "Options by Hand",
+  "short_name": "Options by Hand",
+  "description": "Practice pricing options by hand — premium, greeks, and how they decay away from the strike.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
