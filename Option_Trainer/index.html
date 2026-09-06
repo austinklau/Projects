@@ -151,6 +151,32 @@
   .scaletoggle button[aria-pressed="true"] { background: var(--accent-bg); color: var(--accent-ink); }
   .scalenote { font-family: var(--mono); font-size: .72rem; color: var(--muted); margin-bottom: 14px; }
 
+  .drillctl { display: flex; flex-wrap: wrap; gap: 8px 12px; margin-bottom: 16px; }
+  .drillctl .scaletoggle { margin-bottom: 0; }
+
+  /* flashcard rows */
+  .mcrow { display: block; padding: 14px 0; border-top: 1px solid var(--line); }
+  .rows .mcrow:first-child { border-top: 0; }
+  .mchead { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .mchead .name { font-family: var(--serif); font-size: 1.05rem; }
+  .mchead .unit { font-family: var(--mono); font-size: .68rem; color: var(--muted); }
+  .mcopts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 9px; }
+  @media (min-width: 460px) { .mcopts { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+  .mcopt {
+    font-family: var(--mono); font-size: clamp(.72rem, 2.3vw, .88rem); font-variant-numeric: tabular-nums;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    padding: 8px 4px; border: 1px solid var(--line); border-radius: 7px;
+    background: var(--surface-2); color: var(--ink); cursor: pointer; text-align: center;
+  }
+  .mcopt:hover:not(:disabled) { border-color: var(--accent); }
+  .mcopt:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .mcopt.picked { background: var(--accent-bg); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+  .mcopt.mc-correct { border-color: var(--good); color: var(--good); font-weight: 600; box-shadow: inset 0 0 0 1px var(--good); }
+  .mcopt.mc-wrong { border-color: var(--bad); color: var(--bad); box-shadow: inset 0 0 0 1px var(--bad); }
+  .mcopt:disabled { cursor: default; opacity: 1; }
+  .mcopt:disabled:not(.mc-correct):not(.mc-wrong) { color: var(--muted); }
+  .mcrow .verdict { font-family: var(--mono); font-size: .82rem; margin-top: 8px; }
+
   .tile .scaled {
     font-family: var(--mono); font-size: .78rem; font-variant-numeric: tabular-nums;
     color: var(--accent-ink); margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--line);
@@ -390,8 +416,7 @@
   "use strict";
 
   var DPY = 252;
-  var LS_KEY = "atm-by-hand-v2";
-  var LS_KEY_OLD = "atm-by-hand-v1";
+  var LS_KEY = "atm-by-hand-v3";
 
   /* ---------- math ---------- */
   function normPDF(x) { return 0.3989422804014327 * Math.exp(-0.5 * x * x); }
@@ -465,19 +490,19 @@
   }
 
   var Q_L1 = [
-    { key: "premium", name: "Premium",      unit: "$ / share",         hint: "4.00",   pre: "$", get: function (m) { return m.premium; },     tol: 0.08, floor: 0.03,  dp: 2, dir: ["rich", "cheap"] },
-    { key: "vega",    name: "Vega",         unit: "$ per 1 vol point", hint: "0.20",   pre: "$", get: function (m) { return m.vegaPt; },      tol: 0.10, floor: 0.005, dp: 3, dir: ["rich", "cheap"] },
-    { key: "dgamma",  name: "Dollar gamma", unit: "Δ$ per +1% spot",   hint: "4.0",    pre: "$", get: function (m) { return m.dollarGamma; }, tol: 0.10, floor: 0.15,  dp: 2, dir: ["rich", "cheap"] },
-    { key: "theta",   name: "Daily theta",  unit: "$ / day · 252",     hint: "-0.032", pre: "",  get: function (m) { return m.thetaDay; },    tol: 0.12, floor: 0.002, dp: 4, dir: ["steep", "shallow"] }
+    { key: "premium", name: "Premium",      unit: "$ / share",         hint: "4.00",   pre: "$", mc: "money",  get: function (m) { return m.premium; },     tol: 0.08, floor: 0.03,  dp: 2, dir: ["rich", "cheap"] },
+    { key: "vega",    name: "Vega",         unit: "$ per 1 vol point", hint: "0.20",   pre: "$", mc: "money",  get: function (m) { return m.vegaPt; },      tol: 0.10, floor: 0.005, dp: 3, dir: ["rich", "cheap"] },
+    { key: "dgamma",  name: "Dollar gamma", unit: "Δ$ per +1% spot",   hint: "4.0",    pre: "$", mc: "money",  get: function (m) { return m.dollarGamma; }, tol: 0.10, floor: 0.15,  dp: 2, dir: ["rich", "cheap"] },
+    { key: "theta",   name: "Daily theta",  unit: "$ / day · 252",     hint: "-0.032", pre: "",  mc: "signed", get: function (m) { return m.thetaDay; },    tol: 0.12, floor: 0.002, dp: 4, dir: ["steep", "shallow"] }
   ];
   var Q_L2 = [
-    { key: "sigmas",  name: "Moneyness",    unit: "σ to the strike",      hint: "0.80",  pre: "", noScale: true,                get: function (m) { return m.x; },            tol: 0.12, floor: 0.06,  dp: 2, dir: ["high", "low"] },
-    { key: "hardy",   name: "Hardy factor", unit: "% of ATM time value",  hint: "30",    pre: "", noScale: true, pctInput: true, get: function (m) { return m.hardyTrue * 100; }, tol: 0.18, floor: 4, dp: 0, dir: ["high", "low"] },
-    { key: "premium", name: "Premium",      unit: "$ / share",            hint: "0.70",  pre: "$",                              get: function (m) { return m.price; },         tol: 0.12, floor: 0.03,  dp: 2, dir: ["rich", "cheap"] },
-    { key: "delta",   name: "Delta",        unit: "per unit · N(d1)",     hint: "0.22",  pre: "", noScale: true,                get: function (m) { return m.delta; },         tol: 0.14, floor: 0.03,  dp: 3, dir: ["high", "low"] },
-    { key: "vega",    name: "Vega",         unit: "$ per 1 vol point",    hint: "0.17",  pre: "$",                              get: function (m) { return m.vegaPt; },        tol: 0.14, floor: 0.005, dp: 3, dir: ["rich", "cheap"] },
-    { key: "dgamma",  name: "Dollar gamma", unit: "Δ$ per +1% spot",      hint: "4.0",   pre: "$",                              get: function (m) { return m.dollarGamma; },   tol: 0.14, floor: 0.15,  dp: 2, dir: ["rich", "cheap"] },
-    { key: "theta",   name: "Daily theta",  unit: "$ / day · 252",        hint: "-0.010",pre: "",                               get: function (m) { return m.thetaDay; },      tol: 0.16, floor: 0.002, dp: 4, dir: ["steep", "shallow"] }
+    { key: "sigmas",  name: "Moneyness",    unit: "σ to the strike",      hint: "0.80",  pre: "", noScale: true, mc: "sigma",                get: function (m) { return m.x; },            tol: 0.12, floor: 0.06,  dp: 2, dir: ["high", "low"] },
+    { key: "hardy",   name: "Hardy factor", unit: "% of ATM time value",  hint: "30",    pre: "", noScale: true, pctInput: true, mc: "pct",  get: function (m) { return m.hardyTrue * 100; }, tol: 0.18, floor: 4, dp: 0, dir: ["high", "low"] },
+    { key: "premium", name: "Premium",      unit: "$ / share",            hint: "0.70",  pre: "$", mc: "money",                             get: function (m) { return m.price; },         tol: 0.12, floor: 0.03,  dp: 2, dir: ["rich", "cheap"] },
+    { key: "delta",   name: "Delta",        unit: "per unit · N(d1)",     hint: "0.22",  pre: "", noScale: true, mc: "ratio",                get: function (m) { return m.delta; },         tol: 0.14, floor: 0.03,  dp: 3, dir: ["high", "low"] },
+    { key: "vega",    name: "Vega",         unit: "$ per 1 vol point",    hint: "0.17",  pre: "$", mc: "money",                             get: function (m) { return m.vegaPt; },        tol: 0.14, floor: 0.005, dp: 3, dir: ["rich", "cheap"] },
+    { key: "dgamma",  name: "Dollar gamma", unit: "Δ$ per +1% spot",      hint: "4.0",   pre: "$", mc: "money",                             get: function (m) { return m.dollarGamma; },   tol: 0.14, floor: 0.15,  dp: 2, dir: ["rich", "cheap"] },
+    { key: "theta",   name: "Daily theta",  unit: "$ / day · 252",        hint: "-0.010",pre: "",  mc: "signed",                            get: function (m) { return m.thetaDay; },      tol: 0.16, floor: 0.002, dp: 4, dir: ["steep", "shallow"] }
   ];
   var L2_GROUPS = [["Moneyness", ["sigmas", "hardy"]], ["Price &amp; greeks", ["premium", "delta", "vega", "dgamma", "theta"]]];
   function currentQuants() { return state.level === 2 ? Q_L2 : Q_L1; }
@@ -499,6 +524,18 @@
     if (q.pre === "$") return money(x, q.dp);
     return f(x, q.dp);
   }
+  function compactMoney(x) {
+    var s = x < 0 ? "−$" : "$", a = Math.abs(x);
+    if (a >= 1e6) return s + roundSig(a / 1e6, 3) + "M";
+    if (a >= 1e3) return s + roundSig(a / 1e3, 3) + "k";
+    return s + roundSig(a, 3);
+  }
+  function mcLabel(q, v, scale) {
+    if (!q.noScale && scale === "notl") return compactMoney(v);
+    if (q.pctInput) return f(v, q.dp) + "%";
+    if (q.pre === "$") return money(v, q.dp);
+    return f(v, q.dp);
+  }
 
   function parseNum(s) {
     if (s == null) return NaN;
@@ -508,30 +545,137 @@
     return isFinite(x) ? x : NaN;
   }
 
-  /* ---------- stats (namespaced by level) ---------- */
+  /* ---------- stats (namespaced level.drillType, e.g. "2.flashcard") ---------- */
   var L1KEYS = Q_L1.map(function (q) { return q.key; });
   var L2KEYS = Q_L2.map(function (q) { return q.key; });
+  var STAT_KEYS = ["1.quiz", "1.flashcard", "2.quiz", "2.flashcard"];
   function zero() { return { n: 0, hits: 0, bias: 0 }; }
-  function freshLevel(keys) { var q = {}; keys.forEach(function (k) { q[k] = zero(); }); return { session: 0, q: q }; }
-  function freshStats() { return { 1: freshLevel(L1KEYS), 2: freshLevel(L2KEYS) }; }
+  function freshEntry() { return { session: 0, q: {} }; }
+  function keysForSlot(k) { return k.charAt(0) === "2" ? L2KEYS : L1KEYS; }
   function ensureKeys(s) {
-    [1, 2].forEach(function (lv) {
-      if (!s[lv] || !s[lv].q) s[lv] = { session: (s[lv] && s[lv].session) || 0, q: {} };
-      (lv === 1 ? L1KEYS : L2KEYS).forEach(function (k) { if (!s[lv].q[k]) s[lv].q[k] = zero(); });
+    STAT_KEYS.forEach(function (k) {
+      if (!s[k] || !s[k].q) s[k] = { session: (s[k] && s[k].session) || 0, q: {} };
+      keysForSlot(k).forEach(function (qk) { if (!s[k].q[qk]) s[k].q[qk] = zero(); });
     });
     return s;
   }
+  function freshStats() { return ensureKeys({}); }
   function loadStats() {
     try {
-      var raw = localStorage.getItem(LS_KEY);
-      if (raw) { var s = JSON.parse(raw); if (s && s[1] && s[2]) return ensureKeys(s); }
-      var old = JSON.parse(localStorage.getItem(LS_KEY_OLD));   // migrate v1 flat shape -> level 1
-      if (old && old.q && old.q.premium) return ensureKeys({ 1: old, 2: freshLevel(L2KEYS) });
+      var raw = localStorage.getItem(LS_KEY);                       // v3: level.drillType
+      if (raw) { var s = JSON.parse(raw); if (s && s["1.quiz"]) return ensureKeys(s); }
+      var v2 = JSON.parse(localStorage.getItem("atm-by-hand-v2")); // v2: {1:{...},2:{...}} -> quiz
+      if (v2 && v2[1]) return ensureKeys({ "1.quiz": v2[1], "2.quiz": v2[2] || freshEntry() });
+      var v1 = JSON.parse(localStorage.getItem("atm-by-hand-v1")); // v1: flat -> L1 quiz
+      if (v1 && v1.q && v1.q.premium) return ensureKeys({ "1.quiz": v1 });
     } catch (e) {}
     return freshStats();
   }
   function saveStats(s) { try { localStorage.setItem(LS_KEY, JSON.stringify(s)); } catch (e) {} }
-  function levelStats() { return state.stats[state.level]; }
+  function statSlot() { return state.level + "." + state.drillType; }
+  function curStats() { return state.stats[statSlot()]; }
+
+  /* ---------- multiple-choice (flashcard) generation ---------- */
+  function shuffle(a) {
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function roundSig(v, n) {
+    if (!isFinite(v) || v === 0) return v;
+    var d = Math.ceil(Math.log10(Math.abs(v)));
+    var p = Math.pow(10, n - d);
+    return Math.round(v * p) / p;
+  }
+  function roundToDp(v, dp) { var p = Math.pow(10, Math.max(0, dp)); return Math.round(v * p) / p; }
+  function roundOpt(q, v) {
+    if (q.mc === "pct") return Math.round(v);
+    if (q.mc === "ratio" || q.mc === "sigma") return Math.round(v * 100) / 100;
+    // round to the display precision so every option reads the same and the
+    // correct one matches the reveal exactly
+    return roundToDp(v, Math.abs(v) >= 1000 ? 0 : q.dp);
+  }
+  function tooClose(a, b) {
+    var s = Math.max(Math.abs(a), Math.abs(b), 1e-9);
+    return Math.abs(a - b) / s < 0.11;
+  }
+  function jitr(lo, hi) { return lo + Math.random() * (hi - lo); }
+
+  // Distractors are jittered off the correct value so the options never share a
+  // clean mantissa (which would let you back out the answer as "925 x 10^k").
+  // Plan: 1 decade-off + 1 factor-of-~3-off + 2 near-misses + correct.
+  function distractorPools(q, c) {
+    var a = Math.abs(c), s = c < 0 ? -1 : 1;
+    if (q.mc === "ratio") return {                  // delta, bounded [-1, 1]
+      big: [],
+      mid: [c * jitr(0.22, 0.5), s * 0.5, s * Math.min(0.97, a * jitr(1.8, 2.7))],
+      near: [c * jitr(0.5, 0.78), c * jitr(1.25, 1.7), c * jitr(0.55, 0.8), c * jitr(1.3, 1.9)],
+      wild: [s > 0 ? 1 - c : -1 - c, -c, s * Math.min(0.97, a + jitr(0.12, 0.32))]
+    };
+    if (q.mc === "pct") return {                    // hardy %, 0..100
+      big: [c * jitr(0.12, 0.32), Math.min(95, c * jitr(1.9, 3))],
+      mid: [c * jitr(0.4, 0.62), Math.min(95, c * jitr(1.4, 1.85)), Math.max(4, 100 - c)],
+      near: [c * jitr(0.62, 0.83), c * jitr(1.18, 1.5), c * jitr(0.55, 0.78), c * jitr(1.22, 1.55)],
+      wild: [Math.min(95, c + jitr(14, 30)), Math.max(4, c - jitr(11, 24))]
+    };
+    if (q.mc === "sigma") return {                  // moneyness in sigmas
+      big: [c * jitr(0.18, 0.4), c * jitr(2.1, 3.2)],
+      mid: [c * jitr(0.45, 0.66), c * jitr(1.5, 2), c + jitr(0.85, 1.6)],
+      near: [c * jitr(0.62, 0.82), c * jitr(1.18, 1.48), c + jitr(0.28, 0.55), Math.abs(c - jitr(0.32, 0.6))],
+      wild: [c + jitr(0.5, 0.85), Math.abs(c - jitr(0.45, 0.8))]
+    };
+    return {                                        // money / signed greeks (unbounded)
+      big: [c * 10 * jitr(0.55, 1.8), c * 0.1 * jitr(0.55, 1.8)],
+      mid: [c * jitr(2.3, 4.2), c * jitr(0.22, 0.44)],
+      near: [c * jitr(0.5, 0.78), c * jitr(1.25, 1.7), c * jitr(0.58, 0.82), c * jitr(1.3, 1.9)],
+      wild: q.mc === "signed" ? [-c * jitr(0.6, 1.5), c * jitr(1.6, 2.3)] : [c * jitr(1.6, 2.3), c * jitr(0.42, 0.62)]
+    };
+  }
+
+  function buildChoices(q, correct) {
+    var pools = distractorPools(q, correct);
+    var minShow = (q.mc === "money" || q.mc === "signed") ? 0.5 * Math.pow(10, -q.dp) : 0;
+    var picks = [roundOpt(q, correct)];
+    function draw(list, n) {
+      list = shuffle(list.slice());
+      for (var i = 0; i < list.length && n > 0; i++) {
+        var v = roundOpt(q, list[i]);
+        if (!isFinite(v)) continue;
+        if (minShow && Math.abs(v) < minShow) continue;
+        if (q.mc === "pct" && (v <= 1 || v >= 99)) continue;
+        if (q.mc === "ratio" && Math.abs(v) >= 0.985) continue;
+        if (q.mc === "sigma" && v <= 0.02) continue;
+        if (picks.some(function (p) { return tooClose(p, v); })) continue;
+        picks.push(v); n--;
+      }
+    }
+    draw(pools.big, 1);
+    draw(pools.mid, 1);
+    draw(pools.near, 2);
+    draw(pools.mid.concat(pools.near, pools.wild, pools.big), 5);   // top up
+    var guard = 0;
+    while (picks.length < 5 && guard++ < 16) {
+      var b = picks[picks.length - 1] || correct || 1;
+      var v = roundOpt(q, b * jitr(1.35, 2.4));
+      if (q.mc !== "signed" && q.mc !== "ratio") v = Math.abs(v);
+      if (isFinite(v) && !picks.some(function (p) { return tooClose(p, v); })) picks.push(v);
+    }
+    return shuffle(picks.slice(0, 5));
+  }
+  function problemId() { var p = state.problem; return [p.S, p.D, p.sig, p.K, p.type].join("|"); }
+  function ensureChoices(m) {
+    var scale = state.drillScale;
+    if (state.mc && state.mc.pid === problemId() && state.mc.scale === scale) return;
+    var choices = {}, correct = {};
+    currentQuants().forEach(function (q) {
+      var cRaw = q.get(m) * scaleFactor(q, m, scale);
+      correct[q.key] = roundOpt(q, cRaw);
+      choices[q.key] = buildChoices(q, cRaw);
+    });
+    state.mc = { pid: problemId(), scale: scale, choices: choices, correct: correct };
+  }
 
   /* ---------- problem generation ---------- */
   var SPOTS = [25, 40, 50, 60, 75, 80, 90, 100, 110, 120, 140, 150, 175, 200, 240, 300, 400, 500];
@@ -557,11 +701,11 @@
       var type = Math.random() < 0.5 ? "call" : "put";
       var v = sig * Math.sqrt(D / DPY);
       var x = pick(XBUCKETS);
-      var otm = Math.random() < 0.68;                       // mostly OTM, some ITM
-      var dir = (type === "call" ? 1 : -1) * (otm ? 1 : -1); // +1 => strike above spot
+      var dir = type === "call" ? 1 : -1;                   // OTM only: call K>S, put K<S
       var incr = strikeIncr(S);
       var K = Math.round(S * Math.exp(dir * x * v) / incr) * incr;
-      if (K === S) K += dir * incr;
+      if (dir > 0 && K <= S) K = S + incr;                  // keep it out of the money
+      if (dir < 0 && K >= S) K = S - incr;
       if (K <= 0) K = incr;
       p = { S: S, D: D, sig: sig, K: K, type: type };
       guard++;
@@ -578,6 +722,8 @@
     problem: null,
     phase: "input",          // drill: "input" | "revealed"
     answers: {},
+    drillType: "quiz",       // "quiz" (type your answer) | "flashcard" (pick 1 of 5)
+    mc: null,                // flashcard choices for the current problem
     notionalMM: 100,         // strike notional, $mm
     drillScale: "unit",      // drill answers/grading: "unit" | "notl"
     answerScale: "unit",     // scale in force at the last Check
@@ -886,9 +1032,13 @@
   function renderDrill() {
     var p = state.problem;
     var L2 = state.level === 2;
+    var flash = state.drillType === "flashcard";
     var m = drillModel();
     var revealed = state.phase === "revealed";
-    if (!revealed) snapshotAnswers();
+    if (!revealed && !flash) snapshotAnswers();
+    if (flash && (!state.mc || state.mc.pid !== problemId() || (!revealed && state.mc.scale !== state.drillScale))) {
+      ensureChoices(m);
+    }
     var scale = revealed ? state.answerScale : state.drillScale;
 
     var dealTiles = L2
@@ -898,15 +1048,30 @@
         tile("Vol", f(p.sig * 100, 1) + "%", "annualised") +
         tile("Strike notl", "$" + fmtMM(state.notionalMM) + "mm", Math.round(contracts(m)).toLocaleString("en-US") + " opts");
     var dealSub = L2
-      ? '<p class="dealsub"><b>' + f(p.K, 2) + ' ' + p.type + '</b> · <span class="otm">' + f(m.x, 2) + 'σ ' + moneyWord(m) +
-        '</span> · strike notl $' + fmtMM(state.notionalMM) + 'mm = ' + Math.round(contracts(m)).toLocaleString("en-US") + ' opts</p>'
+      ? '<p class="dealsub"><b>' + f(p.K, 2) + ' ' + p.type + '</b>' +
+        (revealed ? ' · <span class="otm">' + f(m.x, 2) + 'σ ' + moneyWord(m) + '</span>' : '') +
+        ' · strike notl $' + fmtMM(state.notionalMM) + 'mm = ' + Math.round(contracts(m)).toLocaleString("en-US") + ' opts</p>'
       : '';
 
     var groups = L2 ? L2_GROUPS : [[null, L1KEYS]];
     var rowsHtml = groups.map(function (grp) {
       var head = grp[0] ? '<div class="rowgroup">' + grp[0] + '</div>' : '';
-      return head + grp[1].map(function (k) { return rowHTML(quantByKey(k), m, revealed, scale); }).join('');
+      return head + grp[1].map(function (k) { return rowHTML(quantByKey(k), m, revealed, scale, flash); }).join('');
     }).join('');
+
+    var ctl = revealed
+      ? '<p class="scalenote">' + (flash ? "Flashcard" : "Quiz") + ' &middot; graded ' +
+          (scale === "notl" ? "per " + notlLabel() + " strike notional" : "per unit") + '.</p>'
+      : '<div class="drillctl">' +
+          '<span class="scaletoggle" role="group" aria-label="Drill type">' +
+            '<button data-dt="quiz" aria-pressed="' + (!flash) + '">Quiz</button>' +
+            '<button data-dt="flashcard" aria-pressed="' + flash + '">Flashcard</button>' +
+          '</span>' +
+          '<span class="scaletoggle" role="group" aria-label="Answer scale">' +
+            '<button data-scale="unit" aria-pressed="' + (scale === "unit") + '">Per unit</button>' +
+            '<button data-scale="notl" aria-pressed="' + (scale === "notl") + '">Per ' + notlLabel() + '</button>' +
+          '</span>' +
+        '</div>';
 
     app.innerHTML = '' +
       '<div class="panel">' + statsStrip() + '</div>' +
@@ -915,13 +1080,9 @@
         '<div class="tiles t4">' + dealTiles + '</div>' + dealSub +
       '</div>' +
       '<div class="panel">' +
-        '<span class="eyebrow">' + (revealed ? "Your call vs the model" : "Your estimates &mdash; skip any you are not drilling") + '</span>' +
-        (revealed
-          ? '<p class="scalenote">Graded ' + (scale === "notl" ? "per " + notlLabel() + " strike notional" : "per unit") + '.</p>'
-          : '<div class="scaletoggle" role="group" aria-label="Answer scale">' +
-              '<button data-scale="unit" aria-pressed="' + (scale === "unit") + '">Per unit</button>' +
-              '<button data-scale="notl" aria-pressed="' + (scale === "notl") + '">Per ' + notlLabel() + '</button>' +
-            '</div>') +
+        '<span class="eyebrow">' + (revealed ? "Your call vs the model"
+          : flash ? "Pick the right value for each" : "Your estimates &mdash; skip any you are not drilling") + '</span>' +
+        ctl +
         '<div class="rows">' + rowsHtml + '</div>' +
         '<div class="act">' +
           (revealed
@@ -931,25 +1092,48 @@
       '</div>' +
       (revealed
         ? '<div class="panel"><span class="eyebrow">The mental path</span>' + derivation(m) + '</div>'
-        : '<div class="panel"><span class="eyebrow">The mental path</span><p class="placeholder">Commit your numbers, then Check to reveal the worked path and score.</p></div>');
+        : '<div class="panel"><span class="eyebrow">The mental path</span><p class="placeholder">' +
+            (flash ? "Pick a value for each, then Check." : "Commit your numbers, then Check to reveal the worked path and score.") +
+          '</p></div>');
 
     if (revealed) {
       document.getElementById("next").addEventListener("click", nextProblem);
     } else {
       document.getElementById("check").addEventListener("click", checkDrill);
-      Array.prototype.forEach.call(app.querySelectorAll(".scaletoggle button"), function (b) {
+      Array.prototype.forEach.call(app.querySelectorAll(".drillctl [data-scale]"), function (b) {
         b.addEventListener("click", function () {
-          snapshotAnswers();
+          if (state.drillScale === b.getAttribute("data-scale")) return;
           state.drillScale = b.getAttribute("data-scale");
+          state.answers = {}; state.mc = null;   // picks/inputs no longer valid in the new scale
           renderDrill();
         });
       });
-      var first = app.querySelector("input.ans");
-      if (first) first.focus();
+      Array.prototype.forEach.call(app.querySelectorAll(".drillctl [data-dt]"), function (b) {
+        b.addEventListener("click", function () {
+          if (state.drillType === b.getAttribute("data-dt")) return;
+          state.drillType = b.getAttribute("data-dt");
+          state.answers = {}; state.mc = null;
+          renderDrill();
+        });
+      });
+      if (flash) {
+        Array.prototype.forEach.call(app.querySelectorAll(".mcopt"), function (b) {
+          b.addEventListener("click", function () {
+            state.answers[b.getAttribute("data-k")] = b.getAttribute("data-v");
+            Array.prototype.forEach.call(b.parentNode.querySelectorAll(".mcopt"), function (x) {
+              x.classList.toggle("picked", x === b);
+            });
+          });
+        });
+      } else {
+        var first = app.querySelector("input.ans");
+        if (first) first.focus();
+      }
     }
     var reset = document.getElementById("reset-stats");
     if (reset) reset.addEventListener("click", function () {
-      state.stats[state.level] = freshLevel(state.level === 2 ? L2KEYS : L1KEYS);
+      state.stats[statSlot()] = freshEntry();
+      ensureKeys(state.stats);
       saveStats(state.stats); renderDrill();
     });
   }
@@ -961,7 +1145,11 @@
     });
   }
 
-  function rowHTML(q, m, revealed, scale) {
+  function mcEq(a, b) { return isFinite(a) && Math.abs(a - b) < 1e-9 * Math.max(1, Math.abs(a)); }
+
+  function rowHTML(q, m, revealed, scale, flash) {
+    if (flash) return mcRowHTML(q, m, revealed, scale);
+
     var ph = hintFor(q, scale);
     var shown = "";
     if (state.answers[q.key] != null && String(state.answers[q.key]).trim() !== "") {
@@ -976,6 +1164,38 @@
     var raw = parseNum(state.answers[q.key]);
     var exact = q.get(m) * scaleFactor(q, m, scale);
     return base + '<div class="verdict">' + gradeText(q, raw, exact, scale, m) + '</div></div>';
+  }
+
+  function mcRowHTML(q, m, revealed, scale) {
+    var opts = (state.mc && state.mc.choices[q.key]) || [];
+    var correctV = state.mc ? state.mc.correct[q.key] : null;
+    var picked = state.answers[q.key];
+    var btns = opts.map(function (v) {
+      var vs = String(v), cls = "mcopt", attr = "";
+      if (revealed) {
+        attr = " disabled";
+        if (correctV != null && mcEq(v, correctV)) cls += " mc-correct";
+        else if (picked != null && String(picked) === vs) cls += " mc-wrong";
+      } else if (picked != null && String(picked) === vs) {
+        cls += " picked";
+      }
+      return '<button class="' + cls + '" data-k="' + q.key + '" data-v="' + vs + '"' + attr + '>' + mcLabel(q, v, scale) + '</button>';
+    }).join('');
+    var row = '<div class="mcrow">' +
+      '<div class="mchead"><div class="name">' + q.name + '</div><div class="unit">' + drillUnit(q, scale) + '</div></div>' +
+      '<div class="mcopts">' + btns + '</div>';
+    if (!revealed) return row + '</div>';
+    return row + '<div class="verdict">' + mcVerdict(q, picked, correctV, m, scale) + '</div></div>';
+  }
+
+  function mcVerdict(q, picked, correctV, m, scale) {
+    var ex = bothScales(q, m);
+    if (picked == null || correctV == null) return '<span class="skip">&mdash; not answered</span> ' + ex;
+    var v = parseNum(picked);
+    if (mcEq(v, correctV)) return '<span class="hit">&#10003; correct</span> ' + ex;
+    var r = Math.abs(correctV) > 0 ? Math.abs(v) / Math.abs(correctV) : 1;
+    var kind = (v * correctV < 0) ? "wrong sign" : (r >= 3 || r <= 1 / 3) ? "wrong magnitude" : "near miss";
+    return '<span class="miss">&#10007; ' + kind + '</span> <span class="exact">you picked ' + mcLabel(q, v, scale) + '</span> ' + ex;
   }
 
   function grade(q, raw, exact, floor) {
@@ -1004,20 +1224,27 @@
   function checkDrill() {
     var m = drillModel();
     var scale = state.drillScale;
+    var flash = state.drillType === "flashcard";
     var counted = false;
-    snapshotAnswers();
+    if (flash) ensureChoices(m); else snapshotAnswers();
     state.answerScale = scale;
-    var ls = levelStats();
+    var ls = curStats();
     currentQuants().forEach(function (q) {
-      var factor = scaleFactor(q, m, scale);
-      var exact = q.get(m) * factor;
-      var g = grade(q, parseNum(state.answers[q.key]), exact, q.floor * factor);
-      if (g.skip) return;
+      var v = parseNum(state.answers[q.key]);
+      if (!isFinite(v)) return;                       // unanswered
       counted = true;
       var st = ls.q[q.key];
       st.n += 1;
-      st.hits += g.hit ? 1 : 0;
-      st.bias += g.rel;
+      if (flash) {
+        var correctV = state.mc.correct[q.key];
+        st.hits += mcEq(v, correctV) ? 1 : 0;
+        if (correctV !== 0) st.bias += clamp((Math.abs(v) - Math.abs(correctV)) / Math.abs(correctV), -3, 3);
+      } else {
+        var factor = scaleFactor(q, m, scale);
+        var g = grade(q, v, q.get(m) * factor, q.floor * factor);
+        st.hits += g.hit ? 1 : 0;
+        st.bias += g.rel;
+      }
     });
     if (counted) ls.session += 1;
     saveStats(state.stats);
@@ -1028,23 +1255,29 @@
     state.problem = newProblem(state.problem);
     state.phase = "input";
     state.answers = {};
+    state.mc = null;
     renderDrill();
   }
 
   function statsStrip() {
-    var ls = levelStats();
+    var ls = curStats();
     var chips = currentQuants().map(function (q) {
       var st = ls.q[q.key];
       if (!st || !st.n) return '<span class="chip">' + shortName(q.key) + ' <b>&mdash;</b></span>';
       var rate = Math.round(100 * st.hits / st.n);
       var mean = st.bias / st.n;
       var bias = "";
-      if (mean > 0.02) bias = ' <span class="bias-rich">' + q.dir[0] + ' +' + Math.round(mean * 100) + '%</span>';
-      else if (mean < -0.02) bias = ' <span class="bias-cheap">' + q.dir[1] + ' ' + Math.round(mean * 100) + '%</span>';
+      if (state.drillType === "quiz") {
+        if (mean > 0.03) bias = ' <span class="bias-rich">' + q.dir[0] + ' +' + Math.round(mean * 100) + '%</span>';
+        else if (mean < -0.03) bias = ' <span class="bias-cheap">' + q.dir[1] + ' ' + Math.round(mean * 100) + '%</span>';
+      } else {
+        if (mean > 0.2) bias = ' <span class="bias-rich">' + q.dir[0] + '</span>';
+        else if (mean < -0.2) bias = ' <span class="bias-cheap">' + q.dir[1] + '</span>';
+      }
       return '<span class="chip">' + shortName(q.key) + ' <b>' + rate + '%</b>' + bias + '</span>';
     }).join("");
     return '<div class="stats">' +
-      '<span class="session">L' + state.level + ' &middot; session ' + ls.session + '</span>' + chips +
+      '<span class="session">L' + state.level + ' &middot; ' + state.drillType + ' &middot; session ' + ls.session + '</span>' + chips +
       '<button class="reset" id="reset-stats">reset</button></div>';
   }
   function shortName(k) {
@@ -1225,6 +1458,7 @@
       : "level two &mdash; moneyness";
     state.phase = "input";
     state.answers = {};
+    state.mc = null;
     state.problem = newProblem(null);
     render();
   }

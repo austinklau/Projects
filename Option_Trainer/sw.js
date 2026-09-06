@@ -1,6 +1,6 @@
 /* Options by Hand - offline service worker.
    Bump CACHE when index.html or assets change so clients refresh. */
-var CACHE = "options-by-hand-v6";
+var CACHE = "options-by-hand-v10";
 var CORE = [
   "./",
   "./index.html",

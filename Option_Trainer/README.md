@@ -11,8 +11,19 @@ Reference — and two levels:
   the strike), plus delta and the greek decay `g = e^(−½x²)`. Trains the
   mental method from *fermatslastspreadsheet.com/2012/04/05/pricing-options-in-your-head*.
 
-Stats are namespaced per level. Pure static site, no build step. Installable
-as an offline PWA.
+Each level's Drill runs in two modes, toggled in the drill panel:
+
+- **Quiz** — type an estimate for each parameter; graded within tolerance,
+  with a signed-bias readout (runs rich / cheap).
+- **Flashcard** — pick the right value from 5 options per parameter. Each set
+  is correct + one decade-off + one factor-of-~3-off + two near-misses, every
+  distractor jittered off the true value so the options never share a clean
+  mantissa (no backing out the answer as "925 × 10ᵏ"); sign / complement traps
+  where they apply.
+
+Stats are namespaced per level **and** drill mode (`localStorage` key
+`atm-by-hand-v3`, migrates v2 → quiz). Pure static site, no build step.
+Installable as an offline PWA.
 
 ## Files
 
