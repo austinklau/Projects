@@ -1,0 +1,7 @@
+# One Substack per line: the subdomain (e.g. "noahpinion" for noahpinion.substack.com),
+# a custom domain (e.g. "www.astralcodexten.com"), or a full URL.
+# Lines starting with # are ignored.
+
+https://robotjames.substack.com
+https://moontower.substack.com
+
