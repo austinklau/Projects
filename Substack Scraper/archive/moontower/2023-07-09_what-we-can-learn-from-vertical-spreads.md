@@ -143,7 +143,7 @@ This is today’s meat. It’s a long post that includes exercises for the reade
 
    *This is derived from something call an option “box” — these are usually understood in the context of an alternative to t-bills.*
 
-   [![](https://substackcdn.com/image/fetch/$s_!UirM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4efb49d1-fde9-43b2-876f-7091522f55be_401x242.png)](https://substackcdn.com/image/fetch/$s_!UirM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4efb49d1-fde9-43b2-876f-7091522f55be_401x242.png)
+   [![](images/c9b90ae64c7d24f5.png)](https://substackcdn.com/image/fetch/$s_!UirM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4efb49d1-fde9-43b2-876f-7091522f55be_401x242.png)
 
    *But they are also the key to understanding put-call parity between vertical spreads!*
 
@@ -170,7 +170,7 @@ This is today’s meat. It’s a long post that includes exercises for the reade
      + *Long the 100 combo*
      + *Short the 105 combo*
 
-   [![notion image](https://substackcdn.com/image/fetch/$s_!PWL_!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F161505f5-e646-41b0-b88d-1d626880746a_2000x1300.png "notion image")](https://substackcdn.com/image/fetch/$s_!PWL_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F161505f5-e646-41b0-b88d-1d626880746a_2000x1300.png)
+   [![notion image](images/0361027f7f88854f.png "notion image")](https://substackcdn.com/image/fetch/$s_!PWL_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F161505f5-e646-41b0-b88d-1d626880746a_2000x1300.png)
 
    *Net result: At expiry, you will buy the stock for $100 and sell it at $105.*
 
@@ -182,7 +182,7 @@ This is today’s meat. It’s a long post that includes exercises for the reade
 
    *Look at the picture again.*
 
-   [![notion image](https://substackcdn.com/image/fetch/$s_!ysjQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef66569b-0ab0-44d2-91f7-63b4d67ba2dc_2000x1513.png "notion image")](https://substackcdn.com/image/fetch/$s_!ysjQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef66569b-0ab0-44d2-91f7-63b4d67ba2dc_2000x1513.png)
+   [![notion image](images/6bc1719d42fcc93c.png "notion image")](https://substackcdn.com/image/fetch/$s_!ysjQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef66569b-0ab0-44d2-91f7-63b4d67ba2dc_2000x1513.png)
 
    *A box can be decomposed into:*
 
@@ -240,7 +240,7 @@ On my 35th birthday, Yinh and I rolled into the hospital in SF to induce the bir
 
 This coming week we will celebrate Zak’s 10th birthday. I’ll save the sappiness for the letter I will give him. But as I reflect on the caboose end of the years where his mother and I are the center of his world, the tension of preserving his joy and innocence while preparing him for the future feels like it’s about to go up a notch.
 
-[![](https://substackcdn.com/image/fetch/$s_!FUKz!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F532581ce-d859-4555-a63f-bf65720e9e1f_463x540.png)](https://substackcdn.com/image/fetch/$s_!FUKz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F532581ce-d859-4555-a63f-bf65720e9e1f_463x540.png)
+[![](images/251721a2b2cce8c3.png)](https://substackcdn.com/image/fetch/$s_!FUKz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F532581ce-d859-4555-a63f-bf65720e9e1f_463x540.png)
 
 Still, if it wasn’t confusing that would be its own source of worry.
 

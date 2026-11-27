@@ -63,7 +63,7 @@ In other words, this reduces quite easily to things that are very hard. Invoking
 
 And as far as being methodical about the original question of trying to earn a return on $250k, John has said it well:
 
-[![](https://substackcdn.com/image/fetch/$s_!uVDQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a550189-74ba-40bf-8753-68b64d84db9e_483x283.png)](https://substackcdn.com/image/fetch/$s_!uVDQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a550189-74ba-40bf-8753-68b64d84db9e_483x283.png)
+[![](images/ede05ad85456cea2.png)](https://substackcdn.com/image/fetch/$s_!uVDQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a550189-74ba-40bf-8753-68b64d84db9e_483x283.png)
 
 One of my favorite writers,  just published an incisive [climate posture post](https://studio.ribbonfarm.com/p/my-climate-posture) [paywalled]. It has this amazing passage that can be ported from climate contexts to people’s need to trade (bold is mine):
 
@@ -130,11 +130,11 @@ Here’s the [thread version](https://x.com/KrisAbdelmessih/status/1701652028827
 
 There were some highly charitable responses to it. Always feels a bit infomercially to put a testimonial but this is really how I want readers to feel when they work through these.
 
-![](https://substackcdn.com/image/fetch/$s_!iZTA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b48e12f-d9b7-4f82-9e11-7b5b230bce15_454x113.png)
+![](images/8002309b40f2eab5.png)
 
 And this was an uplifting email to open:
 
-![](https://substackcdn.com/image/fetch/$s_!ISob!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe37870dd-68c5-443d-8605-c7c9feebdd11_525x161.png)
+![](images/27545c264015a15a.png)
 
 ---
 

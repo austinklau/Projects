@@ -41,7 +41,7 @@ Enough preamble…some excerpts I enjoyed from David’s [Q&A](https://davidepst
 
 Let’s moan about the reality of realty today.
 
-[![](https://substackcdn.com/image/fetch/$s_!d9TV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbac547b9-0791-4ee9-ad76-a865523d8108_451x242.png)](https://substackcdn.com/image/fetch/$s_!d9TV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbac547b9-0791-4ee9-ad76-a865523d8108_451x242.png)
+[![](images/ef30fd3449649b51.png)](https://substackcdn.com/image/fetch/$s_!d9TV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbac547b9-0791-4ee9-ad76-a865523d8108_451x242.png)
 
 My quick take when I saw that [tweet](https://x.com/rohindhar/status/1703426954685481182?s=20) and the comments:
 
@@ -86,7 +86,7 @@ Consider the same bet after 2 trials. These are the 4 possibilities each equally
 
 If we look at the summary table, there is no difference between the mean expected return and the median.
 
-![](https://substackcdn.com/image/fetch/$s_!IwIO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffc8d5b3-2fbc-41f7-9b03-efeba08d096b_717x190.png)
+![](images/e82870d16c05e2b8.png)
 
 Let’s keep the mean return the same but raise the volatility. An investment that is equally likely to:
 
@@ -103,7 +103,7 @@ Terminal wealth  = 50% \* 2 + 50% \* .4 = 1.2 or 20% return
 
 But let’s see what happens when we look at the compounded scenario where we fully re-invest the proceeds of the first period into a second period.
 
-![](https://substackcdn.com/image/fetch/$s_!INaj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9aea1f9c-97fe-4bf6-b275-03ac9d5569da_676x175.png)
+![](images/1ea69db203b24dad.png)
 
 Now the mean compounded return has dropped from 20% to just 4.72% and the median outcome is a loss of 10.6%!
 
@@ -151,17 +151,17 @@ The volatile investment above is 2 / .4 = **5.00**
 
 Table snippet:
 
-[![](https://substackcdn.com/image/fetch/$s_!EFox!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe369b231-22f1-4f2c-a767-13608b38e69b_569x786.png)](https://substackcdn.com/image/fetch/$s_!EFox!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe369b231-22f1-4f2c-a767-13608b38e69b_569x786.png)
+[![](images/418e8f3a5f83f493.png)](https://substackcdn.com/image/fetch/$s_!EFox!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe369b231-22f1-4f2c-a767-13608b38e69b_569x786.png)
 
 These charts show the divergence between arithmetic and median returns as we increase the volatility (the ratio of the best return to the worst return):
 
-[![](https://substackcdn.com/image/fetch/$s_!krnf!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcbaab439-542c-49f7-a7ab-29c04720d2fe_604x373.png)](https://substackcdn.com/image/fetch/$s_!krnf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcbaab439-542c-49f7-a7ab-29c04720d2fe_604x373.png)
+[![](images/b399f68e472313c4.png)](https://substackcdn.com/image/fetch/$s_!krnf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcbaab439-542c-49f7-a7ab-29c04720d2fe_604x373.png)
 
 An investment that is equally likely to return 60% as it is to lose 20% has a 20% expected return but if you keep re-investing your long-term median outcome is closer to a 12-13% CAGR.
 
 What if we raise the volatility further to a ratio of 5 (terminal wealth of 2x vs .4x):
 
-[![](https://substackcdn.com/image/fetch/$s_!QPH6!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F092d0dc3-70ac-413d-9323-2a4883cab66f_639x509.png)](https://substackcdn.com/image/fetch/$s_!QPH6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F092d0dc3-70ac-413d-9323-2a4883cab66f_639x509.png)
+[![](images/9721484a4ff730fc.png)](https://substackcdn.com/image/fetch/$s_!QPH6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F092d0dc3-70ac-413d-9323-2a4883cab66f_639x509.png)
 
 At a ratio of 3.5 (1.87x vs .53x) our median result is zero. At a ratio of 5, the average return remains 20% but the median return is losing 10%. Almost all the paths are losing they are just being counterbalanced by the unlikely event that you keep flipping heads.
 

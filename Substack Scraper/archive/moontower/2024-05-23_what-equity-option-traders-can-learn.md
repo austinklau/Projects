@@ -38,7 +38,7 @@ We start with May 10th just to establish the first elevated IV before stepping t
 
 It’s a bit hand-wavey since I didn’t know where the spot price was with every corresponding put price on that Monday morning. I assume the put price surged and eased while the spot price remains at $31. The illustration will be valid even if the exact numbers aren’t.
 
-[![](https://substackcdn.com/image/fetch/$s_!ZVj4!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b31c327-0587-4700-8f80-90ed2d6555c9_426x469.png)](https://substackcdn.com/image/fetch/$s_!ZVj4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b31c327-0587-4700-8f80-90ed2d6555c9_426x469.png)
+[![](images/7af22eb737ad6564.png)](https://substackcdn.com/image/fetch/$s_!ZVj4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b31c327-0587-4700-8f80-90ed2d6555c9_426x469.png)
 
 The put price on May 13
 
@@ -46,7 +46,7 @@ For the next section, keep in mind that N(d2) represents *probability of option 
 
 Stepping through the option prices…
 
-[![](https://substackcdn.com/image/fetch/$s_!dK-Y!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5456361-967e-4723-afaa-df42bf28ffe6_637x614.png)](https://substackcdn.com/image/fetch/$s_!dK-Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5456361-967e-4723-afaa-df42bf28ffe6_637x614.png)
+[![](images/9a1986392566dc9c.png)](https://substackcdn.com/image/fetch/$s_!dK-Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5456361-967e-4723-afaa-df42bf28ffe6_637x614.png)
 
 @DeepDishEnjoyer said at $.75 the put implied an even higher chance of going in the money with the stock at $31 than it did when the stock was $17.50.
 
@@ -96,7 +96,7 @@ In other words, we get option trades ideas that are in opposition!
 * If you believe volatility is too high you should consider selling at-the-money options which have more vega and at least locally less exposure to high-order moments. (Since the market is volatile, you might sell straddles, see the stock move, and your options become OTM, leaving you exposed to those higher-order moments anyway.)
 * If you think the $10 put is too high, and buy a put spread because you think the implied probability of going to $10 is underpriced. But this is a long vol position.
 
-![](https://substackcdn.com/image/fetch/$s_!Hnh_!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2eaab64d-c2e8-4b1c-b761-d5da34c9a995_648x167.png)
+![](images/f9b8171ac6fac0c2.png)
 
 This is the $20 put if you priced it at 206% vol as well.
 
@@ -136,7 +136,7 @@ The stock sells off moderately, the vol comes in, which pushes that strike furth
 
 I went for a hike during that SLV week with friend who runs a commodity vol fund. We had this moment:
 
-[![I restored in HD 4k the original "Spider-Man Pointing at ...](https://substackcdn.com/image/fetch/$s_!dnp-!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12e74a6f-e686-4027-9539-666743a6bfdd_4096x3072.jpeg "I restored in HD 4k the original \"Spider-Man Pointing at ...")](https://substackcdn.com/image/fetch/$s_!dnp-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12e74a6f-e686-4027-9539-666743a6bfdd_4096x3072.jpeg)
+[![I restored in HD 4k the original "Spider-Man Pointing at ...](images/3d75f7c295b66870.jpeg "I restored in HD 4k the original \"Spider-Man Pointing at ...")](https://substackcdn.com/image/fetch/$s_!dnp-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12e74a6f-e686-4027-9539-666743a6bfdd_4096x3072.jpeg)
 
 “You wanted to buy put spreads and passed too?!”
 
@@ -148,7 +148,7 @@ I’m looking at Jan25 options in ARKK right now. The 23/17 put spread costs abo
 
 The other joke we made is that in commodities you find these regimes where wingy options just don’t change in price unless insanity happens. Your model says the option has a 5d but the experience is they behave on a 0 delta. This sound ridiculous until you watch people blow out because they have this wrong (nat gas is full of stories of people getting rinsed owning puts on massive selloffs including a large mm).
 
-![](https://substackcdn.com/image/fetch/$s_!-eLq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33f2ca46-c123-410a-9a96-c9c5b7377891_453x149.png)
+![](images/a8ec91ce569f4f46.png)
 
 As a trader, when you see a crazy situation like a meme-stock, it’s useful to ask yourself — what market regularly has this behavior? Is it a market with lots of volume, a centralized/transparent order book, and 20+ years of institutionalized tacit knowledge of how to price options on such weirdness? Nat gas says “check, check and check”.
 
@@ -178,7 +178,7 @@ As a matter of prospecting, you can expect that each time a market starts “mem
 
 GME was Groundhog’s Day. This is from the 2021 post *[How Options Confuse Directional Traders](https://moontower.ai/blog/how-options-confuse-directional-traders):*
 
-[![](https://substackcdn.com/image/fetch/$s_!DmmD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff394cc93-c4bb-492b-9ac0-cce2b8285e37_720x698.png)](https://substackcdn.com/image/fetch/$s_!DmmD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff394cc93-c4bb-492b-9ac0-cce2b8285e37_720x698.png)
+[![](images/a1421250a25c1813.png)](https://substackcdn.com/image/fetch/$s_!DmmD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff394cc93-c4bb-492b-9ac0-cce2b8285e37_720x698.png)
 
 ### **SLV downside**
 
@@ -192,11 +192,11 @@ As we walked through the steps, I found that SLV near-dated downside (ie 1 month
 
 *The IV was elevated and the term structure strongly descending so we proposed selling near-dated…*
 
-[![](https://substackcdn.com/image/fetch/$s_!a_3u!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83379549-f1a5-43b8-85d9-8a349882673f_1475x702.png)](https://substackcdn.com/image/fetch/$s_!a_3u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83379549-f1a5-43b8-85d9-8a349882673f_1475x702.png)
+[![](images/730af2d402ffa2e7.png)](https://substackcdn.com/image/fetch/$s_!a_3u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83379549-f1a5-43b8-85d9-8a349882673f_1475x702.png)
 
 *…but then we check the VRP (volatility risk premium) to see how the IV looked compared to recent realized vol and found a healthy amount of carry.*
 
-[![](https://substackcdn.com/image/fetch/$s_!7q9T!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8601d7d0-e795-482b-9914-1acedb6f2707_1474x698.png)](https://substackcdn.com/image/fetch/$s_!7q9T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8601d7d0-e795-482b-9914-1acedb6f2707_1474x698.png)
+[![](images/2564a19a8a5cecf0.png)](https://substackcdn.com/image/fetch/$s_!7q9T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8601d7d0-e795-482b-9914-1acedb6f2707_1474x698.png)
 
 So we like selling near-dated SLV vol.
 

@@ -16,7 +16,7 @@ Friends,
 
 This tweet reached into the recesses of my insecurity and pulled out a memory:
 
-![](https://substackcdn.com/image/fetch/$s_!oJn8!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fddfd40e8-c899-4de8-a34c-e365b6767fb5_452x201.png)
+![](images/9711d890647e6ffd.png)
 
 [tweet by @visakanv](https://twitter.com/visakanv/status/1745742626396242020?t=ZHuApf65scbO08YO_CbXnw&s=19)
 
@@ -48,7 +48,7 @@ I made up for my IQ-deficiency through effort.[1](#footnote-1) I can think back 
 
 When the trader said “*I’ve spent my whole life competing with people like you”,* it pained me because, being the card player he was, he read me perfectly. He knew I meticulously prepared and was serious about something that was second-nature to him. Again the tweet:
 
-![](https://substackcdn.com/image/fetch/$s_!oJn8!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fddfd40e8-c899-4de8-a34c-e365b6767fb5_452x201.png)
+![](images/9711d890647e6ffd.png)
 
 Now if I didn’t know him better, I would have thought the needling was intended to put me on tilt. But I think it was his own way of processing what this career was.
 

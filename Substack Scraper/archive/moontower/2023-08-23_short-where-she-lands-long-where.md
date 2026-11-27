@@ -80,7 +80,7 @@ At this point, the post goes through some numerical examples and establishes key
 
 It’s an expression I’ve tossed on Twitter a few times over the years. [Lemon](https://twitter.com/SqueezeMetrics) replied:
 
-[![notion image](https://substackcdn.com/image/fetch/$s_!h-4P!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4ed975b-58cf-4cc5-b9df-8685f53e03b4_2000x534.png "notion image")](https://substackcdn.com/image/fetch/$s_!h-4P!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4ed975b-58cf-4cc5-b9df-8685f53e03b4_2000x534.png)
+[![notion image](images/c3b2f4ffcb045fed.png "notion image")](https://substackcdn.com/image/fetch/$s_!h-4P!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4ed975b-58cf-4cc5-b9df-8685f53e03b4_2000x534.png)
 
 It’s an insight that didn’t crystallize for me until maybe 5 years into option trading. Of course, I understood that if a stock expires on my long long strike or blows throws my short strike I’ll get crushed. But it’s one thing to observe this dynamic, and another to ***internalize it to guide how you want to express trades.***
 
@@ -94,7 +94,7 @@ This is the heavy-lifting part of the post. But it’s also skippable:
 
 This is what it looks like and yes you can drill down into all of it. There’s plenty to check out without running sims yourself but if you want the full monty, the python code is on Github. The “Running these simulations yourself” section is a companion that should make that process painless.
 
-[![](https://substackcdn.com/image/fetch/$s_!5m5H!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6a9437a-4755-449f-8fdd-f579c0267cae_570x507.png)](https://substackcdn.com/image/fetch/$s_!5m5H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6a9437a-4755-449f-8fdd-f579c0267cae_570x507.png)
+[![](images/8818419630529e81.png)](https://substackcdn.com/image/fetch/$s_!5m5H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6a9437a-4755-449f-8fdd-f579c0267cae_570x507.png)
 
 If you prefer to just skip over levels like Mario hopping into a green pipe, just go to the last section:
 

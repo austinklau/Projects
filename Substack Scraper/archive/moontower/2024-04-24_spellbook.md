@@ -55,7 +55,7 @@ If you’re me, it also makes you cringe.
 
 I literally keep a file of terms I come across. And yes, it’s sorted by category.
 
-[![](https://substackcdn.com/image/fetch/$s_!kkmI!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1319726-f0a2-49e1-8275-f0cf8b747d7f_840x1053.png)](https://substackcdn.com/image/fetch/$s_!kkmI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1319726-f0a2-49e1-8275-f0cf8b747d7f_840x1053.png)
+[![](images/2a1af7d0630cd247.png)](https://substackcdn.com/image/fetch/$s_!kkmI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1319726-f0a2-49e1-8275-f0cf8b747d7f_840x1053.png)
 
 There’s over 300 entries in this file
 

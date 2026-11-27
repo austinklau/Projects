@@ -42,13 +42,13 @@ The takeaways are grouped according to topic. They are mostly direct excerpts fr
 
 ### Today’s Moontower is brought to you by **Helium**
 
-[![](https://substackcdn.com/image/fetch/$s_!J24v!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4e906dd-3194-4c49-bea7-821059719294_350x350.webp)](https://substackcdn.com/image/fetch/$s_!J24v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4e906dd-3194-4c49-bea7-821059719294_350x350.webp)
+[![](images/de99519f169d8489.webp)](https://substackcdn.com/image/fetch/$s_!J24v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4e906dd-3194-4c49-bea7-821059719294_350x350.webp)
 
 #### Improve Your News Diet with Helium's Balanced News Feed!
 
 Enhance your market understanding with Helium's [Balanced AI News Feed](https://www.google.com/url?q=https://heliumtrades.com/news/&source=gmail-html&ust=1714856256743000&usg=AOvVaw2uLpb3gP9IELtKv-BDbjnb). Access AI-summarized news from over 39,000 sources, updated daily to provide a comprehensive view of global events without bias.
 
-[![](https://substackcdn.com/image/fetch/$s_!MEdt!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63377854-2ff5-4298-ab2b-769d87d8a80b_1024x817.jpeg)](https://substackcdn.com/image/fetch/$s_!MEdt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63377854-2ff5-4298-ab2b-769d87d8a80b_1024x817.jpeg)
+[![](images/b18aa96dfe52256c.jpeg)](https://substackcdn.com/image/fetch/$s_!MEdt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63377854-2ff5-4298-ab2b-769d87d8a80b_1024x817.jpeg)
 
 * **AI News Summaries** - Quick, concise, and comprehensive. See multiple perspectives.
 * **Customizable Feed** - Tailor news to your interests and market needs.
@@ -81,7 +81,7 @@ The key thing to notice — my personal allocation sizes relegate “expected re
 
 `In writing this, it occurred to me that maybe one of the most underrated qualities of being a trader is to relentlessly harbor paranoia without being a doomer. If you aren’t paranoid, your imagination is lacking. But if you’re a doomer, you’re lazy. You have paranoid instincts without discipline — you mistake fuzzy thinking for critical thinking. This is the heart of the trope “do you want to be right, or do you want to make money?”. You know the type:`
 
-[![](https://substackcdn.com/image/fetch/$s_!b-5K!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3810bd1-34c4-4b04-b49f-fd57b87e8b0c_400x400.jpeg)](https://substackcdn.com/image/fetch/$s_!b-5K!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3810bd1-34c4-4b04-b49f-fd57b87e8b0c_400x400.jpeg)
+[![](images/b7c3951b6d256905.jpeg)](https://substackcdn.com/image/fetch/$s_!b-5K!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3810bd1-34c4-4b04-b49f-fd57b87e8b0c_400x400.jpeg)
 
 Ok, back to portfolio sizing. I build the portfolio from a risk-first perspective not an expected return perspective. I call this “Know Nothing Sizing”. When it comes to broad asset classes, my confidence level in the returns is smaller than my confidence level of the risk.
 
@@ -167,7 +167,7 @@ A reader sent me this amazing note (lightly edited). Eliciting a response like t
 
 *So like:*
 
-![](https://substackcdn.com/image/fetch/$s_!-2ts!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ddc7244-5061-4c63-bfa7-30596b5c4318_523x135.png)
+![](images/7e63571766084d5b.png)
 
 *I wanted to price the 102 call intuitively, **and then the terms all made sense**.*
 

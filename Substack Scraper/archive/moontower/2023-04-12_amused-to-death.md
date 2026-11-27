@@ -17,11 +17,11 @@ wordcount: 905
 
 A 1992 album cover:
 
-![Waters, Roger - Amused to Death - Amazon.com Music](https://substackcdn.com/image/fetch/$s_!YazD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0b204bf-0453-4c21-b554-c0dbbda9a56b_225x225.jpeg "Waters, Roger - Amused to Death - Amazon.com Music")
+![Waters, Roger - Amused to Death - Amazon.com Music](images/3865e99baf7b3f96.jpeg "Waters, Roger - Amused to Death - Amazon.com Music")
 
 The 2015 remastered album cover:
 
-[![Roger Waters - Amused to Death - Amazon.com Music](https://substackcdn.com/image/fetch/$s_!-Slr!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24c3719e-74cf-4d85-91fe-8768b9ac65a0_898x1000.jpeg "Roger Waters - Amused to Death - Amazon.com Music")](https://substackcdn.com/image/fetch/$s_!-Slr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24c3719e-74cf-4d85-91fe-8768b9ac65a0_898x1000.jpeg)
+[![Roger Waters - Amused to Death - Amazon.com Music](images/fa4f5440b8b6b87a.jpeg "Roger Waters - Amused to Death - Amazon.com Music")](https://substackcdn.com/image/fetch/$s_!-Slr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24c3719e-74cf-4d85-91fe-8768b9ac65a0_898x1000.jpeg)
 
 These albums were a reference to author and educator Neil Postman’s book ***Amusing Ourselves To Death*** published in 1985.
 
@@ -51,7 +51,7 @@ It is impossible to read this book and not want to have a seance where you re-in
 
 It’s true that he embodies this:
 
-[![Old Man Yells At Cloud GIFs | Tenor](https://substackcdn.com/image/fetch/$s_!fVne!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc51b152-6495-4bd8-bfd9-126323d0c787_498x395.gif "Old Man Yells At Cloud GIFs | Tenor")](https://substackcdn.com/image/fetch/$s_!fVne!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc51b152-6495-4bd8-bfd9-126323d0c787_498x395.gif)
+[![Old Man Yells At Cloud GIFs | Tenor](images/01691402c2d27fc1.gif "Old Man Yells At Cloud GIFs | Tenor")](https://substackcdn.com/image/fetch/$s_!fVne!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc51b152-6495-4bd8-bfd9-126323d0c787_498x395.gif)
 
 But when I say I don't necessarily agree with everything in a speculative argument when I am spotted 40 years of hindsight is to grade it on a curve where Postman still earns an enduring A.
 

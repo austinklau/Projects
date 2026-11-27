@@ -19,7 +19,7 @@ Friends,
 
 I decided to do an experiment this week. I recorded my thoughts. It’s a mix of life and Money Angle. It’s about making yourself future-proof.
 
-[![](https://substackcdn.com/image/fetch/$s_!hf8r!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f9dc843-7c82-4c10-b450-b4e127ce15f8_1024x1024.png)](https://substackcdn.com/image/fetch/$s_!hf8r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f9dc843-7c82-4c10-b450-b4e127ce15f8_1024x1024.png)
+[![](images/085743772263673c.png)](https://substackcdn.com/image/fetch/$s_!hf8r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f9dc843-7c82-4c10-b450-b4e127ce15f8_1024x1024.png)
 
 The thoughts were a mix of some ideas I discussed at Cal a week ago and a recent New Yorker article by polymath James Somers:
 
@@ -47,7 +47,7 @@ A few relevant references from the audio file:
     
   This is the chart I reference:
 
-  [![](https://substackcdn.com/image/fetch/$s_!bfWD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf839449-1d29-4d8a-b6b4-41a58d6be52f_1292x1394.jpeg)](https://substackcdn.com/image/fetch/$s_!bfWD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf839449-1d29-4d8a-b6b4-41a58d6be52f_1292x1394.jpeg)
+  [![](images/1ad1c0b672bb71ef.jpeg)](https://substackcdn.com/image/fetch/$s_!bfWD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf839449-1d29-4d8a-b6b4-41a58d6be52f_1292x1394.jpeg)
 * ***PMarca’s Guide To Career Planning*** ([from 2007](https://pmarchive.com/guide_to_career_planning_part0.html))
 * My notes on Euan Sinclair’s ***Positional Option Trading*** ([Moontower](https://notion.moontowermeta.com/positional-option-trading-by-sinclair))
 * A transcription of the audio for ***Future Proof*** ([Moontower](https://moontowermeta.com/transcription-of-future-proof/))

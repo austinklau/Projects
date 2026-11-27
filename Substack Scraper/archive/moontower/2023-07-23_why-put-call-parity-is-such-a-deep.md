@@ -84,7 +84,7 @@ Some highlights:
   + We practice computing P/L for various scenarios
 * With computations now second nature, we can now get to the heart of the problem.
 
-  [![](https://substackcdn.com/image/fetch/$s_!eZVH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6b4ab60-0713-44eb-b292-a5754c65aa07_482x298.png)](https://substackcdn.com/image/fetch/$s_!eZVH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6b4ab60-0713-44eb-b292-a5754c65aa07_482x298.png)
+  [![](images/ecdb475719ad5241.png)](https://substackcdn.com/image/fetch/$s_!eZVH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6b4ab60-0713-44eb-b292-a5754c65aa07_482x298.png)
 
   + If you own a share of stock and it increases by $1, you enjoy a $1 profit and vice versa.
   + If you have a covered call strategy, and the stock increases by $1 you make $1 profit on your shares lose on your short calls. If you are short a 25% delta call, it will gain $.25 of value on that same $1 move.
@@ -138,14 +138,14 @@ Some highlights:
 
   + Long .75 of a share
 
-    [![](https://substackcdn.com/image/fetch/$s_!KOJi!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d9dcb18-8c2d-46e3-a860-ed7c8668d220_540x328.png)](https://substackcdn.com/image/fetch/$s_!KOJi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d9dcb18-8c2d-46e3-a860-ed7c8668d220_540x328.png)
+    [![](images/53f8a2862950d362.png)](https://substackcdn.com/image/fetch/$s_!KOJi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d9dcb18-8c2d-46e3-a860-ed7c8668d220_540x328.png)
 
 * We arrive at a milestone  
     
     
   If we compare selling a covered call to an alternative position where we just sell an equivalent delta worth of shares instead of selling a call, we see a very clear picture.
 
-  [![](https://substackcdn.com/image/fetch/$s_!H_H8!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76c5e1d9-0322-4688-a4a1-c76552872989_540x279.png)](https://substackcdn.com/image/fetch/$s_!H_H8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76c5e1d9-0322-4688-a4a1-c76552872989_540x279.png)
+  [![](images/e3734e229db430f6.png)](https://substackcdn.com/image/fetch/$s_!H_H8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76c5e1d9-0322-4688-a4a1-c76552872989_540x279.png)
 
   ***The covered call strategy is short volatility compared to the Reduced Position portfolio. It will outperform if the stock doesn’t make a large move and underperform if it does.***
 
@@ -173,11 +173,11 @@ Let’s look at the relative performance of the Covered Call vs Reduced Position
 
   <https://notion.moontowermeta.com/lower-volatility-stock-moves-90-per-day>
 
-  [![](https://substackcdn.com/image/fetch/$s_!ktDQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb49ddfa9-2c31-4718-a18e-a42f59ce3c17_616x833.png)](https://substackcdn.com/image/fetch/$s_!ktDQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb49ddfa9-2c31-4718-a18e-a42f59ce3c17_616x833.png)
+  [![](images/9cdeb1d54f057bc4.png)](https://substackcdn.com/image/fetch/$s_!ktDQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb49ddfa9-2c31-4718-a18e-a42f59ce3c17_616x833.png)
 
   **You’ll find plenty of pictures inside these scenarios:**
 
-  [![](https://substackcdn.com/image/fetch/$s_!Jn26!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8a210b3-d20b-4536-bec4-3cce543f1e37_540x332.png)](https://substackcdn.com/image/fetch/$s_!Jn26!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8a210b3-d20b-4536-bec4-3cce543f1e37_540x332.png)
+  [![](images/0ba489a8a3333fec.png)](https://substackcdn.com/image/fetch/$s_!Jn26!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8a210b3-d20b-4536-bec4-3cce543f1e37_540x332.png)
 
 Things to note in the table:
 

@@ -43,7 +43,7 @@ But there’s always some overachiever who believes the wire that binds effort t
 
 In the cheeky article *[Proprietary Trading: Truth and Fiction](https://people.duke.edu/~charvey/Teaching/BA453_2004/Muller_Proprietary_trading.pdf)*, notable quant Peter Muller drops an evergreen table:
 
-![](https://substackcdn.com/image/fetch/$s_!osPm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6dc2e75a-d5dc-48ba-8019-feb26ee34fca_609x232.png)
+![](images/a0c219cad3b28d5c.png)
 
 In general, managers penning flowery investor letters quoting Roman stoics would be nice candidates for the short leg of a strategy (there should be a borrow market for private LP stakes. That might even make Twitter fun again). Killers don’t ramble and only move at night. When I look up the website for a firm and find a landing page from 1998, that’s exciting. Lowkey goated.
 

@@ -39,7 +39,7 @@ We have a progressive tax code yet the winners seem to be accumulating advantage
 
 I have likened the current environment to the [endgame](https://twitter.com/KrisAbdelmessih/status/1326717668062158850?s=20) of *Monopoly*.
 
-[![](https://substackcdn.com/image/fetch/$s_!B7In!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec42e75a-3e94-4f88-ae76-b008c1ec28e7_478x755.png)](https://substackcdn.com/image/fetch/$s_!B7In!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec42e75a-3e94-4f88-ae76-b008c1ec28e7_478x755.png)
+[![](images/9c7a7cbe64e5999e.png)](https://substackcdn.com/image/fetch/$s_!B7In!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec42e75a-3e94-4f88-ae76-b008c1ec28e7_478x755.png)
 
 [I’m actually quite [tedious](https://notion.moontowermeta.com/im-tedious-about-this-i-know) on this point]
 
@@ -205,7 +205,7 @@ You are ready to begin. Here’s the map:
    *I called it, and it turns out I was right. And we've now seen that whole cycle kind of work itself out. **And it just kind of blew my mind that we could reproduce the problems of the real world so articulately in the virtual world without anyone trying to do it. It just happened.** And that is kind of the actual connection between my background in game design and kind of getting George-pilled as the internet kids call it these days.*
 4. And finally…a fun bonus you’ll find in the master document, and the origin of Munchie’s title today:
 
-   [![](https://substackcdn.com/image/fetch/$s_!bkdw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68d3261a-8eb8-475f-bd89-b16f33cb6abf_511x1020.png)](https://substackcdn.com/image/fetch/$s_!bkdw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68d3261a-8eb8-475f-bd89-b16f33cb6abf_511x1020.png)
+   [![](images/ce625fcfbca6f46f.png)](https://substackcdn.com/image/fetch/$s_!bkdw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68d3261a-8eb8-475f-bd89-b16f33cb6abf_511x1020.png)
 
 ---
 

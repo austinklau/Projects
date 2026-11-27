@@ -105,7 +105,7 @@ Investing dogma catalogs various types of risk. A lack of liquidity is a classic
 
 Now let’s consider the NAR settlement. If we view the commissions as a pure tax (which is not fair — you **are** getting a service from the realtor, the debate is about the extent of cartel pricing of that service), then we should revisit our microeconomics tax chapter.
 
-[![Deadweight Loss graph](https://substackcdn.com/image/fetch/$s_!7ldk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68c93756-f005-4b03-a931-caceb092d2e8_1000x800.png "Deadweight Loss graph")](https://substackcdn.com/image/fetch/$s_!7ldk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68c93756-f005-4b03-a931-caceb092d2e8_1000x800.png)
+[![Deadweight Loss graph](images/e6ea0a3e1ab5ca81.png "Deadweight Loss graph")](https://substackcdn.com/image/fetch/$s_!7ldk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68c93756-f005-4b03-a931-caceb092d2e8_1000x800.png)
 
 Substitute “Commissions” for “Tax Revenue”
 
@@ -121,11 +121,11 @@ These supply and demand curves are just first order “all else equals”. Perha
 
 This is an example of a $500k home that grows in value at 3% per year. The green numbers on the improvement in CAGR if commissions are halved.
 
-[![](https://substackcdn.com/image/fetch/$s_!djJz!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda9e561e-9dff-4a63-981a-f4b7dab348b0_658x500.png)](https://substackcdn.com/image/fetch/$s_!djJz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda9e561e-9dff-4a63-981a-f4b7dab348b0_658x500.png)
+[![](images/62efb467699753ee.png)](https://substackcdn.com/image/fetch/$s_!djJz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda9e561e-9dff-4a63-981a-f4b7dab348b0_658x500.png)
 
 Graphically:
 
-[![](https://substackcdn.com/image/fetch/$s_!SYI6!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e9cca97-be8e-4514-bd97-b27f0319fde7_582x485.png)](https://substackcdn.com/image/fetch/$s_!SYI6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e9cca97-be8e-4514-bd97-b27f0319fde7_582x485.png)
+[![](images/ca4eb6117d52b7eb.png)](https://substackcdn.com/image/fetch/$s_!SYI6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e9cca97-be8e-4514-bd97-b27f0319fde7_582x485.png)
 
 The reduced commission has a large impact on returns for short holding periods but by the time your kid goes from kindergarten to 8th grade graduation that benefit is worn down. This makes me doubt lower commissions will induce demand by reducing transaction cost drag.
 

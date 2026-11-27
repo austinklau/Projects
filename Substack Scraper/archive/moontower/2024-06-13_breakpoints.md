@@ -23,7 +23,7 @@ He mentioned that the call skew in GME was higher this time around then back in 
 
 After publishing *[Scatterplot Gallery](https://moontower.substack.com/p/scatterplot-gallery)*, Dave (not David Boole but an options market-maker) responded:
 
-[![](https://substackcdn.com/image/fetch/$s_!PImE!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F130bd5eb-a677-4146-b4fb-8888371675e8_461x530.png)](https://substackcdn.com/image/fetch/$s_!PImE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F130bd5eb-a677-4146-b4fb-8888371675e8_461x530.png)
+[![](images/953ca495bc5f9d4c.png)](https://substackcdn.com/image/fetch/$s_!PImE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F130bd5eb-a677-4146-b4fb-8888371675e8_461x530.png)
 
 Dave is right. Sell side research likes normalized skew as a measure. So do I. We use it in moontower.ai. It’s how I looked at skew during my days at the fund and it’s the parameter I used at the spline points for my vol surfaces. I built up an intuition for those ratios over time per name. It’s also easy to compute.
 
@@ -66,7 +66,7 @@ Skew models allow traders to parameterize a vol surface. In other words, fit an 
 
 Us knuckle-draggers who think an ecole is something you get from bad burger meat are just going to throw a line through some points. This is an example from the famous TT software:
 
-[![Vol Curve Manager overview | Vol Curve Manager Help and Tutorials](https://substackcdn.com/image/fetch/$s_!0hXS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facc16187-a989-4b5e-8f3a-688ecf3bf992_789x633.png "Vol Curve Manager overview | Vol Curve Manager Help and Tutorials")](https://substackcdn.com/image/fetch/$s_!0hXS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facc16187-a989-4b5e-8f3a-688ecf3bf992_789x633.png)
+[![Vol Curve Manager overview | Vol Curve Manager Help and Tutorials](images/d21d0e515f4b7dd6.png "Vol Curve Manager overview | Vol Curve Manager Help and Tutorials")](https://substackcdn.com/image/fetch/$s_!0hXS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facc16187-a989-4b5e-8f3a-688ecf3bf992_789x633.png)
 
 https://library.tradingtechnologies.com/trade/Content/vcm-display-overview.png
 
@@ -101,7 +101,7 @@ This is why normalized skew is fine for cross-sectional comparison. It answers t
 
 Consider a made-up $20 stock with a 6-month IV of 40%. I fit a dumb skew model to it (it’s an Easter egg for a certain group of people, all of whom likely have reading glasses by now).
 
-[![](https://substackcdn.com/image/fetch/$s_!Iwas!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F977bc9ef-79d4-4846-bcc0-0e4e6de81256_614x601.png)](https://substackcdn.com/image/fetch/$s_!Iwas!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F977bc9ef-79d4-4846-bcc0-0e4e6de81256_614x601.png)
+[![](images/3797284f8cc38dee.png)](https://substackcdn.com/image/fetch/$s_!Iwas!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F977bc9ef-79d4-4846-bcc0-0e4e6de81256_614x601.png)
 
 Things to notice:
 
@@ -143,11 +143,11 @@ The $24 strike is now the .25 delta call. Its vol is 32.9%. If you are looking a
 
 Summary:
 
-![](https://substackcdn.com/image/fetch/$s_!G9p1!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5854c40b-1d5d-4d0c-9a71-53e08b387e32_425x103.png)
+![](images/c1a3106b921f851c.png)
 
 Pictures are always better for these things:
 
-[![](https://substackcdn.com/image/fetch/$s_!xLQv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb63fdd09-76e6-4508-8c8a-2eb9bce48c45_605x462.png)](https://substackcdn.com/image/fetch/$s_!xLQv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb63fdd09-76e6-4508-8c8a-2eb9bce48c45_605x462.png)
+[![](images/5650e0d02a4ce558.png)](https://substackcdn.com/image/fetch/$s_!xLQv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb63fdd09-76e6-4508-8c8a-2eb9bce48c45_605x462.png)
 
 The nuances of tracking skew changes are to finance what Equus Erotica is to sex. Like 40 people care.
 
@@ -155,7 +155,7 @@ The nuances of tracking skew changes are to finance what Equus Erotica is to sex
 
 I’m not at liberty to blast it out but this was a widely-read piece on measuring skew:
 
-![](https://substackcdn.com/image/fetch/$s_!vI-S!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0703130-7f9a-4213-bc2e-4174a58b8017_836x260.png)
+![](images/098e89f1bc448718.png)
 
 You can also see Colin Bennett’s free book. My notes are [here](https://notion.moontowermeta.com/trading-volatility-correlation-term-structure-and-skew).
 

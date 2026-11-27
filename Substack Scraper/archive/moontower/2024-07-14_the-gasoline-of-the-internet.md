@@ -48,7 +48,7 @@ This is a surefire way to farm engagement. It’s a close cousin to NY Times fav
 
 Here’s Ramit, whose personal finance content I usually [like](https://moontowermeta.com/he-will-teach-you-to-be-rich/), playing the game:
 
-[![](https://substackcdn.com/image/fetch/$s_!uWoz!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F552c6d3f-96b6-45b2-a934-022b3948084f_447x436.png)](https://substackcdn.com/image/fetch/$s_!uWoz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F552c6d3f-96b6-45b2-a934-022b3948084f_447x436.png)
+[![](images/3c7e761725522325.png)](https://substackcdn.com/image/fetch/$s_!uWoz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F552c6d3f-96b6-45b2-a934-022b3948084f_447x436.png)
 
 https://x.com/ramit/status/1811075101343039898
 
@@ -100,7 +100,7 @@ It’s true and forgiving to recognize that a lot of people don't have the luxur
 
 Dave is a quant at [Paradigm](https://x.com/paradigm). He asked:
 
-![](https://substackcdn.com/image/fetch/$s_!wfmh!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F15a0f94a-1ef1-4d3c-81da-668f62f42a69_441x131.png)
+![](images/17f5ffeb8e240ab2.png)
 
 https://x.com/\_Dave\_\_White\_/status/1811557747659538823
 
@@ -124,7 +124,7 @@ Others recommended video courses such as:
 
 This isn’t probability but I came across this question on Twitter (answer at the end of the post. My answer anyway. Hopefully it’s the right one but I never saw the solution):
 
-[![](https://substackcdn.com/image/fetch/$s_!tTew!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7dc3b08e-1225-4325-a3cc-3a43cc25e947_410x361.png)](https://substackcdn.com/image/fetch/$s_!tTew!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7dc3b08e-1225-4325-a3cc-3a43cc25e947_410x361.png)
+[![](images/8f8025b0d2b61da1.png)](https://substackcdn.com/image/fetch/$s_!tTew!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7dc3b08e-1225-4325-a3cc-3a43cc25e947_410x361.png)
 
 ---
 
@@ -134,7 +134,7 @@ I turned 46 on Friday. The thought I tweeted:
 
 *21 years ago today [@BrendaDellaCasa](https://x.com/BrendaDellaCasa) introduced me to this wife & life at my surprise bday party at Climate 8 in NYC. Forever in debt.*
 
-[![Image](https://substackcdn.com/image/fetch/$s_!_XTg!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe341bc2b-48c3-4335-a6e0-415ec23c6bef_510x680.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!_XTg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe341bc2b-48c3-4335-a6e0-415ec23c6bef_510x680.jpeg)
+[![Image](images/a7e8d18cb9d21911.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!_XTg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe341bc2b-48c3-4335-a6e0-415ec23c6bef_510x680.jpeg)
 
 *My lovely wife informed me tonight we'll be seeing Nate Bargatze in Vegas on our 15 year anniversary. I actually haven't been to Vegas since covid but used to get there every year at least once since moving to CA in 2012.*
 

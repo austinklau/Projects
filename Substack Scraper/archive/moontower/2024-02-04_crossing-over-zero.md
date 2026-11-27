@@ -81,13 +81,13 @@ But it did get me wondering about how likely you’d expect the opening price in
 
 First, I turned it into a simpler riddle that you could try to solve yourself or (give to some kids to noodle on).
 
-[![](https://substackcdn.com/image/fetch/$s_!xqz_!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11362832-c558-4903-b864-c07f126755de_750x694.png)](https://substackcdn.com/image/fetch/$s_!xqz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11362832-c558-4903-b864-c07f126755de_750x694.png)
+[![](images/a3ebfcd42aa2b63f.png)](https://substackcdn.com/image/fetch/$s_!xqz_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11362832-c558-4903-b864-c07f126755de_750x694.png)
 
 You can dig into how I worked them out here:
 
 ***[Crossing Over Zero](https://notion.moontowermeta.com/crossing-over-zero)***
 
-[![](https://substackcdn.com/image/fetch/$s_!eNU9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb08146d9-6f04-457a-b3e5-0fbd2640d3b9_1024x1024.webp)](https://substackcdn.com/image/fetch/$s_!eNU9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb08146d9-6f04-457a-b3e5-0fbd2640d3b9_1024x1024.webp)
+[![](images/d1891cc2b7800ecf.webp)](https://substackcdn.com/image/fetch/$s_!eNU9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb08146d9-6f04-457a-b3e5-0fbd2640d3b9_1024x1024.webp)
 
 There are a couple of neat ideas in the solutions. (You’ll also find the trick GPT taught me. Satisfying, clever and reusable.)
 
@@ -109,7 +109,7 @@ What’s the probability it crosses $40 again today?
 
 If we assume a Black-Scholes lognormal distribution with no skew (not unreasonable for a single day) we can compute the probability by turning $40 into a Z-score.
 
-![](https://substackcdn.com/image/fetch/$s_!EtoD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00356b08-54d8-4bda-bc50-d9c1b35b86a1_277x131.png)
+![](images/21566984d7298696.png)
 
 explained simply here: https://moontowermeta.com/using-log-returns-and-volatility-to-normalize-strike-distances/
 

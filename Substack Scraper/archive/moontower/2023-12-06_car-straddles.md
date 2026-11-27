@@ -45,7 +45,7 @@ But remember, a lease is an option to buy. It’s like a call option but if you 
 
 ***If the car doesn't decay you buy it, if the car tanks you put it back to them.***
 
-[![](https://substackcdn.com/image/fetch/$s_!JOpc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5de7639-f4a6-4541-a57e-cb3e714fe41c_1024x1024.png)](https://substackcdn.com/image/fetch/$s_!JOpc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5de7639-f4a6-4541-a57e-cb3e714fe41c_1024x1024.png)
+[![](images/9d1fe3de6d4dc62c.png)](https://substackcdn.com/image/fetch/$s_!JOpc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5de7639-f4a6-4541-a57e-cb3e714fe41c_1024x1024.png)
 
 I said you’d like a high residual if the cost of money is low, but it does mean you have a lower-value option. The residual acts like the strike price of the option. If it’s much higher than the value of the depreciated car then it’s far out of the money and possibly worthless.
 
@@ -66,7 +66,7 @@ The dealer apparently has 100 of them and sells 1 a week. [Holy bullwhip effect!
 
 That reminds me:
 
-[![](https://substackcdn.com/image/fetch/$s_!Wa9d!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc450c9af-1b8e-427f-bbf6-942f10913b68_466x699.png)](https://substackcdn.com/image/fetch/$s_!Wa9d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc450c9af-1b8e-427f-bbf6-942f10913b68_466x699.png)
+[![](images/7d57900acd43e336.png)](https://substackcdn.com/image/fetch/$s_!Wa9d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc450c9af-1b8e-427f-bbf6-942f10913b68_466x699.png)
 
 Happy holiday shopping!
 
@@ -106,7 +106,7 @@ This reminded me of the Kipling quote:
 
 I’ll end with a Moontower testimonial that I’m proud of but only trading nerds will appreciate. A friend attending Cal texted me:
 
-![](https://substackcdn.com/image/fetch/$s_!PEKC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F93552a66-f237-45cf-b48f-1e0ef8c243b9_437x123.png)
+![](images/c77932bf28c3e65b.png)
 
 Stay groovy ☮️
 

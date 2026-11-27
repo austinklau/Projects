@@ -61,7 +61,7 @@ These posts from prior years have an especially long tail, finding many readers 
 
 Today’s letter is brought to you by the team at Mutiny Fund:
 
-![](https://substackcdn.com/image/fetch/$s_!ejbR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe72a3112-d0a9-4aee-a407-730e479566d3_423x122.png)
+![](images/ce57dc964302f06d.png)
 
 **How can you access a multi-asset strategy concerned with protecting assets and growing long-term wealth?**
 

@@ -37,7 +37,7 @@ Now if my mother is reading this, it’s best to turn away now.
 
 This is the Wildcat roller coaster:
 
-[![](https://substackcdn.com/image/fetch/$s_!IStb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd46e7fdf-0199-4ee8-81a8-d6aec54d1d3d_800x600.png)](https://substackcdn.com/image/fetch/$s_!IStb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd46e7fdf-0199-4ee8-81a8-d6aec54d1d3d_800x600.png)
+[![](images/c9892eb041a19672.png)](https://substackcdn.com/image/fetch/$s_!IStb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd46e7fdf-0199-4ee8-81a8-d6aec54d1d3d_800x600.png)
 
 This is a video of riding the Wildcat:
 

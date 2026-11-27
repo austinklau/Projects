@@ -19,7 +19,7 @@ Friends,
 
 The picture will really tie the post together.
 
-[![](https://substackcdn.com/image/fetch/$s_!229O!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2caf38c2-d798-4765-8927-3016d8278ffc_1024x1024.png)](https://substackcdn.com/image/fetch/$s_!229O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2caf38c2-d798-4765-8927-3016d8278ffc_1024x1024.png)
+[![](images/399167990f111aec.png)](https://substackcdn.com/image/fetch/$s_!229O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2caf38c2-d798-4765-8927-3016d8278ffc_1024x1024.png)
 
 created with GPT-4 + Dall-E
 
@@ -52,7 +52,7 @@ A few recent bits that make me think the tide will turn (and that SF’s descent
     
   I like this [tweet](https://twitter.com/apartovi/status/1724495767988252710?t=NQIoW28XnKA91rrSjWI-iQ&s=19) from co-founder of code.org Ali Partov. We should listen to his 6-year-old daughter’s public comments!
 
-  [![](https://substackcdn.com/image/fetch/$s_!xD0r!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4e2626a-fedf-437d-a614-d9035d3817f7_452x855.png)](https://substackcdn.com/image/fetch/$s_!xD0r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4e2626a-fedf-437d-a614-d9035d3817f7_452x855.png)
+  [![](images/7dcd146ef4755083.png)](https://substackcdn.com/image/fetch/$s_!xD0r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4e2626a-fedf-437d-a614-d9035d3817f7_452x855.png)
 
 * I noticed there’s a new substack devoted strictly to SF politics and culture. Feels like good timing.
 

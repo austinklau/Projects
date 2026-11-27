@@ -19,7 +19,7 @@ Friends,
 
 I saw this tweet from [David](https://twitter.com/davidbelle_/status/1700934682148225515?t=HdvJeLnlDJPuLHBYDs-Uww&s=19):
 
-[![](https://substackcdn.com/image/fetch/$s_!lguJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad80bed8-9891-4d73-a70f-051fd66de87c_453x524.png)](https://substackcdn.com/image/fetch/$s_!lguJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad80bed8-9891-4d73-a70f-051fd66de87c_453x524.png)
+[![](images/5c13d12cf38722fe.png)](https://substackcdn.com/image/fetch/$s_!lguJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad80bed8-9891-4d73-a70f-051fd66de87c_453x524.png)
 
 Everyone understands this feeling.
 
@@ -73,7 +73,7 @@ The brightness of youth casts a shadow — the finer rays suggest their own sorr
 
 Last Wednesday in *[Investing With Your Hands On The Wheel](https://moontower.substack.com/p/investing-with-your-hands-on-the),* I beat my old drum that trading isn’t really something one does “on the side”. Trading is a business. And I am quite skeptical about the reward per unit of effort for playing Nostradamus in your investing portfolio. I know there are people who disagree with me on this. I’ll happily grant them their track records at face value but wave the plane with zits at them:
 
-[![](https://substackcdn.com/image/fetch/$s_!vVaV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff80b918d-2284-4559-b704-ceef0a421b86_273x301.png)](https://substackcdn.com/image/fetch/$s_!vVaV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff80b918d-2284-4559-b704-ceef0a421b86_273x301.png)
+[![](images/13b32babf903a268.png)](https://substackcdn.com/image/fetch/$s_!vVaV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff80b918d-2284-4559-b704-ceef0a421b86_273x301.png)
 
 via [Wikipedia](https://en.wikipedia.org/wiki/Survivorship_bias#)
 
@@ -125,7 +125,7 @@ If you are short on time focus on the first 3:
 
 I saw a [tweet](https://twitter.com/borrowed_ideas/status/1700554899560288429?s=20):
 
-[![](https://substackcdn.com/image/fetch/$s_!lllq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47caa4eb-9578-4c1e-b150-d9a72954954a_455x889.png)](https://substackcdn.com/image/fetch/$s_!lllq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47caa4eb-9578-4c1e-b150-d9a72954954a_455x889.png)
+[![](images/9566777b4efa614d.png)](https://substackcdn.com/image/fetch/$s_!lllq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47caa4eb-9578-4c1e-b150-d9a72954954a_455x889.png)
 
 Let’s set aside the obvious “just short bonds” response to a crystal ball that tells you mortgage rates are going to roof. While I’m not sure how volatile the 10-year note/MBS basis is, just shorting bonds would seem like the most direct and reliable trade.
 

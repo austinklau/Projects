@@ -79,7 +79,7 @@ Easter egg moment from today’s post title:
 
 T-Pain won a season of the Masked Singer. And this is the track list for his *On Top Of The Covers* album:
 
-[![](https://substackcdn.com/image/fetch/$s_!b1y-!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d7770c4-289a-4cb1-892a-a934db87ca91_585x503.png)](https://substackcdn.com/image/fetch/$s_!b1y-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d7770c4-289a-4cb1-892a-a934db87ca91_585x503.png)
+[![](images/1bddd331229c4d28.png)](https://substackcdn.com/image/fetch/$s_!b1y-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d7770c4-289a-4cb1-892a-a934db87ca91_585x503.png)
 
 Moontower is here for YOU. Now go have a great f’n day.
 

@@ -107,7 +107,7 @@ This observation is rarely overlooked in short option strategies, at least by no
 
 Since long option p/l’s can have highly skewed distributions (ie most of the profits coming from a few trades) this is not just a theoretical concern. Consider the expected value computation for [optimal video poker play](https://wizardofodds.com/games/video-poker/strategy/jacks-or-better/9-6/simple/):
 
-[![](https://substackcdn.com/image/fetch/$s_!1hed!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb9ae954b-3ef7-4d81-9ef5-522109e50982_634x345.png)](https://substackcdn.com/image/fetch/$s_!1hed!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb9ae954b-3ef7-4d81-9ef5-522109e50982_634x345.png)
+[![](images/fca9c6e337255ffc.png)](https://substackcdn.com/image/fetch/$s_!1hed!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb9ae954b-3ef7-4d81-9ef5-522109e50982_634x345.png)
 
 The Royal Flush, an event that happens 1 in 40,000 hands (if you played a hand every 10 seconds and didn’t sleep from Monday to Friday you’d expect to get one Royal Flush) contributes 2% of the game’s return. Said differently, if there was no possibility of a Royal Flush the house edge goes from .5% to 2.5%. This would be like the bid-ask spread in a $10 stock going from a nickel to a quarter. Annualize that churn in any strategy and see what happens to the “alpha”.
 

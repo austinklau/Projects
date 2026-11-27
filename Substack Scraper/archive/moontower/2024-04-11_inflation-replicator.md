@@ -56,7 +56,7 @@ These days I have a small overweight to oil. This is something I’m in and out 
 
 I bought oil again after it sold off and Biden showed his bid. I would check in with Tina and ask when there was a bunch of producer hedging in the back months and bout 18 month WTI futures (Z23 at the time). I rolled my Z23’s back to Z24 in the recent rally. Nice roll-up yield in those bad boys.
 
-[![](https://substackcdn.com/image/fetch/$s_!_ynP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38c11e7d-c1bc-4c6f-b3cf-df700a50b076_811x641.png)](https://substackcdn.com/image/fetch/$s_!_ynP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38c11e7d-c1bc-4c6f-b3cf-df700a50b076_811x641.png)
+[![](images/d087f4bb02a8e62b.png)](https://substackcdn.com/image/fetch/$s_!_ynP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38c11e7d-c1bc-4c6f-b3cf-df700a50b076_811x641.png)
 
 yahoo
 
@@ -72,13 +72,13 @@ Quick observations:
 * Vols are at the lower end of their ranges
 * Extremes have seen XLE be 50% more volatile than USO, and USO be 200% more volatile than XLE
 
-[![](https://substackcdn.com/image/fetch/$s_!7ZLv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ab7ac50-cffc-4236-8a99-d12cc1eded53_861x598.png)](https://substackcdn.com/image/fetch/$s_!7ZLv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ab7ac50-cffc-4236-8a99-d12cc1eded53_861x598.png)
+[![](images/1cb064b5ba61a0be.png)](https://substackcdn.com/image/fetch/$s_!7ZLv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ab7ac50-cffc-4236-8a99-d12cc1eded53_861x598.png)
 
 via moontower.ai
 
 We recently added the ability to zoom in:
 
-[![](https://substackcdn.com/image/fetch/$s_!u0VB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7144fbe5-3c73-4d79-887d-47deef36f940_833x487.png)](https://substackcdn.com/image/fetch/$s_!u0VB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7144fbe5-3c73-4d79-887d-47deef36f940_833x487.png)
+[![](images/17c802758a8a4521.png)](https://substackcdn.com/image/fetch/$s_!u0VB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7144fbe5-3c73-4d79-887d-47deef36f940_833x487.png)
 
 via moontower.ai
 
@@ -88,13 +88,13 @@ We are going to see that the relationship between oil and commodities vs inflati
 
 Bond yields popped yesterday due to inflation concerns. Since TIPs are still bonds, their yields also rose.
 
-[![](https://substackcdn.com/image/fetch/$s_!-tAZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd08bd649-a7e9-4f02-b000-045b7b8c0531_789x315.png)](https://substackcdn.com/image/fetch/$s_!-tAZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd08bd649-a7e9-4f02-b000-045b7b8c0531_789x315.png)
+[![](images/ba968678d228dbf6.png)](https://substackcdn.com/image/fetch/$s_!-tAZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd08bd649-a7e9-4f02-b000-045b7b8c0531_789x315.png)
 
 [10 year TIPs yield](https://www.cnbc.com/quotes/US10YTIP)
 
 But the nominal 10-year treasury yields rose faster than the TIPs yields which means implied inflation breakevens expanded further!
 
-[![](https://substackcdn.com/image/fetch/$s_!_8F2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbf31749-ff52-49e4-a566-bda70c68514b_1047x486.png)](https://substackcdn.com/image/fetch/$s_!_8F2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbf31749-ff52-49e4-a566-bda70c68514b_1047x486.png)
+[![](images/f39ce3172f875e59.png)](https://substackcdn.com/image/fetch/$s_!_8F2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbf31749-ff52-49e4-a566-bda70c68514b_1047x486.png)
 
 See *[What I Learned About TIPs](https://moontowermeta.com/what-i-learned-about-tips/)* to understand the mechanics
 
@@ -116,7 +116,7 @@ A PM friend of mine at a pod who started in fixed income told me that TIPs trade
 
 The Bloomberg commodity index (BCOM for those who partake) has a 22% weight in 2024 to oil-related products and 30% to energy if we include nat gas.
 
-[![](https://substackcdn.com/image/fetch/$s_!-qLE!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3fb2125-d2bf-4745-b575-a7d68c9e4776_372x534.png)](https://substackcdn.com/image/fetch/$s_!-qLE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3fb2125-d2bf-4745-b575-a7d68c9e4776_372x534.png)
+[![](images/f24db03533e401ba.png)](https://substackcdn.com/image/fetch/$s_!-qLE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3fb2125-d2bf-4745-b575-a7d68c9e4776_372x534.png)
 
 [source](https://www.prnewswire.com/news-releases/bloomberg-commodity-index-2024-target-weights-announced-301976390.html)
 
@@ -133,7 +133,7 @@ I used inverse vol weighting using 6 month realized volatility, rebalanced quart
   
 [Inverse vol weighting means you hold assets so that they contribute equally to risk in the portfolio. So you will hold more TLH than USL]
 
-[![](https://substackcdn.com/image/fetch/$s_!keKL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4db0673e-aa4c-4ad8-ab4e-4873f48ef202_782x539.png)](https://substackcdn.com/image/fetch/$s_!keKL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4db0673e-aa4c-4ad8-ab4e-4873f48ef202_782x539.png)
+[![](images/8e04591178e2c007.png)](https://substackcdn.com/image/fetch/$s_!keKL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4db0673e-aa4c-4ad8-ab4e-4873f48ef202_782x539.png)
 
 [Link to symphony for oil + bonds TIPs replication](https://app.composer.trade/symphony/ZFB7QY273wMMt71ppygY/details)
 
@@ -141,17 +141,17 @@ Voila, the pink line (our portfolio) very closely matches the TIP performance fo
 
 Out of curiosity, I re-ran the portfolio adding GLD to the mix. Again, inverse vol weighting.
 
-[![](https://substackcdn.com/image/fetch/$s_!ImkH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F248b2078-bd6e-45a7-b932-bb8a2b11762a_1497x482.png)](https://substackcdn.com/image/fetch/$s_!ImkH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F248b2078-bd6e-45a7-b932-bb8a2b11762a_1497x482.png)
+[![](images/e3231f7ab1d86fd8.png)](https://substackcdn.com/image/fetch/$s_!ImkH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F248b2078-bd6e-45a7-b932-bb8a2b11762a_1497x482.png)
 
 [Link to symphony for oil + gold + bonds TIPs replication](https://app.composer.trade/symphony/Pfs91776JSDsY3EP9CQZ/details)
 
 Here’s the performance metrics:
 
-[![](https://substackcdn.com/image/fetch/$s_!2h7Y!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb014573-8fc8-452c-a953-ce0ade9e40e0_987x259.png)](https://substackcdn.com/image/fetch/$s_!2h7Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb014573-8fc8-452c-a953-ce0ade9e40e0_987x259.png)
+[![](images/a8cbb24817b883ed.png)](https://substackcdn.com/image/fetch/$s_!2h7Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb014573-8fc8-452c-a953-ce0ade9e40e0_987x259.png)
 
 There’s also a display for historical weights by day:
 
-![](https://substackcdn.com/image/fetch/$s_!jOBK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b4a9f8c-89bc-4ba4-859b-e5aad2eb4285_506x222.png)
+![](images/9e3ddd2388036a73.png)
 
 Anyway, if you have ever been interested in direct inflation hedges but find TIPs uninvigorating, this is food for thought.
 

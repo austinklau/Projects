@@ -95,7 +95,7 @@ Some excerpts and topics you’ll find:
 
 ---
 
-![](https://substackcdn.com/image/fetch/$s_!vEnR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbad4e776-db5e-4784-80ea-167a57c86b61_449x128.png)
+![](images/f1fde620f6b7edd6.png)
 
 I can’t embed Tweets anymore because Elon but here’s the [link to some absolute darts](https://twitter.com/KrisAbdelmessih/status/1648362882424520704?s=20).
 

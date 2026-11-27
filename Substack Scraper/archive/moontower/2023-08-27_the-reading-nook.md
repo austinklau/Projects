@@ -25,7 +25,7 @@ Zak is 10 and I’m emerging from the fog. I’m on my 12th book this year, part
 
 This year I’ve read:
 
-![](https://substackcdn.com/image/fetch/$s_!YrSp!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95a5eb73-f465-4d08-8b3f-454b03573dba_1784x346.png)
+![](images/c6c5abdee8e10398.png)
 
 I’m currently reading 3 books simultaneously:
 

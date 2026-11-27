@@ -47,7 +47,7 @@ The wrong price will ruin any proposition. Ideas without prices are worthless. �
 
 Today’s letter is brought to you by the team at Ezra:
 
-![](https://substackcdn.com/image/fetch/$s_!voKJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd88c8ad3-8dde-47d3-b262-817594cc3b25_301x74.png)
+![](images/c764d4cdc44a6b97.png)
 
 Ezra is on a mission to detect cancer early for everyone in the world.
 
@@ -85,7 +85,7 @@ Let’s harp on this “merit cannot exist independent of price” idea. We’ll
 
 The griftiness of insurance sales as a function of complexity is an inverted U curve. Term insurance is not complex, it’s highly competitive and low margin. Private placements, [which I’ve written about](https://moontowermeta.com/using-insurance-for-tax-free-investment-growth/), are sold to very wealthy people who likely have a CFO-type managing their money. It’s the [midwit crowd](https://philo.substack.com/p/the-midwit-trap) from all ends of the income spectrum that express their snowflake exceptionalism in exactly the wrong place and end up paying for their agents’ kids’ private school tuition.
 
-[![](https://substackcdn.com/image/fetch/$s_!CYoX!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9671785-1f52-4f00-a46b-c0d77a019a91_656x355.png)](https://substackcdn.com/image/fetch/$s_!CYoX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9671785-1f52-4f00-a46b-c0d77a019a91_656x355.png)
+[![](images/c3f5c06a27500eee.png)](https://substackcdn.com/image/fetch/$s_!CYoX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9671785-1f52-4f00-a46b-c0d77a019a91_656x355.png)
 
 Many insurance products are complex and seriously difficult to understand — every now and then I’ll take a hard look at one and just think, “they expect the average person to comprehend what’s actually going on inside this black box?!” And of course, the answer is “no”. That’s actually the point.
 
@@ -103,7 +103,7 @@ And one more related bit — an option manager I know is friends with a fund man
 
 A final aside on the usefulness of option thinking…in *[Option Theory As A Pillar Of Decision-Making](https://moontowermeta.com/option-theory-as-a-pillar-of-decision-making/)*, I include this:
 
-[![](https://substackcdn.com/image/fetch/$s_!Khaz!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69721ca3-007b-4afa-8827-1826efce475e_498x575.png)](https://substackcdn.com/image/fetch/$s_!Khaz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69721ca3-007b-4afa-8827-1826efce475e_498x575.png)
+[![](images/247daec44a2b5a84.png)](https://substackcdn.com/image/fetch/$s_!Khaz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69721ca3-007b-4afa-8827-1826efce475e_498x575.png)
 
 **Getting to The Price**
 
@@ -192,7 +192,7 @@ It starts with:
 
 Step-by-step you will complete the following table.
 
-![](https://substackcdn.com/image/fetch/$s_!SiGw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff1ec7e01-470b-4977-bb07-ff6e471a559e_596x210.png)
+![](images/29f91d1fc30a316d.png)
 
 By the end, you novices will have a fresh perspective on what delta means. Experienced readers will be reminded that your faith in model deltas relies on the distribution. Fitting skews, and by extension deltas, when the distribution is lumpy (think nat gas, earnings, FDA rulings, Fed Funds) is like trying to catch fireflies with chopsticks — you set your sheets based on the straddle printing and then the 28d put trades 10 ticks over your sheets and you’re sitting there “is vol higher or is the skew blowing out?” and then the longer-dated calls trade super cheap and your just “wtf is going on?”
 

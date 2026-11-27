@@ -61,13 +61,13 @@ It’s a short post, you should read it. But I’ll still excerpt a few parts in
 
 ## Today’s Moontower is brought to you by **Helium**
 
-[![](https://substackcdn.com/image/fetch/$s_!5pCo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F25f16abf-31c0-4b37-a2b1-4da19330d880_350x350.webp)](https://substackcdn.com/image/fetch/$s_!5pCo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F25f16abf-31c0-4b37-a2b1-4da19330d880_350x350.webp)
+[![](images/ca96dff164a619fa.webp)](https://substackcdn.com/image/fetch/$s_!5pCo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F25f16abf-31c0-4b37-a2b1-4da19330d880_350x350.webp)
 
 ### **Maximize Your Gains with Long Volatility Trades!**
 
 Discover high-reward opportunities with Helium's daily optimized long volatility trades. Access low-cost trades with asymmetric payouts. Our transparent, data-driven approach identifies trades with the highest edge and minimal max loss.
 
-[![Asymmetric returns at low cost](https://substackcdn.com/image/fetch/$s_!KVuc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c1ff7b3-0fdb-4de9-82b6-2f423536239a_1320x478.png "Asymmetric returns at low cost")](https://substackcdn.com/image/fetch/$s_!KVuc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c1ff7b3-0fdb-4de9-82b6-2f423536239a_1320x478.png)
+[![Asymmetric returns at low cost](images/8cb95df484f95981.png "Asymmetric returns at low cost")](https://substackcdn.com/image/fetch/$s_!KVuc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c1ff7b3-0fdb-4de9-82b6-2f423536239a_1320x478.png)
 
 * **High Reward:Risk Ratios** - Optimized for maximum returns.
 * **Historical Performance Insights** - Honest + empirically backed strategies.
@@ -81,7 +81,7 @@ Optimize your options portfolio with high-potential trades from Helium. Long Vol
 
 If you have ever been asked to invest in a real estate syndicate or restaurant and found the proposition a bit strange to understand, the below [tweet](https://twitter.com/KrisAbdelmessih/status/1785393151429267521?t=eAHm0jBepCx0eSYiotjPQg&s=19) and response might be helpful. Pardon my snark at the end.
 
-[![](https://substackcdn.com/image/fetch/$s_!T3Y0!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e43d0c1-8b06-4536-9a0e-a68f8d0c01b0_484x567.png)](https://substackcdn.com/image/fetch/$s_!T3Y0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e43d0c1-8b06-4536-9a0e-a68f8d0c01b0_484x567.png)
+[![](images/878b31a39b408d54.png)](https://substackcdn.com/image/fetch/$s_!T3Y0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e43d0c1-8b06-4536-9a0e-a68f8d0c01b0_484x567.png)
 
 Stay Groovy
 

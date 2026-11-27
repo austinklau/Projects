@@ -68,7 +68,7 @@ Let’s see how we can use the *Axe List* to construct directional bets.
 
 Our list from 4/9/2024:
 
-[![](https://substackcdn.com/image/fetch/$s_!-vms!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5419e325-a656-46a7-947a-3f3653bdc5cb_351x284.png)](https://substackcdn.com/image/fetch/$s_!-vms!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5419e325-a656-46a7-947a-3f3653bdc5cb_351x284.png)
+[![](images/31fe1ae924171ea8.png)](https://substackcdn.com/image/fetch/$s_!-vms!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5419e325-a656-46a7-947a-3f3653bdc5cb_351x284.png)
 
 The general rule:
 
@@ -179,7 +179,7 @@ The big takeaway is just shouting the general rule:
 
 ***Buy (sell) the OTM option in the region of the surface you think is cheap (expensive).***
 
-![](https://substackcdn.com/image/fetch/$s_!aL0d!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5feb2027-a387-4beb-98b0-0d0d77cb4260_642x200.png)
+![](images/979709110728b545.png)
 
 **If the vol is cheap or expensive, whether you are directionally bullish or bearish, there is a way to construct a trade to** ***align your vol axe with your directional axe.***
 

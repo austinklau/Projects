@@ -21,7 +21,7 @@ In Wednesday’s [Munchies](https://moontower.substack.com/p/tragically-lucky), 
 
 To call meaning-making essential is not stepping out on a limb, unless you're a nihilist.
 
-[![](https://substackcdn.com/image/fetch/$s_!NZI2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b93975f-6ef1-40a1-829c-8fb9a5a41069_505x285.png)](https://substackcdn.com/image/fetch/$s_!NZI2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b93975f-6ef1-40a1-829c-8fb9a5a41069_505x285.png)
+[![](images/2cc39a6e8ca92bbb.png)](https://substackcdn.com/image/fetch/$s_!NZI2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b93975f-6ef1-40a1-829c-8fb9a5a41069_505x285.png)
 
 Rao makes a bolder claim — looking for meaning is “intensely practical.”
 
@@ -75,7 +75,7 @@ PitBulls is the updated brand of *StockSlam.*
 
 A large market-making firm is hosting PitBulls Sessions on May 17, 18, and 19 in Chicago. This is our 3rd series of doing these after NYC and SF. Come learn, have fun, and meet people with similar interests.
 
-[![](https://substackcdn.com/image/fetch/$s_!8ie5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee45171-708f-4739-aced-43ff90aff52e_1667x1667.jpeg)](https://substackcdn.com/image/fetch/$s_!8ie5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee45171-708f-4739-aced-43ff90aff52e_1667x1667.jpeg)
+[![](images/9dd5b29f96b57248.jpeg)](https://substackcdn.com/image/fetch/$s_!8ie5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee45171-708f-4739-aced-43ff90aff52e_1667x1667.jpeg)
 
 It's totally free…and even better our host is always hiring!
 
@@ -112,7 +112,7 @@ If the puzzles of financial hacking interest you read ahead.
 
 1. *The market closes. You observe the following facts:*
 
-   [![notion image](https://substackcdn.com/image/fetch/$s_!ASg0!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63d51335-9b62-4e17-8706-0096307e7f61_2000x1456.png "notion image")](https://substackcdn.com/image/fetch/$s_!ASg0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63d51335-9b62-4e17-8706-0096307e7f61_2000x1456.png)
+   [![notion image](images/43dc02b5c2d7260b.png "notion image")](https://substackcdn.com/image/fetch/$s_!ASg0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63d51335-9b62-4e17-8706-0096307e7f61_2000x1456.png)
 
    *The ETF share price closes at $6.00, in line with its NAV.*
 

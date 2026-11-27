@@ -43,7 +43,7 @@ The challenge question to end the chapter was to solve for the 2 possible values
 
 Find the 2 possible values of x:
 
-![](https://substackcdn.com/image/fetch/$s_!2tfk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95751620-47c8-42c4-9302-ad8619856593_177x65.png)
+![](images/5cb0912cf776c98a.png)
 
 Anyway, I didn’t give the kids that question but by this past week, they understood the basics of computing a simple exponent or taking a square root. So I took a stab at base 10 logarithms. I just explained it as the *power* you need to raise 10 to get to the target number.
 
@@ -55,7 +55,7 @@ The most pleasant thing happened. The kids that gravitated to this stuff were st
 
 I texted one of the parents:
 
-[![](https://substackcdn.com/image/fetch/$s_!5UCT!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e61a14b-dc2d-4f3a-9c59-e2f067ef9947_679x584.png)](https://substackcdn.com/image/fetch/$s_!5UCT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e61a14b-dc2d-4f3a-9c59-e2f067ef9947_679x584.png)
+[![](images/e2aabdf5ec527218.png)](https://substackcdn.com/image/fetch/$s_!5UCT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e61a14b-dc2d-4f3a-9c59-e2f067ef9947_679x584.png)
 
 Putting aside the pure joy of watching a kid unlock, exponents and logs are fundamentally important operations like adding and subtracting. Our first formal introduction to them outside a math class is usually science (exponential growth/decay) but more prosaic to this audience is the topic of investing, specifically the idea of compound growth. It’s an idea you’d love to see people internalize as young as possible.
 
@@ -180,10 +180,10 @@ If you feel inspired, you can upgrade to becoming a patron.
 
 Method 1:
 
-![](https://substackcdn.com/image/fetch/$s_!YwKt!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f9f0a58-c2b9-400a-ba83-e26fd0a2522b_232x204.png)
+![](images/467fc4aff05facbf.png)
 
 x could also be -243 since it's being raised to an even power.
 
 Method 2:
 
-[![](https://substackcdn.com/image/fetch/$s_!E-VE!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2db761a0-e21a-4c14-aa46-1923a7317640_341x322.png)](https://substackcdn.com/image/fetch/$s_!E-VE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2db761a0-e21a-4c14-aa46-1923a7317640_341x322.png)
+[![](images/853f7cd9099b1308.png)](https://substackcdn.com/image/fetch/$s_!E-VE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2db761a0-e21a-4c14-aa46-1923a7317640_341x322.png)

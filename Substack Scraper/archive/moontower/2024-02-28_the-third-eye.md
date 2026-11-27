@@ -40,7 +40,7 @@ While expanded on below, I just want to highlight my favorites quotes from each 
 
 ***One must acquire a sort of “third eye” to truly engage in it.***
 
-[![](https://substackcdn.com/image/fetch/$s_!jCDp!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff9c7f94c-d6c6-4cdc-aaa1-7563170aef2d_1024x1024.webp)](https://substackcdn.com/image/fetch/$s_!jCDp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff9c7f94c-d6c6-4cdc-aaa1-7563170aef2d_1024x1024.webp)
+[![](images/cfb2f8020814a6d3.webp)](https://substackcdn.com/image/fetch/$s_!jCDp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff9c7f94c-d6c6-4cdc-aaa1-7563170aef2d_1024x1024.webp)
 
 # On Creativity
 

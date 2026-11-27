@@ -19,7 +19,7 @@ Friends,
 
 A few days ago I saw this [tweet](https://twitter.com/KrisAbdelmessih/status/1689395567389245442?t=9bFy0R_dTqqiPc4azoPO7A&s=19) from  (whose newsletter and video channels are outstanding):
 
-![](https://substackcdn.com/image/fetch/$s_!eKyL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71afcd05-b66d-4f9f-9d76-5aa936641aaa_455x231.png)
+![](images/aa193935f878c1af.png)
 
 I’ll translate for non-internet natives:
 

@@ -54,7 +54,7 @@ If the shopping list of assets you are targeting is related you may want to dive
 
 You are now drilling down into the suite of mid-funnel tools!
 
-[![](https://substackcdn.com/image/fetch/$s_!inxn!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0e294dab-9ad1-4fc0-9a1e-7c4ed71d052d_346x368.png)](https://substackcdn.com/image/fetch/$s_!inxn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0e294dab-9ad1-4fc0-9a1e-7c4ed71d052d_346x368.png)
+[![](images/28fd95169f6080e5.png)](https://substackcdn.com/image/fetch/$s_!inxn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0e294dab-9ad1-4fc0-9a1e-7c4ed71d052d_346x368.png)
 
 Zeroing in on specifics!
 
@@ -68,13 +68,13 @@ Visit ***[Tickers](https://app.moontower.ai/tickers/BTC)*** to zoom in on a sing
 
 While the Dashboard tool provides a low-resolution sense of whether the short or longer-dated tenors are relatively cheap/expensive, the term structure tool plots constant maturity IV (y-axis) against the time to expiry (x-axis).
 
-[![](https://substackcdn.com/image/fetch/$s_!kkdJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62588f30-1ec6-4e46-a8a5-818288b16659_2118x832.png)](https://substackcdn.com/image/fetch/$s_!kkdJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62588f30-1ec6-4e46-a8a5-818288b16659_2118x832.png)
+[![](images/283e8c88894efe21.png)](https://substackcdn.com/image/fetch/$s_!kkdJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62588f30-1ec6-4e46-a8a5-818288b16659_2118x832.png)
 
 SPY term structure at 12/15/2023
 
 The forward IV matrix uses specific maturities to display every pair-wise forward IV.
 
-[![](https://substackcdn.com/image/fetch/$s_!HkEW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9de62f35-3ac9-4d74-888f-8e5f355d81a2_1149x406.png)](https://substackcdn.com/image/fetch/$s_!HkEW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9de62f35-3ac9-4d74-888f-8e5f355d81a2_1149x406.png)
+[![](images/ad4424ebf6e03bcb.png)](https://substackcdn.com/image/fetch/$s_!HkEW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9de62f35-3ac9-4d74-888f-8e5f355d81a2_1149x406.png)
 
 BTC implied forward vol matrix on 12/15/2023
 
@@ -87,7 +87,7 @@ A volatility cone is a graphical tool to analyze the historical volatility of an
 
 By overlaying the term structure of implied volatility on the cone we can get a quick sense of whether the IV is statistically high or low compared to how the asset has moved over a similar time period.
 
-[![](https://substackcdn.com/image/fetch/$s_!r8Sv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f55aff6-d75f-41c6-b6c9-4f0a824e0463_698x320.png)](https://substackcdn.com/image/fetch/$s_!r8Sv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f55aff6-d75f-41c6-b6c9-4f0a824e0463_698x320.png)
+[![](images/0c6053fe2c706e23.png)](https://substackcdn.com/image/fetch/$s_!r8Sv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f55aff6-d75f-41c6-b6c9-4f0a824e0463_698x320.png)
 
 XHB vol cone for nearly 2 years of realized vol history as of 11/26/23
 
@@ -102,7 +102,7 @@ The *Ticker* skew view offers a time series view. The user can select:
 * ***Constant maturity*** chooses the closest maturity to the desired term
 * ***Lookback period*** for the time series
 
-[![](https://substackcdn.com/image/fetch/$s_!748T!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47402bdd-a899-4955-b7cf-44165da74519_804x386.png)](https://substackcdn.com/image/fetch/$s_!748T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47402bdd-a899-4955-b7cf-44165da74519_804x386.png)
+[![](images/ffec64150e2551f4.png)](https://substackcdn.com/image/fetch/$s_!748T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47402bdd-a899-4955-b7cf-44165da74519_804x386.png)
 
 SPY skew time series as of 2/25/24
 
@@ -118,7 +118,7 @@ The user can still select whether they prefer to see the changes:
 * normalized by root(time) to a specific maturity
 * in click or ratio terms
 
-![](https://substackcdn.com/image/fetch/$s_!uzK2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb073359a-97bb-4ff9-a8ca-aa186388fe82_1623x350.png)
+![](images/cb68895a2be83ca1.png)
 
 IWM fixed strike changes on the morning of 2/26/24
 
@@ -130,7 +130,7 @@ In the chart below we can see that that the SPY VRP is elevated when realized vo
 
 For example, on the right side of the chart we can see that the VRP was elevated even at high levels of VRP which we don’t expect. If you hover over those dots you can see they are the dates that lined up to the Silicon Valley Bank crisis dates in March 2023. High realized vol AND even higher implied volatility? That’s what systemic risk looks like in the options market!
 
-[![](https://substackcdn.com/image/fetch/$s_!OakZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0cd56f51-9afa-4372-950a-ac926c56fa64_611x425.png)](https://substackcdn.com/image/fetch/$s_!OakZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0cd56f51-9afa-4372-950a-ac926c56fa64_611x425.png)
+[![](images/bd30d2aebd1b7c1c.png)](https://substackcdn.com/image/fetch/$s_!OakZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0cd56f51-9afa-4372-950a-ac926c56fa64_611x425.png)
 
 ---
 
@@ -144,7 +144,7 @@ This tool displays 2 term structures on the same chart.
 
 The user selects a ***normalize*** term (ie 60 days). Every point on the term structure is then divided by the 60 day IV allowing the user to see the term structures on the same Y-axis to compare relative steepness.
 
-[![](https://substackcdn.com/image/fetch/$s_!3OA0!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa5c12fd0-7707-4ea8-9cc2-a0c53f5e675a_816x387.png)](https://substackcdn.com/image/fetch/$s_!3OA0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa5c12fd0-7707-4ea8-9cc2-a0c53f5e675a_816x387.png)
+[![](images/2b34b0150f3742a6.png)](https://substackcdn.com/image/fetch/$s_!3OA0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa5c12fd0-7707-4ea8-9cc2-a0c53f5e675a_816x387.png)
 
 XLE vs XOP relative terms structures on 2/23/24
 
@@ -156,7 +156,7 @@ This tool allows the user to compare the IV of 2 names for a given constant matu
 * The scatterplot is color-coded by days to bring attention to various regimes.
 * The lines represent the median as well as 25th and 75th percentiles of the IV ratios.
 
-[![](https://substackcdn.com/image/fetch/$s_!9r9z!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7b6222c-64bf-4fe7-972e-2e70c2b7b51e_865x566.png)](https://substackcdn.com/image/fetch/$s_!9r9z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7b6222c-64bf-4fe7-972e-2e70c2b7b51e_865x566.png)
+[![](images/944a527729da6644.png)](https://substackcdn.com/image/fetch/$s_!9r9z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7b6222c-64bf-4fe7-972e-2e70c2b7b51e_865x566.png)
 
 Historical scatterplot of 30 day IVs for XLE and XOP as of 2/25/24
 

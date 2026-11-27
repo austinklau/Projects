@@ -27,7 +27,7 @@ I have a beautiful book recommendation today:
 
 The big, bright hardcover will grace any coffee table but even better — it’s meant to be used.
 
-[![notion image](https://substackcdn.com/image/fetch/$s_!muZu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43861683-c873-440a-b63f-e8be26f18023_2000x3061.png "notion image")](https://substackcdn.com/image/fetch/$s_!muZu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43861683-c873-440a-b63f-e8be26f18023_2000x3061.png)
+[![notion image](images/bacdda0d199e0dc7.png "notion image")](https://substackcdn.com/image/fetch/$s_!muZu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43861683-c873-440a-b63f-e8be26f18023_2000x3061.png)
 
 From the description:
 
@@ -96,11 +96,11 @@ From Orlin:
     
   The question: Which cards do you need to flip over to see if the rule has been violated?***
 
-  [![notion image](https://substackcdn.com/image/fetch/$s_!Yl86!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e0b461-b488-4d0f-b108-b53807726ac8_2000x792.png "notion image")](https://substackcdn.com/image/fetch/$s_!Yl86!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e0b461-b488-4d0f-b108-b53807726ac8_2000x792.png)
+  [![notion image](images/9e6c440333fd494a.png "notion image")](https://substackcdn.com/image/fetch/$s_!Yl86!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71e0b461-b488-4d0f-b108-b53807726ac8_2000x792.png)
 
   Before reading further, think it over. What would you flip? If you prefer to copy off of other people's homework, here are the most common answers from a typical iteration of the study, conducted in 1971:
 
-  [![notion image](https://substackcdn.com/image/fetch/$s_!CpM9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2942581-c1d2-449b-8e6a-c1c84b5be856_2000x886.png "notion image")](https://substackcdn.com/image/fetch/$s_!CpM9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2942581-c1d2-449b-8e6a-c1c84b5be856_2000x886.png)
+  [![notion image](images/dcaa6263055f5ea7.png "notion image")](https://substackcdn.com/image/fetch/$s_!CpM9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2942581-c1d2-449b-8e6a-c1c84b5be856_2000x886.png)
 
   See the notes if you want to the answer and the reasoning behind it.
 * **Caveat Emptor***AN AUCTION GAME*

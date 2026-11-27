@@ -39,7 +39,7 @@ Simplifying assumptions:
 
 We stepped through a logical progression that started with a formula that is as well known as the Pythagorean theorem to option traders:
 
-![](https://substackcdn.com/image/fetch/$s_!vvXY!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3c8b7083-8589-4d6c-b032-fd46e877cfff_135x30.png)
+![](images/62d2ce125cc8c28d.png)
 
 [This handy formula also represents another measure of volatility — the MAD or mean absolute deviation. All of this is covered in the [derivation of that approximation](https://resources.moontower.ai/visual-derivation-of-straddle-approximation).]
 
@@ -63,7 +63,7 @@ The post walks through the details.
 
 We checked our estimate vs a Black-Scholes model with a constant vol for each strike.
 
-[![](https://substackcdn.com/image/fetch/$s_!wgDp!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2df9ec1-fefc-48d8-be34-5bb254b1d9a9_913x833.png)](https://substackcdn.com/image/fetch/$s_!wgDp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2df9ec1-fefc-48d8-be34-5bb254b1d9a9_913x833.png)
+[![](images/10ceb8037b402a55.png)](https://substackcdn.com/image/fetch/$s_!wgDp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2df9ec1-fefc-48d8-be34-5bb254b1d9a9_913x833.png)
 
 **Our estimate** vs *Black Scholes*
 
@@ -114,7 +114,7 @@ That’s the 50/50 point of the distribution.
 
 Zoom in on the chain to see the magic:
 
-![](https://substackcdn.com/image/fetch/$s_!_HcL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd8ae70ef-d275-47c0-ab91-823e378946f0_669x69.png)
+![](images/93b478413b5af7b6.png)
 
 Recall, back-of-the-envelope reasoning gave us:
 
@@ -187,7 +187,7 @@ Take special note of the following :
 1. The ***value of the put spread = weighted payoff*** (ie the sumproduct of density \* expiry value)
 2. The [put spread value] / [distance between the strikes] ~ ***the cumulative probability of the stock expiring below the midpoint!***
 
-[![](https://substackcdn.com/image/fetch/$s_!3Yke!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1487e7c2-8882-4925-887b-f5c303666359_1676x514.png)](https://substackcdn.com/image/fetch/$s_!3Yke!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1487e7c2-8882-4925-887b-f5c303666359_1676x514.png)
+[![](images/08b06505d21f7c2b.png)](https://substackcdn.com/image/fetch/$s_!3Yke!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1487e7c2-8882-4925-887b-f5c303666359_1676x514.png)
 
 open image in a new browser tab and increase zoom if you need
 
@@ -217,7 +217,7 @@ Put skew says: “This index is a favorite to rise, but if it falls, the distanc
 
 In other words, put skew pushes the left probabilities higher making the distribution look more normal than lognormal. It undoes or counterbalances the lognormal distribution.
 
-[![](https://substackcdn.com/image/fetch/$s_!S0vB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d9555be-9ad8-4f16-8336-e4c743047c26_754x561.png)](https://substackcdn.com/image/fetch/$s_!S0vB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d9555be-9ad8-4f16-8336-e4c743047c26_754x561.png)
+[![](images/c2438010999497e6.png)](https://substackcdn.com/image/fetch/$s_!S0vB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d9555be-9ad8-4f16-8336-e4c743047c26_754x561.png)
 
 original chart via Investopedia
 
@@ -225,7 +225,7 @@ Let’s use a real-life 1-year vol skew to see how our put spread chart changes.
 
 On June 20, 2024 I looked at the closing surface for the SPY June 20, 2025 (1-year) expiry.
 
-[![](https://substackcdn.com/image/fetch/$s_!JCVK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F904bf819-2666-4533-97f7-63aeaca084c4_925x582.png)](https://substackcdn.com/image/fetch/$s_!JCVK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F904bf819-2666-4533-97f7-63aeaca084c4_925x582.png)
+[![](images/32d7f53a3f4d9b8e.png)](https://substackcdn.com/image/fetch/$s_!JCVK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F904bf819-2666-4533-97f7-63aeaca084c4_925x582.png)
 
 via moontower.ai backend
 
@@ -233,7 +233,7 @@ The spot price at the snapshot was $547.43 but the forward price (where the call
 
 Instead of using the at-the-forward IV of 14.5% for every strike, we use the real-life IV surface to compute the values of the options at the re-centered strikes.
 
-[![](https://substackcdn.com/image/fetch/$s_!HEFO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd029469-b67f-42a1-b857-303d0c55cb63_436x787.png)](https://substackcdn.com/image/fetch/$s_!HEFO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd029469-b67f-42a1-b857-303d0c55cb63_436x787.png)
+[![](images/06f61b8f31c1f7fb.png)](https://substackcdn.com/image/fetch/$s_!HEFO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd029469-b67f-42a1-b857-303d0c55cb63_436x787.png)
 
 The lower ATM vol (14.5% instead of 16%) pushing down the value of the 100 strike (ie ATM) put to $5.78 from $6.38 in our toy model. But the 100/85 put spread falls far more than $.60. It’s now worth only $3.82 vs $5.19. The difference is the 85 put is worth far more than our toy model with the 19.2% vol at the 85 strike reflecting a hefty skew premium.
 
@@ -243,7 +243,7 @@ Remember:
 
 ***Put spread / distance between strikes ~ p(stock<midpoint of strikes)***
 
-![](https://substackcdn.com/image/fetch/$s_!8xWp!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e72313c-564b-44f7-b963-229b784a2747_339x101.png)
+![](images/73717aeaee002438.png)
 
 We can use that same identity to compute the density between strikes. Then we compare the implied skewed distribution to the flat lognormal distribution.
 
@@ -253,13 +253,13 @@ We will divide every put spread by the distance between adjacent strikes. We the
 
 A pitfall of having different strike vols is the possibility of an arbitrageable vol surface…see this made-up example:
 
-![](https://substackcdn.com/image/fetch/$s_!eS34!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61a6cbbc-5dce-4b23-b964-361e5111eaf0_713x67.png)
+![](images/4d647dae38de2cf2.png)
 
 In this demonstration, a “large” jump in strike vol over nearby strikes has made the lower strike MORE likely to go ITM and worth more than the put of the strike above it. In other words, the 390/385 put spread has a negative price. I’m pretty sure we could muster a zero bid for it though.]
 
 After computing implied densities from the put spreads, now compare the lognormal vs skewed downside distributions.
 
-![](https://substackcdn.com/image/fetch/$s_!mzBn!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2448f98-654f-4c99-a9af-7899422ce111_1829x435.png)
+![](images/335c0d86a11ee047.png)
 
 The negatively-skewed distribution (blue) has less probability mass near-the-money and a longer left tail than the lognormal (grey) distribution.
 

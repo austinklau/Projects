@@ -14,7 +14,7 @@ wordcount: 5
 
 Here the link I forgot:
 
-[![](https://substackcdn.com/image/fetch/$s_!n6J2!,w_56,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F91f3b059-b662-457b-81fa-2b5e81148408_440x440.png)We're Gonna Get Those Bastards
+[![](images/1529b78c4bbc4b45.png)We're Gonna Get Those Bastards
 
 Harder Than it Looks
 

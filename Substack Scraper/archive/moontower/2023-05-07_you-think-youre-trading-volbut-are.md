@@ -19,7 +19,7 @@ Friends,
 
 Let’s start with this single reply in a [thread](https://twitter.com/AdamSinger/status/1654861293944287237?s=20) that caught fire.
 
-![](https://substackcdn.com/image/fetch/$s_!T6kL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdec72e99-92dd-4a0f-a8ff-eced5e2fdf6b_458x135.png)
+![](images/2242dd228de45a87.png)
 
 I encourage you to scroll the thread — it’s like having a listening device inside a confessional. Every living generation’s gripes being aired out. Enough baggage to weigh down an Airbus A380.
 
@@ -35,13 +35,13 @@ In *[Adding My .02 To The WSB Insanity](https://moontowermeta.com/adding-my-02-t
 
 The last tweet in the side chat below is an echo of Adam Singer’s tweet at the start of this post.
 
-[![](https://substackcdn.com/image/fetch/$s_!MPr6!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb00ade01-ea05-4f81-8f6a-82ff08e3959a_584x785.png)](https://substackcdn.com/image/fetch/$s_!MPr6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb00ade01-ea05-4f81-8f6a-82ff08e3959a_584x785.png)
+[![](images/0f13834ca992b990.png)](https://substackcdn.com/image/fetch/$s_!MPr6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb00ade01-ea05-4f81-8f6a-82ff08e3959a_584x785.png)
 
 Browsing Twitter this week I saw an account announce that people have an imperative to make as much money as they want within the confines of the law.
 
 Look, [last week I admit](https://moontower.substack.com/p/90s-teens-are-out-of-place-today) I have a fast cringe reflex. Hustlers are quick to say that instead of abstaining from cringey activity, the key to your dreams is killing the cringe reflex. This is reasonable. And that’s why it’s dangerous — it’s written in the same ink as the grift manuals. It’s the raw material for collapsing the firewall known as ethics that runs along the letter of the law and its spirit. It takes but 1 second of second-order reasoning to understand this does not scale. The proverbial picture replacing 1000 words:
 
-[![](https://substackcdn.com/image/fetch/$s_!YGiF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe2b611f-b3c7-4a8f-b14a-8f048db2c12c_500x869.png)](https://substackcdn.com/image/fetch/$s_!YGiF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe2b611f-b3c7-4a8f-b14a-8f048db2c12c_500x869.png)
+[![](images/53feb65f07b8cff2.png)](https://substackcdn.com/image/fetch/$s_!YGiF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe2b611f-b3c7-4a8f-b14a-8f048db2c12c_500x869.png)
 
 Annoyed by the profit-as-religion tweet, I crafted a thread response (because I’m childish) and the janky Twitter app failed to send it. 4x. There was 2 silver linings to my frustration:
 
@@ -94,7 +94,7 @@ What is a 1-year American at-the-forward call option on a non-div paying, 20% im
 
 You need to feed the model an interest rate to get an answer. You look at the yield curve and see a 5% rate (making this up) for 1 year. This yields a forward price of $105 (we can hand-wave simple vs compounded rates for this purpose).
 
-![](https://substackcdn.com/image/fetch/$s_!H6eV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc98f2d2b-8d63-4d02-aa3c-01c6fea4a423_450x168.png)
+![](images/92182760ebca0c8b.png)
 
 Imagine the bid-ask for this call is 40 cents wide $7.80 - $8.20
 

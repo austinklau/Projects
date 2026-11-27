@@ -76,7 +76,7 @@ Pay only for the risks you want, for the time period you want. Discard the risks
 
 If you are correct on your idea and the timing/volatility you get paid extra. Loosely similar to a parlay. If you are right on one and not the other, your outcome may be ambiguous. Wrong on everything and, well, knowledge will be the only thing you gain.
 
-[![](https://substackcdn.com/image/fetch/$s_!C_7j!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F94b3ccc9-35eb-4ece-82b5-7a57f4d7b8a3_501x397.png)](https://substackcdn.com/image/fetch/$s_!C_7j!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F94b3ccc9-35eb-4ece-82b5-7a57f4d7b8a3_501x397.png)
+[![](images/0cd371e0810b4b7f.png)](https://substackcdn.com/image/fetch/$s_!C_7j!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F94b3ccc9-35eb-4ece-82b5-7a57f4d7b8a3_501x397.png)
 
 ### **The focus of moontower.ai is options**
 

@@ -143,7 +143,7 @@ In the olden days, getting a VHS from the rental shop (pre-Blockbuster) is one o
 
 To bring things around from today’s open, nobody has ever had more responsibility resting on his shoulders than this annoying kid:
 
-![John Connor's role in Terminator: Dark Fate explained by director - Polygon](https://substackcdn.com/image/fetch/$s_!sLtT!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa8d56fd-33f4-497b-857a-a4a83d2563e3_225x225.jpeg "John Connor's role in Terminator: Dark Fate explained by director - Polygon")
+![John Connor's role in Terminator: Dark Fate explained by director - Polygon](images/1ff41c84f5fcbf49.jpeg "John Connor's role in Terminator: Dark Fate explained by director - Polygon")
 
 Stay groovy ☮️
 

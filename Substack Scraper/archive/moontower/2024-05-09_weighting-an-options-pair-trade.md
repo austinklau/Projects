@@ -96,7 +96,7 @@ Consider 2 stocks, HighVol and LowVol. They are both $100 and we are going to in
 
 I used an [option calculator](https://www.cboe.com/education/tools/options-calculator/) to compute the greeks for the 2 names:
 
-![](https://substackcdn.com/image/fetch/$s_!VYYZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F545ce110-736d-46fe-ad6e-4ca7a25ee7bf_448x168.png)
+![](images/d7dc1987605664c0.png)
 
 **Observations**
 
@@ -131,7 +131,7 @@ We’ll just round the vega positions to long and short 2800 for the 2 legs of t
 
 What happens when vol doubles?
 
-![](https://substackcdn.com/image/fetch/$s_!Vpcx!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd4ccd08-c680-4f43-977b-e900c136499a_452x73.png)
+![](images/a1ee3e855fee53d5.png)
 
 Notice that vega per option doesn’t really change. Computing the p/l is straight forward.
 
@@ -224,7 +224,7 @@ This is neat — ATM vega depends only on the spot price and DTE. We are holding
 
 The proof of this can be seen easily from the approximation of the ATF straddle:
 
-![](https://substackcdn.com/image/fetch/$s_!dF9o!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc62c80e7-c4bd-47a7-9d6e-55861b44dfd4_327x139.png)
+![](images/89a03cc3fcb108b3.png)
 
 If I re-write that, it’s clear:
 

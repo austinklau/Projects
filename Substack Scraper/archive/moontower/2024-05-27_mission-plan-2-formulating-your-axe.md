@@ -27,7 +27,7 @@ wordcount: 1542
 
 Recall from the [introduction](https://moontower.substack.com/p/introduction-to-the-moontower-mission):
 
-[![](https://substackcdn.com/image/fetch/$s_!L9Ov!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1116c8df-7d8c-42bc-a38a-b297646beb1c_916x709.png)](https://substackcdn.com/image/fetch/$s_!L9Ov!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1116c8df-7d8c-42bc-a38a-b297646beb1c_916x709.png)
+[![](images/6573b3d1549c369b.png)](https://substackcdn.com/image/fetch/$s_!L9Ov!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1116c8df-7d8c-42bc-a38a-b297646beb1c_916x709.png)
 
 Option trades have 3 possible motivations:
 
@@ -72,13 +72,13 @@ In general:
 
 We step through the following top-of-funnel tools in order:
 
-![](https://substackcdn.com/image/fetch/$s_!VZLw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64b45b8a-4f04-4284-9702-bba6aa593e35_196x139.png)
+![](images/362e31d577527438.png)
 
 *Top-of-funnel tabs*
 
 In the process, we fill out an Axe List worksheet that looks like this:
 
-[![](https://substackcdn.com/image/fetch/$s_!OqbM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb74ee8b-662c-431c-b985-ded2223df2fc_351x284.png)](https://substackcdn.com/image/fetch/$s_!OqbM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb74ee8b-662c-431c-b985-ded2223df2fc_351x284.png)
+[![](images/a8464655ebd6fa3a.png)](https://substackcdn.com/image/fetch/$s_!OqbM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb74ee8b-662c-431c-b985-ded2223df2fc_351x284.png)
 
 *Axe List Worksheet*
 
@@ -88,7 +88,7 @@ It will make sense once we get going…
 
 Recall from the Primer’s *[Top of the Funnel: Cross-Sectional Fair Value](https://app.moontower.ai/education/course/1/18)*, the *Dashboard* can be thought of as 4 quadrants that loosely map to:
 
-[![](https://substackcdn.com/image/fetch/$s_!vnb8!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa0bb4a07-1401-4c92-bcd1-35075db574a8_615x436.png)](https://substackcdn.com/image/fetch/$s_!vnb8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa0bb4a07-1401-4c92-bcd1-35075db574a8_615x436.png)
+[![](images/a6dbe162638b30dc.png)](https://substackcdn.com/image/fetch/$s_!vnb8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa0bb4a07-1401-4c92-bcd1-35075db574a8_615x436.png)
 
 The *Dashboard* abstracted
 
@@ -96,7 +96,7 @@ The *Dashboard* compares at-the-money (technically the .50 delta) options of the
 
 You could even make finer distinctions between what is **relatively** and **absolutely** cheap or expensive:
 
-[![](https://substackcdn.com/image/fetch/$s_!0htr!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9530cbab-19f7-47e5-a687-2ced82f95dd5_1124x402.png)](https://substackcdn.com/image/fetch/$s_!0htr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9530cbab-19f7-47e5-a687-2ced82f95dd5_1124x402.png)
+[![](images/70acc265bcf8c2ea.png)](https://substackcdn.com/image/fetch/$s_!0htr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9530cbab-19f7-47e5-a687-2ced82f95dd5_1124x402.png)
 
 *Dashboard* gradient
 
@@ -104,13 +104,13 @@ You could even make finer distinctions between what is **relatively** and **abso
 
 Consider the Dashboard from 4/9/2024:
 
-[![](https://substackcdn.com/image/fetch/$s_!MRke!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0fafe52d-aea6-4b64-a547-a37df384b12b_1046x602.png)](https://substackcdn.com/image/fetch/$s_!MRke!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0fafe52d-aea6-4b64-a547-a37df384b12b_1046x602.png)
+[![](images/a06ad64480acad21.png)](https://substackcdn.com/image/fetch/$s_!MRke!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0fafe52d-aea6-4b64-a547-a37df384b12b_1046x602.png)
 
 Circling names of interest
 
 Let’s fill out our *Axe List* with some of these names according to the quadrant.
 
-[![](https://substackcdn.com/image/fetch/$s_!MWja!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbf5995d-3456-4f11-814a-ba82d82e3b0b_297x288.png)](https://substackcdn.com/image/fetch/$s_!MWja!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbf5995d-3456-4f11-814a-ba82d82e3b0b_297x288.png)
+[![](images/e1f106d8933c42c9.png)](https://substackcdn.com/image/fetch/$s_!MWja!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbf5995d-3456-4f11-814a-ba82d82e3b0b_297x288.png)
 
 Populating the sheet with circled names
 
@@ -130,7 +130,7 @@ The *Dashboard* sits at the top-of-the-funnel because it’s a fast way to get a
 
 The Real Vol tab brings realized volatility into the analysis.
 
-[![](https://substackcdn.com/image/fetch/$s_!0bNh!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc0d60ed-a86e-42c9-9d75-eaefff110b8e_1051x597.png)](https://substackcdn.com/image/fetch/$s_!0bNh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc0d60ed-a86e-42c9-9d75-eaefff110b8e_1051x597.png)
+[![](images/f73b9eb45862fabf.png)](https://substackcdn.com/image/fetch/$s_!0bNh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc0d60ed-a86e-42c9-9d75-eaefff110b8e_1051x597.png)
 
 Looking up circled *Dashboard* names on the *Real Vol* tab
 
@@ -156,7 +156,7 @@ IWM realized vol is in its 75th percentile and the VRP is negligible. Since we a
 
 Updating our *Axe List*:
 
-[![](https://substackcdn.com/image/fetch/$s_!lV2V!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F293b876b-36a2-483c-9dcf-c6c053c40d38_351x284.png)](https://substackcdn.com/image/fetch/$s_!lV2V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F293b876b-36a2-483c-9dcf-c6c053c40d38_351x284.png)
+[![](images/56fb66f9585c6e8d.png)](https://substackcdn.com/image/fetch/$s_!lV2V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F293b876b-36a2-483c-9dcf-c6c053c40d38_351x284.png)
 
 Bye bye IWM
 
@@ -168,7 +168,7 @@ On the *Skew* tab, we will toggle 30d for “short-dated” candidates and 180d 
 
 First, the short-dated axes:
 
-![](https://substackcdn.com/image/fetch/$s_!6O6g!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7051010-afce-4083-9ea5-a86c8b2c63ac_1095x235.png)
+![](images/b436c34c94c3c325.png)
 
 Looking up *Axe* names on *Skew* tab
 
@@ -184,7 +184,7 @@ The teeny (ie low delta) puts look cheap and the rest of the surface is within a
 
 Moving to the long-dated axes…
 
-![](https://substackcdn.com/image/fetch/$s_!-Bz5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F743043d6-4d9c-4337-b377-4f8d961605e4_1088x236.png)
+![](images/7a6010aa34559e8a.png)
 
 Long dated axes
 
@@ -196,7 +196,7 @@ Long dated axes
 
 Updating our Axe List:
 
-[![](https://substackcdn.com/image/fetch/$s_!E1kB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97011ce7-5e84-47de-99d2-786b80eb08a9_351x284.png)](https://substackcdn.com/image/fetch/$s_!E1kB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97011ce7-5e84-47de-99d2-786b80eb08a9_351x284.png)
+[![](images/e4c856c1d110af3f.png)](https://substackcdn.com/image/fetch/$s_!E1kB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97011ce7-5e84-47de-99d2-786b80eb08a9_351x284.png)
 
 We sort some names away from at-the-money
 

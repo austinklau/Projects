@@ -43,7 +43,7 @@ In *[Formulating Your Axe List](https://moontower.substack.com/p/mission-plan-2-
 
 [Download Axe List (File: "Make A Copy")](https://docs.google.com/spreadsheets/d/1_nZ5K4YqxSoXWmCOfDSXudXIwRxxlxOHdMs4EL6VylU/edit?gid=236336797#gid=236336797)
 
-[![](https://substackcdn.com/image/fetch/$s_!HPK4!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16f64970-91a7-42f7-aed9-2d4028bea260_805x444.png)](https://substackcdn.com/image/fetch/$s_!HPK4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16f64970-91a7-42f7-aed9-2d4028bea260_805x444.png)
+[![](images/0e447fb503f666da.png)](https://substackcdn.com/image/fetch/$s_!HPK4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16f64970-91a7-42f7-aed9-2d4028bea260_805x444.png)
 
 In *[Delta Mission: Volatility Meets Direction](https://moontower.substack.com/p/mission-plan-3-delta-mission-volatility)*, we learned:
 
@@ -52,7 +52,7 @@ In *[Delta Mission: Volatility Meets Direction](https://moontower.substack.com/p
 * Because of put-call parity, we can express any vol axe with bullish or bearish directional axe...and vice versa!
 * The general rule: Buy (sell) the OTM option in region of the surface you think is cheap (expensive).
 
-![](https://substackcdn.com/image/fetch/$s_!vPi9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F872b11b6-fc34-485d-9b28-149438a7b016_642x200.png)
+![](images/c32c0b87eb1b4ab0.png)
 
 In *[Vega & Theta Missions: Capture VRP (including covered calls/puts)](https://moontower.substack.com/p/mission-plan-4-vega-and-theta-mission)*, we learned:
 

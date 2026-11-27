@@ -17,7 +17,7 @@ wordcount: 3036
 
 Friends,
 
-![](https://substackcdn.com/image/fetch/$s_!s7NW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a151047-6a17-4a6c-bdc4-9610569b928b_449x207.png)
+![](images/eaf2bc5a50516132.png)
 
 I’ve noticed the same thing as Visa — the gaps in people’s lives when the metaphorical camera’s not rolling.
 
@@ -95,7 +95,7 @@ Reducing investing success to “beating an market-cap weighted basket” is inc
 
 I added an outstanding post to the top of the Moontowerquant Career section.
 
-![](https://substackcdn.com/image/fetch/$s_!oHlk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b655432-0a5d-4386-ae52-f4dd897432a3_797x220.png)
+![](images/af080e12f5daa6a2.png)
 
 Version with my **emphasis**:
 

@@ -18,7 +18,7 @@ Friends,
 
 Last week I used my twitter account in the name of science. I tried to replicate the results of a particular poll type I’ve seen recently.
 
-[![](https://substackcdn.com/image/fetch/$s_!qMkT!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F821227ab-c923-4750-b5ee-4d06b74ceb31_448x363.png)](https://substackcdn.com/image/fetch/$s_!qMkT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F821227ab-c923-4750-b5ee-4d06b74ceb31_448x363.png)
+[![](images/8ddbcbe8db1100e8.png)](https://substackcdn.com/image/fetch/$s_!qMkT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F821227ab-c923-4750-b5ee-4d06b74ceb31_448x363.png)
 
 https://x.com/KrisAbdelmessih/status/1811159915245002766
 
@@ -40,7 +40,7 @@ Shout out to @Jesse\_Livermore for cutting the video to Twitter.
 
 ***📽️[Link to tweet and video](https://x.com/KrisAbdelmessih/status/1811522889319112747)***
 
-[![](https://substackcdn.com/image/fetch/$s_!517f!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49da59b9-b605-4e84-bbfc-ea56b4859675_447x547.png)](https://substackcdn.com/image/fetch/$s_!517f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49da59b9-b605-4e84-bbfc-ea56b4859675_447x547.png)
+[![](images/c0dbd800a208498e.png)](https://substackcdn.com/image/fetch/$s_!517f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49da59b9-b605-4e84-bbfc-ea56b4859675_447x547.png)
 
 The video is totally worth it but if you don’t believe me I’ll share a few bits about probability-matching.
 
@@ -96,7 +96,7 @@ Robert is an option trader I met a couple years ago. He wrote this post that:
 
 Finally, quant and author of *[Advanced Portfolio Management](https://notion.moontowermeta.com/advanced-portfolio-management):*
 
-[![](https://substackcdn.com/image/fetch/$s_!BY6r!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f0e2703-38d1-4646-8492-79245ad48bb5_452x560.png)](https://substackcdn.com/image/fetch/$s_!BY6r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f0e2703-38d1-4646-8492-79245ad48bb5_452x560.png)
+[![](images/f8b806c2d339ecbf.png)](https://substackcdn.com/image/fetch/$s_!BY6r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f0e2703-38d1-4646-8492-79245ad48bb5_452x560.png)
 
 https://x.com/\_\_paleologo/status/1811572866586189997
 
@@ -104,7 +104,7 @@ This whole exploration has given me a new perspective.
 
 Thank your innumerate co-humans. They are probability-matching for the good of the species.
 
-[![Tonight Show Love GIF by The Tonight Show Starring Jimmy Fallon](https://substackcdn.com/image/fetch/$s_!RpO3!,w_1456,c_limit,f_auto,q_auto:good,fl_lossy/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b3fec38-7b7b-4fac-b240-a7450f4b5747_480x343.gif "Tonight Show Love GIF by The Tonight Show Starring Jimmy Fallon")](https://substackcdn.com/image/fetch/$s_!RpO3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b3fec38-7b7b-4fac-b240-a7450f4b5747_480x343.gif)
+[![Tonight Show Love GIF by The Tonight Show Starring Jimmy Fallon](images/3740261cb7fff0e8.gif "Tonight Show Love GIF by The Tonight Show Starring Jimmy Fallon")](https://substackcdn.com/image/fetch/$s_!RpO3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b3fec38-7b7b-4fac-b240-a7450f4b5747_480x343.gif)
 
 Stay Groovy
 

@@ -22,7 +22,7 @@ It was a saga as the kids and eventually our intestines were roman candles that 
 
 It was an unlucky break, but what we saw of their wine country as well as Porto, Evora, Lagos, Lisbon and Sintra were beautiful (and yes we did a lot of driving — also less than ideal considering even when healthy we need to Dramamine our kids for road trips).
 
-[![](https://substackcdn.com/image/fetch/$s_!GrEK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1024e172-ce34-4daf-8e2d-d722a96e1852_1064x798.jpeg)](https://substackcdn.com/image/fetch/$s_!GrEK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1024e172-ce34-4daf-8e2d-d722a96e1852_1064x798.jpeg)
+[![](images/3d421bdf261f275c.jpeg)](https://substackcdn.com/image/fetch/$s_!GrEK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1024e172-ce34-4daf-8e2d-d722a96e1852_1064x798.jpeg)
 
 This week we are in NJ spending a lot of time with family before heading back to the Bay Area. I’ll resume regular posting next Wednesday.
 

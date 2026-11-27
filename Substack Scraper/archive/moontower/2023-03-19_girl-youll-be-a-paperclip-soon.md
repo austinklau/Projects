@@ -25,7 +25,7 @@ Friends,
 
 A college buddy texted me:
 
-[![](https://substackcdn.com/image/fetch/$s_!xsvg!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39abc505-7940-40c4-8718-4659e524f30c_669x651.png)](https://substackcdn.com/image/fetch/$s_!xsvg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39abc505-7940-40c4-8718-4659e524f30c_669x651.png)
+[![](images/5c2877f2b6053e2a.png)](https://substackcdn.com/image/fetch/$s_!xsvg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39abc505-7940-40c4-8718-4659e524f30c_669x651.png)
 
 The link referenced is totally 🤯. My friend just scratched the surface of what’s possible!
 
@@ -39,13 +39,13 @@ Enjoy:
     
   1. Generate Text
 
-  ![](https://substackcdn.com/image/fetch/$s_!bvn4!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F406b91a3-97a5-468b-aa75-8cd3400abbc0_611x226.png)
+  ![](images/238cc294cc770300.png)
 
-  [![](https://substackcdn.com/image/fetch/$s_!7kuQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9cbb93c9-52b8-4373-9a78-016ac91e3dbc_622x344.png)](https://substackcdn.com/image/fetch/$s_!7kuQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9cbb93c9-52b8-4373-9a78-016ac91e3dbc_622x344.png)
+  [![](images/102b2683c3a50eb6.png)](https://substackcdn.com/image/fetch/$s_!7kuQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9cbb93c9-52b8-4373-9a78-016ac91e3dbc_622x344.png)
 
   2. Translate Text
 
-  [![](https://substackcdn.com/image/fetch/$s_!lJ5m!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd96a770e-80e5-4344-bec2-674ae83047fd_590x397.png)](https://substackcdn.com/image/fetch/$s_!lJ5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd96a770e-80e5-4344-bec2-674ae83047fd_590x397.png)
+  [![](images/8b1e36114c7022ff.png)](https://substackcdn.com/image/fetch/$s_!lJ5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd96a770e-80e5-4344-bec2-674ae83047fd_590x397.png)
 
   3. Summarize text  
     
@@ -53,7 +53,7 @@ Enjoy:
     
   4. Extract data
 
-  [![](https://substackcdn.com/image/fetch/$s_!7q0X!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac38255f-2df4-4f42-a802-00136158354e_628x551.png)](https://substackcdn.com/image/fetch/$s_!7q0X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac38255f-2df4-4f42-a802-00136158354e_628x551.png)
+  [![](images/14ee5a239c7ca076.png)](https://substackcdn.com/image/fetch/$s_!7q0X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac38255f-2df4-4f42-a802-00136158354e_628x551.png)
 
 #### **GPT-4**
 

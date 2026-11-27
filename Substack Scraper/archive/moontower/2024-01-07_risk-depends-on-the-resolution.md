@@ -28,7 +28,7 @@ A short and sweet line:
 
 I did a [tweet](https://x.com/KrisAbdelmessih/status/1478409466181652480?s=20) version imbued with the same spirit almost exactly 2 years ago. Let’s call it Parking Lot Empathy:
 
-[![](https://substackcdn.com/image/fetch/$s_!BLH8!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6fdc4fd-b620-4dc2-9d48-c44f6bc10b73_453x334.png)](https://substackcdn.com/image/fetch/$s_!BLH8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6fdc4fd-b620-4dc2-9d48-c44f6bc10b73_453x334.png)
+[![](images/f4aa04ae3e5ef70d.png)](https://substackcdn.com/image/fetch/$s_!BLH8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6fdc4fd-b620-4dc2-9d48-c44f6bc10b73_453x334.png)
 
 ---
 
@@ -51,11 +51,11 @@ The volatility term drag is a squared term. This is same intuition can be apprec
 
 My toy example assumed compounded returns of 9% for 19 years then 45% drawdown.
 
-![](https://substackcdn.com/image/fetch/$s_!oAfX!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5bbbfe78-aced-41f4-8e63-305b9645b89d_571x194.png)
+![](images/0346e380deec942c.png)
 
 **c) In such an event you are roughly in the same place had you put 50% in stocks and 50% in bonds yielding 4%**
 
-[![](https://substackcdn.com/image/fetch/$s_!1vbb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1315e93-201a-4a92-a6bf-f9f93b832111_299x297.png)](https://substackcdn.com/image/fetch/$s_!1vbb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1315e93-201a-4a92-a6bf-f9f93b832111_299x297.png)
+[![](images/fecc248c8f8af22e.png)](https://substackcdn.com/image/fetch/$s_!1vbb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1315e93-201a-4a92-a6bf-f9f93b832111_299x297.png)
 
 As soon as I hit send I started to feel weird about it. I did something lazy. And the problem got worse because I got 3 messages from people saying it was one of the best things they’ve seen because it confirmed intuition but hadn’t seen it presented this way. But there’s a problem with it. In fact I told one of the readers to call me because I wanted to explain why this needed revision.
 
@@ -93,13 +93,13 @@ I re-did the computation assuming that the typical year is an 11.4% return and a
 
 The formula in each cell is:
 
-![](https://substackcdn.com/image/fetch/$s_!Ay45!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3bdcf8b-feec-428d-b2ab-69acb371b707_258x60.png)
+![](images/c608ccd6e58428ff.png)
 
 The table output:
 
 (emphasis on cells with a roughly a 10.2% CAGR)
 
-[![](https://substackcdn.com/image/fetch/$s_!-A58!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe898a4b9-095f-4577-9b04-afa59af7c630_913x299.png)](https://substackcdn.com/image/fetch/$s_!-A58!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe898a4b9-095f-4577-9b04-afa59af7c630_913x299.png)
+[![](images/18b7ac08e2dc6a39.png)](https://substackcdn.com/image/fetch/$s_!-A58!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe898a4b9-095f-4577-9b04-afa59af7c630_913x299.png)
 
 This is not a stock simulation so the 11.4% assumed return can just be thought of as a compounded return net of the volatility. This isolates the effect of a 12-month drawdown of R for probability p just to see how sensitive the total CAGR is.
 
@@ -113,7 +113,7 @@ Plus it’s only the US.
 
 Jared appears again (I’ve been reading him for a decade…his personal finance book comes out soon and this [tweet](https://x.com/dailydirtnap/status/1743394939524755619?s=20) is timely for this post):
 
-[![](https://substackcdn.com/image/fetch/$s_!LNq2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38746b41-338f-48a7-99ec-0cae55406db4_459x884.png)](https://substackcdn.com/image/fetch/$s_!LNq2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38746b41-338f-48a7-99ec-0cae55406db4_459x884.png)
+[![](images/01dc79038b0f435f.png)](https://substackcdn.com/image/fetch/$s_!LNq2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38746b41-338f-48a7-99ec-0cae55406db4_459x884.png)
 
 But let me add a mathematical point to the discussion…looking at monthly returns hides the emotional path as well as knowledge of the distribution.
 
@@ -137,7 +137,7 @@ You have never seen a 1 year 7 standard deviation move.
 
 Largest single day moves for the Dow:
 
-[![](https://substackcdn.com/image/fetch/$s_!AAt_!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb331058d-2b7a-4e1f-9f25-ebd4e4b95cc6_595x552.png)](https://substackcdn.com/image/fetch/$s_!AAt_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb331058d-2b7a-4e1f-9f25-ebd4e4b95cc6_595x552.png)
+[![](images/ba44e642713b786f.png)](https://substackcdn.com/image/fetch/$s_!AAt_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb331058d-2b7a-4e1f-9f25-ebd4e4b95cc6_595x552.png)
 
 Wikipedia
 
@@ -151,14 +151,14 @@ Or said otherwise:
 
 So if you look at returns at low resolution, you miss the experience. Even if you look at 2020 monthlies, it doesn’t seem anywhere near as significant as the feelings you had as an investor through it.
 
-[![](https://substackcdn.com/image/fetch/$s_!Zhlo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a5a5793-fb84-4198-bfc1-535a9711377b_303x270.png)](https://substackcdn.com/image/fetch/$s_!Zhlo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a5a5793-fb84-4198-bfc1-535a9711377b_303x270.png)
+[![](images/682abbd457332668.png)](https://substackcdn.com/image/fetch/$s_!Zhlo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a5a5793-fb84-4198-bfc1-535a9711377b_303x270.png)
 
 **Summing up:**
 
 * Using monthly and annual resolution, I overstated the risk.
 * But risk depends on the resolution. If you are an investor and can avoid looking at your account, you actually witness less volatility (on a standard deviation basis)! This is an argument for ignoring path.
 
-  [![](https://substackcdn.com/image/fetch/$s_!KlQH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F287c4f69-89ab-4163-887c-67763ed94af5_1024x1024.png)](https://substackcdn.com/image/fetch/$s_!KlQH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F287c4f69-89ab-4163-887c-67763ed94af5_1024x1024.png)
+  [![](images/18cc182c4275b5a8.png)](https://substackcdn.com/image/fetch/$s_!KlQH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F287c4f69-89ab-4163-887c-67763ed94af5_1024x1024.png)
 
   *Calm In The Distance, Turbulence Up Close*
 * The problem is there’s nothing about past US returns that indicate what the future holds. Assuming real returns (after-inflation) of 6% is aggressive.
@@ -184,7 +184,7 @@ A few things I’ve been enjoying during the break.
     
    ***[I Hosted A Murder Mystery Game For New Year’s Eve](https://moontowermeta.com/i-hosted-a-murder-mystery-game-for-new-years-eve/)***This is me as a pompous avant-garde movie director throwing a party in the Hollywood Hills to celebrate the the completion of the filming. With me is “Patty Field”, the costume designer who’s motive was fatal attraction apparently.
 
-  [![](https://substackcdn.com/image/fetch/$s_!vP7S!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65fe30d1-accb-4af4-9e3d-70c68f1d8120_380x564.png)](https://substackcdn.com/image/fetch/$s_!vP7S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65fe30d1-accb-4af4-9e3d-70c68f1d8120_380x564.png)
+  [![](images/a4948b36cc3bb904.png)](https://substackcdn.com/image/fetch/$s_!vP7S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65fe30d1-accb-4af4-9e3d-70c68f1d8120_380x564.png)
 
 Stay groovy ☮️
 

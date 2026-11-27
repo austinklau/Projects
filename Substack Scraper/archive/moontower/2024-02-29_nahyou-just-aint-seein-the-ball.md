@@ -37,7 +37,7 @@ But option surfaces make higher resolution statements than the 2-D nature of a s
 
 AMZN used to be a 250 vol name. Stick 250 vol into a 1-year option price and look at the difference between the mean and median expected stock prices (median = geometric mean)
 
-[![](https://substackcdn.com/image/fetch/$s_!nZQD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0e631f2-983f-4169-86e0-2ba8dcc113b1_616x382.png)](https://substackcdn.com/image/fetch/$s_!nZQD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0e631f2-983f-4169-86e0-2ba8dcc113b1_616x382.png)
+[![](images/7c6a8b9bd8600991.png)](https://substackcdn.com/image/fetch/$s_!nZQD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0e631f2-983f-4169-86e0-2ba8dcc113b1_616x382.png)
 
 The options market said the stock was probably worth zero.
 
@@ -105,7 +105,7 @@ From the conclusion:
 
 Excerpts of note:
 
-[![](https://substackcdn.com/image/fetch/$s_!MKv4!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9057ff0b-03d5-4f63-ad51-48c4c943083d_553x268.png)](https://substackcdn.com/image/fetch/$s_!MKv4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9057ff0b-03d5-4f63-ad51-48c4c943083d_553x268.png)
+[![](images/6d3c6f59e6e39b86.png)](https://substackcdn.com/image/fetch/$s_!MKv4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9057ff0b-03d5-4f63-ad51-48c4c943083d_553x268.png)
 
 * *Autocorrelation in net income growth is -0.10 for 1 year, -0.20 for 3 years, and -0.28 for 5 years. This is consistent with the academic literature that shows **low persistence in net income growth**. **These results show that extrapolating past net income growth into the future is rarely a good idea.***
 * *The presumption that buybacks always increase EPS is incorrect. The common portrayal is that net income is divided by fewer shares, which automatically leads to a boost in EPS. **This simplistic analysis neglects the fact that the company has to fund the buyback, either with excess cash or additional debt. Excess cash generates interest income, and debt comes with interest expense. As a result, buybacks affect net income as well as shares outstanding.***

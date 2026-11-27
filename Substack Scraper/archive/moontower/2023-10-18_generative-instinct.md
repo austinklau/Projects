@@ -66,13 +66,13 @@ And to wrap the cheese parade, Yinh and I went to Vancouver for a date night (14
 
 Also, this bar is opening Nov 1. I talked to the manager because I couldn’t not weasel my way inside. Turns out it’s the former home of the Vancouver Stock Exchange.
 
-[![](https://substackcdn.com/image/fetch/$s_!d3zq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a4c281a-e63b-40f4-9b46-8d04e07f3181_4080x3072.jpeg)](https://substackcdn.com/image/fetch/$s_!d3zq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a4c281a-e63b-40f4-9b46-8d04e07f3181_4080x3072.jpeg)
+[![](images/0e2faf610ad5a27b.jpeg)](https://substackcdn.com/image/fetch/$s_!d3zq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a4c281a-e63b-40f4-9b46-8d04e07f3181_4080x3072.jpeg)
 
-[![](https://substackcdn.com/image/fetch/$s_!I1LC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb34d07bb-d10e-4be8-99bc-d0e82ba42cf0_3072x4080.jpeg)](https://substackcdn.com/image/fetch/$s_!I1LC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb34d07bb-d10e-4be8-99bc-d0e82ba42cf0_3072x4080.jpeg)
+[![](images/c9c06154753d4938.jpeg)](https://substackcdn.com/image/fetch/$s_!I1LC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb34d07bb-d10e-4be8-99bc-d0e82ba42cf0_3072x4080.jpeg)
 
-[![](https://substackcdn.com/image/fetch/$s_!fB_3!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0ab8172-fca9-4917-9901-50ffb5e0139b_4080x3072.jpeg)](https://substackcdn.com/image/fetch/$s_!fB_3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0ab8172-fca9-4917-9901-50ffb5e0139b_4080x3072.jpeg)
+[![](images/62c95e0f30016cd6.jpeg)](https://substackcdn.com/image/fetch/$s_!fB_3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0ab8172-fca9-4917-9901-50ffb5e0139b_4080x3072.jpeg)
 
-[![](https://substackcdn.com/image/fetch/$s_!6S6D!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda1e78e6-6415-4d6d-9caf-96f1c1abcd83_3072x4080.jpeg)](https://substackcdn.com/image/fetch/$s_!6S6D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda1e78e6-6415-4d6d-9caf-96f1c1abcd83_3072x4080.jpeg)
+[![](images/eeb90aec45a4fa07.jpeg)](https://substackcdn.com/image/fetch/$s_!6S6D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda1e78e6-6415-4d6d-9caf-96f1c1abcd83_3072x4080.jpeg)
 
 Ok, I leave you with a video now. I’m a huge AIC fan and only recently discovered their pre-Dirt era concert at the Moore in Seattle is on YT. It’s a mere 27 minutes.
 

@@ -8,6 +8,7 @@ Commands
   sync [--pub NAME ...]     download new posts (all subscriptions by default)
   search "query"            full-text search across everything downloaded
   stats                     counts per publication
+  browse                    build (and open) a local, offline-friendly index page
 
 Auth: paid posts need your Substack login cookie. Put the value of the
 `substack.sid` cookie in cookie.txt next to this script (or in the
@@ -24,6 +25,7 @@ import re
 import sqlite3
 import sys
 import time
+import webbrowser
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlparse
@@ -416,6 +418,138 @@ def cmd_stats(args):
     print(f"\n{sum(r[1] for r in rows)} posts across {len(rows)} publications")
 
 
+BROWSE_TEMPLATE = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Substack Archive</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #666; --border: #ddd;
+    --card: #f7f7f7; --accent: #2a5db0; --badge-acad: #1f6f43; --badge-other: #8a6d00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15161a; --fg: #e8e8e8; --muted: #9a9a9a; --border: #333;
+             --card: #1f2024; --accent: #7aa7ff; --badge-acad: #3fae74; --badge-other: #d1a736; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, Segoe UI, Arial, sans-serif; }
+  header { padding: 1.25rem 1.5rem 0.75rem; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--bg); z-index: 1; }
+  h1 { font-size: 1.2rem; margin: 0 0 0.75rem; }
+  .controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+  .controls input, .controls select { font-size: 0.9rem; padding: 0.4rem 0.6rem; border: 1px solid var(--border);
+    border-radius: 6px; background: var(--card); color: var(--fg); }
+  .controls input[type="search"] { flex: 1 1 220px; }
+  .summary { font-size: 0.8rem; color: var(--muted); margin-top: 0.5rem; }
+  main { padding: 0.5rem 1.5rem 2rem; max-width: 980px; margin: 0 auto; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { border-bottom: 1px solid var(--border); padding: 0.65rem 0; display: flex; gap: 0.75rem; align-items: baseline; flex-wrap: wrap; }
+  .date { color: var(--muted); font-size: 0.8rem; width: 5.5rem; flex-shrink: 0; }
+  .pub { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--accent); width: 6rem; flex-shrink: 0; }
+  .title-wrap { flex: 1 1 320px; min-width: 0; }
+  a.title { color: var(--fg); text-decoration: none; font-weight: 500; }
+  a.title:hover { color: var(--accent); text-decoration: underline; }
+  .subtitle { color: var(--muted); font-size: 0.85rem; margin-top: 0.1rem; }
+  .badge { font-size: 0.7rem; padding: 0.1rem 0.5rem; border-radius: 999px; color: #fff; flex-shrink: 0; }
+  .badge.academic { background: var(--badge-acad); }
+  .badge.other { background: var(--badge-other); }
+  .badge.preview { background: var(--muted); }
+  .empty { color: var(--muted); padding: 2rem 0; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Substack Archive __TOTAL__ posts</h1>
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search title or subtitle..." />
+    <select id="pub"><option value="">All publications</option>__PUB_OPTIONS__</select>
+    <select id="cat">
+      <option value="">All categories</option>
+      <option value="academic">Academic</option>
+      <option value="other">Other</option>
+    </select>
+    <select id="sort">
+      <option value="new">Newest first</option>
+      <option value="old">Oldest first</option>
+    </select>
+  </div>
+  <div class="summary" id="summary"></div>
+</header>
+<main><ul id="list"></ul></main>
+<script>
+const POSTS = __POSTS_JSON__;
+const list = document.getElementById('list');
+const q = document.getElementById('q');
+const pubSel = document.getElementById('pub');
+const catSel = document.getElementById('cat');
+const sortSel = document.getElementById('sort');
+const summary = document.getElementById('summary');
+
+function render() {
+  const term = q.value.trim().toLowerCase();
+  const pub = pubSel.value, cat = catSel.value, sort = sortSel.value;
+  let rows = POSTS.filter(p => {
+    if (pub && p.pub !== pub) return false;
+    if (cat && p.category !== cat) return false;
+    if (term && !(p.title.toLowerCase().includes(term) || (p.subtitle || '').toLowerCase().includes(term))) return false;
+    return true;
+  });
+  rows.sort((a, b) => sort === 'old' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date));
+  summary.textContent = rows.length + ' of ' + POSTS.length + ' posts';
+  list.innerHTML = rows.length ? rows.map(p => `
+    <li>
+      <span class="date">${p.date}</span>
+      <span class="pub">${p.pub}</span>
+      ${p.category ? `<span class="badge ${p.category}">${p.category}</span>` : ''}
+      ${p.access === 'preview' ? '<span class="badge preview">preview</span>' : ''}
+      <span class="title-wrap">
+        <a class="title" href="${p.html}" target="_blank" rel="noopener">${p.title}</a>
+        ${p.subtitle ? `<div class="subtitle">${p.subtitle}</div>` : ''}
+      </span>
+    </li>`).join('') : '<li class="empty">No posts match.</li>';
+}
+[q, pubSel, catSel, sortSel].forEach(el => el.addEventListener('input', render));
+render();
+</script>
+</body>
+</html>
+"""
+
+
+def escape_html(s: str) -> str:
+    return (s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+def cmd_browse(args):
+    out = Path(args.out)
+    db = open_db(out)
+    rows = db.execute("""
+        SELECT pub, slug, title, subtitle, substr(post_date,1,10), access, category, path
+        FROM posts ORDER BY post_date DESC
+    """).fetchall()
+    posts = [{
+        "pub": pub,
+        "title": escape_html(title) or slug,
+        "subtitle": escape_html(subtitle),
+        "date": date or "",
+        "access": access,
+        "category": category or "",
+        "html": Path(path).with_suffix(".html").as_posix(),
+    } for pub, slug, title, subtitle, date, access, category, path in rows]
+    pubs = sorted({p["pub"] for p in posts})
+    pub_options = "".join(f'<option value="{p}">{p}</option>' for p in pubs)
+    html = (BROWSE_TEMPLATE
+            .replace("__TOTAL__", str(len(posts)))
+            .replace("__PUB_OPTIONS__", pub_options)
+            .replace("__POSTS_JSON__", json.dumps(posts, ensure_ascii=False)))
+    dest = out / "browse.html"
+    dest.write_text(html, encoding="utf-8")
+    print(f"wrote {dest}")
+    if not args.no_open:
+        webbrowser.open(dest.resolve().as_uri())
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", default=str(DEFAULT_OUT), help="archive directory (default: ./archive)")
@@ -444,6 +578,10 @@ def main():
 
     p = sp.add_parser("stats", help="show what's archived")
     p.set_defaults(func=cmd_stats)
+
+    p = sp.add_parser("browse", help="build a local, offline-friendly index page")
+    p.add_argument("--no-open", action="store_true", help="don't open it in the browser automatically")
+    p.set_defaults(func=cmd_browse)
 
     for stream in (sys.stdout, sys.stderr):
         try:

@@ -27,7 +27,7 @@ Many people are familiar with 99 or 1,000,000 doors explanation. I think this ex
 
 Anyway, the discussion prompted me to draw out a solution I haven’t seen laid out this way before. It uses tree thinking (big surprise right?).
 
-[![](https://substackcdn.com/image/fetch/$s_!N2zf!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F527a78bc-9e99-4258-9b45-100e5a6706f8_975x580.png)](https://substackcdn.com/image/fetch/$s_!N2zf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F527a78bc-9e99-4258-9b45-100e5a6706f8_975x580.png)
+[![](images/cd81bb304c7dcf1f.png)](https://substackcdn.com/image/fetch/$s_!N2zf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F527a78bc-9e99-4258-9b45-100e5a6706f8_975x580.png)
 
 ### X² and its neighbors
 
@@ -65,7 +65,7 @@ Et cetera
 
 This is [neat](https://twitter.com/ByrneHobart/status/1748865168828674187):
 
-[![](https://substackcdn.com/image/fetch/$s_!LpDo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faace8fdb-53a9-4d36-bfbd-d2b6fba5d158_454x634.png)](https://substackcdn.com/image/fetch/$s_!LpDo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faace8fdb-53a9-4d36-bfbd-d2b6fba5d158_454x634.png)
+[![](images/d98f382755e0d524.png)](https://substackcdn.com/image/fetch/$s_!LpDo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faace8fdb-53a9-4d36-bfbd-d2b6fba5d158_454x634.png)
 
 I posted that I remembered reading about a sampling technique a long time ago for how to poll for things that people wouldn't answer truthfully (ie “Have you cheated on a test/spouse/taxes?”).
 
@@ -95,11 +95,11 @@ I wanted to bridge the general solution to mine for validation. This is a great 
 
 I gave GPT the general formula and then prompted:
 
-[![](https://substackcdn.com/image/fetch/$s_!LP4o!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48eb38bd-12cc-4272-8022-bc83f480bd57_566x847.png)](https://substackcdn.com/image/fetch/$s_!LP4o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48eb38bd-12cc-4272-8022-bc83f480bd57_566x847.png)
+[![](images/eb7984300960d080.png)](https://substackcdn.com/image/fetch/$s_!LP4o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48eb38bd-12cc-4272-8022-bc83f480bd57_566x847.png)
 
 I needed to push a bit more because the bridge wasn’t complete. Luckily, GPT never gets tired of my tediousness.
 
-[![](https://substackcdn.com/image/fetch/$s_!nccn!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe30a6659-f25e-42a4-94c1-cfd890717582_547x658.png)](https://substackcdn.com/image/fetch/$s_!nccn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe30a6659-f25e-42a4-94c1-cfd890717582_547x658.png)
+[![](images/010e5a9838293604.png)](https://substackcdn.com/image/fetch/$s_!nccn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe30a6659-f25e-42a4-94c1-cfd890717582_547x658.png)
 
 ---
 
@@ -107,7 +107,7 @@ I’ll tell you a secret.
 
 I’m taking Algebra 2 on Khan Academy right now. These notes remind me what has been refreshed or reinforced (I’m about 2/3 finished with the course):
 
-[![](https://substackcdn.com/image/fetch/$s_!rsZ2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbdd971ac-47aa-49b6-a9ea-4f00b4d1c38c_480x522.png)](https://substackcdn.com/image/fetch/$s_!rsZ2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbdd971ac-47aa-49b6-a9ea-4f00b4d1c38c_480x522.png)
+[![](images/628668160cf4085a.png)](https://substackcdn.com/image/fetch/$s_!rsZ2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbdd971ac-47aa-49b6-a9ea-4f00b4d1c38c_480x522.png)
 
 My plan is to re-do all my HS math through Calc BC and then assess what math I want to learn for the first time after that. It’s really different to take math as an adult because:
 

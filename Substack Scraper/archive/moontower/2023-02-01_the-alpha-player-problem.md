@@ -23,7 +23,7 @@ Welcome to the 2nd edition of Moontower Munchies. Every Wednesday receive a link
 
 Today’s letter is brought to you by the team at Ezra:
 
-![](https://substackcdn.com/image/fetch/$s_!voKJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd88c8ad3-8dde-47d3-b262-817594cc3b25_301x74.png)
+![](images/c764d4cdc44a6b97.png)
 
 **Ezra is on a mission to make cancer screening available to everyone.**
 

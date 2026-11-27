@@ -49,7 +49,7 @@ With all this said, I also hold tremendous sympathy for those who might be self-
 
 A few nights ago I was chatting with my mom.
 
-![](https://substackcdn.com/image/fetch/$s_!65U2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f2dcc07-0757-4e0e-95ae-f974dbdd64be_453x219.png)
+![](images/d541fa5d832350e1.png)
 
 My mom is a smart lady. She taught me how mortgages worked when I was in elementary school. I was fortunate to be born to someone who taught me about money, savings, interest and loans.
 

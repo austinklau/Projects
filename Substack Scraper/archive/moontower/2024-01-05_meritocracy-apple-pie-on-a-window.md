@@ -126,7 +126,7 @@ I’m not absolving DEI. I’m just pointing out that impassioned use of the wor
 
 The whole back and forth reinforces my belief — we are all talking our own book and biases whether we know it or not. [Travis](https://x.com/coloradotravis/status/1742550683293790511?s=20) nails it:
 
-![](https://substackcdn.com/image/fetch/$s_!dqG_!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff108db53-dc38-490f-a64d-72760766e8e3_479x137.png)
+![](images/255e4acd9d9c6cce.png)
 
 I’m sure I’m no better. And that’s why all of this is so upsetting. It doesn’t feel like we get anywhere, know anymore, or have any reason to not just retreat back into our biases in a collective middle finger to our better selves.
 

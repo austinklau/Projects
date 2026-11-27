@@ -24,7 +24,7 @@ We’re going to continue the theme today. Maybe get a bit spicier even idk.
 
 I [tweeted](https://twitter.com/KrisAbdelmessih/status/1763076860773351497?t=7begc9iOp3EFjlNgN3OI-Q&s=19) this:
 
-[![](https://substackcdn.com/image/fetch/$s_!Ep_D!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc71da43-cc64-4f08-bfc8-c416c5603ba6_451x470.png)](https://substackcdn.com/image/fetch/$s_!Ep_D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc71da43-cc64-4f08-bfc8-c416c5603ba6_451x470.png)
+[![](images/be3f936dd98f6df1.png)](https://substackcdn.com/image/fetch/$s_!Ep_D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc71da43-cc64-4f08-bfc8-c416c5603ba6_451x470.png)
 
 I gave a [talk](https://moontowermeta.com/transcription-of-future-proof/) to this group last fall. They probably think I’m an imbecile. “Do you even lift” NJ accent when I get excited prolly not helping the cause either.
 
@@ -54,7 +54,7 @@ We’ll start with this reply:
 
 Agustin knows quite a bit about recruiting exceptional college students from his days at Jane Street:
 
-[![](https://substackcdn.com/image/fetch/$s_!L49D!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f4eda7a-0d38-4b0c-8310-b6abca32cb3f_497x734.png)](https://substackcdn.com/image/fetch/$s_!L49D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f4eda7a-0d38-4b0c-8310-b6abca32cb3f_497x734.png)
+[![](images/5210f25042c52301.png)](https://substackcdn.com/image/fetch/$s_!L49D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f4eda7a-0d38-4b0c-8310-b6abca32cb3f_497x734.png)
 
 https://x.com/rudyroggio/status/1763196848129319338?s=20
 

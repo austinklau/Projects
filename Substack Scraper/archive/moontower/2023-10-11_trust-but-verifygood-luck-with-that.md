@@ -43,7 +43,7 @@ The world gets more complex every day. The progression of workhorse running back
 
 All this complexity means a major 21st-century skill is being meta — knowing which sources and curators to trust. Distinguishing science from pseudoscience is not easy for laypeople. For every study that says X there seems to be an equal and opposite study that says Not X. Grifters know this. All they need to do is find an audience that pre-believes either X or Not X, serve them confirmation, and, as Fiddy Cent once said, “watch da money pile up”.
 
-![](https://substackcdn.com/image/fetch/$s_!syJq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a00b55f-beeb-41fa-85d4-d54166d1e686_456x227.png)
+![](images/d9f1a79bf23e1c06.png)
 
 Some of these false data revelations are nefarious. I suspect many are just the natural human response to the distant gravitational force of incentives. I take a measurement, it’s hard to interpret it — eh, tie goes to the runner. It just happens that I’m always the runner.
 

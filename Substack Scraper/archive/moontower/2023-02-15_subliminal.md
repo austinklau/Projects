@@ -16,7 +16,7 @@ wordcount: 945
 
 Today’s letter is brought to you by the team at Ezra:
 
-![](https://substackcdn.com/image/fetch/$s_!voKJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd88c8ad3-8dde-47d3-b262-817594cc3b25_301x74.png)
+![](images/c764d4cdc44a6b97.png)
 
 Ezra is on a mission to detect cancer early for everyone in the world.
 
@@ -50,7 +50,7 @@ Without much of a rooting interest either way in the Super Bowl, we made it fun 
 
 Here are some of the [cards](https://www.playpartyplan.com/wp-content/uploads/2023/02/2023-Commercial-Bingo-12Set-New.pdf) we used:
 
-[![](https://substackcdn.com/image/fetch/$s_!tluV!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53fb988b-9321-4199-9645-70bea3845327_1536x2040.jpeg)](https://substackcdn.com/image/fetch/$s_!tluV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53fb988b-9321-4199-9645-70bea3845327_1536x2040.jpeg)
+[![](images/88c51b1dd8bb33ff.jpeg)](https://substackcdn.com/image/fetch/$s_!tluV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53fb988b-9321-4199-9645-70bea3845327_1536x2040.jpeg)
 
 The high price of Super Bowl commercials is well-advertised.
 

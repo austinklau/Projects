@@ -23,11 +23,11 @@ I cherry-picked points before the move and at a peak.
 
 In 4 business days, July 10th to July 16th, IWM rallied >10%
 
-[![](https://substackcdn.com/image/fetch/$s_!zolq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6950c95f-b164-4a73-9b02-8def93edf606_782x507.png)](https://substackcdn.com/image/fetch/$s_!zolq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6950c95f-b164-4a73-9b02-8def93edf606_782x507.png)
+[![](images/6e7022e663045514.png)](https://substackcdn.com/image/fetch/$s_!zolq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6950c95f-b164-4a73-9b02-8def93edf606_782x507.png)
 
 moontower.ai backend
 
-[![](https://substackcdn.com/image/fetch/$s_!nXHw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F138f49ee-5713-4825-993d-7525ed2aa493_702x599.png)](https://substackcdn.com/image/fetch/$s_!nXHw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F138f49ee-5713-4825-993d-7525ed2aa493_702x599.png)
+[![](images/8fab6d73c3884d4e.png)](https://substackcdn.com/image/fetch/$s_!nXHw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F138f49ee-5713-4825-993d-7525ed2aa493_702x599.png)
 
 moontower.ai backend
 
@@ -37,11 +37,11 @@ That’s a substantial move in a 6-month surface but considering ATM vol was 18.
 
 💡To compute how far that move is plug and chug into this equation:
 
-![](https://substackcdn.com/image/fetch/$s_!RS_9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d2c3616-004e-4f50-a750-f56dc0a62685_277x131.png)
+![](images/ead9c10cd89fb6c2.png)
 
 *via [Using Log Returns And Volatility To Normalize Strike Distances](https://blog.moontower.ai/using-log-returns-and-volatility-to-normalize-strike-distances/)*
 
-![](https://substackcdn.com/image/fetch/$s_!BswE!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3e88052-7792-46af-86af-cd66b7bb71c1_271x73.png)
+![](images/e7e2a8f2a535d948.png)
 
 In this post, we will use these vol curves to compute returns on various options. We’ll use a mix of socratic method and simply making observations to get you in comfortable. This is a set-up for upcoming posts that will go deeper into dynamically hedged option p/ls and option p/l attribution.
 
@@ -51,7 +51,7 @@ The pre-work for this post was to use a European-style option calculator with th
 
 Sample of what this looks like on 7/10/24 with the IWM surface snapshotted with the stock at **$202.97**
 
-[![](https://substackcdn.com/image/fetch/$s_!7aVd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3490eec1-07ea-4bad-9ea1-db90ca415147_603x956.png)](https://substackcdn.com/image/fetch/$s_!7aVd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3490eec1-07ea-4bad-9ea1-db90ca415147_603x956.png)
+[![](images/630ad7583ee5e759.png)](https://substackcdn.com/image/fetch/$s_!7aVd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3490eec1-07ea-4bad-9ea1-db90ca415147_603x956.png)
 
 We will focus on:
 
@@ -67,9 +67,9 @@ We start super simple.
 
 Imagine 3 scenarios where you are bullish and buy calls on 7/10. In each scenario you choose a different option. Because of the giant rally in the next 4 days you are going to win on the delta, gamma, and expansion in IV. Remember the surface change:
 
-[![](https://substackcdn.com/image/fetch/$s_!nXHw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F138f49ee-5713-4825-993d-7525ed2aa493_702x599.png)](https://substackcdn.com/image/fetch/$s_!nXHw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F138f49ee-5713-4825-993d-7525ed2aa493_702x599.png)
+[![](images/8fab6d73c3884d4e.png)](https://substackcdn.com/image/fetch/$s_!nXHw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F138f49ee-5713-4825-993d-7525ed2aa493_702x599.png)
 
-![](https://substackcdn.com/image/fetch/$s_!0MSx!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc81a9da4-53b8-4ee6-967a-73b8a8c5e7b8_432x107.png)
+![](images/a06018a5cb4f138b.png)
 
 Observations:
 
@@ -126,7 +126,7 @@ We didn’t even need to compute that z-score earlier in the post to know that a
 
 Here’s what happened on a **fixed strike basis** between the 2 vol surfaces from 7/10 to 7/16:
 
-[![](https://substackcdn.com/image/fetch/$s_!kaF6!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b23d40b-ae71-4bf7-871f-4f12faa55982_666x317.png)](https://substackcdn.com/image/fetch/$s_!kaF6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b23d40b-ae71-4bf7-871f-4f12faa55982_666x317.png)
+[![](images/3ecc74007a5103ec.png)](https://substackcdn.com/image/fetch/$s_!kaF6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b23d40b-ae71-4bf7-871f-4f12faa55982_666x317.png)
 
 Things to notice and rotate in your brain:
 
@@ -168,7 +168,7 @@ Even though I used a sleight of hand in the extreme example, it’s useful to ma
 
 We can see this even in our IWM example. Above we looked at a fixed strike vol change. **This is a floating strike vol change where we compare the vols at fixed deltas instead of strikes.**
 
-![](https://substackcdn.com/image/fetch/$s_!TMF6!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbf9f34c4-a701-479a-8e03-da7294346774_268x180.png)
+![](images/57c968c5cdce3337.png)
 
 computed from real strike-IV pairs using a european option model
 
@@ -189,7 +189,7 @@ I’ll provide summary tables which show the p/l as well as the required rebalan
 
 **Scenario 1: You bought 100 lots of the 185 puts & hedged on a .24 delta**
 
-![](https://substackcdn.com/image/fetch/$s_!VKEN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F803971c7-7563-4e10-9354-b24685ac616d_685x188.png)
+![](images/6bb712357023f814.png)
 
 Notes:
 
@@ -198,11 +198,11 @@ Notes:
 
 **Scenario 2: You bought 100 lots of the 203 calls & hedged on a .53 delta**
 
-![](https://substackcdn.com/image/fetch/$s_!0Zhe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa423149f-0696-44ba-8ef5-ae7b814c9453_701x191.png)
+![](images/745b000d613885d7.png)
 
 **Scenario 3:** **You bought 100 lots of the 223 calls & hedged on a .25 delta**
 
-![](https://substackcdn.com/image/fetch/$s_!NolU!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a76782b-cbec-4f1e-85da-704306e57e9c_692x186.png)
+![](images/9b764292da935716.png)
 
 The main observation for this scenario is your .25 delta call is now a .55 delta call and you are **longer** vega! You now get to **sell** options to get back to your original vol length. It’s a high class problem to have a growing supply of ammo as chaos sets in.
 

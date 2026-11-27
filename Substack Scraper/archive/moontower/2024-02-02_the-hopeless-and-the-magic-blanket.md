@@ -91,7 +91,7 @@ But I have second-hand trauma. And you now have third-hand trauma.
 
 That woman is not a grifter. She believes.
 
-[![](https://substackcdn.com/image/fetch/$s_!8fVi!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33146ceb-7cd5-49d4-ab2a-9d95cd5d86b3_1024x1024.png)](https://substackcdn.com/image/fetch/$s_!8fVi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33146ceb-7cd5-49d4-ab2a-9d95cd5d86b3_1024x1024.png)
+[![](images/470d394dd184b43d.png)](https://substackcdn.com/image/fetch/$s_!8fVi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33146ceb-7cd5-49d4-ab2a-9d95cd5d86b3_1024x1024.png)
 
 #### 2)Accounts Receivable
 

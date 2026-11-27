@@ -47,7 +47,7 @@ A Word From Moontower’s Sponsor…
 
 A large market-making firm is hosting PitBulls Sessions on May 17, 18, and 19 in Chicago. This is our 3rd series of doing these after NYC and SF. Come learn, have fun, and meet people with similar interests.
 
-[![](https://substackcdn.com/image/fetch/$s_!8ie5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee45171-708f-4739-aced-43ff90aff52e_1667x1667.jpeg)](https://substackcdn.com/image/fetch/$s_!8ie5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee45171-708f-4739-aced-43ff90aff52e_1667x1667.jpeg)
+[![](images/9dd5b29f96b57248.jpeg)](https://substackcdn.com/image/fetch/$s_!8ie5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee45171-708f-4739-aced-43ff90aff52e_1667x1667.jpeg)
 
 It's totally free…and even better our host is always hiring!
 
@@ -72,7 +72,7 @@ Last week’s masochism had 2 parts.
    Again, that link: ***[Financial Hacking: ETF vs Negative Oil Futures](https://notion.moontowermeta.com/financial-hacking-etf-vs-negative-oil-futures)***
 2. A bit more advanced was the description of how I actually traded it in real life. A fellow [professional option trader](https://twitter.com/TheSpeculator0) endorsed the approach and I’m not above shilling that:
 
-   ![](https://substackcdn.com/image/fetch/$s_!iIKC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b5d36df-cc3b-43ee-af4b-cec035dbb2c3_442x186.webp)
+   ![](images/0bd39869b60f4623.webp)
 
 I’m flattered to be given credit for explaining something so anyone can understand it. But recognizing why the pricing was the way it was, is not an act of “galaxy brain” genius. It was experience.
 
@@ -119,7 +119,7 @@ With this fuller context, you can re-visit the “galaxy brain” approach to tr
 
 Is this just a Bay Area thing?
 
-[![](https://substackcdn.com/image/fetch/$s_!v4QG!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76221f21-43ff-48a9-bfba-400bdf0540a4_418x411.png)](https://substackcdn.com/image/fetch/$s_!v4QG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76221f21-43ff-48a9-bfba-400bdf0540a4_418x411.png)
+[![](images/4203d4c3905adda0.png)](https://substackcdn.com/image/fetch/$s_!v4QG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76221f21-43ff-48a9-bfba-400bdf0540a4_418x411.png)
 
 This is a promo to tour your rich neighbors’ homes.
 

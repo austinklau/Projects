@@ -51,7 +51,7 @@ Moving on…there’s a lot of buildup from not writing for a few weeks. I’ll 
 
 So I saw this tweet:
 
-[![](https://substackcdn.com/image/fetch/$s_!CRSF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F03eff407-30ab-415e-8505-28faf12c569d_446x851.png)](https://substackcdn.com/image/fetch/$s_!CRSF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F03eff407-30ab-415e-8505-28faf12c569d_446x851.png)
+[![](images/d1a36cca5d6bf4b9.png)](https://substackcdn.com/image/fetch/$s_!CRSF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F03eff407-30ab-415e-8505-28faf12c569d_446x851.png)
 
 God bless entrepreneurs for their optimism. I mean that seriously. But I feel compelled to respond. First, know there are valid responses in the [thread](https://x.com/Austen/status/1742374353080324145?s=20) (survivorship bias, “look at Japan”, etc).
 
@@ -65,7 +65,7 @@ The median terminal wealth of such a series is highly sensitive to volatility. I
 
 This is know as volatility drag. I’ve written about that [many times](https://moontowermeta.com/a-simple-demonstration-of-return-vs-volatility/). The defined relationship between volatility and median returns is not linear because the volatility term is squared.
 
-[![](https://substackcdn.com/image/fetch/$s_!McVx!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48e08c4b-52c5-4de9-a0c1-d4e53d7e5ad3_538x543.png)](https://substackcdn.com/image/fetch/$s_!McVx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48e08c4b-52c5-4de9-a0c1-d4e53d7e5ad3_538x543.png)
+[![](images/2281f2fcdbc81e3a.png)](https://substackcdn.com/image/fetch/$s_!McVx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48e08c4b-52c5-4de9-a0c1-d4e53d7e5ad3_538x543.png)
 
 As volatility or annual standard deviation goes to 40% your CAGR is 1/2 your mean return.
 
@@ -73,7 +73,7 @@ A simple rebuttal is “The stock market has only about 15% volatility which is 
 
 *The issue is that standard deviation is only a first order risk. It fails to describe the full distribution. Worse yet, this measure of risk is **[suppressed](https://notion.moontowermeta.com/lessons-from-a-skewed-coin)** by the fact that returns are bell shaped but have a **fat tails** and **left skew**.*
 
-[![The results are hypothetical results and are NOT an indicator of future results and do NOT represent returns that any investor actually attained. Indexes are unmanaged, do not reflect management or trading fees, and one cannot invest directly in an index. Additional information regarding the construction of these results is available upon request.](https://substackcdn.com/image/fetch/$s_!mBBK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6572dfd6-8341-485b-b88e-b09fd832f3e1_1030x747.jpeg "The results are hypothetical results and are NOT an indicator of future results and do NOT represent returns that any investor actually attained. Indexes are unmanaged, do not reflect management or trading fees, and one cannot invest directly in an index. Additional information regarding the construction of these results is available upon request.")](https://substackcdn.com/image/fetch/$s_!mBBK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6572dfd6-8341-485b-b88e-b09fd832f3e1_1030x747.jpeg)
+[![The results are hypothetical results and are NOT an indicator of future results and do NOT represent returns that any investor actually attained. Indexes are unmanaged, do not reflect management or trading fees, and one cannot invest directly in an index. Additional information regarding the construction of these results is available upon request.](images/d021263e18e6a569.jpeg "The results are hypothetical results and are NOT an indicator of future results and do NOT represent returns that any investor actually attained. Indexes are unmanaged, do not reflect management or trading fees, and one cannot invest directly in an index. Additional information regarding the construction of these results is available upon request.")](https://substackcdn.com/image/fetch/$s_!mBBK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6572dfd6-8341-485b-b88e-b09fd832f3e1_1030x747.jpeg)
 
 via [alpha architect](https://alphaarchitect.com/2014/06/monthly-stock-returns-one-fat-tail-and-a-dash-of-skewness/)
 
@@ -89,7 +89,7 @@ How much does it matter? We already saw how first order risk (volatility) drags 
 
 This would be my ever-so-succinct response to Austen’s question:
 
-![](https://substackcdn.com/image/fetch/$s_!RrVe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F449c3a82-e60d-4ed9-81fc-54b54e0b84ae_195x53.png)
+![](images/fa33194eab48bea7.png)
 
 For a CAGR of…**5.3%**
 
@@ -99,9 +99,9 @@ If you lose X% you need to return X/(1-X)% to get back to even.
 
 Let’s suppose you add bonds to the mix. Here’s a summary of 20 year returns assuming *100% stocks* vs *50% stocks + 50% bonds yielding 4%*:
 
-[![](https://substackcdn.com/image/fetch/$s_!ugQ3!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8aed323-7b04-4e8b-b02c-4a2b5cc5918d_522x306.png)](https://substackcdn.com/image/fetch/$s_!ugQ3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8aed323-7b04-4e8b-b02c-4a2b5cc5918d_522x306.png)
+[![](images/ffd94d77e36b82d7.png)](https://substackcdn.com/image/fetch/$s_!ugQ3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8aed323-7b04-4e8b-b02c-4a2b5cc5918d_522x306.png)
 
-[![](https://substackcdn.com/image/fetch/$s_!iJMK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54f1fa9c-1479-4c81-9655-02c571736e13_870x624.png)](https://substackcdn.com/image/fetch/$s_!iJMK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54f1fa9c-1479-4c81-9655-02c571736e13_870x624.png)
+[![](images/a3262b26443752d8.png)](https://substackcdn.com/image/fetch/$s_!iJMK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54f1fa9c-1479-4c81-9655-02c571736e13_870x624.png)
 
 If you think there can be a 45% drawdown in stocks in 20 years (the orange shaded region), the CAGRs of the diversified portfolio and all-stock portfolio are much closer than intuition would have you believe.
 

@@ -29,7 +29,7 @@ I’ve also listened to the episodes about Wayne Huizenga (Dolphins/Panthers/Ray
 
 Sidenote: I read Drew Magary’s fiction *The Postmortal* over a decade ago. The premise is there’s a drug that allows you to live forever (except from unnatural deaths) in say your 25-year-old body. But some people choose to reject the drug, society splits into different factions between those who do and those who don’t. Customs and laws need to be altered. For example, marriages have fixed terms instead of being “forever”. The book is thought-provoking but dystopian and depressing.
 
-[![](https://substackcdn.com/image/fetch/$s_!2xLC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F855b60f4-2923-430d-a332-1c63d0c3fb28_2000x2895.jpeg)](https://substackcdn.com/image/fetch/$s_!2xLC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F855b60f4-2923-430d-a332-1c63d0c3fb28_2000x2895.jpeg)
+[![](images/6bb16681eb21a61e.jpeg)](https://substackcdn.com/image/fetch/$s_!2xLC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F855b60f4-2923-430d-a332-1c63d0c3fb28_2000x2895.jpeg)
 
 ## From My Actual Life
 
@@ -41,11 +41,11 @@ The mission is to foster in-person connection, fun, and personal growth. There i
 
 The pics below are from our last Vinyl Listening Party. Everyone brings some records, puts a track on, and explains why they picked that song or what was going on in their life at the time when they were listening to it. A lot of really personal stories emerged from a super fun night. We’re doing another one this week.
 
-[![](https://substackcdn.com/image/fetch/$s_!TfqP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ba67c9-1061-4ad0-9e9b-302bad4f7e13_558x415.png)](https://substackcdn.com/image/fetch/$s_!TfqP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ba67c9-1061-4ad0-9e9b-302bad4f7e13_558x415.png)
+[![](images/9484af88dfd1d5e0.png)](https://substackcdn.com/image/fetch/$s_!TfqP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ba67c9-1061-4ad0-9e9b-302bad4f7e13_558x415.png)
 
 Some of the songs that were played:
 
-[![](https://substackcdn.com/image/fetch/$s_!EAEW!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dccf8bd-056e-4580-9329-d0f25fc218ed_554x643.png)](https://substackcdn.com/image/fetch/$s_!EAEW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dccf8bd-056e-4580-9329-d0f25fc218ed_554x643.png)
+[![](images/56519e65d113676f.png)](https://substackcdn.com/image/fetch/$s_!EAEW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dccf8bd-056e-4580-9329-d0f25fc218ed_554x643.png)
 
 One of my friends is in a vinyl club that reminds me of Columbia House/BMG. You pay a monthly fee and get a new record every month. If you don’t like it, send it back. But it’s been a way for him to discover music where the experience has a bit more sanctity than just letting Spotify drive. Similar to how older readers discovered music. Looking at the record or cassette cover. Reading the liner notes or lyrics after ripping off all the plastic. If I let myself, I can still smell the record store next to my house when I was a teen. Staring at rock tees with their forbidden imagery, flipping through the alphabetical displays, hoping those 14 hard-to-come-by dollar bills that you dropped on album roulette were buying more replayability than just that one single you heard on the radio.
 

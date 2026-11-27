@@ -55,7 +55,7 @@ Visit***[Dashboard](https://app.moontower.ai/dashboard)***
 
 The *Dashboard* Chart provides a birds-eye view of the market. It’s a cross-sectional scatter plot across over 40+ assets, from equities to FX, commodities, and crypto.
 
-[![](https://substackcdn.com/image/fetch/$s_!dimN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe771826b-5faa-4a47-bba3-e2884a3355a6_1200x1600.jpeg)](https://substackcdn.com/image/fetch/$s_!dimN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe771826b-5faa-4a47-bba3-e2884a3355a6_1200x1600.jpeg)
+[![](images/f5f2bdbf31e4d275.jpeg)](https://substackcdn.com/image/fetch/$s_!dimN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe771826b-5faa-4a47-bba3-e2884a3355a6_1200x1600.jpeg)
 
 Snapshot of *Dashboard* on 12/21/2023
 
@@ -92,7 +92,7 @@ This a low-resolution statement. After all, a time spread or complex trade can t
 
 Still, the simplification justifies the lack of nuance by allowing you to mentally understand what you are rooting for or how to narrow the type of trade you want to focus on based on your idea.
 
-[![](https://substackcdn.com/image/fetch/$s_!oCQL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc17fc973-36e9-4fb2-8fae-579ec9a7d6a6_1464x1056.png)](https://substackcdn.com/image/fetch/$s_!oCQL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc17fc973-36e9-4fb2-8fae-579ec9a7d6a6_1464x1056.png)
+[![](images/04df627dfdbb1d78.png)](https://substackcdn.com/image/fetch/$s_!oCQL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc17fc973-36e9-4fb2-8fae-579ec9a7d6a6_1464x1056.png)
 
 Interpreting the 4 quadrants of Dashboard
 
@@ -167,7 +167,7 @@ The *Real Vol* chart will tend towards a downward-sloping curve because of mean-
 * At “low” volatilities, the VRP will expand as the IV will anticipate mean reversion to more typical volatility averages.
 * At "high" volatilities, the VRP will narrow as the market anticipates a decline in realized volatility.
 
-[![](https://substackcdn.com/image/fetch/$s_!wkdi!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23ff5a14-3806-4ed3-a5fe-84cfdeb9cec8_951x631.png)](https://substackcdn.com/image/fetch/$s_!wkdi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23ff5a14-3806-4ed3-a5fe-84cfdeb9cec8_951x631.png)
+[![](images/ddae1522b803a499.png)](https://substackcdn.com/image/fetch/$s_!wkdi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23ff5a14-3806-4ed3-a5fe-84cfdeb9cec8_951x631.png)
 
 The Real Vol chart will tend towards a downward-sloping curve because of mean-reverting expectations.
 
@@ -253,7 +253,7 @@ Consider an approach that starts with an axe to buy cheap downside protection:
 
 If you already had it in mind that you’d like to buy options in XYZ but were agnostic about the strike you could look at the skew to see if an out-of-the-money is relatively more attractive than the at-the-money strike range.
 
-[![](https://substackcdn.com/image/fetch/$s_!nSBl!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F793cc484-c6c0-41e7-b2d9-b56fca05ae96_929x958.png)](https://substackcdn.com/image/fetch/$s_!nSBl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F793cc484-c6c0-41e7-b2d9-b56fca05ae96_929x958.png)
+[![](images/56136e01d4506eae.png)](https://substackcdn.com/image/fetch/$s_!nSBl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F793cc484-c6c0-41e7-b2d9-b56fca05ae96_929x958.png)
 
 Sorting for 25d put skew closest to the 90 day maturity
 
@@ -319,7 +319,7 @@ This makes sense… a 5% change in a 180-day IV is more significant than a 5% ch
 
 4)  If you choose not to normalize the changes in IV select **OFF**.
 
-[![](https://substackcdn.com/image/fetch/$s_!BGpw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c7d1ad0-1dc5-437d-b08a-d0529dd82b48_943x407.png)](https://substackcdn.com/image/fetch/$s_!BGpw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c7d1ad0-1dc5-437d-b08a-d0529dd82b48_943x407.png)
+[![](images/a08aa071f66786b8.png)](https://substackcdn.com/image/fetch/$s_!BGpw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c7d1ad0-1dc5-437d-b08a-d0529dd82b48_943x407.png)
 
 By hovering over the 60d maturity for BTC we can see that the 60,000 strike is up 2.1 vol points since the prior day snapshot
 
@@ -360,7 +360,7 @@ On balance, if you say “90d IV increased by 1 point”, I’d actually expect 
 
 If I had normalized all my vega exposures to the 90d using sqrt(90/time to expiry) I could compute a scaled vega:
 
-![](https://substackcdn.com/image/fetch/$s_!QVPI!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aaa08b3-d999-4046-8222-ea06ed081392_468x83.png)
+![](images/9dae60278a2ce475.png)
 
 My net scaled vega would show that I was actually short 1,000 vega scaled to 90d.
 

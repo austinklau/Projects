@@ -52,7 +52,7 @@ While nobody would hold the Saudis up as an example of free market virtue it doe
 
 I saw this on the [‘gram](https://www.instagram.com/p/CzC7ogQLqja/?igshid=MTc4MmM1YmI2Ng==):
 
-[![](https://substackcdn.com/image/fetch/$s_!hdGU!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67e78a61-9ece-4fff-861a-17abdc0fbddc_864x1454.jpeg)](https://substackcdn.com/image/fetch/$s_!hdGU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67e78a61-9ece-4fff-861a-17abdc0fbddc_864x1454.jpeg)
+[![](images/3790999458a2e7e9.jpeg)](https://substackcdn.com/image/fetch/$s_!hdGU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67e78a61-9ece-4fff-861a-17abdc0fbddc_864x1454.jpeg)
 
 The comments mostly fall in 2 categories. The first are various versions of the quarantino sentiment and the second category is some riff on “bruh, we just want affordable healthcare or rent”.
 

@@ -58,7 +58,7 @@ We started talking about Kelly criterion a [couple weeks ago](https://moontower.
   
 I posted a [couple ways](https://moontowerquant.com/kelly-criterion-resources#cb738831b9874025bcb34f43ebb99338) to express the Kelly formula. Because it’s easy to remember, I prefer the simple expression *edge/odds.*
 
-![](https://substackcdn.com/image/fetch/$s_!A2sd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faff4f8c1-5469-426c-a75a-bb8a645b39a9_333x145.png)
+![](images/7b38a8c15645741d.png)
 
 If you use this version too, let me offer some user notes.
 
@@ -76,7 +76,7 @@ If you use this version too, let me offer some user notes.
      
    With this version of the formula…
 
-   ![](https://substackcdn.com/image/fetch/$s_!az1A!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffdeb8ba-a9bd-475c-b157-5be0b173eec2_525x174.png)
+   ![](images/8eca9475ae41efcf.png)
 
    …you get a divide by zero error. Which is nature’s way of saying “Bruh, you can’t lose with this proposition you should bet 100% why you asking a calculator.”
 2. The second user note for using *edge/odds* is noticing a a counterintuitive idea:
@@ -97,7 +97,7 @@ Consider 2 bets:
      
    Using the [spreadsheet](https://docs.google.com/spreadsheets/d/1-nbI64qWBrtHpseOjhLQqP75kBstNxjYE2yIVJ_TPQg/edit#gid=0):
 
-   ![](https://substackcdn.com/image/fetch/$s_!aDIL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F708d02dc-4949-425c-b339-022288b3034e_247x141.png)
+   ![](images/7b5556aeaf7d84ef.png)
 
    The prescribed Kelly fraction is to bet **1%** of your capital on this proposition.   
      
@@ -110,13 +110,13 @@ Consider 2 bets:
      
    But look what calculator spits out:
 
-   ![](https://substackcdn.com/image/fetch/$s_!4AlX!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F868609b3-186c-49ef-a814-d14ce628893b_246x138.png)
+   ![](images/b01fb74cd4dbb51b.png)
 
    The expectancy is the same but now Kelly wants you to bet nearly 1/2 your bankroll.
 
 My intuition is that Kelly conclusions are loaded on volatility as opposed to higher order moments of a distribution. I’ve discussed this many times but to find the links I asked [MoontowerGPT](https://app.moontower.ai/chat):
 
-[![](https://substackcdn.com/image/fetch/$s_!1mLL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facf1c5c7-d26c-4d58-bcd2-895717d8ba89_546x868.png)](https://substackcdn.com/image/fetch/$s_!1mLL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facf1c5c7-d26c-4d58-bcd2-895717d8ba89_546x868.png)
+[![](images/18f9662fd801bc24.png)](https://substackcdn.com/image/fetch/$s_!1mLL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facf1c5c7-d26c-4d58-bcd2-895717d8ba89_546x868.png)
 
 The first link of the responses is the most relevant (it’s embedded in the second link as well):
 
@@ -124,7 +124,7 @@ The first link of the responses is the most relevant (it’s embedded in the sec
 
 Kelly’s bias towards negatively skewed bets is already understood:
 
-![](https://substackcdn.com/image/fetch/$s_!eZTR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa6a05b7-9a6e-4b21-976b-7b143ba0429a_480x231.png)
+![](images/7b26becd88657210.png)
 
 [tweet link](https://x.com/darjohn25/status/1207128973068496902?s=20)
 
@@ -169,7 +169,7 @@ Here’s a short bridge between the 2 units:
 
 ## A quote to start your week
 
-![](https://substackcdn.com/image/fetch/$s_!TRey!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2515fbb8-7488-449b-af53-984738386477_484x174.png)
+![](images/daeec90099e144d7.png)
 
 [tweet link](https://x.com/neuranne/status/1761127797047624020?s=20)
 

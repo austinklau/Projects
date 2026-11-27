@@ -19,7 +19,7 @@ Friends,
 
 Today’s a long *Money Angle* so we’ll skip right to it after a chuckle.
 
-[![](https://substackcdn.com/image/fetch/$s_!DvSP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda93b8ef-c6f8-4a68-bb0a-fe43d465432c_456x724.png)](https://substackcdn.com/image/fetch/$s_!DvSP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda93b8ef-c6f8-4a68-bb0a-fe43d465432c_456x724.png)
+[![](images/cb0de4e8603e6c76.png)](https://substackcdn.com/image/fetch/$s_!DvSP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda93b8ef-c6f8-4a68-bb0a-fe43d465432c_456x724.png)
 
 ## Money Angle
 
@@ -86,7 +86,7 @@ Let’s examine a 30-year TIPs bond issued on February 28, 2023
 
    * The holder receives .75% of the adjusted principal value every 6 months from the dated date (every August and February 15th)
 
-[![](https://substackcdn.com/image/fetch/$s_!-x6H!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ba4ba64-0f45-445e-a2f8-4dfd31ea5565_468x676.png)](https://substackcdn.com/image/fetch/$s_!-x6H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ba4ba64-0f45-445e-a2f8-4dfd31ea5565_468x676.png)
+[![](images/771dac9a0cdf9f70.png)](https://substackcdn.com/image/fetch/$s_!-x6H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ba4ba64-0f45-445e-a2f8-4dfd31ea5565_468x676.png)
 
 #### **Adjusting the principal**
 
@@ -119,13 +119,13 @@ This 20-year TIPs was:
 * has less than 6 years remaining until maturity
 * referenced a CPI-U index of 214.7 when it was dated
 
-![](https://substackcdn.com/image/fetch/$s_!x9Vv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd02a54a-12a1-4593-869c-63e82114607f_663x215.png)
+![](images/b7d1d2a3a51a836e.png)
 
 The bond will be quoted as a percentage of 100 par.
 
 This is a snapshot of the bond at the close of 10/11/23 from my Interactive Brokers account:
 
-![](https://substackcdn.com/image/fetch/$s_!zupd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7e265b69-d8f8-4a86-959e-0add81f5c872_1100x236.png)
+![](images/83e07768b5a2e6e9.png)
 
 Even though the bond is quoted as a percentage of par — we’ll use a last sale of 100.7255 — the outlay must be multiplied by the *bond adjustment factor* (ie the index ratio of 1.42581).
 
@@ -186,7 +186,7 @@ If you are going to compare an ETF to individual bonds, you should compare the E
 
 Inflation reporting denotes a trailing 1-year rate. The latest CPI index vs 12 months earlier. Just like you might prefer a shorter moving average to emphasize recent data you might want to just look at the monthly inflation index. You could even annualize the recent 3-month change if you thought that was more relevant. If you do that, don’t forget to consider seasonal biases.
 
-![](https://substackcdn.com/image/fetch/$s_!5cLi!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7c84c5f-c975-402a-876c-405df02a188d_751x118.png)
+![](images/aa370de236074dff.png)
 
 * For the past 3 years, inflation has been compounding at a touch over 6%
 * In the past year, we’ve seen inflation of about 3.70%

@@ -19,7 +19,7 @@ Friends,
 
 This tweet rubbed me the wrong way.
 
-[![](https://substackcdn.com/image/fetch/$s_!NRP7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a5d8662-35db-4b4f-87af-b54b3eb322a8_479x299.png)](https://substackcdn.com/image/fetch/$s_!NRP7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a5d8662-35db-4b4f-87af-b54b3eb322a8_479x299.png)
+[![](images/3d14754c8031f877.png)](https://substackcdn.com/image/fetch/$s_!NRP7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a5d8662-35db-4b4f-87af-b54b3eb322a8_479x299.png)
 
 No shade to the author. He’s just making an observation. I have no bone to pick with its truth value. The tweet bugs me because it is a poignant reminder of how easily we are manipulated.
 
@@ -93,7 +93,7 @@ On Friday I rolled my short June 20 calls to the 25 strike. I narrated my thinki
 
 *I’m also looking at the june 20/25 call spread:*
 
-![](https://substackcdn.com/image/fetch/$s_!4zyZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea235298-56c5-466d-89fd-b7f6fd6c5fa8_679x167.png)
+![](images/013f0558954d911c.png)
 
 From my IB montage
 
@@ -127,7 +127,7 @@ In a professional setting, you will be more plugged into flow which tightens the
 
 *The market on a delta-neutral basis is $3.52-$3.89, I sold at $3.71.*
 
-![](https://substackcdn.com/image/fetch/$s_!80-0!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04e3b54c-0149-4cf8-9141-34c5fec2bf2c_1646x71.png)
+![](images/4630a47587bc0e45.png)
 
 June 20/25 call spread
 

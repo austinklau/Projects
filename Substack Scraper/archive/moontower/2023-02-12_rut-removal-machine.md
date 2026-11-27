@@ -49,7 +49,7 @@ Whatever mode you are in, embrace it. It won’t last forever and that’s why y
 
 Today’s letter is brought to you by the team at Ezra:
 
-![](https://substackcdn.com/image/fetch/$s_!voKJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd88c8ad3-8dde-47d3-b262-817594cc3b25_301x74.png)
+![](images/c764d4cdc44a6b97.png)
 
 Ezra is on a mission to detect cancer early for everyone in the world.
 
@@ -171,7 +171,7 @@ Now we move on to witnessing how the math theory fits actual SP500 history.
 
 ### **Summary Table**
 
-![](https://substackcdn.com/image/fetch/$s_!rGmE!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4c691df-02d3-4709-a7b5-a616ec0aa399_523x240.png)
+![](images/b99a91362d3a5ab7.png)
 
 *The most salient observation:*
 
@@ -196,7 +196,7 @@ Now we move on to witnessing how the math theory fits actual SP500 history.
 
 *This was the percentile distribution of terminal wealth:*
 
-[![](https://substackcdn.com/image/fetch/$s_!isEU!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60d6694a-77a5-4aa3-ad2d-90d2beecd7b7_638x442.png)](https://substackcdn.com/image/fetch/$s_!isEU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60d6694a-77a5-4aa3-ad2d-90d2beecd7b7_638x442.png)
+[![](images/d3fb7ab2d1beae96.png)](https://substackcdn.com/image/fetch/$s_!isEU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60d6694a-77a5-4aa3-ad2d-90d2beecd7b7_638x442.png)
 
 *The mean wealth outcome is 5x the median wealth outcome due to a 2% gap between the arithmetic and geometric returns. The geometric return compounded corresponds exactly to the **median** terminal wealth which is why we use CAGR, a measure that includes the punishing effect of volatility.*
 
@@ -204,7 +204,7 @@ Now we move on to witnessing how the math theory fits actual SP500 history.
 
 *The chart was calculated from this table:*
 
-[![](https://substackcdn.com/image/fetch/$s_!KAgK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfc66777-d262-4b79-b303-316e4abb3384_276x632.png)](https://substackcdn.com/image/fetch/$s_!KAgK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfc66777-d262-4b79-b303-316e4abb3384_276x632.png)
+[![](images/2d9ca9fb4feaa7c6.png)](https://substackcdn.com/image/fetch/$s_!KAgK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfc66777-d262-4b79-b303-316e4abb3384_276x632.png)
 
 *Note that, also 20% of the time, your $100 compounded for 97 years turns into $257,498 or a CAGR of 8.4%. A result that is 1/5 of the median and 1/20 of the mean. Ouch.*
 
@@ -247,7 +247,7 @@ Now we move on to witnessing how the math theory fits actual SP500 history.
 
 2. *What negative skew?*
 
-![](https://substackcdn.com/image/fetch/$s_!2E5F!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcecc5f00-6228-4b67-9985-55f080d9799a_484x102.png)
+![](images/fb88fb11990813ad.png)
 
 *Using annual point-to-point returns, I’m not seeing negative skew.*
 

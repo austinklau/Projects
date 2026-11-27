@@ -124,7 +124,7 @@ There are 8 colors or shares that take a random walk over 10 rounds. The shares 
 
 Purple is in the lead:
 
-[![](https://substackcdn.com/image/fetch/$s_!DxNr!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8aecbf1-52b1-4058-bf91-6ea329ae1ca2_1170x664.png)](https://substackcdn.com/image/fetch/$s_!DxNr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8aecbf1-52b1-4058-bf91-6ea329ae1ca2_1170x664.png)
+[![](images/e2f7197cdcbd8467.png)](https://substackcdn.com/image/fetch/$s_!DxNr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8aecbf1-52b1-4058-bf91-6ea329ae1ca2_1170x664.png)
 
 The rules are simple. You are mock trading in an open outcry environment. You start with 4 shares of each color and cash. It’s a free-for-all where you can trade with anyone at any price. You can bid, offer, or make 2-sided markets. It’s exactly what we did when we trained although simpler since we aren’t using options (although depending on the audience we will also trade options as side bets…”what’s your offer on the blue 150 call?”— if you get lifted, you can buy blue shares to delta hedge and isolate the vol).
 
@@ -142,7 +142,7 @@ At the start of the game, all the colors start at 100. I might start by just thr
 
 Let’s look at a scene futherer along:
 
-[![](https://substackcdn.com/image/fetch/$s_!DxNr!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8aecbf1-52b1-4058-bf91-6ea329ae1ca2_1170x664.png)](https://substackcdn.com/image/fetch/$s_!DxNr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8aecbf1-52b1-4058-bf91-6ea329ae1ca2_1170x664.png)
+[![](images/e2f7197cdcbd8467.png)](https://substackcdn.com/image/fetch/$s_!DxNr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8aecbf1-52b1-4058-bf91-6ea329ae1ca2_1170x664.png)
 
 Suppose the following montage represents the situation in the pit:
 

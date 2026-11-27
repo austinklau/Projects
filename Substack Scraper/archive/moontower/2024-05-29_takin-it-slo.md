@@ -151,9 +151,9 @@ Stay Groovy
 
 ☮️
 
-[![](https://substackcdn.com/image/fetch/$s_!UJAc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd317e5c7-ab8c-44a0-9830-e91d029b3e9b_1534x1099.png)](https://substackcdn.com/image/fetch/$s_!UJAc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd317e5c7-ab8c-44a0-9830-e91d029b3e9b_1534x1099.png)
+[![](images/dd036489d14f30c2.png)](https://substackcdn.com/image/fetch/$s_!UJAc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd317e5c7-ab8c-44a0-9830-e91d029b3e9b_1534x1099.png)
 
-[![](https://substackcdn.com/image/fetch/$s_!SdqL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F817de8e9-ee60-42be-8758-06b6fb33a77a_1525x1019.png)](https://substackcdn.com/image/fetch/$s_!SdqL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F817de8e9-ee60-42be-8758-06b6fb33a77a_1525x1019.png)
+[![](images/e27a5739f22155ba.png)](https://substackcdn.com/image/fetch/$s_!SdqL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F817de8e9-ee60-42be-8758-06b6fb33a77a_1525x1019.png)
 
 ---
 

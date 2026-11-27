@@ -125,13 +125,13 @@ We are in the midst of our 2nd annual [cousin camp](https://moontowermeta.com/co
 
 It’s a cult. We have t-shirts. We play “hi-lo buffalo” where everyone shares their hi and lo moment of the day at dinner. My days consist of cutting the corners off sandwiches and yelling “put on sunblock”.
 
-[![](https://substackcdn.com/image/fetch/$s_!4WAB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba0e2f2b-55e0-4651-88f5-134a32b7fc7f_4032x3024.jpeg)](https://substackcdn.com/image/fetch/$s_!4WAB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba0e2f2b-55e0-4651-88f5-134a32b7fc7f_4032x3024.jpeg)
+[![](images/f5f9cdbd95363cf9.jpeg)](https://substackcdn.com/image/fetch/$s_!4WAB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba0e2f2b-55e0-4651-88f5-134a32b7fc7f_4032x3024.jpeg)
 
-[![](https://substackcdn.com/image/fetch/$s_!2LAu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb10de9b0-506a-4b67-be59-af83c3fba82c_4032x3024.jpeg)](https://substackcdn.com/image/fetch/$s_!2LAu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb10de9b0-506a-4b67-be59-af83c3fba82c_4032x3024.jpeg)
+[![](images/15eac773da1510c4.jpeg)](https://substackcdn.com/image/fetch/$s_!2LAu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb10de9b0-506a-4b67-be59-af83c3fba82c_4032x3024.jpeg)
 
-[![](https://substackcdn.com/image/fetch/$s_!y8BA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3541b1fc-d47b-4ae6-a406-ce41dbebd1c4_4032x3024.jpeg)](https://substackcdn.com/image/fetch/$s_!y8BA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3541b1fc-d47b-4ae6-a406-ce41dbebd1c4_4032x3024.jpeg)
+[![](images/7585c3502a97c6ef.jpeg)](https://substackcdn.com/image/fetch/$s_!y8BA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3541b1fc-d47b-4ae6-a406-ce41dbebd1c4_4032x3024.jpeg)
 
-[![](https://substackcdn.com/image/fetch/$s_!GlC_!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9931b3e0-8049-445e-a57a-240e0a736967_4080x3072.jpeg)](https://substackcdn.com/image/fetch/$s_!GlC_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9931b3e0-8049-445e-a57a-240e0a736967_4080x3072.jpeg)
+[![](images/05409c674a7df4f0.jpeg)](https://substackcdn.com/image/fetch/$s_!GlC_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9931b3e0-8049-445e-a57a-240e0a736967_4080x3072.jpeg)
 
 This too shall pass.
 

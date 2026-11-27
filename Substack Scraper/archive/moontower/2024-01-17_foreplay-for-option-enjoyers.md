@@ -19,7 +19,7 @@ Friends,
 
 The cat is not quite out of the bag…
 
-[![](https://substackcdn.com/image/fetch/$s_!iySc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5328a855-6ad9-407a-90b5-05c09d6be025_452x409.png)](https://substackcdn.com/image/fetch/$s_!iySc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5328a855-6ad9-407a-90b5-05c09d6be025_452x409.png)
+[![](images/df95ab82ed582118.png)](https://substackcdn.com/image/fetch/$s_!iySc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5328a855-6ad9-407a-90b5-05c09d6be025_452x409.png)
 
 <https://x.com/KrisAbdelmessih/status/1747444060699394456?s=20>
 
@@ -45,7 +45,7 @@ This is a review of what you need from that post but if it’s still foggy you c
 
 This is the B-S equation:
 
-![](https://substackcdn.com/image/fetch/$s_!r6bo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49baaf12-b84f-4e4f-93e1-f7ee005169c6_415x224.png)
+![](images/657f441af66b165b.png)
 
 The equation was born from a principle of no arbitrage:
 
@@ -65,7 +65,7 @@ Construct a long/short portfolio:
 
 ***The call price must equal the p/l of the strategy for there to be no arbitrage.***
 
-![](https://substackcdn.com/image/fetch/$s_!9Zd3!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c3940da-d0f8-43c0-acd8-3edeca8a3160_532x158.png)
+![](images/dd1499cabc0aad51.png)
 
 *Zooming in on the strategy (the right-side of the equation) via AnalystPrep.com:*
 
@@ -84,7 +84,7 @@ Let’s break this down step-by-step:
 
 ### How much cash and shares do we need?
 
-![](https://substackcdn.com/image/fetch/$s_!pYw6!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2dd395fa-8dca-48ba-b165-afd788dad074_300x220.png)
+![](images/2672d9a0006194af.png)
 
 **1) Share** quantity in the portfolio
 
@@ -119,7 +119,7 @@ Again, this is just expected value logic. We weight the present value of the str
 
 First, let’s ignore interest.
 
-![](https://substackcdn.com/image/fetch/$s_!iLKU!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed9b1a45-d6df-4928-a3ac-ee1e5f7197b1_436x174.png)
+![](images/05e9da83aac7fc75.png)
 
 *We just cross out e⁻ʳᵗ*
 
@@ -131,7 +131,7 @@ Remember:
 
 *Call = S \* delta – X \* P(ITM)*
 
-![](https://substackcdn.com/image/fetch/$s_!_c28!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50dbba79-277a-4a06-953c-781db22460d7_299x183.png)
+![](images/c98796d7ebdab274.png)
 
 Here’s the logic to go with the picture:
 
@@ -200,17 +200,17 @@ The 100 just gets in the way of the intuition and is safe to ignore for our purp
 
 This decomposition is more satisfying visually. But before the grand reveal let’s just be thorough and validate that this calculation of delta matches what my B-S calculator says (it does).
 
-[![](https://substackcdn.com/image/fetch/$s_!gbF-!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4ef0d69-eb6f-4357-afa1-e6cf2fd7c61c_259x300.png)](https://substackcdn.com/image/fetch/$s_!gbF-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4ef0d69-eb6f-4357-afa1-e6cf2fd7c61c_259x300.png)
+[![](images/ae8f6c0ecf9db71e.png)](https://substackcdn.com/image/fetch/$s_!gbF-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4ef0d69-eb6f-4357-afa1-e6cf2fd7c61c_259x300.png)
 
 Let’s also remember what the chart of call delta by strike looks like:
 
-[![](https://substackcdn.com/image/fetch/$s_!vd2E!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ead2370-6ad1-495c-9ebb-c8ff0a85387e_781x443.png)](https://substackcdn.com/image/fetch/$s_!vd2E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ead2370-6ad1-495c-9ebb-c8ff0a85387e_781x443.png)
+[![](images/8f5c6c16252031a3.png)](https://substackcdn.com/image/fetch/$s_!vd2E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ead2370-6ad1-495c-9ebb-c8ff0a85387e_781x443.png)
 
 *<https://www.thefinanalytics.com/post/implied-volatility-skew-call-put-implied-volatility-spread>*
 
 Putting it all together:
 
-![](https://substackcdn.com/image/fetch/$s_!rozB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe00863e0-09ce-4d91-8402-9a2d834cdeec_300x236.png)
+![](images/f1688ed45475c858.png)
 
 Notice:
 
@@ -220,7 +220,7 @@ Notice:
 * It’s neat to think of delta as the ratio of a call price + the weighted strike to the stock price. **If you consider the price for an OTM call, you realize its delta is entirely driven by the ratio** ***weighted strike / stock price***
 * And for some completeness, this is a simple chart decomposing the call value into ***delta hedge** – **weighted strike*** (again assuming interest rates are zero)
 
-[![](https://substackcdn.com/image/fetch/$s_!MJrA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64c790e0-d1d8-4354-9d53-69c41084e827_739x582.png)](https://substackcdn.com/image/fetch/$s_!MJrA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64c790e0-d1d8-4354-9d53-69c41084e827_739x582.png)
+[![](images/1522237ed06c9eb7.png)](https://substackcdn.com/image/fetch/$s_!MJrA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64c790e0-d1d8-4354-9d53-69c41084e827_739x582.png)
 
 Overall, this post is grout in your options thinking. It helps make connections between various concepts by showing you them from a different angle.
 

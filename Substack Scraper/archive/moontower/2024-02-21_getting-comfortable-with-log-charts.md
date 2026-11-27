@@ -35,7 +35,7 @@ For rule of 72 fans, you know that at a 10% growth rate wealth doubles every 7 y
 
 **Wealth = (1.10)⁷ = 1.95**
 
-[![](https://substackcdn.com/image/fetch/$s_!00KC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33ad4f18-eb25-4bdb-ba21-1ab9dd1a0f6d_492x469.png)](https://substackcdn.com/image/fetch/$s_!00KC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33ad4f18-eb25-4bdb-ba21-1ab9dd1a0f6d_492x469.png)
+[![](images/e2563b875ffb89ee.png)](https://substackcdn.com/image/fetch/$s_!00KC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33ad4f18-eb25-4bdb-ba21-1ab9dd1a0f6d_492x469.png)
 
 If you started with $10,000 after 30 years you’d have about $175k.
 
@@ -43,7 +43,7 @@ This chart is not necessarily hard on the eyes, but the fact that time is the ex
 
 Here’s a 90 cumulative return history for the SP500
 
-[![](https://substackcdn.com/image/fetch/$s_!U7Ak!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd7e633a-c672-4870-a553-8fa1dc29117b_698x549.png)](https://substackcdn.com/image/fetch/$s_!U7Ak!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd7e633a-c672-4870-a553-8fa1dc29117b_698x549.png)
+[![](images/a5257ccdf13e87ba.png)](https://substackcdn.com/image/fetch/$s_!U7Ak!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd7e633a-c672-4870-a553-8fa1dc29117b_698x549.png)
 
 https://www.macrotrends.net/2324/sp-500-historical-chart-data[...](https://www.macrotrends.net/2324/sp-500-historical-chart-data)
 
@@ -54,7 +54,7 @@ https://www.macrotrends.net/2324/sp-500-historical-chart-data[...](https://www.m
 
 Here’s the log chart:
 
-[![](https://substackcdn.com/image/fetch/$s_!iYWa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F444325cb-3d00-4468-8322-6605ce232c90_699x543.png)](https://substackcdn.com/image/fetch/$s_!iYWa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F444325cb-3d00-4468-8322-6605ce232c90_699x543.png)
+[![](images/cb297485e8392ca3.png)](https://substackcdn.com/image/fetch/$s_!iYWa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F444325cb-3d00-4468-8322-6605ce232c90_699x543.png)
 
 The log chart now shows the resolution of zigs and zags in the early years by making the Y-axis distance between wealth levels of 10 and100 the same as 100 to 1,000 or 1,000 to 10,000.
 
@@ -95,7 +95,7 @@ To interpret the log chart we observe, if:
 
 Let’s now chart the wealth function as Log(Wealth):
 
-[![](https://substackcdn.com/image/fetch/$s_!N4at!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca9a6ac2-d5ef-495f-a29c-4c568bb4298c_771x1020.png)](https://substackcdn.com/image/fetch/$s_!N4at!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca9a6ac2-d5ef-495f-a29c-4c568bb4298c_771x1020.png)
+[![](images/e97f948753f2e21a.png)](https://substackcdn.com/image/fetch/$s_!N4at!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca9a6ac2-d5ef-495f-a29c-4c568bb4298c_771x1020.png)
 
 Note: each of the 10 series corresponds to a rate of return of 10%, 9%, 8% and so on. The middle series (purple) is 5% per year and the flattest line corresponds to 1% per year.
 
@@ -120,7 +120,7 @@ What you can generally observe is that earning 2% instead of 1%, is vastly more 
 
 Here’s the chart zoomed in to holding periods of at least 10 years:
 
-[![](https://substackcdn.com/image/fetch/$s_!KHkz!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a738260-24a7-4041-95af-deb9c6f8c5cb_841x1090.png)](https://substackcdn.com/image/fetch/$s_!KHkz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a738260-24a7-4041-95af-deb9c6f8c5cb_841x1090.png)
+[![](images/b10d14101bc8fb74.png)](https://substackcdn.com/image/fetch/$s_!KHkz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a738260-24a7-4041-95af-deb9c6f8c5cb_841x1090.png)
 
 At 5% per year, you’ll double wealth in 14 years. At 3% it will take almost a decade longer.
 
@@ -140,7 +140,7 @@ I added a referral program. Only took 5 years. Imagine all the the lost compound
 
 [Refer a friend](https://moontower.substack.com/leaderboard?&referrer_token=25f01y&utm_source=post)
 
-[![](https://substackcdn.com/image/fetch/$s_!fAYb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F03d5f5e6-e0ef-4e19-bb92-0948c0232871_588x350.png)](https://substackcdn.com/image/fetch/$s_!fAYb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F03d5f5e6-e0ef-4e19-bb92-0948c0232871_588x350.png)
+[![](images/8ce3ce127cc46f80.png)](https://substackcdn.com/image/fetch/$s_!fAYb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F03d5f5e6-e0ef-4e19-bb92-0948c0232871_588x350.png)
 
 You can gift subs as well.
 

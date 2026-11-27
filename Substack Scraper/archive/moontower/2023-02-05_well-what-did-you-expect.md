@@ -41,7 +41,7 @@ Well read about money first, then go play some games…
 
 Today’s letter is brought to you by the team at Ezra:
 
-![](https://substackcdn.com/image/fetch/$s_!voKJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd88c8ad3-8dde-47d3-b262-817594cc3b25_301x74.png)
+![](images/c764d4cdc44a6b97.png)
 
 **Ezra is on a mission to make cancer screening available to everyone.**
 
@@ -136,7 +136,7 @@ The formula tells us that the arithmetic and geometric mean (“CAGR”) will di
 
 This is a table of CAGRs where you can see the destructive power of volatility:
 
-[![](https://substackcdn.com/image/fetch/$s_!qcaX!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3bb1e11a-3e9a-4fc9-a034-6264bd421322_368x242.png)](https://substackcdn.com/image/fetch/$s_!qcaX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3bb1e11a-3e9a-4fc9-a034-6264bd421322_368x242.png)
+[![](images/ffea5a35157154f1.png)](https://substackcdn.com/image/fetch/$s_!qcaX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3bb1e11a-3e9a-4fc9-a034-6264bd421322_368x242.png)
 
 **Why is volatility so impactful on a compounded return?**
 
@@ -215,13 +215,13 @@ Keep in mind — rebalancing is not changing your overall expectancy; it's chang
 
 Imagine a $100 stock that can either go up or down 25% every year.
 
-![](https://substackcdn.com/image/fetch/$s_!fz-l!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45821222-a06e-42bf-8070-e9cdb0273116_251x89.png)
+![](images/bb1248f38718070d.png)
 
 It’s 50/50 to be up or down.
 
 Let’s look at the distribution of the stock after 4 years (with the probabilities of each price below it)
 
-[![](https://substackcdn.com/image/fetch/$s_!tPPv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf13513b-df8b-4a51-ad1a-e014ba0bcc69_598x263.png)](https://substackcdn.com/image/fetch/$s_!tPPv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf13513b-df8b-4a51-ad1a-e014ba0bcc69_598x263.png)
+[![](images/0ad4f23e6fbcd4e9.png)](https://substackcdn.com/image/fetch/$s_!tPPv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf13513b-df8b-4a51-ad1a-e014ba0bcc69_598x263.png)
 
 Look at the extremes after 4 years:
 

@@ -72,7 +72,7 @@ On top of that, the investment entity paid the insured a $150,000 bonus as an in
 
 ![A blue rectangle with white text
 
-Description automatically generated](https://substackcdn.com/image/fetch/$s_!Scpf!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b90eb6c-764a-4d0c-80e7-d81f3dff2a8c_1218x217.png "A blue rectangle with white text
+Description automatically generated](images/602a5244ad640b47.png "A blue rectangle with white text
 
 Description automatically generated")
 
@@ -130,7 +130,7 @@ If you were to price a life insurance policy like that the economics would look 
 
 [![A graph of cost of insurance
 
-Description automatically generated](https://substackcdn.com/image/fetch/$s_!p959!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa305a07-3f9e-4e34-9ea2-f50b2c267cfa_577x304.png "A graph of cost of insurance
+Description automatically generated](images/d7145851e4c85472.png "A graph of cost of insurance
 
 Description automatically generated")](https://substackcdn.com/image/fetch/$s_!p959!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa305a07-3f9e-4e34-9ea2-f50b2c267cfa_577x304.png)
 
@@ -147,7 +147,7 @@ We can notice a couple of things here.
 
 [![A graph of cost reduction
 
-Description automatically generated with medium confidence](https://substackcdn.com/image/fetch/$s_!PdzQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c3b1448-9c86-4381-a5c4-62ef1e2291ed_567x298.png "A graph of cost reduction
+Description automatically generated with medium confidence](images/c9c471d9f8078539.png "A graph of cost reduction
 
 Description automatically generated with medium confidence")](https://substackcdn.com/image/fetch/$s_!PdzQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c3b1448-9c86-4381-a5c4-62ef1e2291ed_567x298.png)
 
@@ -173,7 +173,7 @@ What this means is that you overpay the cost of the policy in the early years, a
 
 [![A diagram of a cost reduction
 
-Description automatically generated with medium confidence](https://substackcdn.com/image/fetch/$s_!DGlJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b0f59ea-cb07-4f5c-a361-79f596f01415_571x317.png "A diagram of a cost reduction
+Description automatically generated with medium confidence](images/72e93bb9020ea01f.png "A diagram of a cost reduction
 
 Description automatically generated with medium confidence")](https://substackcdn.com/image/fetch/$s_!DGlJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b0f59ea-cb07-4f5c-a361-79f596f01415_571x317.png)
 
@@ -206,7 +206,7 @@ Policyholder behavior reduces the cost of mortality for an insurance company. Th
 
 [![A diagram of a line of a person
 
-Description automatically generated with medium confidence](https://substackcdn.com/image/fetch/$s_!jotl!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6bf13fa-896e-4cef-af9d-27caba686304_605x265.png "A diagram of a line of a person
+Description automatically generated with medium confidence](images/bda4e0f3fcbfe974.png "A diagram of a line of a person
 
 Description automatically generated with medium confidence")](https://substackcdn.com/image/fetch/$s_!jotl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6bf13fa-896e-4cef-af9d-27caba686304_605x265.png)
 
@@ -294,7 +294,7 @@ In the climactic scene of Jurassic Park at the end of the movie, the velocirapto
 
 [![A cartoon of a person with two dinosaurs
 
-Description automatically generated](https://substackcdn.com/image/fetch/$s_!JE7z!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23a0fac0-3361-4a8b-ab97-6d419a0e3d57_1076x538.jpeg "A cartoon of a person with two dinosaurs
+Description automatically generated](images/3b87058bdeaef1f7.jpeg "A cartoon of a person with two dinosaurs
 
 Description automatically generated")](https://substackcdn.com/image/fetch/$s_!JE7z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23a0fac0-3361-4a8b-ab97-6d419a0e3d57_1076x538.jpeg)
 

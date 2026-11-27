@@ -29,11 +29,11 @@ The article begins:
 
 Ben, like me staring at that survey question, didn’t want to waste the opportunity. He wondered…
 
-[![20161031143242_00026](https://substackcdn.com/image/fetch/$s_!seNu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d8fe705-2a72-4b20-a135-8c35ff91551f_1100x778.jpeg "20161031143242_00026")](https://substackcdn.com/image/fetch/$s_!seNu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d8fe705-2a72-4b20-a135-8c35ff91551f_1100x778.jpeg)
+[![20161031143242_00026](images/bedce451c9716cb8.jpeg "20161031143242_00026")](https://substackcdn.com/image/fetch/$s_!seNu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d8fe705-2a72-4b20-a135-8c35ff91551f_1100x778.jpeg)
 
 …before settling on this question:
 
-[![20161031143242_00027](https://substackcdn.com/image/fetch/$s_!zsx_!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40b175d3-05a3-415e-95e0-5231b4e562a5_1100x778.jpeg "20161031143242_00027")](https://substackcdn.com/image/fetch/$s_!zsx_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40b175d3-05a3-415e-95e0-5231b4e562a5_1100x778.jpeg)
+[![20161031143242_00027](images/96e118138c5d94b2.jpeg "20161031143242_00027")](https://substackcdn.com/image/fetch/$s_!zsx_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40b175d3-05a3-415e-95e0-5231b4e562a5_1100x778.jpeg)
 
 Here’s what Ben got back:
 
