@@ -33,7 +33,7 @@ I remember on the NYMEX, when certain brokers would mosey into the pit you’d l
 
 Well, here’s [a new product](https://x.com/naval/status/2046991137022648800?s=20) from fintwit’s philosopher king:
 
-[![](images/a52b4b68af07d2a7.png)](https://substackcdn.com/image/fetch/$s_!gXgE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22040ff0-6053-4cfa-85ae-939128eca29d_664x763.png)
+[![](images/a52b4b68af07d2a7.png)](images/6c3f4c5130d96b90.png)
 
 My reflex was “Hey, here’s another fund using retail marks as exit liquidity before they can stuff the indexes with their low-float IPOs at mature, expensive growth valuations.” Thanks for the look Mr. Positive-Sum Game Preacher.
 
@@ -43,7 +43,7 @@ I also recognize I’m biased towards cynicism because when it comes to any matc
 
 But fine. It’s a market. It’s 2026. I’m inured against disappointment. In fact, flip it. The more fun game is to watch the limbo. How low we gonna go? Bro’s shoulder blades are grazing the turf. See the [tweet](https://x.com/covered_call/status/2047020060900733306?s=20):
 
-[![](images/08bf163ee088a821.png)](https://substackcdn.com/image/fetch/$s_!OCil!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ffc53b0-de65-4aa8-89d9-9a45554ef900_655x1357.png)
+[![](images/08bf163ee088a821.png)](images/0b11eda3e4ad9112.png)
 
 Shout out to these guys for reading the fine print or at least feeding it to Claude. Oh the irony of using LLMs created by the companies in the fund to ask “read this prospectus and tell me all the ways I’m being bent over”.
 

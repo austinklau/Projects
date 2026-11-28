@@ -190,7 +190,7 @@ The overfunding risk is quite manageable if you don’t need the liquidity. The 
 
 Pause for summary:
 
-[![](images/9a1c5ad48e3539bf.png)](https://substackcdn.com/image/fetch/$s_!E0UF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51fef0bb-7c10-4086-87bf-1215bad1c1a5_1069x673.png)
+[![](images/9a1c5ad48e3539bf.png)](images/9d3b8db5142e911d.png)
 
 ### My take on IRAs
 

@@ -9,6 +9,7 @@ Commands
   search "query"            full-text search across everything downloaded
   stats                     counts per publication
   browse                    build (and open) a local, offline-friendly index page
+  theme                     pull each publication's real Substack styling for offline posts
 
 Auth: paid posts need your Substack login cookie. Put the value of the
 `substack.sid` cookie in cookie.txt next to this script (or in the
@@ -217,7 +218,158 @@ def download_images(c: Client, html: str, img_dir: Path, rel_prefix: str) -> str
 
     # Drop srcset so the local src is used.
     html = re.sub(r'\s(?:data-)?srcset="[^"]*"', "", html)
-    return re.sub(r'(<img[^>]*?\ssrc=")([^"]+)(")', repl, html)
+    html = re.sub(r'(<img[^>]*?\ssrc=")([^"]+)(")', repl, html)
+    # Substack wraps each image in a lightbox link to the full-size original; localize that too.
+    html = re.sub(
+        r'(<a[^>]*\sclass="[^"]*image-link[^"]*"[^>]*\shref=")'
+        r'(https://(?:substackcdn\.com|substack-post-media\.s3\.amazonaws\.com)[^"]+)(")',
+        repl, html,
+    )
+    return html
+
+
+SHARED_DIR = "_shared"
+
+# Hand-written additions on top of Substack's own CSS: resets, fallbacks, and a
+# couple of elements (byline, code blocks) that Substack's bundle doesn't style
+# via a stable, non-hashed class.
+EXTRA_CSS = """
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+.post-byline { color: var(--color-fg-secondary, #666); font-size: 14px; margin: 8px 0 24px; text-transform: capitalize; }
+.post-byline .preview-flag { color: #a15c00; font-weight: 600; margin-left: 8px; }
+.markup pre { background: rgba(0,0,0,0.05); padding: 12px 16px; overflow-x: auto; border-radius: 4px; }
+.markup code { font-family: "Roboto Mono", monospace; }
+.markup pre code { background: none; }
+@media (max-width: 760px) { .container { width: 100% !important; padding: 0 16px; } }
+"""
+
+POST_TEMPLATE = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>__TITLE__</title>
+<link rel="stylesheet" href="../_shared/framework.css" />
+<link rel="stylesheet" href="../_shared/fonts/fonts.css" />
+<link rel="stylesheet" href="theme.css" />
+<style>__EXTRA_CSS__</style>
+</head>
+<body>
+<div class="single-post-container">
+  <div class="post">
+    <div class="container">
+      <div class="main typography use-theme-bg">
+        <h1 class="post-title">__TITLE__</h1>
+        __SUBTITLE__
+        <div class="post-byline">__PUB__ &middot; __DATE__<span class="preview-flag">__PREVIEW_FLAG__</span></div>
+        <div class="dt-post-body">
+          <div class="available-content">
+            <div class="body markup">
+__BODY__
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
+"""
+
+
+def wrap_post_html(body_html: str, *, title: str, subtitle: str, pub: str, date: str, access: str) -> str:
+    subtitle_html = f'<h3 class="subtitle">{escape_html(subtitle)}</h3>' if subtitle else ""
+    return (POST_TEMPLATE
+            .replace("__TITLE__", escape_html(title))
+            .replace("__SUBTITLE__", subtitle_html)
+            .replace("__PUB__", escape_html(pub.capitalize()))
+            .replace("__DATE__", escape_html(date))
+            .replace("__PREVIEW_FLAG__", "preview only" if access == "preview" else "")
+            .replace("__EXTRA_CSS__", EXTRA_CSS)
+            .replace("__BODY__", body_html))
+
+
+THEME_PREFIX_RE = re.compile(r'<style data-pub-theme-prefix>(:root\{[^<]*\})</style>')
+CSS_LINK_RE = re.compile(r'bundle/static/css/[a-zA-Z0-9_.-]+\.css|bundle/theme/main\.[a-f0-9]+\.css')
+FONT_VAR_RE = re.compile(r"--font_family_(?:headings|body)_preset:\s*'([^']+)'")
+
+
+def build_shared_style(c: Client, db: sqlite3.Connection, out: Path, refresh: bool = False) -> None:
+    """Fetch each publication's real theme from Substack and build local, offline stylesheets."""
+    shared = out / SHARED_DIR
+    shared.mkdir(parents=True, exist_ok=True)
+    fonts_dir = shared / "fonts"
+    fonts_dir.mkdir(parents=True, exist_ok=True)
+
+    pubs = [r[0] for r in db.execute("SELECT DISTINCT pub FROM posts")]
+    if not pubs:
+        raise SystemExit("no posts archived yet; run sync first")
+
+    css_links: set[str] = set()
+    font_families: set[str] = set()
+    for pub in pubs:
+        theme_path = out / pub / "theme.css"
+        if theme_path.exists() and not refresh:
+            existing = theme_path.read_text(encoding="utf-8")
+            font_families.update(FONT_VAR_RE.findall(existing))
+            continue
+        slug = db.execute("SELECT slug FROM posts WHERE pub = ? LIMIT 1", (pub,)).fetchone()
+        if not slug:
+            continue
+        page = c.get(f"{pub_base(pub)}/p/{slug[0]}", raw=True).text
+        m = THEME_PREFIX_RE.search(page)
+        if not m:
+            print(f"  ! couldn't find theme block for {pub}, skipping", file=sys.stderr)
+            continue
+        theme_vars = m.group(1)
+        font_families.update(FONT_VAR_RE.findall(theme_vars))
+        css_links.update(CSS_LINK_RE.findall(page))
+        theme_path.write_text(f"{theme_vars}\n", encoding="utf-8")
+        print(f"  wrote {theme_path}")
+
+    framework_path = shared / "framework.css"
+    if css_links and (refresh or not framework_path.exists()):
+        parts = []
+        for link in sorted(css_links):
+            parts.append(c.get(f"https://substackcdn.com/{link}", raw=True).text)
+        framework_path.write_text("\n".join(parts), encoding="utf-8")
+        print(f"  wrote {framework_path} ({len(css_links)} stylesheets)")
+
+    fonts_css_path = fonts_dir / "fonts.css"
+    if font_families and (refresh or not fonts_css_path.exists()):
+        query = "&".join(f"family={f.replace(' ', '+')}:wght@400;600;700" for f in sorted(font_families))
+        gf = requests.get(
+            f"https://fonts.googleapis.com/css2?{query}&display=swap",
+            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                                    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"},
+            timeout=30,
+        ).text
+        out_rules = []
+        # Each subset is a "/* name */" comment immediately followed by its own @font-face rule.
+        for subset, rule in re.findall(r"/\* (\S+) \*/\s*(@font-face\s*\{[^}]*\})", gf):
+            if subset != "latin":
+                continue
+            m = re.search(r"url\((https://fonts\.gstatic\.com/[^)]+)\)", rule)
+            if not m:
+                continue
+            font_url = m.group(1)
+            fname = hashlib.sha1(font_url.encode()).hexdigest()[:16] + ".woff2"
+            dest = fonts_dir / fname
+            if not dest.exists():
+                dest.write_bytes(requests.get(font_url, timeout=30).content)
+            out_rules.append(re.sub(r"url\([^)]+\)", f"url({fname})", rule).strip())
+        fonts_css_path.write_text("\n".join(out_rules), encoding="utf-8")
+        print(f"  wrote {fonts_css_path} ({len(out_rules)} font files)")
+
+
+def cmd_theme(args):
+    out = Path(args.out)
+    db = open_db(out)
+    c = Client(load_sid())
+    build_shared_style(c, db, out, refresh=args.refresh)
 
 
 def save_post(db: sqlite3.Connection, c: Client, out: Path, pub: str, post: dict, images: bool) -> str:
@@ -253,9 +405,14 @@ def save_post(db: sqlite3.Connection, c: Client, out: Path, pub: str, post: dict
         md += f"*{post['subtitle']}*\n\n"
     md += body_md + "\n"
 
+    wrapped_html = wrap_post_html(
+        html, title=post.get("title") or "", subtitle=post.get("subtitle") or "",
+        pub=pub, date=date, access=access,
+    )
+
     pub_dir.mkdir(parents=True, exist_ok=True)
     (pub_dir / f"{base}.md").write_text(md, encoding="utf-8")
-    (pub_dir / f"{base}.html").write_text(html, encoding="utf-8")
+    (pub_dir / f"{base}.html").write_text(wrapped_html, encoding="utf-8")
     rel = f"{pub}/{base}.md"
 
     db.execute("DELETE FROM posts_fts WHERE rowid = ?", (post["id"],))
@@ -427,11 +584,11 @@ BROWSE_TEMPLATE = """<!DOCTYPE html>
   :root {
     color-scheme: light dark;
     --bg: #ffffff; --fg: #1a1a1a; --muted: #666; --border: #ddd;
-    --card: #f7f7f7; --accent: #2a5db0; --badge-acad: #1f6f43; --badge-other: #8a6d00;
+    --card: #f7f7f7; --accent: #2a5db0; --badge-acad: #1f6f43; --badge-other: #8a6d00; --badge-paywalled: #a33a3a;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #15161a; --fg: #e8e8e8; --muted: #9a9a9a; --border: #333;
-             --card: #1f2024; --accent: #7aa7ff; --badge-acad: #3fae74; --badge-other: #d1a736; }
+             --card: #1f2024; --accent: #7aa7ff; --badge-acad: #3fae74; --badge-other: #d1a736; --badge-paywalled: #d16767; }
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, Segoe UI, Arial, sans-serif; }
@@ -444,18 +601,21 @@ BROWSE_TEMPLATE = """<!DOCTYPE html>
   .summary { font-size: 0.8rem; color: var(--muted); margin-top: 0.5rem; }
   main { padding: 0.5rem 1.5rem 2rem; max-width: 980px; margin: 0 auto; }
   ul { list-style: none; margin: 0; padding: 0; }
-  li { border-bottom: 1px solid var(--border); padding: 0.65rem 0; display: flex; gap: 0.75rem; align-items: baseline; flex-wrap: wrap; }
-  .date { color: var(--muted); font-size: 0.8rem; width: 5.5rem; flex-shrink: 0; }
-  .pub { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--accent); width: 6rem; flex-shrink: 0; }
-  .title-wrap { flex: 1 1 320px; min-width: 0; }
-  a.title { color: var(--fg); text-decoration: none; font-weight: 500; }
+  li { border-bottom: 1px solid var(--border); padding: 0.65rem 0; display: flex; flex-direction: column; gap: 0.3rem; }
+  .meta { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; min-width: 0; }
+  .date { color: var(--muted); font-size: 0.78rem; white-space: nowrap; flex-shrink: 0; }
+  .pub { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--accent);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 11rem; flex-shrink: 1; }
+  .title-wrap { min-width: 0; }
+  a.title { color: var(--fg); text-decoration: none; font-weight: 500; word-break: break-word; }
   a.title:hover { color: var(--accent); text-decoration: underline; }
-  .subtitle { color: var(--muted); font-size: 0.85rem; margin-top: 0.1rem; }
-  .badge { font-size: 0.7rem; padding: 0.1rem 0.5rem; border-radius: 999px; color: #fff; flex-shrink: 0; }
+  .subtitle { color: var(--muted); font-size: 0.85rem; margin-top: 0.1rem; word-break: break-word; }
+  .badge { font-size: 0.7rem; padding: 0.1rem 0.5rem; border-radius: 999px; color: #fff; flex-shrink: 0; white-space: nowrap; }
   .badge.academic { background: var(--badge-acad); }
   .badge.other { background: var(--badge-other); }
-  .badge.preview { background: var(--muted); }
+  .badge.paywalled { background: var(--badge-paywalled); }
   .empty { color: var(--muted); padding: 2rem 0; text-align: center; }
+  .controls label { display: flex; align-items: center; gap: 0.35rem; font-size: 0.85rem; color: var(--fg); white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -473,6 +633,7 @@ BROWSE_TEMPLATE = """<!DOCTYPE html>
       <option value="new">Newest first</option>
       <option value="old">Oldest first</option>
     </select>
+    <label><input type="checkbox" id="hidePaywalled" checked /> Hide paywalled</label>
   </div>
   <div class="summary" id="summary"></div>
 </header>
@@ -484,32 +645,40 @@ const q = document.getElementById('q');
 const pubSel = document.getElementById('pub');
 const catSel = document.getElementById('cat');
 const sortSel = document.getElementById('sort');
+const hidePaywalled = document.getElementById('hidePaywalled');
 const summary = document.getElementById('summary');
 
 function render() {
   const term = q.value.trim().toLowerCase();
   const pub = pubSel.value, cat = catSel.value, sort = sortSel.value;
+  let hiddenPaywalled = 0;
   let rows = POSTS.filter(p => {
+    if (p.access === 'preview') {
+      if (hidePaywalled.checked) { hiddenPaywalled++; return false; }
+    }
     if (pub && p.pub !== pub) return false;
     if (cat && p.category !== cat) return false;
     if (term && !(p.title.toLowerCase().includes(term) || (p.subtitle || '').toLowerCase().includes(term))) return false;
     return true;
   });
   rows.sort((a, b) => sort === 'old' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date));
-  summary.textContent = rows.length + ' of ' + POSTS.length + ' posts';
+  summary.textContent = rows.length + ' of ' + POSTS.length + ' posts'
+    + (hiddenPaywalled ? ' (' + hiddenPaywalled + ' paywalled hidden)' : '');
   list.innerHTML = rows.length ? rows.map(p => `
     <li>
-      <span class="date">${p.date}</span>
-      <span class="pub">${p.pub}</span>
-      ${p.category ? `<span class="badge ${p.category}">${p.category}</span>` : ''}
-      ${p.access === 'preview' ? '<span class="badge preview">preview</span>' : ''}
-      <span class="title-wrap">
+      <div class="meta">
+        <span class="date">${p.date}</span>
+        <span class="pub">${p.pub}</span>
+        ${p.category ? `<span class="badge ${p.category}">${p.category}</span>` : ''}
+        ${p.access === 'preview' ? '<span class="badge paywalled">paywalled</span>' : ''}
+      </div>
+      <div class="title-wrap">
         <a class="title" href="${p.html}" target="_blank" rel="noopener">${p.title}</a>
         ${p.subtitle ? `<div class="subtitle">${p.subtitle}</div>` : ''}
-      </span>
+      </div>
     </li>`).join('') : '<li class="empty">No posts match.</li>';
 }
-[q, pubSel, catSel, sortSel].forEach(el => el.addEventListener('input', render));
+[q, pubSel, catSel, sortSel, hidePaywalled].forEach(el => el.addEventListener('input', render));
 render();
 </script>
 </body>
@@ -582,6 +751,10 @@ def main():
     p = sp.add_parser("browse", help="build a local, offline-friendly index page")
     p.add_argument("--no-open", action="store_true", help="don't open it in the browser automatically")
     p.set_defaults(func=cmd_browse)
+
+    p = sp.add_parser("theme", help="pull each publication's real Substack styling for offline posts")
+    p.add_argument("--refresh", action="store_true", help="re-fetch even if already built")
+    p.set_defaults(func=cmd_theme)
 
     for stream in (sys.stdout, sys.stderr):
         try:

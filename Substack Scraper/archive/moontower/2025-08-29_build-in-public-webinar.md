@@ -46,7 +46,7 @@ I’ll send the zoom link to paid subs next week.
 
 For those of us still laboring, enjoy the holiday. For the post-labor class, feel free to ignore.
 
-[![](images/df5cd34812e0ae5b.png)](https://substackcdn.com/image/fetch/$s_!VYfa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffce0d654-d889-4b0c-a797-3bf0754863ad_468x285.png)
+[![](images/df5cd34812e0ae5b.png)](images/c9cadc76b98f2d5a.png)
 
 Stay groovy
 

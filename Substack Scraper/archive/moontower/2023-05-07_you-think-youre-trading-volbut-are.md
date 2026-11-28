@@ -35,13 +35,13 @@ In *[Adding My .02 To The WSB Insanity](https://moontowermeta.com/adding-my-02-t
 
 The last tweet in the side chat below is an echo of Adam Singer’s tweet at the start of this post.
 
-[![](images/0f13834ca992b990.png)](https://substackcdn.com/image/fetch/$s_!MPr6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb00ade01-ea05-4f81-8f6a-82ff08e3959a_584x785.png)
+[![](images/0f13834ca992b990.png)](images/a4805493740d4783.png)
 
 Browsing Twitter this week I saw an account announce that people have an imperative to make as much money as they want within the confines of the law.
 
 Look, [last week I admit](https://moontower.substack.com/p/90s-teens-are-out-of-place-today) I have a fast cringe reflex. Hustlers are quick to say that instead of abstaining from cringey activity, the key to your dreams is killing the cringe reflex. This is reasonable. And that’s why it’s dangerous — it’s written in the same ink as the grift manuals. It’s the raw material for collapsing the firewall known as ethics that runs along the letter of the law and its spirit. It takes but 1 second of second-order reasoning to understand this does not scale. The proverbial picture replacing 1000 words:
 
-[![](images/53feb65f07b8cff2.png)](https://substackcdn.com/image/fetch/$s_!YGiF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe2b611f-b3c7-4a8f-b14a-8f048db2c12c_500x869.png)
+[![](images/53feb65f07b8cff2.png)](images/167c447f032ac926.png)
 
 Annoyed by the profit-as-religion tweet, I crafted a thread response (because I’m childish) and the janky Twitter app failed to send it. 4x. There was 2 silver linings to my frustration:
 

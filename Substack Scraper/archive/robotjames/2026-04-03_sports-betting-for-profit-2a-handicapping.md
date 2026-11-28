@@ -280,7 +280,7 @@ first, we get final score and average bookmaker odds data for the english premie
 
 that looks like this:
 
-[![](images/d2eee45b229717a7.png)](https://substackcdn.com/image/fetch/$s_!vhyd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd0cb1c0-5588-43ba-a42d-a1f00197154c_881x375.png)
+[![](images/d2eee45b229717a7.png)](images/f29279898d15742e.png)
 
 . . .
 
@@ -317,7 +317,7 @@ we have appended our goals estimates to each row.
 
 here is how the expected home goals progressed throughout the season for four teams:
 
-[![](images/87bb9126744cc7ed.png)](https://substackcdn.com/image/fetch/$s_!G6BY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe25f3063-a03b-4832-a6e7-99d017323585_1218x580.png)
+[![](images/87bb9126744cc7ed.png)](images/2762dc4d77011371.png)
 
 it’s tight at the start because we have no data, so we’re heavily shrunk towards the averages from the previous season.
 
@@ -363,7 +363,7 @@ we want:
 
 here’s what it looks like for home goals:
 
-[![](images/47a0315dffcb921e.png)](https://substackcdn.com/image/fetch/$s_!8b9s!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0313cb8-97bd-4790-a98c-72db1efba9e3_852x528.png)
+[![](images/47a0315dffcb921e.png)](images/98e788f845be64a4.png)
 
 . . .
 
@@ -424,7 +424,7 @@ Away calibration:
 8 (1.566, 1.721] 1.630 1.474 38  
 9 (1.721, 2.55] 1.937 2.447 38`
 
-[![](images/9750a692058bddad.png)](https://substackcdn.com/image/fetch/$s_!SiXa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F99c53e51-33fb-48af-ae48-c16d1286951d_790x790.png)
+[![](images/9750a692058bddad.png)](images/4bb85ca1d5155b37.png)
 
 as before, the model clearly ranks games correctly.
 
@@ -450,7 +450,7 @@ to do this we:
 * bucket them into declies
 * plot the actual goal difference against the mean `pred_diff` for each decile
 
-[![](images/6f41a0f06c6bdc30.png)](https://substackcdn.com/image/fetch/$s_!GVOR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff589bff-161d-4239-8b51-253255a2921d_1015x584.png)
+[![](images/6f41a0f06c6bdc30.png)](images/49b7eb4d21f37309.png)
 
 this chart compares what our model *thinks should happen* vs what actually happens:
 
@@ -482,7 +482,7 @@ another view we can get is by looking at match results, instead of the score.
 
 we do the same thing, but plot the share of matches with each of the three outcomes on the y-axis instead.
 
-[![](images/e2b72b04d0d43830.png)](https://substackcdn.com/image/fetch/$s_!CK__!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f11a3e4-1110-4be4-941d-70763a71332e_650x410.png)
+[![](images/e2b72b04d0d43830.png)](images/4c473d36f2c3fe5c.png)
 
 this chart shows how match results change as the model’s prediction changes.
 
@@ -747,7 +747,7 @@ print(goal_prob_table.round(4))
 9 9 0.0000 0.0000  
 10 10 0.0000 0.0000`
 
-[![](images/b2148190aaa21866.png)](https://substackcdn.com/image/fetch/$s_!O9R0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9fb3dde0-1ef5-4382-8e4a-1cb4b5ccf73f_1003x598.png)
+[![](images/b2148190aaa21866.png)](images/bc901819e6e8809c.png)
 
 . . .
 
@@ -797,7 +797,7 @@ away_win_prob = np.triu(score_matrix, k=1).sum()    # row < col
 total_matrix_prob = score_matrix.sum()
 ```
 
-[![](images/174ebe6bd8e7ee32.png)](https://substackcdn.com/image/fetch/$s_!qz1Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa4e1ce9-e902-4479-8d39-63fca659b004_764x602.png)
+[![](images/174ebe6bd8e7ee32.png)](images/23f5f51e02eb8f29.png)
 
 the most likely scorelines for the game:
 
@@ -847,7 +847,7 @@ sum all the cases where the home score < away score.
 
 effectively we are summing the probabilities in these regions of our score matrix:
 
-[![](images/ab9f97929cac4f63.png)](https://substackcdn.com/image/fetch/$s_!0kkY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b4fe539-37dd-497d-9a7a-543a6f99d381_714x536.png)
+[![](images/ab9f97929cac4f63.png)](images/167089ec1ca83deb.png)
 
 . . .
 
@@ -869,7 +869,7 @@ draw_prob = np.trace(score_matrix)
 away_win_prob = np.triu(score_matrix, k=1).sum()
 ```
 
-[![](images/e6d80fd5a122399c.png)](https://substackcdn.com/image/fetch/$s_!V3Xx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1cb709e8-d329-483a-871a-8ca33dd0bdc0_803x489.png)
+[![](images/e6d80fd5a122399c.png)](images/402d76b9de6bb4b2.png)
 
 . . .
 
@@ -1001,7 +1001,7 @@ Total bets : 352
 Total PnL : -33.58  
 ROI : -9.5%`
 
-[![](images/82f2a3a8557a7f1c.png)](https://substackcdn.com/image/fetch/$s_!1RtZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F543d9979-d57f-4374-90b8-89dd0e8492e1_991x588.png)
+[![](images/82f2a3a8557a7f1c.png)](images/969b932243651f36.png)
 
 eh not the best.
 

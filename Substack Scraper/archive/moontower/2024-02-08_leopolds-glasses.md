@@ -29,7 +29,7 @@ First an amuse-bouche catered by ChatGPT:
 
 *Ultimately, Leopold and Loeb were sentenced to life imprisonment plus 99 years for the murder and kidnapping, respectively. Loeb was killed by a fellow prisoner in 1936, and Leopold was paroled in 1958, after serving 33 years. He moved to Puerto Rico, where he lived until his death in 1971. The case has since been the subject of numerous articles, books, and films, often cited as a grim example of crime motivated not by need or emotion but by a cold, detached intellectual curiosity.*
 
-[![](images/0555636fe205175c.webp)](https://substackcdn.com/image/fetch/$s_!yjzs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F84e978e5-685b-4069-9a7a-76a7c4d17bf7_1024x1024.webp)
+[![](images/0555636fe205175c.webp)](images/d4a5b56e1f56d1d5.webp)
 
 This will all make sense at the end of the post.
 

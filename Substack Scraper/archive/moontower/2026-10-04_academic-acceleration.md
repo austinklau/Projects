@@ -32,9 +32,9 @@ He lives in the Bay Area and told me he’s seeing more parents complaining abou
 
 In our local school district, we are finally seeing the pendulum swing the other way on math instruction. A few years ago, they got rid of “tracking” in 6th grade, forcing all kids, regardless of their interest/aptitude, into the same class. Well, the seeds of change are obvious in this survey I just filled out, as I don’t think we could have even had this conversation 5 years ago:
 
-[![](images/3020dafbaf64fd18.png)](https://substackcdn.com/image/fetch/$s_!Fbj6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F25c63082-cc7f-40cc-a403-f7ee14b5d3a5_850x1309.png)
+[![](images/3020dafbaf64fd18.png)](images/316250a520425605.png)
 
-[![](images/0b12eb5478ceef3d.png)](https://substackcdn.com/image/fetch/$s_!TeKF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1ef9095c-a44c-430f-be42-a4113e5cf309_828x1258.png)
+[![](images/0b12eb5478ceef3d.png)](images/c899e968d65b9718.png)
 
 That #7 offers choices besides “supportive” and “very supportive” tells me these 2 articles are as important as I think they are.
 
@@ -85,7 +85,7 @@ I know I’ve published a few articles on the Kelly Criterion recently, but if y
 
 🤳🏼 This is the [IG story version](https://www.instagram.com/stories/highlights/17917652670451140/)
 
-[![](images/cc5250006b0995c6.png)](https://substackcdn.com/image/fetch/$s_!UQAl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49e39a97-9660-4f8e-b305-103292fff1c6_493x493.png)
+[![](images/cc5250006b0995c6.png)](images/ffe612ab15591a3e.png)
 
 local mom friend reaction
 
@@ -102,7 +102,7 @@ I was in Houston this week for the Robinhood Summit to help with 2 sessions.
 
 Since this panel was on the “main stage” the recording is available here:
 
-[![](images/8bda8b48862bcbbb.jpeg)](https://substackcdn.com/image/fetch/$s_!yJVZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22ca721c-8e46-4abd-b541-9667abd146e2_864x1272.jpeg)
+[![](images/8bda8b48862bcbbb.jpeg)](images/107964c8d4712f97.jpeg)
 
 The kids were able to watch the live stream before school
 
@@ -118,7 +118,7 @@ The simplest way to understand the value of buying an option for directional rea
 
 If you buy a call, you do better in the large up move OR the large down move vs just buying the stock. You have more upside leverage, and if the stock craters, you only lose your premium. The tradeoff is that the option strategy underperforms owning the shares on intermediate-sized moves. That’s why we say owning an option is “long volatility” even if someone resists thinking in such admittedly abstract terms.
 
-[![](images/d9be009004cf6105.png)](https://substackcdn.com/image/fetch/$s_!3Mbw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8b654c2-933f-4874-b028-db9f08a6101b_873x462.png)
+[![](images/d9be009004cf6105.png)](images/c1e785b7c1bfcc6e.png)
 
 The chart subtracts the P/L of 100 shares from the P/L of ~2.2 calls on the 1-year 110 strike, at expiry. The calls cost $2,194 and carry the same delta as shares that cost $10,000 (100 shares of a $100 stock).
 
@@ -147,15 +147,15 @@ Finally, an analogy I didn’t make at the conference, but notice how much like 
 
 Once the RH Summit ended, I was rewarded with some nice personal moments. I took Mat Cashman to Camaraderie in the Heights area of Houston for an exceptional meal by super chef Shawn Gawle.
 
-[![](images/9c6169dcd6c3b342.jpeg)](https://substackcdn.com/image/fetch/$s_!Af4z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9626dd82-d723-423f-8b93-072db1de37f9_4080x3072.jpeg)
+[![](images/9c6169dcd6c3b342.jpeg)](images/1b2cca2d08f12f53.jpeg)
 
 Cashman is a fitting name for a trader
 
 Shawn is a friend of mine. He lived with Yinh and I for a couple of months when he first moved to SF to be the pastry chef at Saison. If you are in Houston, do not miss Camaraderie.
 
-[![](images/1ce0851ce920c7b8.png)](https://substackcdn.com/image/fetch/$s_!mwFb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F824971aa-a92a-41e5-b112-f643b284ee3b_936x720.png)
+[![](images/1ce0851ce920c7b8.png)](images/fd4a7d906652bf82.png)
 
-[![](images/05a654e8a1d7989b.jpeg)](https://substackcdn.com/image/fetch/$s_!_zxe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F36036db7-e8e0-4646-8629-b88201ceda5f_2048x1542.jpeg)
+[![](images/05a654e8a1d7989b.jpeg)](images/5dc07464fe4ac45b.jpeg)
 
 Finally getting to experience what I fully expected to live up to the hype.
 
@@ -165,19 +165,19 @@ We both played hooky and went hiking up in Fairfax (Marin County) before an exce
 
 We also did a bit of shopping in downtown San Rafael. Picked up some used vinyl at Red Devil and also went to one of the best game shops I’ve ever been in:
 
-[![](images/fa0337b0a2581731.jpeg)](https://substackcdn.com/image/fetch/$s_!8LfP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F760dc749-bc6e-4f8a-80ac-14902c7c949d_348x348.jpeg)
+[![](images/fa0337b0a2581731.jpeg)](images/4a9e5e167640346e.jpeg)
 
 This Gamescape has a shared lineage with the classic one on Divisadero in SF but the San Rafael one is much larger. Their game wall is immense and ordered from least to most complex.
 
 I picked up these 2:
 
-[![](images/e90435f9586be34f.jpeg)](https://substackcdn.com/image/fetch/$s_!mYoZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff15e1573-73c9-494d-bd33-7d0bcc33eb14_2040x1536.jpeg)
+[![](images/e90435f9586be34f.jpeg)](images/0292ab323ec2e8cf.jpeg)
 
 Acquire is one of my favorite games and while I have it already, this newer edition has irresistible plastic buildings. I must support this.
 
 Brass Birmingham has been at or near the top of the [BGG rankings](https://boardgamegeek.com/browse/boardgame) for nearly a decade, which is Nigel Richards’ level of domination. My favorite boardgame is the first edition of Brass released in 2007, but supposedly the 2018 Brass Birmingham is much better. Time to find out.
 
-[![](images/69c52ce76320ce27.jpeg)](https://substackcdn.com/image/fetch/$s_!I5wD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe9792254-4df7-40cc-bfb4-0fda05113d71_294x400.jpeg)
+[![](images/69c52ce76320ce27.jpeg)](images/d186a0d5823660b8.jpeg)
 
 2007 Brass
 

@@ -75,7 +75,7 @@ Which brings us to this week’s Money Angle, which should get a rise out of you
 
 Prediction markets are all the rage. They even played a main character role in an episode of South Park just a few weeks ago with Kalshi being specifically shouted:
 
-[![](images/f0fd928694fcf85c.png)](https://substackcdn.com/image/fetch/$s_!IWs-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e638814-4d3a-4034-9d69-62887011868e_837x466.png)
+[![](images/f0fd928694fcf85c.png)](images/2e95211d93a12f50.png)
 
 On Friday I shared a rare interview with SIG founder Jeff Yass that came out this week about prediction markets:
 

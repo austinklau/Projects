@@ -25,7 +25,7 @@ When the story was published, Ubiquiti’s stock cratered (and since recovered m
 
 Quite the “U”:
 
-[![](images/c14fecf1476b18c3.png)](https://substackcdn.com/image/fetch/$s_!ggsX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8964ace0-9573-4a6a-a1a2-98897c36bc15_1044x768.png)
+[![](images/c14fecf1476b18c3.png)](images/7ec4cec31761f84f.png)
 
 Why is it a sport story? The founder of Ubiquiti is one of the richest (and youngest) NBA owners, Robert Pera. That the NBA cares more about Ja Morant’s transgressions than the Grizzlies owner seems about American as apple pie these days. A bonus fun part of the interview was the intro section where they talk about Pera challenging the NBA’s tenacious, no-chance-he'll-take-it-easy-on-you, “grindfather”, Tony Allen to a 1-on-1 game.
 
@@ -49,7 +49,7 @@ A truly great portfolio diversifier *should* have a lousy standalone Sharpe rati
 
 Most of the post is practical in that it teaches and sets your expectations for a passive/beta allocation. But he leaves room to discuss what I’d describe as the alpha surface of the commodity complex. Places for specialists to drill down:
 
-[![](images/6bd314339276be0e.png)](https://substackcdn.com/image/fetch/$s_!5ZYv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b980f43-e0d4-4a1b-871d-71c7ee382a22_2556x1032.png)
+[![](images/6bd314339276be0e.png)](images/6acaf7acd80edac7.png)
 
 “Decent” and “awful” are not technical terms but this is clean af
 

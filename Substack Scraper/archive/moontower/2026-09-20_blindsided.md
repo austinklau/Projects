@@ -72,7 +72,7 @@ I’m watching this poor guy thinking, *don’t do it man, it’s not worth* and
 
 The comment section understands, and based on the number of “likes”, many others do too.
 
-[![](images/2c520e3c502322c1.png)](https://substackcdn.com/image/fetch/$s_!QJT5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcc41a22-316e-4fbb-a86a-2d02225587a6_586x366.png)
+[![](images/2c520e3c502322c1.png)](images/3f82e1ce230d1056.png)
 
 Anyway, I blame my kids for my embarrassment when I go to the Sphere to see Metallica with a group of guys next month and have to explain that I’ll meet them at the seats.
 
@@ -96,7 +96,7 @@ The second one applies to investing broadly. I also use the Paradox of Provable 
 
 [Alex](https://x.com/InvestmentKId) is an options trader you should follow in case he ever tweets a lot. Because he doesn’t, when he posted the question below a year ago, it got few responses. I took the liberty of posting it myself this week.
 
-[![](images/1d4c6c9e9af5330a.png)](https://substackcdn.com/image/fetch/$s_!1gGm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdfc17239-de0e-4ea1-a72c-61d7cc5c405f_603x414.png)
+[![](images/1d4c6c9e9af5330a.png)](images/87104e09aa6e63ce.png)
 
 [link](https://x.com/KrisAbdelmessih/status/2100323218930413596?s=20)
 
@@ -143,13 +143,13 @@ If you sell the straddle at $200 and buy a single share of stock, there’s no s
 
 Of course, this is but a toy problem where the call and put go to their maximum values because it’s a degenerate case of infinite time or vol. But learning how a function (an option price is just a function) behaves by observing its boundaries is good for intuition. You did this in 9th grade. Khan Academy can jog your memory:
 
-[![](images/85c71f8fbe2407b0.png)](https://substackcdn.com/image/fetch/$s_!yYp3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb60a43bc-3b6e-4c85-9316-b5122e55f2e7_853x865.png)
+[![](images/85c71f8fbe2407b0.png)](images/738844fe8815e27c.png)
 
 https://www.khanacademy.org/math/algebra2/x2ec2f6f830c9fb89:poly-graphs/x2ec2f6f830c9fb89:poly-end-behavior/a/end-behavior-of-polynomials
 
 In the real world, you can fleetingly find options that trade beyond their arbitrage values:
 
-[![](images/262f573737c6a14f.png)](https://substackcdn.com/image/fetch/$s_!C2Hb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5081f2f6-45b8-479f-8471-3ba9801c48ec_601x357.png)
+[![](images/262f573737c6a14f.png)](images/0472b1e33d2d2fa5.png)
 
 [link](https://x.com/KrisAbdelmessih/status/2100650318753341739?s=20)
 
@@ -174,7 +174,7 @@ If you want to see more examples of why option basics are so key to understandin
 
 I leave you with another pic from our family chat where my wife posted a photo of where she was walking.
 
-[![](images/1b2ccba952b8bf4b.jpeg)](https://substackcdn.com/image/fetch/$s_!heVT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcbe0e0b8-69a4-4a18-8501-f094427261b9_680x361.jpeg)
+[![](images/1b2ccba952b8bf4b.jpeg)](images/ae44f1f59f679a93.jpeg)
 
 I don’t know how many Egyptian Arabic speakers we got in the crowd but “shib-shib” is like a slipper. Mom’s weapon of choice. Apparently this is a broader thing:
 

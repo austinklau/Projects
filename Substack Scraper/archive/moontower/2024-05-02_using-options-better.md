@@ -134,7 +134,7 @@ If you fit a regression line between vol level and put skew you will see that sk
   
 IYR realized vol has been falling and since the VRP ratio has been stable that means a short vol position has the wind at its back as both the IV and RV are declining.
 
-[![](images/ba6121551dc6ca9a.png)](https://substackcdn.com/image/fetch/$s_!cgPc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6787360d-b8bf-441c-a92b-13dcf8a2664a_956x397.png)
+[![](images/ba6121551dc6ca9a.png)](images/1ce0b3d2530f595b.png)
 
 via moontower.ai
 

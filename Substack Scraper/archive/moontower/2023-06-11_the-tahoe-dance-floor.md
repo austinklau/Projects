@@ -128,7 +128,7 @@ In the 1950’s the National Forest Service introduced a particular species of s
 
 If you visit Taylor Creek in late September/early October you will see red. The fish are scattered everywhere, even in the trees. It's a smorgasbord for the local black bears who gluttonously make their way through the salmon's gathering place which doubles as a nursery and mortuary. Eating only the heads before retreating back to cover in the day, the bears are ready for the coming winter. If you arrive at the end of the spawning season (it lasts about a month) expect the odious stench of dead fish. But you will also be rewarded with the clearest waters of the year.
 
-[![](images/73921164692390e4.jpeg)](https://substackcdn.com/image/fetch/$s_!G9-N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4100d601-34dd-4b38-868c-e27fb53734ec_1512x2688.jpeg)
+[![](images/73921164692390e4.jpeg)](images/56e28825b0c4d390.jpeg)
 
 Lake Tahoe’s beauty rivals anywhere on Earth and it is right here in our backyards. Keep it blue. And if you're in Tahoe and want to do the tour let me know and I'll connect you with our guide.
 

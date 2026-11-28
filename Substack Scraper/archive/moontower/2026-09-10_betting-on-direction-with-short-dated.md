@@ -157,7 +157,7 @@ But we want to rearrange this into the form for turning the collar, which we wil
 
 If you prefer a visual, this graphic shows what option position you’d need at each strike to create a synthetic stock position, call spread, or collar, respectively. Notice how owning a collar (long put/short call) + a synthetic stock position gives you a long call spread!
 
-[![](images/7697c43fc4f0d7b6.png)](https://substackcdn.com/image/fetch/$s_!yXME!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54b3ccde-947f-498f-b7d6-81133cafda38_2000x1180.png)
+[![](images/7697c43fc4f0d7b6.png)](images/8cb11df970f8373a.png)
 
 You can prove equivalence by inventing prices for the options and the stock and comparing p/l at expiration under different stock prices for the call spread versus the package of a synthetic + collar.
 
@@ -177,7 +177,7 @@ At 10:03 ET in the morning, the stock was $347.87.
 
 Take the 340/355 call spread so the stock is near the midpoint.
 
-[![](images/3f0e78f92beb1e3c.png)](https://substackcdn.com/image/fetch/$s_!g2iF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e691ad8-4403-4a38-a31d-636ef924e2d6_753x319.png)
+[![](images/3f0e78f92beb1e3c.png)](images/77546250f4d7ce85.png)
 
 The 340 call mid is $10.20, and we’ll say the 355 call is $2.70, yielding a mid-market call spread price of $7.50.
 
@@ -195,7 +195,7 @@ The key is that the market price of the 340/355 call spread is obscured because 
 
 The difference in width between ITM and OTM options is a regularity:
 
-[![](images/03b59c60a4134e13.png)](https://substackcdn.com/image/fetch/$s_!E6Oi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F34979ade-f74a-4f06-81ec-f26256302d6f_760x318.png)
+[![](images/03b59c60a4134e13.png)](images/5c37341dd861ef51.png)
 
 The call spread value implied by the collar is almost 50% tighter.
 
@@ -210,7 +210,7 @@ While this claim is reasonable, it’s more like establishing what a “neutral�
 
 From there, we used knowledge of put-call parity to allow us to see market pricing based on the most liquid legs.
 
-[![](images/a5046116373644d0.png)](https://substackcdn.com/image/fetch/$s_!rrin!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b76ebfa-6be4-4ff8-b3d7-5746346dbe1c_1018x780.png)
+[![](images/a5046116373644d0.png)](images/c0f87a0020e6fed9.png)
 
 A long call spread (either an actual call spread or the synthetic one) is a bullish directional trade with the downside capped to the premium and the upside capped to the strike distance minus the premium. If you buy a $ 15-wide call spread for $7 you risk $7 to make $8.
 
@@ -218,13 +218,13 @@ But it’s worth remembering that this proposition represents the extremes and �
 
 We can see that in the table of snapshots above, but here’s another view:
 
-[![](images/6f46aba7c10d3c4f.png)](https://substackcdn.com/image/fetch/$s_!MRZL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F488ad928-e6f4-48c9-b421-019384b80bdd_754x589.png)
+[![](images/6f46aba7c10d3c4f.png)](images/33e3b24e0eaf2ced.png)
 
 While the synthetic call spread has a tighter market, that doesn’t change the fact that it’s the same type of risk. The actual call spread and its synthetic version track each other all day (separated by a financing wedge deriving from the fact that the synthetic call spread is discounted because it requires financing a long stock position for a couple days).
 
 But instead of a time series, let’s view the spread value vs the stock price as a scatterplot.
 
-[![](images/5a037e8889357138.png)](https://substackcdn.com/image/fetch/$s_!sWH5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F19884b0b-7267-40bc-ac00-d927fba3a397_1006x672.png)
+[![](images/5a037e8889357138.png)](images/4209be4b2ea0c289.png)
 
 Things to notice:
 
@@ -247,11 +247,11 @@ Divide a call spread by its width, and you get the market’s odds that the stoc
 
 Examples of various spreads and the risk-neutral probabilities they imply:
 
-[![](images/49052465b3a53996.png)](https://substackcdn.com/image/fetch/$s_!pezY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62edde84-b695-433f-96b7-c2de8af861b9_1017x318.png)
+[![](images/49052465b3a53996.png)](images/05736468b9f2e546.png)
 
 Going back to our friend the 340/355 call spread, we can look at the prices the way you might look at prediction market prices, as probabilities:
 
-[![](images/3f712b5521d5dc23.png)](https://substackcdn.com/image/fetch/$s_!qPud!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1fdd13e1-46a8-4c30-a0d0-9f171f4d76f1_1020x358.png)
+[![](images/3f712b5521d5dc23.png)](images/0295112765fd2494.png)
 
 Lifting the direct offer, you need to be right about the stock expiring above the midpoint 51.3% of the time to break even.
 
@@ -341,7 +341,7 @@ Now say you think there’s a 70% chance TSLA closes above $347.50 on Friday:
 
 Forty percent of the bankroll at full Kelly. Half is 20%, quarter is 10%.
 
-[![](images/7f58923b98011d58.png)](https://substackcdn.com/image/fetch/$s_!bAH_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf7e22ec-1621-4750-bbb0-33f19e9cb917_1024x456.png)
+[![](images/7f58923b98011d58.png)](images/5f55057cca5bd9fa.png)
 
 **A note on execution**
 
@@ -384,7 +384,7 @@ Say you think it’s 45% to expire greater than $355:
  `= 0.45 − 0.240`  
  `= 0.210 → full Kelly is 21% of bankroll`
 
-[![](images/fc4241805da0566d.png)](https://substackcdn.com/image/fetch/$s_!_Fif!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71748257-644f-4f6d-8390-5ecbf11c9f01_1023x438.png)
+[![](images/fc4241805da0566d.png)](images/df6e7c6af8cc059f.png)
 
 From the table, we see the 30% row is negative, which is the formula telling you don’t bet.
 

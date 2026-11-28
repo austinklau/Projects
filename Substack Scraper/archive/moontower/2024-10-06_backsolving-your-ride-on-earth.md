@@ -59,7 +59,7 @@ The greatest freedom is to be easy to please. You know someone who is high maint
 
 There is someone out there who thinks they are outscoring you while you are blissfully unaware of the sport they’re playing. Jordan invented fake rivals tactically. Consciously. Some people create them to protect their egos and choices unconsciously.
 
-[![My absolute favorite line from Mad Men (and possibly any TV show) : r/madmen](images/b878558093b201eb.png "My absolute favorite line from Mad Men (and possibly any TV show) : r/madmen")](https://substackcdn.com/image/fetch/$s_!WVeA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9f45f50-8709-45b3-b01b-648920095673_500x562.png)
+[![My absolute favorite line from Mad Men (and possibly any TV show) : r/madmen](images/b878558093b201eb.png "My absolute favorite line from Mad Men (and possibly any TV show) : r/madmen")](images/8fdce74743e69305.png)
 
 The lyrics to this song have always been goated:
 
@@ -105,7 +105,7 @@ I’ve been messing with Google’s [NotebookLM](https://notebooklm.google/) thi
 
 ☕Aside: This NotebookLM thing is pretty cool. You can upload up to 50 links/books/papers/video/documents and it will synthesize briefings and study guides from all the material. You can spar with it. Ask it questions. I fed it a book and asked it to surface all the paradoxes and ironies in the authors’ arguments and it pointed out several thoughtful contradictions. I gave it my Q3 review post from Wednesday and [had it turn it into a conversational podcast](https://notebooklm.google.com/notebook/f02cd1de-bd1d-4e07-beb9-5fba1b7d6d05/audio). It even did a solid job of pronouncing my name. You can just give it Wikipedia articles and have it materialize the content into an audio interview. Andrej did this and uploaded the episodes to Spotify.
 
-[![](images/44cdb64033f7d580.png)](https://substackcdn.com/image/fetch/$s_!XlaI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc151a66c-1df4-4de1-b24d-3cc500753b82_461x594.png)
+[![](images/44cdb64033f7d580.png)](images/7a16aaa8390a1314.png)
 
 https://x.com/karpathy/status/1841594123381571863
 

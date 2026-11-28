@@ -22,7 +22,7 @@ I’ve recently been cross-posting my writing on how this works on X since they�
 * A lot of people (and bots) are boosting these. I am treating these releases as a spaced repetition exercise for long-time readers. Analytics show very high engagement so X must be signal-boosting them. This is a 1-year chart. The recent spike is Articles:
 ```
 
-[![](images/a1efff0b9b800e2d.png)](https://substackcdn.com/image/fetch/$s_!qAU0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc4c794f-266c-4415-8b99-673b402d201b_724x330.png)
+[![](images/a1efff0b9b800e2d.png)](images/b163e44c4fc768cb.png)
 
 ```
 A lot of people cry about the growth of Articles longform on X but twitter is a long way from the community it used to be anyway, so don’t really care as much if I’m burning the house for warmth in the eyes of diehards. Although I don’t think I am since the reason I came to twitter in the first place was to find stuff to read and learn not hot takes. It's different things to different people and when they suppressed Substack it shifted the appeal for me. This is some re-alignment, albeit on their terms. Fine. It's a reasonable negotiation.
@@ -137,7 +137,7 @@ To give volga its due, we should zoom in on Monday when Feb SLV vol ripped highe
 
 We’ll look at a call nearly 14% OTM with less than a month til expiry.
 
-[![](images/c3e32af023e21985.png)](https://substackcdn.com/image/fetch/$s_!6NbQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffaa29bd2-2fa5-4a58-8eba-3debc623c1fc_338x288.png)
+[![](images/c3e32af023e21985.png)](images/a0609c4103591927.png)
 
 The $1.33 of hedged option p/l for that call is only partially explained by the initial vega of .033 and a vol change of 26 points. The difference could be explained by the fact that the average vega of the call as vol (and stock) increased was probably closer to .05.
 

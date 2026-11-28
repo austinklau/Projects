@@ -21,7 +21,7 @@ More educational stuff today, much of which you can share with your kids or just
 
 Last Monday night, I taught a group of kids (and parents) from the neighborhood and [social club](https://moontowermeta.com/i-swear-its-not-old-school/) a trading game as well as exercises to demonstrate how confirmation bias is always lurking even when a topic isn’t emotional. I also gave them some quizzes which never fail to demonstrate how overconfident we are.
 
-[![](images/b05102607691afc2.jpeg)](https://substackcdn.com/image/fetch/$s_!rudZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F999bbdc5-7202-4993-b1ff-c64941ba59b2_680x512.jpeg)
+[![](images/b05102607691afc2.jpeg)](images/7ce8dfa350caccfb.jpeg)
 
 being a bad health role model
 
@@ -68,11 +68,11 @@ Give them the link to try to test their calibration at home:
 
 I shared my results. If anything they show caution — which tracks…my biggest risk as a trader was not that I was gonna blow up, but I wouldn’t maximize because I was always paranoid about what I didn’t know. That’s no excuse of course, it’s just diagnosis.
 
-[![](images/0baf7706b9d0c6d2.png)](https://substackcdn.com/image/fetch/$s_!SfFY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33eb65e1-d741-4669-ba74-3f2fa4dbc6f6_656x869.png)
+[![](images/0baf7706b9d0c6d2.png)](images/ded10b782c50f02b.png)
 
 Evergreen:
 
-[![](images/6681fd21307250e1.png)](https://substackcdn.com/image/fetch/$s_!xiQY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd1654504-1f22-4a73-a29e-839b023d8dbe_1200x480.png)
+[![](images/6681fd21307250e1.png)](images/f3faf3d7e4d5fdca.png)
 
 Targeting adults…
 
@@ -120,7 +120,7 @@ You can try it yourself. There’s probably no easier way to learn the concept t
 
 📈[Delta Hedging Simulator](https://gemini.google.com/share/f34193af10d7)
 
-[![](images/7c6fe5b93ec2954a.png)](https://substackcdn.com/image/fetch/$s_!pIAE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffadd1c5-934f-4299-80c9-354de6a2844d_832x1045.png)
+[![](images/7c6fe5b93ec2954a.png)](images/6a7f5a67351b5d5f.png)
 
 ## From My Actual Life
 

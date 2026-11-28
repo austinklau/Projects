@@ -35,7 +35,7 @@ i’ve hinted about them for years on twitter.
 
 today i’m going to show you explicitly what they are and how to trade them.
 
-[![](images/c6762a579141fd5b.png)](https://substackcdn.com/image/fetch/$s_!5up4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F130f6e79-7ef9-43ed-ab56-bbeec9d39a9f_1033x553.png)
+[![](images/c6762a579141fd5b.png)](images/446e3875b5889342.png)
 
 rj's trading for dickheads is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
 
@@ -43,7 +43,7 @@ rj's trading for dickheads is a reader-supported publication. To receive new pos
 
 all of these trades basically look like this
 
-[![](images/fc5ba173ff67835e.png)](https://substackcdn.com/image/fetch/$s_!PIga!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F390479ad-b7bf-4c28-924a-bfda06937ff4_692x463.png)
+[![](images/fc5ba173ff67835e.png)](images/8c76c258146e5106.png)
 
 ...
 
@@ -127,7 +127,7 @@ if TLT MTD > SPY MTD, go long SPY the next trading day
 
 hold until the end of the month
 
-[![](images/aee1521d69546f65.png)](https://substackcdn.com/image/fetch/$s_!-CK_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb21bb470-dec1-4e29-8111-25d66f2c9f4d_1223x492.png)
+[![](images/aee1521d69546f65.png)](images/ea5c40882e2a85a0.png)
 
 none of this is brain surgery.
 
@@ -143,11 +143,11 @@ you just wanna be long the shit that people are probably rebalancing into toward
 
 now i’m going to show you two more similar ideas. you can trade all of these by hand easily using websites like tradingview.
 
-[![](images/e5c6c5ac73779540.png)](https://substackcdn.com/image/fetch/$s_!HNdm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F07902896-034d-480b-af00-e0d532e234f2_1207x495.png)
+[![](images/e5c6c5ac73779540.png)](images/5377a8152c3f518b.png)
 
-[![](images/48f4f39f89bab2ac.png)](https://substackcdn.com/image/fetch/$s_!RHZG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c1099a1-5252-4abf-abbc-f9de7ea4ee59_1201x492.png)
+[![](images/48f4f39f89bab2ac.png)](images/54696670dabe4586.png)
 
-[![](images/c6762a579141fd5b.png)](https://substackcdn.com/image/fetch/$s_!5up4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F130f6e79-7ef9-43ed-ab56-bbeec9d39a9f_1033x553.png)
+[![](images/c6762a579141fd5b.png)](images/446e3875b5889342.png)
 
 you can get 20% off an annual subscription to this beautiful life altering newsletter here: <https://robotjames.substack.com/8d04d3e1>
 
@@ -168,7 +168,7 @@ here is a really simple one.
 * if log(spy\_price / tlt\_price) is below it’s moving average, be long spy
 * if it’s above its moving average, be long tlt
 
-[![](images/f36f6772a4628624.png)](https://substackcdn.com/image/fetch/$s_!mZdM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F93030cf8-199f-4f63-a085-a33ae6be32b6_1191x494.png)
+[![](images/f36f6772a4628624.png)](images/b8858f0d1c02a0ae.png)
 
 you can do this really easily by eyeball in tradingview.
 
@@ -188,7 +188,7 @@ this adds buying pressure at the end of the month.
 
 and, cos this isn’t based on anything real or fundamental, this tends to revert at the start of the month.
 
-[![](images/f7a7572766d8a748.png)](https://substackcdn.com/image/fetch/$s_!HiV4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F970474ff-6675-4cfd-8b1a-b565d48a9c05_511x338.png)
+[![](images/f7a7572766d8a748.png)](images/689afecc522533f1.png)
 
 so the simple dumb thing works really well.
 
@@ -196,7 +196,7 @@ so the simple dumb thing works really well.
 * reverse to short TLT on the last close of the month
 * hold that short for the first 5 trading days of the next month.
 
-[![](images/74eda25d5e79e886.png)](https://substackcdn.com/image/fetch/$s_!KRv1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51396cd3-f8f5-4bfd-ab75-6c497911f3ce_1200x479.png)
+[![](images/74eda25d5e79e886.png)](images/4c82713663792dce.png)
 
 . . .
 
@@ -204,7 +204,7 @@ so the simple dumb thing works really well.
 
 stick all these simple trades together and it looks very attractive.
 
-[![](images/c6762a579141fd5b.png)](https://substackcdn.com/image/fetch/$s_!5up4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F130f6e79-7ef9-43ed-ab56-bbeec9d39a9f_1033x553.png)
+[![](images/c6762a579141fd5b.png)](images/446e3875b5889342.png)
 
 nothing complicated.
 

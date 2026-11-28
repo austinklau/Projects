@@ -16,7 +16,7 @@ Friends,
 
 Last month H&R Block (NYSE: HRB) sold off hard on AI fears.
 
-[![](images/8d9696848a350f33.png)](https://substackcdn.com/image/fetch/$s_!Y87c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47ff4b5c-489c-4901-a750-9de3ca0948df_1047x759.png)
+[![](images/8d9696848a350f33.png)](images/72b22658567d1106.png)
 
 Implied volatility soared to a new 1-year high.
 
@@ -45,7 +45,7 @@ For as long as I can remember, I’ve heard that there are many retailers that m
 
 I never thought about how a company like HRB would also have extremely lumpy earnings. HRB’s fiscal year ends June 30. FQ3 (Jan–Mar) and FQ4 (Apr–Jun) together account for roughly 90% of annual revenue. FQ3 alone, peak tax season, is about 60% while FQ1 (Jul–Sep) is a rounding error.
 
-[![](images/6bb64ecd2a057ce8.png)](https://substackcdn.com/image/fetch/$s_!hlig!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F18d81b78-c8f2-4b19-a4da-52d2fa2a55d8_1818x824.png)
+[![](images/6bb64ecd2a057ce8.png)](images/d8e2c029c4dcb231.png)
 
 Revenue has been stable around $3.4B since recovering from a 2022 restructuring. Net income sits around $554M. EPS has grown from $3.08 to $3.51 over the last few years despite flat earnings (shrinking share count).
 
@@ -55,20 +55,20 @@ The natural question: does the stock’s realized volatility reflect this extrem
 
 I computed 20-day realized volatility (annualized) for HRB from 2016–2025 and broke it out by calendar month. I used SPY and IWM as control groups.
 
-[![](images/ddc93c41c25875bd.png)](https://substackcdn.com/image/fetch/$s_!oWVj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72143605-4fa8-4ca8-9266-74d1aa339e12_1904x1664.png)
+[![](images/ddc93c41c25875bd.png)](images/7687e09dc71f7c7f.png)
 
 The green-shaded bands are tax season. I only show that chart for larger context but I find it hard to see clearly in that view.
 
 Instead, I will show charts with more granular groupings with the observations that pertain to each.
 
-[![](images/399492e8e21fc85d.png)](https://substackcdn.com/image/fetch/$s_!UwAK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d77547a-fbae-40a6-be8d-9440f54e5ae0_2144x824.png)
+[![](images/399492e8e21fc85d.png)](images/8846ace2818a8384.png)
 
 * Not suprising, but HRB’s median RV20 runs about 10 to 20 points above IWM in every month. This stock is always noisier than the market.
 * The most excess vols occur in May/Jun, Sep, Nov/Dec. This makes sense. Earnings are reported in Feb, May, Aug, Nov and the subsequent realized vol is much higher than non-earnings months.
 
 What about March? This one is curious. Perhaps there are possibly real-time tea leaves that fundamental PMs might look at during the heart of tax prep that can lead them to trade. Or maybe this is when analysts write about tax season. For now it’s a puzzling observation.
 
-[![](images/f2781f5c67b05b42.png)](https://substackcdn.com/image/fetch/$s_!t3La!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffca50035-cb55-4aa9-bb37-c36f639a9d75_1664x824.png)
+[![](images/f2781f5c67b05b42.png)](images/84fbefc4b166ba3f.png)
 
 The IQR band widens in June, Sep, and Dec meaning not only is the ratio higher, but the *variance of the ratio* is higher. More uncertainty about the uncertainty. Dec isn’t explained by earnings, so that’s another strange observation to note.
 
@@ -86,7 +86,7 @@ For 10 years of data, if you compute 20d trailing RV for each day in the month y
 
 Instead of totally putting the breaks on a statistical output, I was curious how Claude would deal with this.
 
-[![](images/be68a5f0a8b3188c.png)](https://substackcdn.com/image/fetch/$s_!RAcz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42bd63ee-8ab0-4f83-95a3-0c3064791dfd_2624x824.png)
+[![](images/be68a5f0a8b3188c.png)](images/2de2e9ab65470f5b.png)
 
 ### 
 
@@ -97,9 +97,9 @@ Instead of totally putting the breaks on a statistical output, I was curious how
 
 Finally, we use a heatmap to look under the surface. We can visually inspect trends or outliers, and can even be a launch point for specific inquiries like “Gee, what happened in Spring of 2020?”
 
-[![](images/571157dad9feb651.png)](https://substackcdn.com/image/fetch/$s_!sDVA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2661ff42-6714-4ff6-bc9b-66ac7701b479_1718x704.png)
+[![](images/571157dad9feb651.png)](images/e26230e00a909d70.png)
 
-[![](images/6de33375b9907b0b.png)](https://substackcdn.com/image/fetch/$s_!ryHE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fafc9f7-1ceb-4ef7-8f63-56d053f40075_1721x704.png)
+[![](images/6de33375b9907b0b.png)](images/c881f52e7989cd64.png)
 
 The first chart, which doesn’t control for IWM, shows the impact of Covid. The second chart invites you to say, “Let’s toss 2016 and 2017, and see how the seasonality would reveal itself”. Small sample size, but May through Sep, Nov and Dec do seem more volatile.
 
@@ -119,9 +119,9 @@ It pulls data from yfinance, computes 20-day realized vol, and generates all the
 
 It also partitions return analysis by month. Example charts:
 
-[![](images/b900c1d138e67fd9.png)](https://substackcdn.com/image/fetch/$s_!QMsF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc5c643a-6cdb-4ce9-9841-5912b1414dca_2144x824.png)
+[![](images/b900c1d138e67fd9.png)](images/c9d13ccc918caf38.png)
 
-[![](images/ffbcbb105ae4e84f.png)](https://substackcdn.com/image/fetch/$s_!ikWS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd31fafb2-2dab-460a-9d0b-bf2b834b8683_1904x944.png)
+[![](images/ffbcbb105ae4e84f.png)](images/27f7d7664dd64a53.png)
 
 I didn’t go into that here since my bias is that seasonal features of volatility are more reliable than return seasonality, but you’re free fork it and play around.
 
@@ -137,11 +137,11 @@ I forked and modified the notebook into one more tuned for ETFs (for example, it
 
 The US Natural Gas Fund (UNG) regales us with its wildly seasonal behavior:
 
-[![](images/7a8aa4697698bca1.png)](https://substackcdn.com/image/fetch/$s_!eti7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa603292f-e2f5-4565-b9c7-1486deced82b_1664x824.png)
+[![](images/7a8aa4697698bca1.png)](images/db18fc9a97ca6f0b.png)
 
-[![](images/ff912fda8ce7ae50.png)](https://substackcdn.com/image/fetch/$s_!OQNx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F66dd9caf-797a-4e81-bd05-031f06a517ce_787x657.png)
+[![](images/ff912fda8ce7ae50.png)](images/083b56d1ec44b567.png)
 
-[![](images/c571f799b081d2b5.png)](https://substackcdn.com/image/fetch/$s_!m-AX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d87d3da-cd6f-4df5-b895-c0db6d5b7d22_1723x824.png)
+[![](images/c571f799b081d2b5.png)](images/b77fd3e5a2a61205.png)
 
 Go run it on WEAT.
 

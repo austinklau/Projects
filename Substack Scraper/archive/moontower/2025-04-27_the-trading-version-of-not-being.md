@@ -87,13 +87,13 @@ It’s a history lesson and an inquiry into what might be relevant or not from p
 
 I replaced my IBIT shares into long calls when BTC vol got crushed this week while selling my VIX futures which held up quite well on the equity rally, a possibility I suggested when I explained that the elevated but also flat term structure of VIX suggested vol was here to stay in 2025. From *[vol speed round](https://moontower.substack.com/p/vol-speed-round)*:
 
-[![](images/f6d846d35cca801d.png)](https://substackcdn.com/image/fetch/$s_!XwG9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F303f4fdd-4fb8-4de8-be88-25c182846991_970x934.png)
+[![](images/f6d846d35cca801d.png)](images/1c120bb1913003a4.png)
 
 As I was looking at IBIT I thought I’d share a habit I picked up from distant past of ETF arbitrage — estimating the prem/discount baked into the ETF price I’m about to trade:
 
 1. Go to the [IShares web page](https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf) to grab 3 values (highlighted)
 
-[![Image](images/38806909caa42ff3.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!lxTC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffb41eb6-f271-49ce-86e1-2b5906934ea8_680x520.jpeg)
+[![Image](images/38806909caa42ff3.jpeg "Image")](images/152393bf09a4473c.jpeg)
 
 2. Enter them in my spreadsheet to compute the ratio of NAV to BTC price. The cells with the box around them are via the previous close values. I then apply the fair ratio to the live BTC price compute IBIT’s live premium or discount.
 

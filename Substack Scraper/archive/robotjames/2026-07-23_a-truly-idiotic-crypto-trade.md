@@ -23,7 +23,7 @@ i’m going to show you a crypto trade that is so silly you might not believe it
 
 but i promise you it’s real.
 
-[![](images/2ce47c332e72a7f7.png)](https://substackcdn.com/image/fetch/$s_!q-qW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d0cf809-058b-4aae-a572-7c6cc75d8119_697x463.png)
+[![](images/2ce47c332e72a7f7.png)](images/6d7514a08a83f2f5.png)
 
 rj's trading for dickheads is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
 
@@ -51,7 +51,7 @@ whoops.
 
 it went up 700%
 
-[![Facebook, Twitter o Tweeter, questo è il dilemma! - traderpedia](images/a9d15221004c71c4.png "Facebook, Twitter o Tweeter, questo è il dilemma! - traderpedia")](https://substackcdn.com/image/fetch/$s_!3lG4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63c4d239-fce3-480a-abbe-e519d7fdb9eb_646x457.png)
+[![Facebook, Twitter o Tweeter, questo è il dilemma! - traderpedia](images/a9d15221004c71c4.png "Facebook, Twitter o Tweeter, questo è il dilemma! - traderpedia")](images/4fb5f6745e992d68.png)
 
 . . .
 
@@ -61,7 +61,7 @@ whoops.
 
 it went up over 6000%
 
-[![Zakaj nam Elon Musk pravi, da naj uporabljamo Signal? - SmartNinja šola ...](images/ec2d0af00047180a.png "Zakaj nam Elon Musk pravi, da naj uporabljamo Signal? - SmartNinja šola ...")](https://substackcdn.com/image/fetch/$s_!iGJ2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd0f803c-44a3-49a8-b710-1ead799925bf_1342x1104.png)
+[![Zakaj nam Elon Musk pravi, da naj uporabljamo Signal? - SmartNinja šola ...](images/ec2d0af00047180a.png "Zakaj nam Elon Musk pravi, da naj uporabljamo Signal? - SmartNinja šola ...")](images/919331ae6be551ba.png)
 
 . . .
 
@@ -109,7 +109,7 @@ here’s an example...
 
 most crypto exchanges display the change in price of an asset over the last 24h **everywhere.**
 
-[![](images/89c90a3d7c231829.png)](https://substackcdn.com/image/fetch/$s_!JAX1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb235e049-1ab8-447c-92f2-20becc40d153_1267x830.png)
+[![](images/89c90a3d7c231829.png)](images/4e07e278ca423a0c.png)
 
 changes in this number drive predictable (irrational) trader behaviour.
 
@@ -135,7 +135,7 @@ as i’m writing this, BNB is showing -0.25% 24h return.
 
 that calculation is represented by the yellow arrow on the chart here
 
-[![](images/56c147c74a85af8c.png)](https://substackcdn.com/image/fetch/$s_!DBYY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52d8f213-d9b1-4c0a-bbb3-a29c73ded8e0_617x405.png)
+[![](images/56c147c74a85af8c.png)](images/d415d0c0f43068d3.png)
 
 as time passes, that yellow line is gonna shift to the right.
 
@@ -143,7 +143,7 @@ the market went up from the starting point of our arrow.
 
 so we know that, all things being equal, the 24h return is going to look worse over time.
 
-[![](images/70bdb2045275630e.png)](https://substackcdn.com/image/fetch/$s_!B9K_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff37f2927-8f65-4029-94b8-84cd43fc0bd2_610x403.png)
+[![](images/70bdb2045275630e.png)](images/53118ed7fa71961d.png)
 
 . . .
 
@@ -153,7 +153,7 @@ our starting price gets more attractive *(from the point of view of the 24h retu
 
 so, all things being equal, the 24h return is going to look better over time.
 
-[![](images/c17cf65f16419d68.png)](https://substackcdn.com/image/fetch/$s_!1-Xc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1548a00-8453-4852-9bfa-eb9a0e93b826_628x402.png)
+[![](images/c17cf65f16419d68.png)](images/9c08fd23fa50f13d.png)
 
 . . .
 
@@ -177,7 +177,7 @@ for each non-stablecoin usdt-perp on binance we:
 * find the biggest green candle, and short the thing 24 hours later, closing an hour later
 * find the biggest red candle, and long the thing 24h later, closing after an hour
 
-[![](images/84934b503f53f8a4.png)](https://substackcdn.com/image/fetch/$s_!1phi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7543742d-f4dc-4a41-a448-a86a27f0d3fc_703x442.png)
+[![](images/84934b503f53f8a4.png)](images/9c3cf5e82ad0eee4.png)
 
 . . .
 
@@ -209,7 +209,7 @@ i’ll show you a simple strategy that you can trade with any simple screener an
 
 it would have traded 607 times over the last 4 years and made over 900% return on initial capital if you bet full stack on each bet.
 
-[![](images/f39ef3cf41de7d7a.png)](https://substackcdn.com/image/fetch/$s_!KWEw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa011a86-6b5f-4a39-859e-e2aec5e387d6_709x439.png)
+[![](images/f39ef3cf41de7d7a.png)](images/5320e12ae9d66e3a.png)
 
 . . .
 
@@ -248,7 +248,7 @@ to see if we’re on the right track we will, for each symbol, for the past 24 h
 
 it looks like this. . .
 
-[![](images/55c1a0d6e951d79d.png)](https://substackcdn.com/image/fetch/$s_!RI48!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F616fd433-7cf0-451c-b3c3-089c3d190fd2_691x455.png)
+[![](images/55c1a0d6e951d79d.png)](images/370e4650992e4895.png)
 
 that’s an obvious and clear effect.
 
@@ -258,7 +258,7 @@ as an individual manual trader you want to be selective.
 
 you want to go after the really unusually massive moves.
 
-[![](images/4bd966aad2c27bd1.png)](https://substackcdn.com/image/fetch/$s_!uoTH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ca3ada9-638d-44f3-b11f-bc4af09864e7_600x373.png)
+[![](images/4bd966aad2c27bd1.png)](images/7b8f770bf6802386.png)
 
 that means that you’re only taking the really juicy trades *(and are more likely to be able to cover your trading costs.)*
 
@@ -281,7 +281,7 @@ here’s an example simulation:
 
 *. . .*
 
-[![](images/2ce47c332e72a7f7.png)](https://substackcdn.com/image/fetch/$s_!q-qW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d0cf809-058b-4aae-a572-7c6cc75d8119_697x463.png)
+[![](images/2ce47c332e72a7f7.png)](images/6d7514a08a83f2f5.png)
 
 *looks alright, huh?*
 

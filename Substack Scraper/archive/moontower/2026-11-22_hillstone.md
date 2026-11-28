@@ -104,7 +104,7 @@ No matter what you think, today’s sponsor has something for ya…
 
 *Paid partnership with GraniteShares*
 
-[![](images/49c6de5deca8d88a.png)](https://substackcdn.com/image/fetch/$s_!eL4x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11d330de-0615-4678-af01-8c272595b3d8_600x300.png)
+[![](images/49c6de5deca8d88a.png)](images/c78233607273bb3a.png)
 
 **Long or short Anthropic at 2x. Coming soon.**
 
@@ -122,7 +122,7 @@ Coming soon to your trading apps.
 
 [Learn about AIL and ANS](https://graniteshares.com/anthropic-leveraged-etfs/?utm_source=moontower&utm_medium=newsletter&utm_campaign=anthropic)
 
-[![](images/3ace773178cb7d01.jpeg)](https://substackcdn.com/image/fetch/$s_!b0YP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14b9f089-62fa-4c93-831a-dead9fb54a3f_1200x628.jpeg)
+[![](images/3ace773178cb7d01.jpeg)](images/d30697a485b151bd.jpeg)
 
 *Disclaimer: The fund does not invest in the underlying stock. Investment in these funds is not an investment in the underlying stock. Investment in these ETFs involve significant risk and are a short-term trading vehicle. Please go through the Prospectus and risk information before investing. Funds are distributed by ALPS Distributors, Inc. For important risk disclosures, learn more at https://graniteshares.com/*
 
@@ -146,7 +146,7 @@ If you weren’t already discouraged at the prospect of predicting returns, this
 
 [Brett](https://x.com/FundamentEdge/status/2123133584966041919?a=G_nbz73XZUzwD6nN1ns&s=20):
 
-[![](images/715955acd8aec07e.png)](https://substackcdn.com/image/fetch/$s_!-h9N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7603e09-6a0d-4b5e-b4ae-4e8f98effc44_670x660.png)
+[![](images/715955acd8aec07e.png)](images/b1a32fc43a9ab1c8.png)
 
 But man, that’s a lot of dowdy throat-clearing.
 
@@ -172,7 +172,7 @@ Two extremes bracket what happens at real companies:
 
 **SPX metrics**
 
-[![](images/d39afaea240d3503.png)](https://substackcdn.com/image/fetch/$s_!p8ZC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef61bca6-9cac-4c5d-95e8-5fa4d4991931_2000x504.png)
+[![](images/d39afaea240d3503.png)](images/068db946cf30a055.png)
 
 The payout is inferred by what we can observe which is the actual dividend yield realized. The SPX dividend yield is about 1%, which represents about ~20% of earnings.
 

@@ -101,7 +101,7 @@ That means you get to keep the full $1 million.*
 
 I noted on Wednesday that COIN 6-12m vols looked low for someone who was willing to hold a straddle.
 
-[![](images/26415f972513a9c3.jpeg)](https://substackcdn.com/image/fetch/$s_!XNAC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42b5f767-de91-4cf8-837d-a11c4c343cc3_1200x800.jpeg)
+[![](images/26415f972513a9c3.jpeg)](images/6c2eb0871770ebda.jpeg)
 
 If you recall [I bought the Dec COIN straddle](https://youtu.be/QZPM1Azv1PM) a couple months back in small size…I kicked it out when vols roofed everywhere but it would have been nice to have them on this week’s sharp reaction to SP500 inclusion but I didn’t buy them back after vols calmed down again. They are still sitting there cheap, but I’m all ears for dispersion traders to tell me how vols in a name tend to behave after addition to SP500. We were discussing this in the Discord and the conversation veered into the general topic of index correlation.
 
@@ -132,7 +132,7 @@ I’ll just share what I wrote about implied correlation skew which was in conte
 
 A month ago everything was smushed to the right in the 100th percentile with steeply inverted (ie descending term structures). There’s been a lot of normalization and term structures generally ascending once again although UNH is steeply inverted as might expected.
 
-[![Image](images/24e4f74486501dfb.png "Image")](https://substackcdn.com/image/fetch/$s_!VitZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3571a73a-e85e-43b8-93ad-274c0ec54a61_2170x952.png)
+[![Image](images/24e4f74486501dfb.png "Image")](images/b305ade721558149.png)
 
 ### From My Actual Life
 
@@ -173,11 +173,11 @@ That said, they are selling a wider variety of 3D printed items and now scheming
 
 I’m 10-20 on getting a phone call from school before the last day (settling to 100).
 
-[![](images/02e14588b4aafb94.jpeg)](https://substackcdn.com/image/fetch/$s_!Pr-w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53882cec-e544-4545-bcd6-06b10092c17e_680x512.jpeg)
+[![](images/02e14588b4aafb94.jpeg)](images/089c44ae2e5e9bbc.jpeg)
 
-[![](images/3c738db9af8d11c9.jpeg)](https://substackcdn.com/image/fetch/$s_!srrU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F02ea02ca-7145-4167-85f7-6c01f263543a_512x680.jpeg)
+[![](images/3c738db9af8d11c9.jpeg)](images/f7d84aa28bea9ce2.jpeg)
 
-[![](images/dea008bdca93791b.jpeg)](https://substackcdn.com/image/fetch/$s_!yLje!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7543dbc-2222-4a99-9e61-a69b199dab7d_680x512.jpeg)
+[![](images/dea008bdca93791b.jpeg)](images/5a7b8f966e43c13f.jpeg)
 
 Stay Groovy
 

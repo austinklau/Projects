@@ -49,7 +49,7 @@ A 10% floor on TLT, about 14 vol, is 0.75 standard deviations down but a 10% flo
 
 ### Anatomy of a collar
 
-[![](images/e360fd6af4d9f50f.png)](https://substackcdn.com/image/fetch/$s_!xI64!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F734b2fba-ca6e-4212-8040-1378da03eb8e_2256x1340.png)
+[![](images/e360fd6af4d9f50f.png)](images/814430f10a34197e.png)
 
 SPY on Nov 6: the floor is 8.9% down, the cap is 14.9% up, and you pay 1.7% of the price for the collar.
 
@@ -59,7 +59,7 @@ SPY on Nov 6: the floor is 8.9% down, the cap is 14.9% up, and you pay 1.7% of t
 
 ### Reward:risk across the market
 
-[![](images/f29483364bffaf7b.png)](https://substackcdn.com/image/fetch/$s_!BH59!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F821f2c35-0c5d-4cc9-83d1-53eaa07201a5_2256x1782.png)
+[![](images/f29483364bffaf7b.png)](images/2362590bc7d761c3.png)
 
 18,841 1-year collars on 1,388 names, every month-end since January 2022 (~5 years).
 
@@ -83,7 +83,7 @@ Today (black dot) sits above the median in every stock bucket and in benchmark a
 
 ### Where the floor and the cap are
 
-[![](images/bc5b4e3dd64a0bd7.png)](https://substackcdn.com/image/fetch/$s_!PwAn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fadc8ddf5-a2be-4e2e-b64d-b2046b09023e_2256x1564.png)
+[![](images/bc5b4e3dd64a0bd7.png)](images/2f3ee7c30efdcffb.png)
 
 For the same delta, you see different ranges.
 
@@ -92,7 +92,7 @@ For the same delta, you see different ranges.
 
 ### How the reward:risk of collars varies with option features
 
-[![](images/75740e28934d1fc2.png)](https://substackcdn.com/image/fetch/$s_!Deej!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b084e54-463f-4e58-84ba-d9f48659b564_2256x1766.png)
+[![](images/75740e28934d1fc2.png)](images/f07364a25648173a.png)
 
 You’ll recall from *[Lessons From The .50 Delta Option](https://moontowermeta.com/lessons-from-the-50-delta-option/)* that because returns compound (ie a stock can rise 150% but only fall 100%), the 25-delta call sits further away than the 25-delta put, and more so as vol rises.
 
@@ -132,7 +132,7 @@ The choice to use spot makes high-yield assets look worse than they are and no-y
 
 ### Collars since 2022
 
-[![](images/53da968d913cf465.png)](https://substackcdn.com/image/fetch/$s_!W6oF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F331dd878-5046-45c6-9c45-a2f5a7df6b2e_2256x1524.png)
+[![](images/53da968d913cf465.png)](images/56d06e3634008b52.png)
 
 The red dashed line is the BSM reward:risk.
 
@@ -150,14 +150,14 @@ In a vanilla BSM world with no skew, finishing beyond 1 SD is a ~15.9% event. A 
 
 ### What a 1 SD vertical pays
 
-[![](images/e2175c41469b0d0c.png)](https://substackcdn.com/image/fetch/$s_!8xMQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc0099ee-ab67-49d1-9d91-8ef629e66ee3_2256x1604.png)
+[![](images/e2175c41469b0d0c.png)](images/54fd2834c3078d01.png)
 
 * SPY pays ~6.2 to 1 on both sides. The market prices a one-month 1 SD index move at ~14%, not 16%.
 * Single stocks pay ~4.3 to 4.8 to 1. Part of that is strike spacing. With $5 strikes, the spread sits at or just inside the 1 SD line, so it pays off more often and costs more.
 
 ### Priced against BSM
 
-[![](images/826e20291717c148.png)](https://substackcdn.com/image/fetch/$s_!3tvB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fab32c250-1dbc-4fed-a8c9-f6921cec47e4_2256x1826.png)
+[![](images/826e20291717c148.png)](images/244779372fa1db2e.png)
 
 54,855 30-day spreads on 1,610 names since February 2022. To strip out strike spacing, we compare each spread to the same two strikes priced with vanilla BSM (no skew).
 
@@ -177,7 +177,7 @@ Index puts are expensive because of skew, but the lower-strike put you sell is e
 
 ### SPY, month by month
 
-[![](images/9aa9132689bb2768.png)](https://substackcdn.com/image/fetch/$s_!OFRW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01e6a0dc-5a81-4e79-a21c-1967cb571180_2256x1498.png)
+[![](images/9aa9132689bb2768.png)](images/d63990dc51614ba9.png)
 
 * SPY’s 1 SD spreads have usually paid more than the BSM 5.3 to 1: in 40 of 58 months on the call side and 46 of 58 on the put side.
 * The put side is steady, ranging from 4.8 to 6.9. The call side ranges from 3.1 to 8.8 but is jumpy because these spreads only cost 10 to 20 cents so a penny is a notable difference when turned into a payoff ratio.
@@ -187,7 +187,7 @@ Index puts are expensive because of skew, but the lower-strike put you sell is e
 
 For each structure, we ask whether it pays more or less per dollar at risk than usual for that name. We rank each name against its own history since 2022, then take the median name in each bucket.
 
-[![](images/da6355cbd0e48a40.png)](https://substackcdn.com/image/fetch/$s_!07F9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb86f221c-4233-499b-8d33-39097c65d0b1_2256x1668.png)
+[![](images/da6355cbd0e48a40.png)](images/4fe7cdc4f92c5e81.png)
 
 * **Single stocks:** collars pay more than usual (89th percentile). Call spreads pay about the usual (49th). Put spreads pay less than usual (15th). Until you internalize what it means for put skew to be depressed, this won’t be obvious, but the attractive reward-to-risk on collars and the expensive put spreads are being driven by that same phenomenon. Just as elevated put skew makes put spreads cheap, depressed put skew makes them expensive. But it also makes the collars cheap. The pricing is consistent.
 * **Benchmark ETFs:** about usual on all three.
@@ -195,11 +195,11 @@ For each structure, we ask whether it pays more or less per dollar at risk than 
 1. Skew is flat, so puts are cheap next to calls while the put spread you buy doesn’t capture an especially fat skew premium on the leg you sell.
 2. Vol is high, which lifts collar ratios on its own.
 
-[![](images/17475a1371a5ec83.png)](https://substackcdn.com/image/fetch/$s_!xemK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7c2721e-2f7f-4c25-b2d5-c55716fad8ed_2256x1544.png)
+[![](images/17475a1371a5ec83.png)](images/4a3e4d3347a9fbf7.png)
 
 The median single stock’s collar pays 2.6 to 1, the highest of the period. Its skew is near the flattest of the period and its put spread pays the least.
 
-[![](images/fba37aa1d82e9732.png)](https://substackcdn.com/image/fetch/$s_!ODh7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7c89ee06-f468-42f5-8a66-3221933162cb_2256x3260.png)
+[![](images/fba37aa1d82e9732.png)](images/a7c9b46b395b02a4.png)
 
 * **SPY:** collar about usual. Its 1 SD put spread pays more than in 94% of past months.
 * **NVDA and TSLA:** skew near the top of their own range, so their collars pay less than usual.

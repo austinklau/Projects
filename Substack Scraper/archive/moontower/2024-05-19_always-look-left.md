@@ -37,7 +37,7 @@ We won nicely on our last Highlander lease we exercised the option to buy when u
 
 The questionable taste continues today. It looks like we are going to pick up a Hyundai IONIQ 6. I bring this up because the lease pricing is especially interesting for the next 2 weeks. My BIL, knowing we were interested in getting an EV, sent me this [Slickdeals](https://slickdeals.net/f/17497698-24-month-lease-on-2024-ioniq-6-se-rwd-electric-vehicle-1999-down-189-per-month) promotion:
 
-[![](images/164a322f1cb8d2ff.png)](https://substackcdn.com/image/fetch/$s_!oekf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2970a13-d55b-4808-b6d0-908c1f6c6e5c_848x282.png)
+[![](images/164a322f1cb8d2ff.png)](images/bacbf662d0a0a967.png)
 
 This probably explains why I’ve been seeing a bunch of IONIQ 6’s on the road very recently in my area.
 
@@ -68,7 +68,7 @@ Here’s what I compared:
 
 Here’s the output:
 
-[![](images/4dbb9b41e7cb24db.png)](https://substackcdn.com/image/fetch/$s_!9j0I!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb67f5f1-1176-4bc1-9a88-3a2179f5519f_656x796.png)
+[![](images/4dbb9b41e7cb24db.png)](images/bf276f8d203af108.png)
 
 Bizarre. Look at the “lease option premium” which I define as the *lease-implied cost* minus the *cash cost*.
 
@@ -88,7 +88,7 @@ This week, moontower.ai announced several free [option calculators](https://moon
 
 One calculator that many of you might find useful is the [Event Volatility Extractor](https://moontower.ai/options-calculators/event-volatility-extractor).
 
-[![](images/93044a3a739985d7.png)](https://substackcdn.com/image/fetch/$s_!1Ydk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9027d0c0-9cd3-4cb7-a61b-4990640dc154_800x390.png)
+[![](images/93044a3a739985d7.png)](images/a2eefcc0a6ec9634.png)
 
 If a **known event** such as as a stock’s earnings date announcement we expect the market to assign extra volatility to any expirations which include that event.
 

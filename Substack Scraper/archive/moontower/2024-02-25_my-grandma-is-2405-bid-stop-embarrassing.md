@@ -52,15 +52,15 @@ My reply:
 
 I did want to sanity check myself so I administered a poll. 6,500 people responded and it set off a cascade of discussions that I won’t re-hash here. See the captions for the links.
 
-[![](images/e1f814e19527ccc0.png)](https://substackcdn.com/image/fetch/$s_!JdT_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21bee592-806e-4d1b-ad74-63a6c7d65fd4_457x483.png)
+[![](images/e1f814e19527ccc0.png)](images/b7e8d41667766060.png)
 
 [Link to tweet](https://twitter.com/KrisAbdelmessih/status/1759414991667728711)
 
-[![](images/f81067ce4ff53c66.png)](https://substackcdn.com/image/fetch/$s_!RZw4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb36e444f-0a7e-4db8-8fa4-7299f40c0289_439x1036.png)
+[![](images/f81067ce4ff53c66.png)](images/a479f363e38c17de.png)
 
 [Link to tweet](https://twitter.com/KrisAbdelmessih/status/1759437374835323087)
 
-[![](images/58dac68948b8a3ab.png)](https://substackcdn.com/image/fetch/$s_!br2m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffedd636c-a4c2-433f-a901-99f6a85adc5d_453x532.png)
+[![](images/58dac68948b8a3ab.png)](images/d6f89d0011307713.png)
 
 [link to tweet](https://x.com/KrisAbdelmessih/status/1759611113006915990?s=20)
 
@@ -72,7 +72,7 @@ I think the answers to the poll and discussions are a revealing litmus test for 
 
 It reminds me of when a trader would bid something like $24 while the rest of the pit was $24.10 bid. The broker: “Oh you think? My grandma is $24.05 bid, stop embarrassing yourself.” Your voice is immediately discredited when you’re that clueless about value.
 
-[![](images/612de163d5e82fdd.webp)](https://substackcdn.com/image/fetch/$s_!wkUs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ccf05a9-18ac-4e07-80a9-09b582449cce_1024x1024.webp)
+[![](images/612de163d5e82fdd.webp)](images/76b40ec6dbde70b9.webp)
 
 Grandma in the pit
 
@@ -144,7 +144,7 @@ In a couple weeks, it will be my 5-year anniversary of writing online. Moontower
 
 On Thursday my favorite investment writer linked to me in his Bloomberg column Money Stuff. Since I think of his work as an alien technology (the quality multiplied by daily cadence is peerless) it was so cool to discover he’s a regular reader of Moontower.
 
-[![](images/6522db2e46376477.png)](https://substackcdn.com/image/fetch/$s_!0hke!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feb726ed1-c90e-4a0f-abb4-8eea7b8ff09a_483x409.png)
+[![](images/6522db2e46376477.png)](images/f7ed5ede24b65ea5.png)
 
 [Link to tweet](https://twitter.com/KrisAbdelmessih/status/1760815668000391198?t=I01Gyo-IBrSIzsTNSG_elg&s=19)
 

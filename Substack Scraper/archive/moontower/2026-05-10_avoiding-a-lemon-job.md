@@ -170,7 +170,7 @@ The digits in the bold cages must satisfy the arithmetic operation in the cageâ€
 
 In this example, I know the bottom right corner must be a 2 because the 7+ cage must include (3,4). 2 is the missing number in the column.
 
-[![](images/6278f96f8035c826.png)](https://substackcdn.com/image/fetch/$s_!Ya_c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F660d34f9-619d-418b-988e-f41356dad045_504x493.png)
+[![](images/6278f96f8035c826.png)](images/854fe5c4b179468b.png)
 
 We got the kid a KenKen book for his birthday and my mother saw it while visiting and got addicted herself so we sent her a copy as well.
 

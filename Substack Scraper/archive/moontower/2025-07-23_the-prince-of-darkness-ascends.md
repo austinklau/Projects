@@ -33,7 +33,7 @@ He went out like a legend — just 2 weeks after his final concert, the “Back 
 
 I watched this a few times yesterday. I’m good today. No more tears.
 
-[![](images/17048b01524b6b60.png)](https://substackcdn.com/image/fetch/$s_!sOIP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fce60878d-2237-4fe5-a6e5-88637de2c67d_598x625.png)
+[![](images/17048b01524b6b60.png)](images/31a5a5b6b790a3d7.png)
 
 video: https://x.com/ericmmatheny/status/1947730631070519310
 
@@ -63,7 +63,7 @@ Plus why the dot-com bubble was not a bubble 😏
 
 ***Tomorrow, Thursday 7/24, at 1pm pacific*** I will host a zoom seminar for paid subs. I’m re-doing Part I from the QuantInsider webinars I did this past weekend but it will be free for paid subs to this letter.
 
-[![](images/f0cf8a741e60efc2.png)](https://substackcdn.com/image/fetch/$s_!1OiA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff04cc132-3649-4057-bd48-dd5acbb7cb10_528x381.png)
+[![](images/f0cf8a741e60efc2.png)](images/d7b68ebb7d32baa4.png)
 
 Paid subs will get access to recording for both Part I and Part II (which was focused on VIX complex and dispersion)
 

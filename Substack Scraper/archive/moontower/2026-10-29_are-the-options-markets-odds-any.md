@@ -16,7 +16,7 @@ Friends,
 
 We recently introduced the [Verticals workflow](https://moontower.ai/blog/introducing-verticals-workflow), a screener for directional traders. You pick an expiry and a move measured in standard deviations (say +1 SD), and for every name on your watchlist, it finds the tightest vertical spread that is fully in the money if the stock gets there.
 
-[![](images/9b3bfa9cc1c80200.png)](https://substackcdn.com/image/fetch/$s_!C27_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe090cf5d-fa5e-4d61-bb97-24e869e2464d_2083x889.png)
+[![](images/9b3bfa9cc1c80200.png)](images/b7ed57ad736463a2.png)
 
 The tool is convenient because the move is sized by each name's own vol, so a 1 SD rally in SPY and a 1 SD rally in TSLA are apples to apples. The price it shows is a Moontower fair value computed from a smoothed mark that lives inside the bid-ask. The screener sorts by `Payout`. For example, a 1-point spread that costs 20 cents pays 4 to 1 if the stock hits the target.
 
@@ -56,13 +56,13 @@ Below the line:
 
 Let’s start with a worked example of estimating implied probability since this same procedure is repeated 42,500 times.
 
-[![](images/7cab9bf101a668c6.png)](https://substackcdn.com/image/fetch/$s_!LtWM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3be4627f-a6db-4224-ab56-493313fc48bd_2256x1668.png)
+[![](images/7cab9bf101a668c6.png)](images/ee73e8794936807b.png)
 
 On March 19, 2025, SPY was 569.22 with 30 days to April expiration. Implied vol was about 17.3%, which makes a 1 standard deviation (SD) move over 30 days about 5%.
 
 A 1 SD drop places SPY near 541.
 
-[![](images/35818b79fbbd6333.png)](https://substackcdn.com/image/fetch/$s_!eWQ-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45c10033-d0c8-4b42-9a76-4f942065ecf5_2256x1490.png)
+[![](images/35818b79fbbd6333.png)](images/341084c4a963bc91.png)
 
 The 543/542 put spread pays $1 if SPY finishes below 542. Its fair value was 15.6 cents, so the market's probability of SPY finishing below 542 was **15.6%**. Expressed as odds, that's 84.4/15.6, or about 5.4-1 against.
 
@@ -72,7 +72,7 @@ In this case, SPY closed April 17 at 526.41 (the monthly expiry that contained �
 
 ## Setting up
 
-[![](images/a4844acd4460bfd6.png)](https://substackcdn.com/image/fetch/$s_!XtzY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa9795dd-9eb5-460a-987b-e17c20f7aa83_2256x1592.png)
+[![](images/a4844acd4460bfd6.png)](images/d7b2233bb66c9425.png)
 
 A few design choices:
 
@@ -105,7 +105,7 @@ Splits and reverse splits do adjust strikes. They are relatively infrequent, so 
 
 #### the market's odds were close
 
-[![](images/f1d2167e817b646a.png)](https://substackcdn.com/image/fetch/$s_!nI51!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F240019d6-8651-4242-b5d7-37d08c1d1eb2_2256x950.png)
+[![](images/f1d2167e817b646a.png)](images/3e357fa8dc7b55af.png)
 
 Across all four bets, priced and paid landed within 1 to 4 cents or percentage points of each other. There's a bit of bias towards rallies even net of using forwards, but the market is doing a (discouragingly?) decent job of pricing these spreads.
 
@@ -196,7 +196,7 @@ It never hurts to brush up on this topic, as it explains how the quest for riskl
 
 #### what’s paying for those market makers’ fancy apartments
 
-[![](images/8afcce9109b5b68c.png)](https://substackcdn.com/image/fetch/$s_!S0Vf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68d141a4-f3ca-4d39-8469-b00a4d97df70_2256x950.png)
+[![](images/8afcce9109b5b68c.png)](images/95778cf8e9b3f8d2.png)
 
 This is an extreme thing to present, but if we price the same bets at the ask, then the expectancy of almost all the trades is terrible. Just be aware that the tolls can eat a large portion of any perceived advantage even if they are “just a penny”. Plus exchange and clearing fees on two legs can easily eat a full cent and that assumes your broker is free.
 

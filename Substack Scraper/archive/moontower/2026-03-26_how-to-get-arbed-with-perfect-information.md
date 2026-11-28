@@ -141,7 +141,7 @@ If you have no edge, variance is your friend. Not financial advice.
 
 🎮*[Moontower Discrete Hedging Simulator](https://www.moontower.ai/tools-and-games/discrete-hedging-simulator)*
 
-[![](images/13f710f38ac17e94.png)](https://substackcdn.com/image/fetch/$s_!6plw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff812f214-09bd-4d8f-834d-d16637a5f0aa_1115x1143.png)
+[![](images/13f710f38ac17e94.png)](images/43d82ed59acf912b.png)
 
 ---
 

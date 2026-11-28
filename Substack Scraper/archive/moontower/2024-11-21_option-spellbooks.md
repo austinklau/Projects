@@ -112,7 +112,7 @@ The package cost 1.16% of the spot price on that day.
 
 Let’s move on to charts. I will point out notable features of each chart. I’ll point out the bits of learning in each one.
 
-[![](images/704af721392e6c5d.png)](https://substackcdn.com/image/fetch/$s_!3RVD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9fb9f211-c10d-4779-8319-15791d9e9f83_1018x964.png)
+[![](images/704af721392e6c5d.png)](images/a65b341d92093483.png)
 
 **Chart 1**
 
@@ -140,11 +140,11 @@ Let’s move on to charts. I will point out notable features of each chart. I’
 
 Let’s look at the building blocks of the spell to see what’s driving the value of the package.
 
-[![](images/2aa0c32cb708aa19.png)](https://substackcdn.com/image/fetch/$s_!FMbh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1c23622-80ca-4659-9f0f-e2a48ba2a525_881x634.png)
+[![](images/2aa0c32cb708aa19.png)](images/7e968a7bfc91c204.png)
 
 🌙In 2022, the bulk of the package price was driven by the far OTM put. But you can see some small stretches like October 2022 when equity markets bottomed for the year (lows that haven’t been touched since) where the call spread was actually more expensive than the puts! We’ll chart the ratio of the package to the ATM call price directly to see that the package got cheap relative to the vol — again the skew flattening (shaded region was Oct 2022 lows). In this case, it was the put skew especially that got hammered.
 
-[![](images/6d262403f3e8a150.png)](https://substackcdn.com/image/fetch/$s_!dsZh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F745d7131-0d16-4f70-9802-0a5c9ba1b6e2_687x504.png)
+[![](images/6d262403f3e8a150.png)](images/04f754b5e35a97d6.png)
 
 [I remember 2022 in vol markets as the year tail and defensive strategies massively underperformed because funds had boughts puts at the end of 2021, a frothy year in from which a sell-off was actually consensus. If a sell-off is stabilizing, and restores order to the force, the skew is not gonna perform.
 
@@ -174,7 +174,7 @@ Let’s use **USO**, the oil etf. Instead of pointing out what’s interesting i
 
 USO:
 
-[![](images/4cb0f7506260a27c.png)](https://substackcdn.com/image/fetch/$s_!KSDk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffce29a15-e355-45fd-a927-85643b7bbf86_1018x964.png)
+[![](images/4cb0f7506260a27c.png)](images/8bbb96fb7805dbaf.png)
 
 **Chart 1**
 
@@ -196,7 +196,7 @@ The decomposition of the collar into the separate call and put legs will let you
 
 In early 2022, you can see the put leg was relatively stable after peaking at the end of 2021 but the collapse in collar pricing was driven by the calls exploding higher.
 
-[![](images/2b8160829b4e27f0.png)](https://substackcdn.com/image/fetch/$s_!6Srd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffdbadb44-fb6c-4bfd-be26-2f5aeb3aa942_886x645.png)
+[![](images/2b8160829b4e27f0.png)](images/ead5f7e568d87cad.png)
 
 🌙Can you see the Oct 7, 2023 Hamas attacks in the chart?
 
@@ -204,7 +204,7 @@ In early 2022, you can see the put leg was relatively stable after peaking at th
 
 I’ll just point out the animal spirits in the stock market. SPY collars are relatively cheap these days.
 
-[![](images/4f5173e837ac8850.png)](https://substackcdn.com/image/fetch/$s_!l1QG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32d9a70e-3dd1-490e-bbda-0b7e8c1d28bc_881x638.png)
+[![](images/4f5173e837ac8850.png)](images/de8f7f7bb618cf88.png)
 
 The contribution of the legs to the cheapness looks balanced. Puts are a bit low and calls are a bit high.
 
@@ -214,7 +214,7 @@ BITO is an etf that tracks BTC futures. It’s performance is marred for the sam
 
 You can see the effect clearly in the BITO cumulative return chart but it’s still useful to see the point to point changes. Even though the cumulative return since its inception is -35% you can see that in the past 2 months its surged from -60% to -35% mirroring BTC giant rally.
 
-[![](images/4547b8461b547ee1.png)](https://substackcdn.com/image/fetch/$s_!HHxn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a8a111e-9e46-495f-be41-4ac40e9f64e4_583x997.png)
+[![](images/4547b8461b547ee1.png)](images/645f9131a03619ee.png)
 
 Interestingly, it looks like when they were first listed, the calls were premium to the puts (negative collar prices) before establishing the familiar regime we see in many assets — the puts are premium.
 
@@ -230,7 +230,7 @@ This was also true in heating oil and gasoline. Gasoline is a smaller market tha
 
 I’m not going to show charts for each asset but just summarize just show this self-explanatory spellbook.
 
-[![](images/ffcd7adefa8b2bdb.png)](https://substackcdn.com/image/fetch/$s_!xZWX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7de3185c-4f3d-4bf7-a17c-63fae1d60398_373x285.png)
+[![](images/ffcd7adefa8b2bdb.png)](images/1920501a43a5ade2.png)
 
 You could imagine columns for decomposing the legs and their stats. On and on. You could see how one might want 10 screens.
 

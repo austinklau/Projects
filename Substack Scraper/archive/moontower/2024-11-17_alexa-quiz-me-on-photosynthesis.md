@@ -39,7 +39,7 @@ If interested, I talk about [Math Academy](https://www.mathacademy.com/) in the 
 
 I tweaked the Cockpit to highlight the change in markets since the close of Friday before the election. A lot of the gains were clipped a a bit this week.
 
-[![](images/bbd31fa811d42ffe.png)](https://substackcdn.com/image/fetch/$s_!s7rX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12f9953a-e13e-4cf4-a9a6-f7464c9b6b8a_1991x880.png)
+[![](images/bbd31fa811d42ffe.png)](images/4345d72ad0240489.png)
 
 A few things that popped out:
 

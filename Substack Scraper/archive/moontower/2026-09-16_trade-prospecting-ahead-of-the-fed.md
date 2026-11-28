@@ -67,7 +67,7 @@ Now again this is more of a skew event than a vol event since the odds of a hike
 
 We can see the 1-week call skew is well bid in the names I think are most sensitive to the rate decision. IBIT, gold and silver call skews are 90+ percentile (see screenshot), but if you go 90 days out the call skews sit in the middle of their ranges.
 
-[![](images/fe06fcfb0f3082f9.png)](https://substackcdn.com/image/fetch/$s_!xYLV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F500fb345-6321-440f-a177-c75f19556e45_1758x445.png)
+[![](images/fe06fcfb0f3082f9.png)](images/e6cd3b48471cd99d.png)
 
 I’d think that stocks could stage a big rally if the reason they’ve been unchanged instead of marching higher was a lid from hike expectations (see yesterday’s post), but SPY call skew doesn’t really care.
 
@@ -75,7 +75,7 @@ This might look like something of a contradiction. The straddle seems to care ab
 
 I put the 80bps straddle in a moontower calculator and the 10% chance of stocks rallying (corresponding to no cut) and you get the following:
 
-[![](images/837df4845c8a5d8f.png)](https://substackcdn.com/image/fetch/$s_!zhgn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3352a84f-784c-421e-a2bc-bf3473b42baf_883x259.png)
+[![](images/837df4845c8a5d8f.png)](images/cb42b195d814e7ce.png)
 
 The algebra for solving that can be found in this [post](https://moontowermeta.com/binary-straddle-example-based-on-the-2016-election/).
 
@@ -85,7 +85,7 @@ That framing is really just for exposition. Even though the actual decision is b
 
 If you wanna just bet on up and down, avoid options or use vertical spreads whose offsetting legs sterilize much of the optionality and higher-order Greeks. There’s no shame in just up and down. This is America. Feel free to strap on a bunch of directional risk and get the most out of a culture that doesn’t flog failure. Then again, Buridan, *[vol trading is easier than directional trading](https://moontowermeta.com/vol-trading-is-easier-than-directional-trading/)*.
 
-[![](images/2dd92f3fd0890ce6.jpeg)](https://substackcdn.com/image/fetch/$s_!3Q7N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4056aa7-fffb-496d-bc38-a712691b2f2d_554x554.jpeg)
+[![](images/2dd92f3fd0890ce6.jpeg)](images/928a5614185b46a6.jpeg)
 
 #### Musing on some trade ideas (for educational purposes only, I’m not your dad)
 
@@ -146,7 +146,7 @@ I run the [Trade Ideas](https://moontower.ai/blog/our-newest-feature-trade-ideas
 
 ***long calendar***(for names where I’d fade the near-term vol bump. I’d look at OTM calls on the long leg, which is called a “diagonal”)
 
-[![](images/d4b927ba62072a1b.png)](https://substackcdn.com/image/fetch/$s_!xZV6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67bc8686-bff7-4fbb-b76d-ff070a9b24af_1774x794.png)
+[![](images/d4b927ba62072a1b.png)](images/e297be072b53cab9.png)
 
 moontower.ai UI
 
@@ -162,7 +162,7 @@ Let’s dig deeper on another name in the list: IWM.
 
 For readability, I’ll list the attributes:
 
-[![](images/a1157b37c224e447.png)](https://substackcdn.com/image/fetch/$s_!KWMP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F933504d6-35a9-4fa9-ab5c-e694d94765c0_794x479.png)
+[![](images/a1157b37c224e447.png)](images/e257a43cb3b19926.png)
 
 The 30d IV is in a low percentile and 6m options are only 103% of the 1m vols (basically a flat term structure at a low vol).
 
@@ -186,7 +186,7 @@ Now some of you will have figured this out already, but if you just copy everyth
 
 I have Claude connected to the moontower MCP and I give it some guidance on aesthetics and columns…voila:
 
-[![](images/33e73c47a1d1c852.png)](https://substackcdn.com/image/fetch/$s_!XBjZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F572757f4-2362-45b6-a3d8-8b9d0e6d0f3f_3200x2270.png)
+[![](images/33e73c47a1d1c852.png)](images/0efbe6956eb89a6b.png)
 
 moontower.ai
 

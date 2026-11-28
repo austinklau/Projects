@@ -39,7 +39,7 @@ The younger one just looks Mexican. No Asian features, darker skin, and hair tha
 
 Growing up, I wanted to blend in with “the American kids”. I hid my ethnicity because it only served as insult fodder. The culture supplied kids with stereotypes. The WWF had a bad guy known as the Iron Sheik and a black guy who was supposed to be a bum called “Bad News Brown”. Spoiler alert: the audience did not root for him either.
 
-[![](images/366c84f821e5b7a6.png)](https://substackcdn.com/image/fetch/$s_!9aS2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0fe42f84-5e8c-4d4c-a9ce-150963fa1d77_712x355.png)
+[![](images/366c84f821e5b7a6.png)](images/13a3372cd002e7a6.png)
 
 (If you browse X today, you're quite likely to encounter entire online personas that are basically racism or anti-semitism as a service. Both the far right and left get to make Elon bucks from their phone.)
 

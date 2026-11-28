@@ -101,7 +101,7 @@ Joachim Klement shared an amusing study. Like Joachim, I’ll say nothing, and l
 
 A question I have for the chart I saw in the post:
 
-[![](images/93c5e2582085d612.png)](https://substackcdn.com/image/fetch/$s_!iZMe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe84a71ac-8586-4915-a754-0562d23ad392_982x724.png)
+[![](images/93c5e2582085d612.png)](images/4df86bbb1642490d.png)
 
 ---
 
@@ -221,7 +221,7 @@ We get to the hospital and Gaby is born 10 minutes later. Cousin Kris gets the g
 
 And now we go celebrate that little girl getting married in the land of the real godfathers.
 
-[![The White Lotus Nails How We Struggle To Reassess Classic Cinema](images/d0f70e75d7c9f024.jpeg "The White Lotus Nails How We Struggle To Reassess Classic Cinema")](https://substackcdn.com/image/fetch/$s_!sKd1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F361d509f-62df-42c5-bc94-74197b469ca7_780x438.jpeg)
+[![The White Lotus Nails How We Struggle To Reassess Classic Cinema](images/d0f70e75d7c9f024.jpeg "The White Lotus Nails How We Struggle To Reassess Classic Cinema")](images/fb9844378b1f50df.jpeg)
 
 (Random world collision: Gaby’s groom was the one who informed her that I was a popular fintwitter. Turns out he works in finance. Congrats Mike, see you soon!)
 

@@ -36,7 +36,7 @@ We also dive into the tax treatment at both the state and federal levels and how
 
 First, notice the box rate yield curve:
 
-[![](images/396648bb0c455044.png)](https://substackcdn.com/image/fetch/$s_!IMkz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7df78808-e4bb-4d62-b163-cc7350c71854_1019x608.png)
+[![](images/396648bb0c455044.png)](images/6e6c53c8dfad2efb.png)
 
 boxtrades.com
 
@@ -86,7 +86,7 @@ The option market will lend your money out at a better rate, and give most peopl
 
 Summary of tax:
 
-[![](images/2f8a33a8e47482ea.png)](https://substackcdn.com/image/fetch/$s_!LMzH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ebd802d-f1b5-486c-b142-1ba8083ef499_617x565.png)
+[![](images/2f8a33a8e47482ea.png)](images/6a285f0620ccb023.png)
 
 If you need a review of what boxes are and risks you can follow the links embedded in this: *[Get A Mortgage From The Option Market](https://moontower.substack.com/p/get-a-mortgage-from-the-option-market)*
 

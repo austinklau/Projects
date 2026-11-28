@@ -65,7 +65,7 @@ A 10% move in the unlevered ETF means a 20% move in the 2x ETF.
 
 But in log-space, the math gives you an 81 strike. We start with the definition of logdistance from *[Using Log Returns And Volatility To Normalize Strike Distances](https://blog.moontower.ai/using-log-returns-and-volatility-to-normalize-strike-distances/):*
 
-[![](images/ffd52099d619b04c.png)](https://substackcdn.com/image/fetch/$s_!zG9d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8ff7a74-beca-4bf9-9bcb-734bb28baef0_783x492.png)
+[![](images/ffd52099d619b04c.png)](images/a434f208fbcd65c9.png)
 
 **Equivalent Strike For Log Moneyness = K² / S**
 
@@ -84,7 +84,7 @@ For the sake of heuristics:
 
 This table shows the equivalent strike and option values for the percent and log-monyeness assumptions:
 
-[![](images/61e117819cf306af.png)](https://substackcdn.com/image/fetch/$s_!GoPY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc574cdf0-82f6-4cae-95a2-6cb17c231b19_1127x1291.png)
+[![](images/61e117819cf306af.png)](images/e49d91dccf2c3213.png)
 
 Take note of the highlighted strikes which show how the difference in equivalent strikes vary as we get further from the spot price. Also note that distance when measured in standard devs for equivalent strike is the same for logmoneyness. This is a tautology as we defined *distance* in logspace or Black-Scholes terms.
 
@@ -100,13 +100,13 @@ OTM strikes won’t scale that cleanly.
 
 OTM calls on the levered ETF will be worth more than 2x **at the equivalent strike** while OTM puts will be worth less than 2x.
 
-[![](images/14f585eb8e3063a8.png)](https://substackcdn.com/image/fetch/$s_!Yjzk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff5e49dc-4547-4ac3-9e2d-43076ae28fb3_607x444.png)
+[![](images/14f585eb8e3063a8.png)](images/a0329786cdd7a40d.png)
 
 You can likely explain this in several ways. For our purposes, which ultimately is about pricing options, our going to attribute this phenomenon to volga aka “vol gamma.”
 
 In [Finding Vol Convexity](https://moontowermeta.com/finding-vol-convexity/), you see a chart of vega at different vol levels. You can infer that OTM call volgas are higher than OTM put vegas as they are “picking up more vega” as vol increases.
 
-[![](images/2d6c40a90e8afd41.webp)](https://substackcdn.com/image/fetch/$s_!ck3v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F261b838e-8218-400b-b53a-042f01fda833_692x426.webp)
+[![](images/2d6c40a90e8afd41.webp)](images/b5100116795dc902.webp)
 
 `💡A non-visual explanation`
 
@@ -120,7 +120,7 @@ While doubling vol doubles the value of ATM options, it *more than doubles* OTM 
 
 Recall this chart from part 1:
 
-[![](images/c1ea1254a64205e7.png)](https://substackcdn.com/image/fetch/$s_!4YfO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe75c814e-4f45-43a0-9502-47e1c589ae49_985x945.png)
+[![](images/c1ea1254a64205e7.png)](images/b5fe5b80942eaeee.png)
 
 What’s the problem? Doubling vol, especially on already skewed puts, risks modeling put spreads **too cheap.**
 

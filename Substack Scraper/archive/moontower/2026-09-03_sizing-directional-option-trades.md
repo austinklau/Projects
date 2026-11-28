@@ -80,7 +80,7 @@ The risk-budget position is nearly 5x larger. Note that a year of time value on 
 
 This is how the position marks through the year. Rows are the stock price, columns are how much of the year has elapsed (vol is held flat):
 
-[![](images/282db23d6bedcff9.png)](https://substackcdn.com/image/fetch/$s_!YUOg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d8c5877-dae2-44e2-83d7-8e741715bd4e_961x384.png)
+[![](images/282db23d6bedcff9.png)](images/95da14e1d0b990dd.png)
 
 *P/L of the 1-year 110 call through time. Expiry column is intrinsic value only.*
 
@@ -118,7 +118,7 @@ While risk-budget approach is intuitive, it’s worth peeling apart the delta-eq
 
 A clean way to appreciate the delta-sized position is to subtract the stock it replaced to view the excess return relative to the null stock position.
 
-[![](images/4ea7ae1a98d1e2f7.png)](https://substackcdn.com/image/fetch/$s_!Eb_I!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfad9681-243a-499f-ab51-93c8c43f9730_840x429.png)
+[![](images/4ea7ae1a98d1e2f7.png)](images/51557365b20cfe6f.png)
 
 *2.2 contracts of the 1-year 110 call minus 100 shares, at expiry. Crossovers near 79 and 138.*
 
@@ -134,7 +134,7 @@ Own the stock, buy the 1-year .25-delta put, sell the 1-year .25-delta call
 
 Using our toy set-up:
 
-[![](images/7a01382dc0a3960e.png)](https://substackcdn.com/image/fetch/$s_!-5Yr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f449cfc-0ef0-41d1-a7c2-eb1e2c54f3a0_705x263.png)
+[![](images/7a01382dc0a3960e.png)](images/3d9b64360e0b950b.png)
 
 *The collar spec. Cost rolls into basis, same convention as the Collars Workflow.*
 
@@ -166,19 +166,19 @@ A collared share is equivalent to half a share, so to initiate an intent of 100 
 
 Here’s three expressions of the same 100 deltas, side by side:
 
-[![](images/9994b1d5629bfa9d.png)](https://substackcdn.com/image/fetch/$s_!s7BI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff393f3f0-f0b6-4a3b-b311-99c85a60197f_899x432.png)
+[![](images/9994b1d5629bfa9d.png)](images/26123fb85647545a.png)
 
 The grid highlights the tl;dr:
 
 You are levered to the stock going up modestly, financed by the risk of it going down modestly. In the extremes, your collared p/l will “lock” to a value close to the extreme cells as your position “disappears” (your long stock will either be called away or your puts will protect you if the shares go to zero).
 
-[![](images/00f3565c9682ad0a.png)](https://substackcdn.com/image/fetch/$s_!gL0l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1ff53b1c-6b45-4173-9f40-adef3c9f2723_961x384.png)
+[![](images/00f3565c9682ad0a.png)](images/4f8f5fb8eadef40e.png)
 
 *100 shares naked vs 200 collared shares (the delta-matched position), marked through the year.*
 
 Let’s compare the delta-matched collar to the naked shares directly by subtracting the null position, the same move as the call chart:
 
-[![](images/25088841d67e4e49.png)](https://substackcdn.com/image/fetch/$s_!tMB1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F03c2efbb-a4bb-4057-adf3-f8a63e664e1e_840x429.png)
+[![](images/25088841d67e4e49.png)](images/f577490a67791f21.png)
 
 *200 collared shares minus 100 naked shares, at expiry. Crossovers at 62, 105, and 161.*
 
@@ -206,7 +206,7 @@ If you have a directional view, but also a vol view (you think the vol is cheap,
 
 Assuming you have a directional view in mind, your flowchart:
 
-[![](images/54eb279610b8a2f8.png)](https://substackcdn.com/image/fetch/$s_!d6ni!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7125f7-4f74-4ecf-bf34-c3228bbe4726_892x519.png)
+[![](images/54eb279610b8a2f8.png)](images/6a8dcdedf5ebb428.png)
 
 **How this fits into your existing investing framework**
 
@@ -232,7 +232,7 @@ Delta-equivalent sizing is a snapshot. Your position in option contracts is goin
 
 ### Recap
 
-[![](images/c60921e258319c6b.png)](https://substackcdn.com/image/fetch/$s_!pA2U!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69a3db66-0e91-44a6-ad4b-44984c763d9a_840x467.png)
+[![](images/c60921e258319c6b.png)](images/e5d9fd92165e0f9a.png)
 
 Picking up from the point where you have a directional view:
 

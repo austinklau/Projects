@@ -61,7 +61,7 @@ Whether that's an opportunity is up to you.
 
 High vol names tend to be distributed like the orange not the blue.
 
-[![](images/e6f2bca0ebdccb95.png)](https://substackcdn.com/image/fetch/$s_!dBX9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcf1886d-f8a7-4627-9b28-5a679b11c40b_990x625.png)
+[![](images/e6f2bca0ebdccb95.png)](images/909641809e54fa89.png)
 
 Do you see how this all ties together? I'm explaining why the pricing might look like it does. You can say that the model is academic, so its discrepancy is an opportunity. Yet, the quotes you see don’t come from an ivory tower but a marketplace.
 

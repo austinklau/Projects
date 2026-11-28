@@ -33,7 +33,7 @@ Just as miners, without coordination, vying for the next block of BTC, exhaust a
 
 Since nobody, including Adam, devised capitalism, there’s no hidden kill switch that one person pushes. Instead, the backdoor will look like a decentralized hack on a structural vulnerability — **that prosperity is too nebulous for GDP to summarize, yet we maintain Robert McNamara-esque susceptibility to “streetlight effects”.**
 
-[![Looking under the lamppost: the Streetlight Effect or the Drunkard's Search  - Sketchplanations](images/a30b3783d8a7ea8c.jpeg "Looking under the lamppost: the Streetlight Effect or the Drunkard's Search  - Sketchplanations")](https://substackcdn.com/image/fetch/$s_!GgjW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda199be3-0b67-4f4b-b475-caefad00dfea_3464x2936.jpeg)
+[![Looking under the lamppost: the Streetlight Effect or the Drunkard's Search  - Sketchplanations](images/a30b3783d8a7ea8c.jpeg "Looking under the lamppost: the Streetlight Effect or the Drunkard's Search  - Sketchplanations")](images/ddf010a069d380b9.jpeg)
 
 When the going gets tough, we lean even harder into “make number go up.” Bullishness as a prayer.
 

@@ -86,7 +86,7 @@ To annualize a daily move into a volatility you can multiply by 16. Notice how l
 
 Once we have 5 returns we compute a 5-day realized vol. The closing IV is always less than the RV (although intraday the IVs did whip around a lot). Negative VRP!
 
-[![](images/60fd2b06c2a7a45c.png)](https://substackcdn.com/image/fetch/$s_!ySHW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7abac666-de87-4062-a7da-a19a30576cf5_879x265.png)
+[![](images/60fd2b06c2a7a45c.png)](images/83eb2bcb0fcf9469.png)
 
 This table shows the total greeks as if the position is short 100 March puts and long 200 April puts:
 
@@ -126,7 +126,7 @@ The trade won small to vega, lost big to realized, but the attribution decomposi
 
 Back to the attribution. Here’s a visual of the hedged p/l vs the stock price (left panel) and p/l vs move (right panel).
 
-[![](images/c6f5d20a0a0b201e.png)](https://substackcdn.com/image/fetch/$s_!vfBm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd7e2955-5563-4c6d-ad2a-76f3d339a689_1570x546.png)
+[![](images/c6f5d20a0a0b201e.png)](images/bbc8777fbe1a753c.png)
 
 The 100x200 lot ratio spread, delta hedged daily (assuming no slippage) lost about $1,000 or a **dime** in option terms.
 
@@ -219,7 +219,7 @@ All of that said — the second batch of sales also fail an honest attribution l
 
 [I’m reminded of the wild Oct 2009 nat gas options. There was no IV level that ever traded that was above the realized vol. Vol got over 100% and it wasn’t enough. But that lasted much longer than this boondoggle.]
 
-[![](images/e5c459f23879829b.png)](https://substackcdn.com/image/fetch/$s_!3JjE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76692946-2b63-46f4-bd54-68ab0a1734a1_883x250.png)
+[![](images/e5c459f23879829b.png)](images/4618a00d2ac33b73.png)
 
 On a point-to-point basis, it is a 7.2% move in 4 days or ~57% vol move.
 

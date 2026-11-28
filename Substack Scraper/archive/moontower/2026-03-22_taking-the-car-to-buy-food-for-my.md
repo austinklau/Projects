@@ -33,7 +33,7 @@ I used the scheduler to create a morning brief from my emails. For the past seve
 
 At 6:30 am, I have a new gmail draft (Claude is not authorized to send emails so it’s stored as a draft):
 
-[![](images/156c11dbb1e35ac9.png)](https://substackcdn.com/image/fetch/$s_!4T0P!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b8aa149-3d15-49f4-ab8e-b45e4adbb814_503x1050.png)
+[![](images/156c11dbb1e35ac9.png)](images/c4d083617bfd53a1.png)
 
 ---
 
@@ -55,7 +55,7 @@ I like watching people like Nat use AI because they are plugged into the right l
 
 In contrast, when I use AI, I feel like I’m living during the debut of the automobile and thinking, “Wow, I could drive that to the granary to buy food for my horse.”
 
-[![](images/1f7f3d12ce95359f.png)](https://substackcdn.com/image/fetch/$s_!yYTN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9157a233-4e30-4422-9c0f-270ddf39f8d4_3168x1344.png)
+[![](images/1f7f3d12ce95359f.png)](images/43587bee2af2fc07.png)
 
 I’m doing old things faster which is now par, but if you stop there it’s a failure of imagination.
 
@@ -77,7 +77,7 @@ The follow-up to *[building an option chain in your head](https://x.com/KrisAbde
 
 **🔗*****A Deeper Understanding of Vertical Spreads*** | [12 min read](https://x.com/KrisAbdelmessih/status/2032851172915319102)
 
-[![Image](images/edd5a2e787dbb0ad.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!m7fp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f344c58-77db-4cc6-a4d6-98e93a02b553_680x272.jpeg)
+[![Image](images/edd5a2e787dbb0ad.jpeg "Image")](images/f3e5e617ec44b7d0.jpeg)
 
 If you are interested in prediction markets, that post’s discussion of binary probability is fertile soil for cross-pollination. Enjoy.
 

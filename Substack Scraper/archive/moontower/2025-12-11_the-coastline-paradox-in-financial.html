@@ -1,3 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The Coastline Paradox in Financial Markets</title>
+<link rel="stylesheet" href="../_shared/framework.css" />
+<link rel="stylesheet" href="../_shared/fonts/fonts.css" />
+<link rel="stylesheet" href="theme.css" />
+<style>
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+.post-byline { color: var(--color-fg-secondary, #666); font-size: 14px; margin: 8px 0 24px; text-transform: capitalize; }
+.post-byline .preview-flag { color: #a15c00; font-weight: 600; margin-left: 8px; }
+.markup pre { background: rgba(0,0,0,0.05); padding: 12px 16px; overflow-x: auto; border-radius: 4px; }
+.markup code { font-family: "Roboto Mono", monospace; }
+.markup pre code { background: none; }
+@media (max-width: 760px) { .container { width: 100% !important; padding: 0 16px; } }
+</style>
+</head>
+<body>
+<div class="single-post-container">
+  <div class="post">
+    <div class="container">
+      <div class="main typography use-theme-bg">
+        <h1 class="post-title">The Coastline Paradox in Financial Markets</h1>
+        
+        <div class="post-byline">Moontower &middot; 2025-12-11<span class="preview-flag"></span></div>
+        <div class="dt-post-body">
+          <div class="available-content">
+            <div class="body markup">
 <p>Friends,</p><p>I started researching/writing this post about a month ago. It took a strange arc. It began with me wondering about “up vol” vs “down vol” or how vol acts differently in rallies vs selloffs. Then it ran straight into a topic I read about this summer (the title is a clue). It will awaken both seasoned and novice option traders with both inspiration and discomfort. Which is to say, I’m really happy I wrote it, but also feel like there’s a lot more to this than what I can cover today (and sparring with LLMs about it is definitely affirming this feeling).  </p><p>Before we start unfolding, one more meta thought. </p><p>While working on this I benefited from a pedagogical technique that I didn’t plan, but believe you can engineer. I mentioned it in one of my “learning science” articles, <em><a href="https://moontower.substack.com/p/myelination">myelination</a>:</em></p><p>The “hypercorrection effect” is the phenomenon where you remember corrections to wrong answers better than when you give a correct answer off-the-bat when the question is difficult. Generating a prior makes you own a prediction. When it breaks,  surprise becomes the teacher. </p><p>I’ll walk you through the same steps I took, which reinforced, even with all my years, just how nebulous the concept of volatility can be and how it touches trading and investing in practice. </p><h2>A popular starting point: napkin math</h2><p>Before pulling any data, I wanted to test my market intuition. I start with some guesses about how the S&amp;P 500 behaves off the top of my head:</p><ul><li><p>S&amp;P 500 volatility hovers around 16% annually. I heuristically think of this as some blend of “volatility when the market is up" and “volatility when the market is down”. </p></li><li><p>2/3 of the months are positive </p></li><li><p>Risk reversals suggest upside vol is about 10% below some “base” vol</p></li><li><p>Downside vol is about 30% above this “base” vol</p></li></ul><p>If the full market vol is 16%, and I have asymmetric volatility in up/down months, what’s the “base” volatility?</p><pre><code><code>Let x = base volatility
 Up month vol = 0.9x (10% lower)
 Down month vol = 1.3x (30% higher)
@@ -30,3 +62,12 @@ NORM.INV(0.70,1.13,4.39) = 3.43</code></code></pre><p>Market return given that i
 D = -2.33</code></code></pre><p><em><strong>If the distribution was normal N(1.13%, 4.39%), we expect the down moves to be -2.33% on average with 40% down months, but the actual data shows the down moves occurred only 31.4% of the time, but were -3.93%!</strong></em></p><p></p><h4><strong>🌙Coastlines and Power Laws</strong></h4><p>The generic power-law relationship:</p><p><strong>y = A · xⁿ</strong></p><p>Where <strong>n</strong> is the exponent that determines how drastically <strong>y</strong> responds to changes in <strong>x</strong>.</p><p>You can see the sensitivity by comparing different exponents:</p><ul><li><p><strong>If n = 1/2:</strong><br>To double <strong>y</strong>, you must increase <strong>x</strong> by a factor of <strong>4</strong> (because 4^(1/2) = 2).</p></li><li><p><strong>If n = 1/4:</strong><br>To double <strong>y</strong>, you must increase <strong>x</strong> by a factor of <strong>16</strong> (because 16^(1/4) = 2).</p></li></ul><p>West writes:</p><p><em>“To appreciate what these numbers mean in English, imagine increasing the resolution of the measurement by a factor of two; then, for instance, the measured length of the west coast of Britain would increase by about 25 percent and that of Norway by over 50 percent.”</em></p><p>In the British case, doubling the resolution increases the coastline by 1.25x, therefore, the exponent, <strong>n</strong>, must be ~ 1/3</p><pre><code><code>2ⁿ = 1.25
 n log 2 = log 1.25
 n = log 1.25 / log 2 = .32</code></code></pre><p></p><p>Stay Groovy</p><p>☮️</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

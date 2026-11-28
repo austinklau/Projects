@@ -109,7 +109,7 @@ $1,000/$12 ~ **83 contracts**
 
 We don’t want to risk overbetting if we overestimate our p (i.e., probability of winning), so let’s size to about half Kelly and only buy 40 contracts.
 
-[![](images/30fe180d75ba372b.png)](https://substackcdn.com/image/fetch/$s_!bWMZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb58688d6-a437-46ce-86d8-6f280650968f_468x268.png)
+[![](images/30fe180d75ba372b.png)](images/d352504e502698d1.png)
 
 We actually bought the vertical spreads live during the session.
 

@@ -24,7 +24,7 @@ Before that we’ll cover a couple things I found interesting.
 
 This table is from the [OCC](https://www.theocc.com/Market-Data/Market-Data-Reports/Volume-and-Open-Interest/Historical-Volume-Statistics):
 
-[![](images/9e27a38648c9d07a.png)](https://substackcdn.com/image/fetch/$s_!-kBX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F792f69ce-19ec-4953-9e0c-1157248e1cbb_1399x874.png)
+[![](images/9e27a38648c9d07a.png)](images/8e59ecef88cc324a.png)
 
 From 2005-2007 option volume doubled.  
   
@@ -75,7 +75,7 @@ We can make a reasonable matrix of values for our 2 values of interest.
 
 Since giving a go at trading involves work and buying SPY does not, then having a SR greater than .50 to warrant the effort sounds table stakes. Any number from 1.0 to 2.0 feels like an appropriate starting point, even if it’s arbitrary. Rob starts with 1.5. Fine.
 
-[![](images/70bea05e051105bd.png)](https://substackcdn.com/image/fetch/$s_!oy5q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51d3fd76-3d34-4239-906e-0e30fdb48a11_1267x387.png)
+[![](images/70bea05e051105bd.png)](images/b51831b337753280.png)
 
 very sophisticated table
 

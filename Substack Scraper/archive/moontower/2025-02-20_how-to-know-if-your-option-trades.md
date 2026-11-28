@@ -64,7 +64,7 @@ Same workbook as last week but with a new tab and some extra VBA behind the scen
 1. When you click the link it the link will open in your browser.
 2. ***Download a Copy***. (see pic)
 
-[![](images/ac1f654fce15c8b2.png)](https://substackcdn.com/image/fetch/$s_!Mo8x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcda63312-a0e0-4ed7-965d-e8da53655845_426x309.png)
+[![](images/ac1f654fce15c8b2.png)](images/6917db298133b053.png)
 
 Enjoy:
 
@@ -80,7 +80,7 @@ In general, recalcs and toggling calcs fixes things.
 
 ✔️Where user inputs can go in the sheet:
 
-[![](images/432c6b4abf4307bf.png)](https://substackcdn.com/image/fetch/$s_!K3Gu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4d93b62-b716-4017-8767-585a1e578a37_602x816.png)
+[![](images/432c6b4abf4307bf.png)](images/9f53ba9356955a56.png)
 
 Stay groovy
 

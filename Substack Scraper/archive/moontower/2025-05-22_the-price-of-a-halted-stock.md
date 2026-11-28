@@ -37,7 +37,7 @@ Let’s construct a cap-weighted index with 4 hypothetical companies: A,B,C,D
 
 Here’s our index set to an initial index level of 100:
 
-[![](images/e6700ad6a452077f.png)](https://substackcdn.com/image/fetch/$s_!GnAW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc8d3eef-1122-41d7-977c-aa5f8754928c_940x349.png)
+[![](images/e6700ad6a452077f.png)](images/6cb89805a094e0ba.png)
 
 #### **Basic mechanics to be aware of**
 
@@ -68,7 +68,7 @@ The impact definition directly:
 
 ***impact = shares outstanding / divisor***
 
-[![](images/eb45f333c51bfc42.png)](https://substackcdn.com/image/fetch/$s_!4qnE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a252040-d9f8-49a9-8f40-72d978b25737_1186x306.png)
+[![](images/eb45f333c51bfc42.png)](images/4cb58a5f5d2360bf.png)
 
 ### Implying the price of a halted stock
 
@@ -78,7 +78,7 @@ Crazy, I know. Don’t forget to tip your friendly HFT shop before you shut down
 
 I feel like stocks would get halted for news intraday constantly back in the dot com era. I found myself standing in the middle of the price discovery for those halts.
 
-[![](images/67467a220f5432ad.png)](https://substackcdn.com/image/fetch/$s_!Zr7z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3809c3a0-3ca7-4983-bf97-1c45f24ea5e4_966x1186.png)
+[![](images/67467a220f5432ad.png)](images/b31a7e21c4b1465c.png)
 
 snippet of a ChatGPT response
 
@@ -130,7 +130,7 @@ No “proper” investor would look at the Dow, that’s for people who own phys
 
 Well SPY has performed much better over long time horizons. This is just a look at 5 years. But the correlation generally north of .90 so it’s perfectly fine to look at the Dow to get snapshot of what the market has done recently.
 
-[![](images/376b71cc316b6745.png)](https://substackcdn.com/image/fetch/$s_!uH8A!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facaba09b-c7b2-4cb8-80de-47352202312f_2379x1255.png)
+[![](images/376b71cc316b6745.png)](images/1c190eed63fb18f8.png)
 
 I haven’t examined the periods where the correlation dips sharply but one way you could test for if the weighting scheme is the culprit or the fact that you are comparing a 500 stock index to a 30 stock basket would be to construct a cap-weighted 30 of Dow components to see to what extent, if any, the correlation plunges would be mitigated. If they are not significantly affected, then the fact that you are comparing a narrow index to a broad one is driving most of the disparity, not the price vs cap weighting design.
 
@@ -146,7 +146,7 @@ Since impact is index share quantity/divisor and all the stocks have equal-weigh
 
 I used ChatGPT to generate a summary of the 3 major commodity indices. Note the difference in their weighting schematic.
 
-[![](images/0d513ebac2b75270.png)](https://substackcdn.com/image/fetch/$s_!282v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdad7d709-196a-4b8f-b06c-7a803140f9fb_1066x571.png)
+[![](images/0d513ebac2b75270.png)](images/4ea4ee6710b83efc.png)
 
 Note that the RICI or Rodgers index was constructed by famous investor and Soros apprentice Jim Rodgers. He’s led an interesting life, traveling some routes by motorcycle that have never been done. As I learned from this [older interview](https://podcasts.apple.com/us/podcast/crazy-commodity-cycles-and-cross-continent/id1497570451?i=1000511597860), Jim created the index as a solution to his own problem — he wanted to invest in the coming bull market in commodities and found existing indices to be poorly constructed for his desire to passively ride a coming wave. At the turn of the century, he foresaw China’s massive growth as they opened up. His actions mirrored his beliefs — he moved his family to China and bet big on commodities.
 

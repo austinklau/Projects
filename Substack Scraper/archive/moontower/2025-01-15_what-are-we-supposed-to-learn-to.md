@@ -21,7 +21,7 @@ Our [local social club](https://moontowermeta.com/i-swear-its-not-old-school/) r
 
 This is boilerplate info from the weekly letter I send to the club.
 
-[![](images/2fcd5cc43275bcb1.png)](https://substackcdn.com/image/fetch/$s_!kYfL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e5b8bb9-b9ad-42e7-adba-1bb6ac4e5cba_546x647.png)
+[![](images/2fcd5cc43275bcb1.png)](images/2a176fa544f30e33.png)
 
 This is where I hosted the Financial Literacy sessions for kids last year. Feel free to copy and host your own:
 
@@ -68,7 +68,7 @@ Devon: *Well, the root cause of what is wrong with the education system is that 
 
 [Kris: Maybe that was a lot of words to say “specialization is for insects”. Then again, my money is on the roaches to outlast us all. Even better, cyborg roaches.]
 
-[![](images/a52c8541b9263a01.webp)](https://substackcdn.com/image/fetch/$s_!g36F!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd7ba4af-5407-4dff-936a-b1494cc81ccd_1024x1024.webp)
+[![](images/a52c8541b9263a01.webp)](images/213cd042d60d17e0.webp)
 
 Dan Koe: With that, it seems like agency is a massive part of that equation. The last art, so to say, could be the glue between it all. So in your eyes, what is agency, and what is the importance of it?
 

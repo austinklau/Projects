@@ -110,7 +110,7 @@ The distinction reminds of [this Daryl Morey bit](https://moontowermeta.com/beat
 
 An investor doesn’t care about vol of vol as if they are trying to price an option on VIX. If SPY realizes 14% give or take 5 points for a year (this is about the high/low range of 365 day vol using overlapping data for the past 4 years), this is not as destabilizing as the outright returns being say -5% vs +15% which is probably an even narrower relative range than 9% to 19% for a 1-year realized vol.
 
-[![](images/d83b7bc1ffb58c10.jpeg)](https://substackcdn.com/image/fetch/$s_!WBd6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7b4991b-d9ba-45c7-9209-e5cccc123c78_1200x800.jpeg)
+[![](images/d83b7bc1ffb58c10.jpeg)](images/4752a92f9484663c.jpeg)
 
 ## Money Angle For Masochists
 
@@ -120,7 +120,7 @@ Here’s an FYI that reinforces a lot of moontower 2025 writing on option synthe
 
 This is from my IBKR screens from 10/22:
 
-[![](images/1051e059871fdd30.png)](https://substackcdn.com/image/fetch/$s_!-P8z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F841e4411-6107-444a-a4f3-36497bdf5906_1896x1020.png)
+[![](images/1051e059871fdd30.png)](images/bfdddaa501a98652.png)
 
 Spot VIX was 18.4
 

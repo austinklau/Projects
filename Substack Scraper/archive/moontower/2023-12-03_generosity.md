@@ -31,7 +31,7 @@ If readers were willing to share, I’d love to hear how LLM’s might be alteri
 
 tweeted this:
 
-[![](images/5943d9a9fb8187dd.png)](https://substackcdn.com/image/fetch/$s_!L6tk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7b5d892-f4c7-4afb-bab6-e25880d3f06c_480x647.png)
+[![](images/5943d9a9fb8187dd.png)](images/d5975cc777039a93.png)
 
 The lawyer thing feels like a temporary moment of over-earning that competition will sort, but the Sports Illustrated tactic here just confesses “we don’t care” (understandably so, it’s the media equivalent of Betamax).
 

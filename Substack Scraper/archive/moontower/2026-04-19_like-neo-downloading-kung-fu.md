@@ -122,7 +122,7 @@ If you are trading near-dated option just think “I’m not trading implied vol
 
 Ticker CAR has been squeezing higher as activist owners with locked up float collide with heavy short interest.
 
-[![TradingView chart](images/5e03d5da1c54c2e7.png "TradingView chart")](https://substackcdn.com/image/fetch/$s_!xPqm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0dd8bd35-f9de-48d9-9f77-9d750984caee_986x726.png)
+[![TradingView chart](images/5e03d5da1c54c2e7.png "TradingView chart")](images/777314bcd538b3d0.png)
 
 Created with [TradingView](https://tradingview.com)
 

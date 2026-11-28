@@ -60,7 +60,7 @@ Trailing 1-year inflation per the CPI index has been ~2.5%
 
 Prompt CME gasoline futures (RBOB) are up 80% this year but the curve is strongle backwardated (deferred futures are trading much lower).
 
-[![](images/6967e54e3cd7fcab.png)](https://substackcdn.com/image/fetch/$s_!OdtE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6dcd369f-ee2f-4999-b332-4a3ab202516e_597x514.png)
+[![](images/6967e54e3cd7fcab.png)](images/46f50f06f0cc7645.png)
 
 RBOB futures curve on 3/26/26 via TradingView
 
@@ -68,29 +68,29 @@ Gasoline is about 3% of CPI. If the futures roll up all year to prompt levels, t
 
 The bond market has added 25 bps to the 10-year yield since the start of 2026. It sits at a 9 month high(via CNBC):
 
-[![](images/f01d6aca3150e892.png)](https://substackcdn.com/image/fetch/$s_!cpJ2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbe6e637-93dc-4ff1-ab08-c588de783090_1186x580.png)
+[![](images/f01d6aca3150e892.png)](images/53126ec06020b9fe.png)
 
 The put skew is also starting to kick in with the risk reversals on IEF making 1-year highs. This is the 1-month maturity for reference:
 
-[![](images/2849735b7c6acda7.png)](https://substackcdn.com/image/fetch/$s_!boJv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe16ca4c3-3b13-4683-b3b0-3393a243f7a9_1075x628.png)
+[![](images/2849735b7c6acda7.png)](images/4bbf23b8b173289a.png)
 
 Bonds are in a weird spot. If the economy sputters, you usually want bonds as a hedge but not if it sputters because of supply-side inflation. Kinda makes me want to sell bond vol as they are might whip around but not really go anywhere but even though IEF vol is relatively pumped, how much fun is it to sell 9 vol?
 
-[![](images/cfc3e93eda738786.png)](https://substackcdn.com/image/fetch/$s_!Dkc8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6bd9b53-cd40-4c64-912d-215fe664be7f_2122x534.png)
+[![](images/cfc3e93eda738786.png)](images/3be090c19936030c.png)
 
 3/26/26…IEF vols up over a full click to about 10% IV
 
 Anyway, all the commotion did get me to pull up TIPs. The 10-year yield is 2%. The purple checkmark is the last time I bought them (and [I wrote a big post on that decision and how to understand TIPs generally](https://moontowermeta.com/what-i-learned-about-tips/)).
 
-[![](images/31bd53282ff0ce91.png)](https://substackcdn.com/image/fetch/$s_!moUV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F806ef84d-7865-44bc-835e-9cf8e17fa7ab_1618x654.png)
+[![](images/31bd53282ff0ce91.png)](images/80fe1ffe4fee36cd.png)
 
 10-year breakevens look a tad elevated but not especially compelling so if you don’t like bonds, TIPs don’t look like an extra cheap alternative.
 
-[![](images/c3416664a7e919c8.png)](https://substackcdn.com/image/fetch/$s_!fF8Q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae274ce3-626e-48d4-ac29-e58db5a86072_1609x643.png)
+[![](images/c3416664a7e919c8.png)](images/f10ec3454d40445b.png)
 
 Been a while since I pulled this up. My [TIPs replication “symphony”](https://app.composer.trade/symphony/ZFB7QY273wMMt71ppygY/details) on Composer comprised of oil + bonds, inverse vol weighted:
 
-[![](images/0c129a0819d14443.png)](https://substackcdn.com/image/fetch/$s_!78-x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81e71021-2cce-4eca-9989-eb65ca385fca_1789x816.png)
+[![](images/0c129a0819d14443.png)](images/ba5e440bb683c0b0.png)
 
 The replicator has been underperforming TIP (the TIPs ETF) for years but just “caught up” on cumulative gain thanks to the recent oil surge.
 
@@ -110,21 +110,21 @@ Silver put skew is coming back. The 25d risk reversal on 30d options has been gr
 
 Gold put skew is ripping higher.
 
-[![](images/b0fc314010d59711.png)](https://substackcdn.com/image/fetch/$s_!vS2m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80e0aba9-58cb-47b1-a6fb-7675c07e37c7_1056x627.png)
+[![](images/b0fc314010d59711.png)](images/cacb64817edad681.png)
 
 moontower.ai
 
 Apparently, no asset is safe. Maybe those private ones that don’t have prices. Oops, scratch that…
 
-[![](images/db6c4d112e60fc76.png)](https://substackcdn.com/image/fetch/$s_!9oK5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85ab8588-b9c8-4350-b425-160e8d94091e_1032x1413.png)
+[![](images/db6c4d112e60fc76.png)](images/f5e5406b4e6bcf01.png)
 
 Energy and the dollar vs everything else (Street Fighter voice) Ready, FIGHT!
 
-[![](images/ee03bdacba0f3ad8.png)](https://substackcdn.com/image/fetch/$s_!QQxf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fecb584da-7a93-4318-a2d7-242090942653_2175x745.png)
+[![](images/ee03bdacba0f3ad8.png)](images/85aa6a27ed5b156e.png)
 
 And for the metals enjoyyyers…gold vols are way off the curve after prices crashed 15% in a month (that’s ~52% annualized realized vol but who’s counting?)
 
-[![](images/56d6d7f90b8d999c.png)](https://substackcdn.com/image/fetch/$s_!Pgxd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9efff49d-f6ad-4c2d-9399-c9ea3f021b6f_2184x858.png)
+[![](images/56d6d7f90b8d999c.png)](images/39876bfe67958332.png)
 
 Erik () and I record a podcast each week. We usually discuss an evergreen idea but we also sprinkle in topical episodes based if something current is on our minds. This is one of those:
 
@@ -180,7 +180,7 @@ I discovered the band King Buffalo while watching the Lost In Vegas guys…
 
 I’m not the only one feelin it…
 
-[![](images/a0aa65ae00b58cd1.png)](https://substackcdn.com/image/fetch/$s_!tCrG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e58c7d5-1a25-43bb-a760-8adf32dde754_709x940.png)
+[![](images/a0aa65ae00b58cd1.png)](images/ca72acfc83f8f08c.png)
 
 There’s no band called Otter and it sounds like the name of a band that would make music like this. I gotta get the kid on this, I’m stretched too thin.
 

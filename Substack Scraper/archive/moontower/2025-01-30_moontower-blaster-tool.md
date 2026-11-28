@@ -51,7 +51,7 @@ We look at every combination of OTM calls up to the $100 target price.
 
 The tool aims at the simplest trade prospecting idea — what risk/reward is the option market offering me on betting on an outcome? I’m going to bury the chest in my backyard and dig it up in a year and see if all the premium rotted away inside or if it multiplied.
 
-[![](images/8b996ffdbb305c34.png)](https://substackcdn.com/image/fetch/$s_!giCQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F34c1fd01-36f2-450b-af56-ad9a0780dc4e_1482x839.png)
+[![](images/8b996ffdbb305c34.png)](images/c98fc4cae3283596.png)
 
 The tool quickly reveals the tradeoff between hit ratio and payoff. In the highlighted cells you can see that both the 80/95 call spread and 76/100 call spread would pay 5-1 if IBIT expires at $100.
 
@@ -71,7 +71,7 @@ In practice, it’s uncommon to have a beautifully smooth vol surface looking at
 
 Because of the artifacts I’m not suggesting there is any opportunity in the below chart. However, if this was a reflection of tradeable prices down to the penny I can at least demonstrate what a kink in the surface looks like in price space (as opposed to via an IV skew).
 
-[![](images/6847e4c48fc0f3fb.png)](https://substackcdn.com/image/fetch/$s_!PE-1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59331722-4b8f-46ab-9ee6-9ce41dcdceda_683x1058.png)
+[![](images/6847e4c48fc0f3fb.png)](images/de354ce502b2720f.png)
 
 The cumulative distribution suggest that the probability of IBIT expiring above 73 is a bit higher than what a smooth curve fitted to the call spreads would suggest. It actually looks like 70 thru 73 strikes are relatively expensive compared to the 74 strike which is pulling up the implied probability of S>$73.
 
@@ -105,7 +105,7 @@ The tool will be available to moontower.ai subscribers under the Pro plan. The s
 
 Ahem:
 
-[![](images/f837af2e8f62f8f2.png)](https://substackcdn.com/image/fetch/$s_!rXme!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba71fa07-87a3-4a0c-b68f-72a9915175f4_904x726.png)
+[![](images/f837af2e8f62f8f2.png)](images/8ed053acce278737.png)
 
 The Moontower Community is a Discord (launched on Jan 1) and as a reminder all Pro subs get free access to the Substack paid posts.
 

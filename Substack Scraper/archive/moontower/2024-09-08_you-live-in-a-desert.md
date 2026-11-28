@@ -95,7 +95,7 @@ The substack post is a condensed version of the [whole post](https://resources.m
 
 For example, charts that compare realized daily returns vs what is expected theoretically:
 
-[![](images/af65d7603c6ba1bc.png)](https://substackcdn.com/image/fetch/$s_!yBnc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F301174c5-9090-43c8-bd59-ccfb4593c376_1360x885.png)
+[![](images/af65d7603c6ba1bc.png)](images/9d71946342b396ca.png)
 
 The real-world distribution includes:
 

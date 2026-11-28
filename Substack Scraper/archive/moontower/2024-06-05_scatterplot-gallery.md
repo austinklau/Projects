@@ -70,7 +70,7 @@ I’ll show a chart and throw in comments to keep us moving along.
 
 First, the risk-reversal. It’s a popular measure of skew in sell-side distros.
 
-[![](images/6916853dd7702c86.png)](https://substackcdn.com/image/fetch/$s_!1zJG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feb0405a6-70b3-405f-8b06-280385028225_685x493.png)
+[![](images/6916853dd7702c86.png)](images/2b76273941fcb802.png)
 
 That’s a shotgun blast. Not a striking relationship between risk reversals and outright vol level.
 
@@ -78,13 +78,13 @@ Let’s decompose the chart for puts and calls.
 
 Puts first:
 
-[![](images/0691910f8fa7782d.png)](https://substackcdn.com/image/fetch/$s_!z_0j!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb58ba4f2-96ab-47d8-bcc5-cbf4b9e1ffcf_675x495.png)
+[![](images/0691910f8fa7782d.png)](images/834fd8dfd6dec1c9.png)
 
 The put skew appears to have a higher high and higher low as the vol level bottoms out. Again not a strong relationship, but there’s some stickiness to downside vols. You can crush the .50d vol but the puts will hang in there a bit more.
 
 How about the calls?
 
-[![](images/42f0837f97dd0c4f.png)](https://substackcdn.com/image/fetch/$s_!TNYL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1aaff708-133a-4082-934e-3b1a4b6d6675_673x495.png)
+[![](images/42f0837f97dd0c4f.png)](images/4f5d9b27ce4911ea.png)
 
 The R² is a bit higher but overall the relationship still doesn’t look strong.
 
@@ -92,7 +92,7 @@ The R² is a bit higher but overall the relationship still doesn’t look strong
 
 This scatterplot covers almost 2.5 years. We should summon a time series to see what it has to say.
 
-[![](images/9f0a5d5710b22943.png)](https://substackcdn.com/image/fetch/$s_!lADf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0100fda1-0a38-47b9-851a-7d2e3aad3104_902x375.png)
+[![](images/9f0a5d5710b22943.png)](images/abd796b75cc2adea.png)
 
 Ok, ok, kinda interesting.
 
@@ -103,7 +103,7 @@ Ok, ok, kinda interesting.
 
    Perhaps it’s the banana?
 
-[![](images/713857030e37785f.png)](https://substackcdn.com/image/fetch/$s_!sUss!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9c513c6-5662-4025-8644-048bb830e19f_670x503.png)
+[![](images/713857030e37785f.png)](images/c55f98596fb3bd3d.png)
 
 Apparently, the past year has been monkey time. The orange dots are May 2023 through May 2024.
 
@@ -111,7 +111,7 @@ It looks like 85% of the days have been less than 15% vol and the call skew is m
 
 Zooming in:
 
-[![](images/e300d2e39291a4d8.png)](https://substackcdn.com/image/fetch/$s_!99FL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ce82d2c-d30a-4915-b5ca-178d5cdfc2dc_658x497.png)
+[![](images/e300d2e39291a4d8.png)](images/77f5becbacc41113.png)
 
 The R² says what our eyes see. The calls skew is definitely flattening or flippening as vols fall. Vols tend to fall as the market rallies and perhaps the stronger call skew is just the bullishness spilling over to the options. The “stock up, vol up” regime.
 
@@ -122,7 +122,7 @@ Other framings:
 
 And finally, how’s the strangle look compared to the vol level?
 
-[![](images/ceddf5d87204d932.png)](https://substackcdn.com/image/fetch/$s_!EEn3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F778b6f85-6db2-4f61-bef6-195c49454aab_687x500.png)
+[![](images/ceddf5d87204d932.png)](images/98569dbeeae31ee3.png)
 
 The strangle or sum of the skews shows flattening as vol increases.
 

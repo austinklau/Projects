@@ -25,7 +25,7 @@ As sports goes, our household Superbowl was yesterday.
 
 I’m so so proud of this shifty guard who thankfully got mom's athleticism.
 
-[![Image](images/ae66340a9950ac7b.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!YTST!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdb348fc-626b-4221-a1b7-150734e0985d_510x680.jpeg)
+[![Image](images/ae66340a9950ac7b.jpeg "Image")](images/8ea2a32f5108bab4.jpeg)
 
 We won the championship and had an undefeated season. It was a major highlight of the last few months to help coach an enthusiastic group of 6th graders.
 

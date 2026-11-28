@@ -65,7 +65,7 @@ Measured skew = .27 / .249 - 1 = **+8.4% premium**
 
 The call spread is marked at $.57 vs a maximum value of $2.50 offering 3.4-1 odds if SLV expires above $32.
 
-[![](images/fb87a01dd58ebfa1.png)](https://substackcdn.com/image/fetch/$s_!KKwR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b844a76-abf8-470b-8897-05a002f1c89c_1992x697.png)
+[![](images/fb87a01dd58ebfa1.png)](images/0a3b84e6f28df764.png)
 
 moontower.ai
 
@@ -94,7 +94,7 @@ Measured skew = .26.9 / .279 - 1 = **-3.6% discount**
 
 The call spread is marked at $1.59 vs a maximum value of $5.00 offering 2.1-1 odds if USO expires above $81.
 
-[![](images/00438a606c52652f.png)](https://substackcdn.com/image/fetch/$s_!NqGE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe930ff07-472d-46ff-bbac-90cf12081328_1906x802.png)
+[![](images/00438a606c52652f.png)](images/3e17bee3180b8d87.png)
 
 moontower.ai
 
@@ -175,15 +175,15 @@ Remember unless it says “clicks” the skew parameter is in percent of .50d IV
 
 **USO**
 
-[![](images/4fe5e06e16c4d5d8.png)](https://substackcdn.com/image/fetch/$s_!vBdT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5143d85e-dcb1-4beb-8429-c1e9e328bf18_1140x786.png)
+[![](images/4fe5e06e16c4d5d8.png)](images/34ccfc47d03ff2e8.png)
 
 **QQQ**
 
-[![](images/e23fae0da573dea6.png)](https://substackcdn.com/image/fetch/$s_!9Vsv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd288552d-32af-424d-bfa9-db0c042bed9a_1128x786.png)
+[![](images/e23fae0da573dea6.png)](images/9edca6255cded185.png)
 
 **SLV**
 
-[![](images/c67f94695e5166c0.png)](https://substackcdn.com/image/fetch/$s_!rMWz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd297589d-c83c-4276-87b6-4bb243649a77_1135x784.png)
+[![](images/c67f94695e5166c0.png)](images/6f510df799c7d6c5.png)
 
 Substack’s not the greatest for delivering these charts but you can always right click on the image and “open in new tab”.
 
@@ -191,7 +191,7 @@ The charts are nice because you can see that skew can vary with vol level. That�
 
 We can get lost in reflecting when our goal was to see how much the skew varies in a name. This table will make it clear:
 
-[![](images/c44f7e776e401dfe.png)](https://substackcdn.com/image/fetch/$s_!_JPF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb968e031-15fd-4b81-85eb-ff24061e5c87_411x566.png)
+[![](images/c44f7e776e401dfe.png)](images/6cda5e9c4801f8fd.png)
 
 We can ignore the risk reversal. I included it because it took no extra effort. Instead, let’s focus on .25 skew. Again, just eyeballing, we can see that the interquartile ranges for put and call skews are typically around 5% wide (silver is a bit wider). Meaning that from the median to the 75th or 25th percentile you are only talking about changing the OTM option’s IV by about 2 or 3% of the .50d vol.
 
@@ -231,11 +231,11 @@ When the skew is “cheap”, the IV differential between the strikes is 2.7 vol
 
 [The 100.50 put is worth $3.50 and the 94.5 put is worth $1.48]
 
-[![](images/2b10c9bf5bbbb42d.png)](https://substackcdn.com/image/fetch/$s_!VnCa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb265e3b0-6abd-487c-a60a-731e5b64d1fa_998x319.png)
+[![](images/2b10c9bf5bbbb42d.png)](images/ec268c65a8c2c00f.png)
 
 If we raise the skew to the 75th percentile, the 94.5 put goes to 23.8% IV and a price of $1.62
 
-[![](images/d485a6e9827048b8.png)](https://substackcdn.com/image/fetch/$s_!HrqM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1afa546c-613f-4aa1-97f4-c6d5b4f89539_998x319.png)
+[![](images/d485a6e9827048b8.png)](images/852dc58c091925d6.png)
 
 **The put spread drops in value to $1.89**
 
@@ -243,7 +243,7 @@ Again, notice when the put skew expands, the put spread drops in value! The left
 
 This is the put spread as a function of the vol differential between the 2 strikes. As the differential widens (the smaller put increasing relative to the .50d put) the spread gets cheaper.
 
-[![](images/4cb0588111b0898b.png)](https://substackcdn.com/image/fetch/$s_!AG5Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ea209af-1541-48c7-a829-c7b7c4f3e89f_700x537.png)
+[![](images/4cb0588111b0898b.png)](images/a6c6971b2bc400a2.png)
 
 What happens in odds space?
 

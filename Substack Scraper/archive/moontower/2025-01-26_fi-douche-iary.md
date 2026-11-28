@@ -52,7 +52,7 @@ I’ll add 2 more today.
 
 In [last week’s Money Angle](https://moontower.substack.com/i/155028773/money-angle) I touched ever so briefly on the $TRUMP meme coin. The thinking behind that section continued to stew in my head after I published it. This [quote tweet](https://x.com/KrisAbdelmessih/status/1881016680656372050) slipped out:
 
-[![](images/db44449de2a65b20.png)](https://substackcdn.com/image/fetch/$s_!g5wg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbe838f5a-7a1c-4365-81aa-8faa401111a1_452x438.png)
+[![](images/db44449de2a65b20.png)](images/29a6654b53930dd2.png)
 
 That’s about a 95th percentile virality for my tweets (my social media skills are a slow burn not a neutron star).
 

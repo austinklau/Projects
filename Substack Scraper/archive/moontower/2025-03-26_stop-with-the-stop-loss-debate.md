@@ -51,7 +51,7 @@ The tribal intuition is closely related to the idea behind a **one-touch** optio
 
 Remember this from [Sunday](https://moontower.substack.com/p/one-touch)?
 
-[![Image](images/d92c910a53f4d860.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!4qiu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62a2f4f7-0ca0-4b70-8baa-a5ed22455772_1181x925.jpeg)
+[![Image](images/d92c910a53f4d860.jpeg "Image")](images/1da3f953f278a503.jpeg)
 
 You can also analogize to options trading.
 

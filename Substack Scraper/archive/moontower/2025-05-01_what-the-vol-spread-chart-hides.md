@@ -16,7 +16,7 @@ Friends,
 
 People will message me with charts like this to ask my opinion of a pairs trade:
 
-[![](images/3d4875e5be588018.png)](https://substackcdn.com/image/fetch/$s_!0AWf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe0a1625-422c-4aec-a861-0b4d0d9be79b_1009x1275.png)
+[![](images/3d4875e5be588018.png)](images/f973142715406d80.png)
 
 This is not a pair anyone sent me but the form is the same.
 
@@ -45,7 +45,7 @@ I won’t rehash weighting here but both of these links go into it:
 
 In this case, the spread and ratio seem good enough proxies for one another. A scatterplot rather than a time series would provide a more granular look but given the 30d maturity and no earnings extractions the extra granularity would probably cause us to overemphasize extremes that would probably be smoothed by arduous surface cleaning.
 
-[![](images/d81c623dedef214e.png)](https://substackcdn.com/image/fetch/$s_!gIkl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2086d749-82f8-4ce6-9a72-d6e85fcef8a2_1146x870.png)
+[![](images/d81c623dedef214e.png)](images/130ce182d497c3d5.png)
 
 🔁Possible spot/vol artifacts
 
@@ -57,13 +57,13 @@ That said, I do believe the idea of spot/vol mattering in terms of how much weig
 
 Let’s play “charts plus thoughts”:
 
-[![](images/60afb9678f5ba875.png)](https://substackcdn.com/image/fetch/$s_!F4jM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdfa4c54d-6bcc-4f9c-a6e5-029df9932384_1084x835.png)
+[![](images/60afb9678f5ba875.png)](images/b7f837ea08b89453.png)
 
 * We see a hint of vol/spot effects in the downward-sloping trendline. As LEN price increases relative to DHI its vol premium falls. But the r-square is trash. Weak relationship.
 * This isn’t saying that spot-vol relationship in the stocks vs their vols is weak just that the vol ratio to price ratio relationship is weak. Remember these stocks’ returns are .90 corr. When LEN goes down, it’s vol expands but DHI usually goes down when LEN goes down (and its vol will likely be expanding as well in that case).
 * My background is in commodities where the spot/vol correlations in general are higher than they are in single stocks (but not as strong as equity indices which I’ll address a bit more below). Here’s just LEN IV vs spot
 
-  [![](images/1360ba8c858e2a9c.png)](https://substackcdn.com/image/fetch/$s_!wem8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b36f4ff-c05b-4030-8a9d-ac10172fc2a2_1144x910.png)
+  [![](images/1360ba8c858e2a9c.png)](images/77e160f7d93c031e.png)
 
   The grey trend line shows a weak relationship between spot and vol in terms of slope and a correlation that would be around .55-.60…but then I drew those red dashed lines because the story is really:
 
@@ -75,7 +75,7 @@ Let’s play “charts plus thoughts”:
 
 The vol ratio vs price ratio chart showed a weak relationship. Not unexpected. LEN vols and price ratios are correlated. So instead let’s scatterplot the **1-month** **change** in *vol spread* (our first chart said it’s a reasonable stand-in for ratio) vs the **1-month relative** **performance** of LEN vs DHI directly. This is not about levels but about motion.
 
-[![](images/c49256a4b9db4e70.png)](https://substackcdn.com/image/fetch/$s_!qAy7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F306dcf22-4298-4440-b36a-21b47da693ec_1092x892.png)
+[![](images/c49256a4b9db4e70.png)](images/87df487beea3d462.png)
 
 Honey badger, I mean the vol spread, don’t care. For a pair of 30% IV names that are 90 corr, 5%-10% relative performance is significant (can you use the risk-remaining lesson in last Thursday’s post to show that? The learning sticks if you apply it.)
 
@@ -91,7 +91,7 @@ For smaller moves, the constant straddle might hold as it often does in somethin
 
 For single stocks, this effect is going to be less pronounced. I expect straddle prices to rise with price as the spot effect in the straddle formula overwhelms the declining vol. Voila…the LEN - DHI straddle spread vs price ratio. Upward sloping af.
 
-[![](images/07ceb594de6b003a.png)](https://substackcdn.com/image/fetch/$s_!6TCA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5b51d4a-a1af-4fdc-8cc5-c608c9857fb1_1099x859.png)
+[![](images/07ceb594de6b003a.png)](images/9545c5fb9d083532.png)
 
 [Additional thought on this chart:
 

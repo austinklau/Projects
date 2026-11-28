@@ -21,7 +21,7 @@ A reliable way to have Nassim Taleb come through your window to call you an iiii
 
 On #voltwit, the corner of fintwit with an option fetish, a surefire way to get QVR’s Benn Eifert to QT you is to quote VIX changes in percent terms.
 
-[![](images/05e19057dcda69ba.png)](https://substackcdn.com/image/fetch/$s_!j0nb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00166046-1094-42ed-933e-08c0be63dff9_720x1320.png)
+[![](images/05e19057dcda69ba.png)](images/d02062dcc94b2899.png)
 
 The topic resurfaces every time VIX makes a large move, voltwit predictably reacts so I figured Grok (X’s LLM chatbot) must know about this.
 
@@ -41,7 +41,7 @@ I asked Grok some questions and sure enough it seems like it’s been paying att
 
 Benn’s primary gripe with VIX percents is the behavior of VIX is level-dependent. Its distribution is not congruent at high and low levels of vol.
 
-[![](images/9dae53ffff50ccd0.png)](https://substackcdn.com/image/fetch/$s_!UZb8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbcf1995a-66e8-433a-b067-71ffb3b39d98_723x918.png)
+[![](images/9dae53ffff50ccd0.png)](images/408d20bfb84c3317.png)
 
 Notice how the Y-axis is VIX vol points not percents.
 
@@ -51,7 +51,7 @@ In chatting with Benn about this article he pointed out a basic mechanic that ma
 
 Another vol manager, Kris Sidial of Ambrus, explains it simply. Note my response below it.
 
-[![](images/f7850eb9972a2aac.png)](https://substackcdn.com/image/fetch/$s_!riz1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95b4fa88-4737-4f9e-9023-cfd96d151d9f_721x1192.png)
+[![](images/f7850eb9972a2aac.png)](images/0f4cca3475f20d70.png)
 
 There are multiple contexts in which it is quite useful to measure percent changes in volatility. There are tradeoffs, as you’d expect with any measure. But I’ve always been forceful about the need to slice things from different angles. It’s a healthy way to identify mixed signals, but it’s also affirming when sufficiently different angles agree.
 

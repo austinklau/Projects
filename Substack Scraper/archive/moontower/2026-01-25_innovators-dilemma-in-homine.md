@@ -85,9 +85,9 @@ Status: Ready for a second round of playtesting to pin down the concept. Long wa
 
 Current screenshots:
 
-[![](images/dd40922089f0dfec.png)](https://substackcdn.com/image/fetch/$s_!oZjY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffea3ea46-d15f-4025-9526-0b84825e09f6_2415x1120.png)
+[![](images/dd40922089f0dfec.png)](images/5e42fcf531ee64e0.png)
 
-[![](images/df05a4fd2018e440.png)](https://substackcdn.com/image/fetch/$s_!EAH1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faadba658-b666-4df4-9a21-67f1b716e29d_2422x1000.png)
+[![](images/df05a4fd2018e440.png)](images/8523339ad5753287.png)
 
 ***Trading Quizzes***
 

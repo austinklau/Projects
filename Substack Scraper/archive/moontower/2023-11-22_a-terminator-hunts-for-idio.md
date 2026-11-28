@@ -53,7 +53,7 @@ The first 2 chapters are brief background info. Chapter 3 starts the journey. My
         Beta = R \* (σᵧ /σₓ )
     - Risk remaining or idio is a non-linear function of correlation. As correlation drops, idio explodes. Once R is .86 or lower the idio risk exceeds the market risk!
 
-      [![](images/f1c575668d6ecbfa.png)](https://substackcdn.com/image/fetch/$s_!40pX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23e794cd-f2d3-4383-a3a5-8b76f911e11a_603x268.png)
+      [![](images/f1c575668d6ecbfa.png)](images/a686499d2eedbbf0.png)
 
 Fyi, It’s a short book, 168 pages plus appendices.
 

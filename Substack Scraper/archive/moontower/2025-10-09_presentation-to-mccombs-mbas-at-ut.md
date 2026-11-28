@@ -20,9 +20,9 @@ It was an honor to be a guest in the city where the Moontower theme was born!
 
 The business school even has a Moontower Cafe in Rowling Hall:
 
-[![Robert B. Rowling Hall - fd2s](images/9b3c991d59f843e1.jpeg "Robert B. Rowling Hall - fd2s")](https://substackcdn.com/image/fetch/$s_!OzIH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23b49463-d7a5-44e8-9d03-bf1ef0b97e70_1800x1350.jpeg)
+[![Robert B. Rowling Hall - fd2s](images/9b3c991d59f843e1.jpeg "Robert B. Rowling Hall - fd2s")](images/b10a2d59f813a6d4.jpeg)
 
-[![](images/5b8901b2ce1b9bca.png)](https://substackcdn.com/image/fetch/$s_!DZx7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5921630-6e7d-4681-85a4-18208d1e3e6f_654x1051.png)
+[![](images/5b8901b2ce1b9bca.png)](images/2639b19ccd27f531.png)
 
 If you want to replicate the student experience do these first. It takes less than 10 minutes in total:
 

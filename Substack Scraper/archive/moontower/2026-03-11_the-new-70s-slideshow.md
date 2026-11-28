@@ -31,7 +31,7 @@ GladI signed up for the free beta. Besides being a useful project, stepping thro
 
 A long-time reader, Akhilesh, sent me a mind map of my website he vibe-coded. You can refresh it to keep it up-to-date, generate learning paths, chat with it, and even have it quiz you.
 
-[![](images/0c099fa7066e20b3.png)](https://substackcdn.com/image/fetch/$s_!_KxI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ecbec86-2716-4b91-801a-7d063f5f9093_2440x1398.png)
+[![](images/0c099fa7066e20b3.png)](images/dea21d30864275af.png)
 
 With permission, I forked it and deployed it here:
 

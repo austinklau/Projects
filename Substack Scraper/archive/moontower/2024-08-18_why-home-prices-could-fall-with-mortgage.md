@@ -158,7 +158,7 @@ Let’s take inventory:
 
 3) The remainder should equal the sum of our estimated*vega*, *gamma*, and *theta* p/ls
 
-[![notion image](images/d7966357961945a8.jpeg "notion image")](https://substackcdn.com/image/fetch/$s_!AkoD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97ad79d4-2c9e-43d2-8153-8029a8c41e54_2000x640.jpeg)
+[![notion image](images/d7966357961945a8.jpeg "notion image")](images/2529843a6332ea2f.jpeg)
 
 #### **Error**
 
@@ -172,7 +172,7 @@ That comparison is captured by comparing actual hedged p/l vs the predicted theo
 
 Here’s a chart of the daily prediction errors for the whole year:
 
-[![notion image](images/a81db315705ea677.png "notion image")](https://substackcdn.com/image/fetch/$s_!4Mx7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F702383b2-7150-4e51-8a93-7e912b47c5a3_2000x1115.png)
+[![notion image](images/a81db315705ea677.png "notion image")](images/ccee8160c9fb58d5.png)
 
 Even those spikes remain under 4 tenths of a cent. Overall, the prediction error each day is small percentage of the daily “volatility p/l”
 
@@ -186,7 +186,7 @@ I finally got to see my favorite band from the last 5 years in-person — Khruan
 
 They came to my happy place — The Greek in Berkeley.
 
-[![](images/1a37dd29b8b48c4b.jpeg)](https://substackcdn.com/image/fetch/$s_!SXh8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3296254c-5fcc-487e-8549-db5367f00291_4080x3072.jpeg)
+[![](images/1a37dd29b8b48c4b.jpeg)](images/16afefb5290fdbff.jpeg)
 
 Stay Groovy
 

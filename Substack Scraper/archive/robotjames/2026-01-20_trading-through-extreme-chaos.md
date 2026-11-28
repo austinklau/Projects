@@ -25,7 +25,7 @@ rj's trading for dickheads is a reader-supported publication. To receive new pos
 
 when the proverbial excrement really hits the proverbial fan, a lot of shit starts dislocating in very clear and obvious ways.
 
-[![The Mysterious Motives Behind the Theft of 'The Scream'](images/c79c43e5aeaaa2a5.webp "The Mysterious Motives Behind the Theft of 'The Scream'")](https://substackcdn.com/image/fetch/$s_!DXDu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff2ce56e-50f9-4f2e-aa19-05e21db5e1f0_1026x684.webp)
+[![The Mysterious Motives Behind the Theft of 'The Scream'](images/c79c43e5aeaaa2a5.webp "The Mysterious Motives Behind the Theft of 'The Scream'")](images/78fbec28967f5298.webp)
 
 . . .
 
@@ -57,7 +57,7 @@ because that stuff convenient and liquid - so you’d hit that stuff first if yo
 
 this means that you’ll find a ton of opportunities for trades that look like this. . .
 
-[![](images/62fc2fb623aa95c3.png)](https://substackcdn.com/image/fetch/$s_!MkNE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a01ce40-64f0-45bb-9b71-259873a47b9e_816x540.png)
+[![](images/62fc2fb623aa95c3.png)](images/46d7aa96857a41e0.png)
 
 and they ain’t hard to find.
 
@@ -185,7 +185,7 @@ you are looking for very obvious dislocations in the kinds of things that are li
 
 you are reading prospectuses and working out what is likely to get hammered next.
 
-[![](images/62fc2fb623aa95c3.png)](https://substackcdn.com/image/fetch/$s_!MkNE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a01ce40-64f0-45bb-9b71-259873a47b9e_816x540.png)
+[![](images/62fc2fb623aa95c3.png)](images/46d7aa96857a41e0.png)
 
 . . .
 
@@ -211,7 +211,7 @@ still, 5% was really big for a massively liquid product on a liquid underlier.
 
 the edge in buying tlt might not have been 5% but it was maybe at least 3%.
 
-[![](images/51ba3ed2c1c58b47.png)](https://substackcdn.com/image/fetch/$s_!9_r3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3d74161-ae21-4c91-be8e-93cb23896ac8_705x452.png)
+[![](images/51ba3ed2c1c58b47.png)](images/fd544f4e16094be9.png)
 
 you didn’t need to understand details.
 
@@ -232,7 +232,7 @@ the trade itself here is simple.
 
 you buy the etf when there’s a significant discount to net asset value (nav) and you hold it until there is no significant discount anymore.
 
-[![](images/9ffcd02a8167b282.png)](https://substackcdn.com/image/fetch/$s_!yiiv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35066345-f523-49f5-a5a8-5bbb5ee5765f_896x600.png)
+[![](images/9ffcd02a8167b282.png)](images/505cd6c517e65074.png)
 
 you can usually chart the discount/premium to nav of an etf using websites like [ycharts](https://ycharts.com/companies/TLT/discount_or_premium_to_nav).
 
@@ -284,7 +284,7 @@ the premium/discount that an etf trades relative to its net asset value (nav) is
 
 for example, for tlt, it’s on the [ishares website.](https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf)
 
-[![](images/07c6ac9274b5c92f.png)](https://substackcdn.com/image/fetch/$s_!OOe4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdccd2d90-bcfe-4123-a466-8afce0f846dd_530x489.png)
+[![](images/07c6ac9274b5c92f.png)](images/65b9ef98544ac66c.png)
 
 generally, you want to restrict your search to big etfs on liquid stuff.
 
@@ -295,7 +295,7 @@ basically, you want the conditions in which you:
 * maximize the chances that the discount is “edge” *(forced selling, liquidity / funding premium)*
 * minimize the chances that the discount is “not edge” *(nav staleness or lead/lag effects due to an illiquid or hard-to-value underlier)*
 
-[![](images/51ba3ed2c1c58b47.png)](https://substackcdn.com/image/fetch/$s_!9_r3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3d74161-ae21-4c91-be8e-93cb23896ac8_705x452.png)
+[![](images/51ba3ed2c1c58b47.png)](images/fd544f4e16094be9.png)
 
 the only heuristics you really need is:
 
@@ -313,7 +313,7 @@ the trade is simple:
 * you hold it until there is no significant discount anymore
 * you close it in full when there is no significant discount anymore.
 
-[![](images/9ffcd02a8167b282.png)](https://substackcdn.com/image/fetch/$s_!yiiv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35066345-f523-49f5-a5a8-5bbb5ee5765f_896x600.png)
+[![](images/9ffcd02a8167b282.png)](images/505cd6c517e65074.png)
 
 . . .
 
@@ -363,7 +363,7 @@ you want the conditions in which you:
 * maximize the chances that the discount is “edge” *(forced selling, liquidity / funding premium)*
 * minimize the chances that the discount is “not edge” *(nav stateleness or lead/lag effects due to an illiquid or hard-to-value underlier)*
 
-[![](images/b96d8b4cb5beac0a.png)](https://substackcdn.com/image/fetch/$s_!Pj8Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F55236b76-c181-4f33-b1c7-59b99cac995e_623x364.png)
+[![](images/b96d8b4cb5beac0a.png)](images/0ac72a4a10a1e4e6.png)
 
 the only heuristics you need are:
 
@@ -379,11 +379,11 @@ in the screener you want to restrict your search to high liquid strategies:
 * government bonds
 * us equities
 
-[![](images/6e657bd8284c09b2.png)](https://substackcdn.com/image/fetch/$s_!5fPz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F351654d4-d84f-42f4-9e65-bd53e3c27811_809x619.png)
+[![](images/6e657bd8284c09b2.png)](images/eb525b717abd5831.png)
 
 and you want to restrict your search to funds trading at a large premium
 
-[![](images/bc2b1bf52613d9d6.png)](https://substackcdn.com/image/fetch/$s_!orQ3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83614043-50b5-48b0-930e-4f894ddd8c80_1084x484.png)
+[![](images/bc2b1bf52613d9d6.png)](images/87177f799348ef7b.png)
 
 then you want to have a look at each of the fund and make sure it’s not:
 
@@ -396,7 +396,7 @@ for the funds where this is not the case, the trade is exactly the same.
 * you hold it until there is no significant discount anymore *(expect this to take longer than our tlt example)*
 * you close it in full when there’s no significant discount anymore.
 
-[![](images/9ffcd02a8167b282.png)](https://substackcdn.com/image/fetch/$s_!yiiv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35066345-f523-49f5-a5a8-5bbb5ee5765f_896x600.png)
+[![](images/9ffcd02a8167b282.png)](images/505cd6c517e65074.png)
 
 . . .
 
@@ -501,11 +501,11 @@ i didn’t bother though.
 
 i just layered a bunch of limit buys in the order book for all likely-to-be-affected assets.
 
-[![](images/5348738d02ed28f8.png)](https://substackcdn.com/image/fetch/$s_!Qi98!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F757c12d2-5cdc-41ee-9fb9-2594beaff206_918x599.png)
+[![](images/5348738d02ed28f8.png)](images/67bbb96e86b7b759.png)
 
 what tended to happen, in nearly all cases, was something like this.
 
-[![](images/524c0754c98298c3.png)](https://substackcdn.com/image/fetch/$s_!AvKB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fedb37c14-f3ca-4886-848d-cd74d144507b_946x559.png)
+[![](images/524c0754c98298c3.png)](images/bbe9be13a9f3bf73.png)
 
 this was a wonderful set of trades.
 

@@ -50,7 +50,7 @@ Gappy’s LinkedIn post spurred me to ping Justin about whether Math Academy wou
 
 Anyway in the spirit of a Justin/LinkedIn incantation here’s some love for actually knowing your craft:
 
-[![](images/86395e489b375e28.png)](https://substackcdn.com/image/fetch/$s_!WUJX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F688a37ac-e373-4f53-8c20-f1bac7078fb3_658x1036.png)
+[![](images/86395e489b375e28.png)](images/d665bd1ab87da374.png)
 
 I feel like the 2010s were an era of fake experts or parlaying some extraordinary experimental finding that doesn’t replicate into an airport book and speaking career. Generally ick.
 
@@ -158,7 +158,7 @@ Fwiw…
 
 One of the webinar attendees says this diagram made it click. I’ve never seen it anywhere else and came up with it when I wrote *[A Visual Appreciation for Black-Scholes Delta](https://moontowermeta.com/a-visual-appreciation-for-black-scholes-delta/)*
 
-[![](images/0ef656ea9712e6a3.webp)](https://substackcdn.com/image/fetch/$s_!1yuL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8cfbc45-ea4b-4a65-89eb-7091c3f46ef7_845x664.webp)
+[![](images/0ef656ea9712e6a3.webp)](images/72dc85b5d64dedd2.webp)
 
 Stay groovy
 

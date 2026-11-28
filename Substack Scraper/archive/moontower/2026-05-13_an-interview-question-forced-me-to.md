@@ -16,7 +16,7 @@ If you ask Grok for threads about Jane Street interviews, a lot of people are sh
 
 The genre led me to [this game](https://janestreet.gg/). It’s tongue-in-cheek but has real questions too.
 
-[![](images/1a96c09633b2ffd3.png)](https://substackcdn.com/image/fetch/$s_!P-PG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7879190b-92a9-400d-b788-8c9dbfa43f88_931x942.png)
+[![](images/1a96c09633b2ffd3.png)](images/60a92f3c458e2a51.png)
 
 I got an interview question wrong, which in itself isn’t bothersome, as they are designed to trip up smarter people than me. But the one I got wrong is in the realm of questions I should get right, which I do find compulsively bothersome.
 

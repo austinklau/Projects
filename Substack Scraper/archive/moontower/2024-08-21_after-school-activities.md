@@ -102,7 +102,7 @@ The internet and AI will keep lowering the age at which mastery can be achieved.
 
 A couple weeks ago I pointed you to [Quant Questions](https://quantquestions.io/). The site collects math puzzles to help candidates prep for trading interviews.
 
-[![](images/4031856879ef3883.png)](https://substackcdn.com/image/fetch/$s_!QFwp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a5fc761-c0bf-427c-b200-fe081ef02369_1843x742.png)
+[![](images/4031856879ef3883.png)](images/b2c1f4841b51cc38.png)
 
 Most of the content is free including the Discord with over 950 users.
 
@@ -112,7 +112,7 @@ Another site loaded with math puzzles sorted by type and difficulty:
 
 ***[Brainstellar](https://brainstellar.com/puzzles)***
 
-[![](images/bffac6daffe7a549.png)](https://substackcdn.com/image/fetch/$s_!xGkQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6669d701-9952-4cd7-96be-5013af48d548_1723x1234.png)
+[![](images/bffac6daffe7a549.png)](images/11b9e012d71e5576.png)
 
 I looked at the Monty Hall solution on the site and noticed there was a simulation to test the solution yourself built with Google Colab, a cloud-based Jupyter notebook!
 
@@ -120,7 +120,7 @@ I looked at the Monty Hall solution on the site and noticed there was a simulati
 https://colab.research.google.com/gist/varun-seth/e828928baefdfd503548bef522c15a7b/14_monty_hall.ipynb
 ```
 
-[![](images/6f440a9fa88cde75.png)](https://substackcdn.com/image/fetch/$s_!VLgI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F223825c0-aca1-4bca-8b4f-5eae9b82ad4d_2425x1201.png)
+[![](images/6f440a9fa88cde75.png)](images/b65f5f05fdff2ad0.png)
 
 *Warning: If you are under age 40 look away.*
 
@@ -128,7 +128,7 @@ I just started using Jupyter notebooks this year (also I hear The Raiders play i
 
 If I knew about this a few weeks ago I could have shown the kiddos at cousin camp a simulation in Python instead of the Excel version. But I guess there’s something to be said for little goat icons.
 
-[![](images/340738f69b04a726.png)](https://substackcdn.com/image/fetch/$s_!KagI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe11299-9c8c-4a94-ba01-fdf1e78f9af0_785x531.png)
+[![](images/340738f69b04a726.png)](images/66a71486dcc1ff19.png)
 
 Stay Groovy
 

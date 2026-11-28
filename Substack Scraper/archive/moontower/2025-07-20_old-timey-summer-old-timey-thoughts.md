@@ -112,7 +112,7 @@ Alex’s recent post talks about measuring time in terms of “events”. I love
 
 The comment I left on the post:
 
-[![](images/66ee8afcf421063c.png)](https://substackcdn.com/image/fetch/$s_!briD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd484333-3b8b-4656-957e-a443e43ad118_853x255.png)
+[![](images/66ee8afcf421063c.png)](images/402fab3369b8a7a6.png)
 
 ---
 
@@ -120,7 +120,7 @@ The comment I left on the post:
 
 My kids come home today. Along with 6 of their cousins as we are in the midst of our annual summer tradition —Cousins’ Camp.
 
-[![](images/49675d7b92aa2536.jpeg)](https://substackcdn.com/image/fetch/$s_!ioIc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5dd1b3a-2e86-4b38-b779-d00913c5b48b_1536x2048.jpeg)
+[![](images/49675d7b92aa2536.jpeg)](images/415fff2ad1565012.jpeg)
 
 My niece makes the shirts…each kid chose their avatar. My boys are perfectly predictable — basketball and otter.
 

@@ -83,7 +83,7 @@ which can be found in this wider portal:
 
 And here’s a nice thing about helping kids that aren’t your own. They appreciate it. Got this in the mail:
 
-[![](images/b6cdfb32210a5378.png)](https://substackcdn.com/image/fetch/$s_!-ikg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F994bcdb3-0407-49bb-8f1f-dc3dd45e929f_366x307.png)
+[![](images/b6cdfb32210a5378.png)](images/d111c15c06bca2cd.png)
 
 Just a reminder. Do stuff. If you can make it cool that’s a bonus. But even corny with enough persistence eventually endears because it’s authentic. It’s all better than apathy.
 

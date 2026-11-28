@@ -38,7 +38,7 @@ We start with May 10th just to establish the first elevated IV before stepping t
 
 It’s a bit hand-wavey since I didn’t know where the spot price was with every corresponding put price on that Monday morning. I assume the put price surged and eased while the spot price remains at $31. The illustration will be valid even if the exact numbers aren’t.
 
-[![](images/7af22eb737ad6564.png)](https://substackcdn.com/image/fetch/$s_!ZVj4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b31c327-0587-4700-8f80-90ed2d6555c9_426x469.png)
+[![](images/7af22eb737ad6564.png)](images/606d2203c540d9c1.png)
 
 The put price on May 13
 
@@ -46,7 +46,7 @@ For the next section, keep in mind that N(d2) represents *probability of option 
 
 Stepping through the option prices…
 
-[![](images/9a1986392566dc9c.png)](https://substackcdn.com/image/fetch/$s_!dK-Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5456361-967e-4723-afaa-df42bf28ffe6_637x614.png)
+[![](images/9a1986392566dc9c.png)](images/3cf7c433d57ed491.png)
 
 @DeepDishEnjoyer said at $.75 the put implied an even higher chance of going in the money with the stock at $31 than it did when the stock was $17.50.
 
@@ -136,7 +136,7 @@ The stock sells off moderately, the vol comes in, which pushes that strike furth
 
 I went for a hike during that SLV week with friend who runs a commodity vol fund. We had this moment:
 
-[![I restored in HD 4k the original "Spider-Man Pointing at ...](images/3d75f7c295b66870.jpeg "I restored in HD 4k the original \"Spider-Man Pointing at ...")](https://substackcdn.com/image/fetch/$s_!dnp-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12e74a6f-e686-4027-9539-666743a6bfdd_4096x3072.jpeg)
+[![I restored in HD 4k the original "Spider-Man Pointing at ...](images/3d75f7c295b66870.jpeg "I restored in HD 4k the original \"Spider-Man Pointing at ...")](images/4c6d93bce03eb609.jpeg)
 
 “You wanted to buy put spreads and passed too?!”
 
@@ -178,7 +178,7 @@ As a matter of prospecting, you can expect that each time a market starts “mem
 
 GME was Groundhog’s Day. This is from the 2021 post *[How Options Confuse Directional Traders](https://moontower.ai/blog/how-options-confuse-directional-traders):*
 
-[![](images/a1421250a25c1813.png)](https://substackcdn.com/image/fetch/$s_!DmmD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff394cc93-c4bb-492b-9ac0-cce2b8285e37_720x698.png)
+[![](images/a1421250a25c1813.png)](images/b0d0d9ec8c776101.png)
 
 ### **SLV downside**
 
@@ -192,11 +192,11 @@ As we walked through the steps, I found that SLV near-dated downside (ie 1 month
 
 *The IV was elevated and the term structure strongly descending so we proposed selling near-dated…*
 
-[![](images/730af2d402ffa2e7.png)](https://substackcdn.com/image/fetch/$s_!a_3u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83379549-f1a5-43b8-85d9-8a349882673f_1475x702.png)
+[![](images/730af2d402ffa2e7.png)](images/41385c121d96c099.png)
 
 *…but then we check the VRP (volatility risk premium) to see how the IV looked compared to recent realized vol and found a healthy amount of carry.*
 
-[![](images/2564a19a8a5cecf0.png)](https://substackcdn.com/image/fetch/$s_!7q9T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8601d7d0-e795-482b-9914-1acedb6f2707_1474x698.png)
+[![](images/2564a19a8a5cecf0.png)](images/be7791c9b1a752d6.png)
 
 So we like selling near-dated SLV vol.
 

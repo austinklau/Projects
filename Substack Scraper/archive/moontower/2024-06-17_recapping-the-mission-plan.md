@@ -43,7 +43,7 @@ In *[Formulating Your Axe List](https://moontower.substack.com/p/mission-plan-2-
 
 [Download Axe List (File: "Make A Copy")](https://docs.google.com/spreadsheets/d/1_nZ5K4YqxSoXWmCOfDSXudXIwRxxlxOHdMs4EL6VylU/edit?gid=236336797#gid=236336797)
 
-[![](images/0e447fb503f666da.png)](https://substackcdn.com/image/fetch/$s_!HPK4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16f64970-91a7-42f7-aed9-2d4028bea260_805x444.png)
+[![](images/0e447fb503f666da.png)](images/49e1d8eff6a521a3.png)
 
 In *[Delta Mission: Volatility Meets Direction](https://moontower.substack.com/p/mission-plan-3-delta-mission-volatility)*, we learned:
 

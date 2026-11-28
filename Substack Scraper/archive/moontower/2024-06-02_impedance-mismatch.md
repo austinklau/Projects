@@ -158,7 +158,7 @@ Jared Dillian’s recent post *[Life Hedge](https://wggtb.substack.com/p/the-lif
 
 Saw this on Twitter:
 
-[![](images/d7952b50d24aec98.png)](https://substackcdn.com/image/fetch/$s_!xQ_k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff32cbb1c-5fa0-4415-b4b0-fd37e9fe61c2_452x254.png)
+[![](images/d7952b50d24aec98.png)](images/8e81fda3f618f237.png)
 
 https://x.com/dampedspring/status/1790489354508341539
 
@@ -170,7 +170,7 @@ https://x.com/KrisAbdelmessih/status/1790537275736223837
 
 The thread breaks it down and uses [Moontower Volatility Converter](https://moontower.ai/options-calculators/convert-volatility) to do the calculations.
 
-[![](images/c3177959a9246e9e.png)](https://substackcdn.com/image/fetch/$s_!Epan!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c4fe805-cc20-4bba-b47f-4eba15420ac9_436x821.png)
+[![](images/c3177959a9246e9e.png)](images/0b138a90ed3f5598.png)
 
 ---
 
@@ -178,7 +178,7 @@ The thread breaks it down and uses [Moontower Volatility Converter](https://moon
 
 My eldest finished elementary school this past week. All the kids in the class wore these shirts at the ceremony.
 
-[![](images/ce382a1a037c471d.png)](https://substackcdn.com/image/fetch/$s_!f5PP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6765336d-fe1d-4456-993a-082c1d9a1d77_954x824.png)
+[![](images/ce382a1a037c471d.png)](images/175199c48a6c7dce.png)
 
 My opinion on this one:
 

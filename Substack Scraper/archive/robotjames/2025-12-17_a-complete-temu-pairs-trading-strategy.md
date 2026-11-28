@@ -33,7 +33,7 @@ rj's trading for dickheads is a reader-supported publication. To receive new pos
 
 **today i’m going to show you how to run a portfolio of simple pairs trades in crypto perps.**
 
-[![](images/2723c7e4e0440968.png)](https://substackcdn.com/image/fetch/$s_!UWNS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd1855d67-e480-4051-858c-054551c71fe8_802x791.png)
+[![](images/2723c7e4e0440968.png)](images/cd8fed14ee0ee0fb.png)
 
 like everything i share, it’s going to be very straightforward.
 
@@ -66,11 +66,11 @@ i know you skimmed it though. so here are the key points again.
 
 if we track the relative price paths of two assets that are “basically" the same”, they’ll wiggle together like this most of the time.
 
-[![Image](images/e5af7cf27a3a2371.png "Image")](https://substackcdn.com/image/fetch/$s_!VUSX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ea77b84-b3a4-43a7-a2d7-357d4728964c_679x273.png)
+[![Image](images/e5af7cf27a3a2371.png "Image")](images/c3c196ea3e7b9e05.png)
 
 **2/ sometimes the prices of two things that are “basically the same” will diverge.**
 
-[![Image](images/052cf2349bba2b24.png "Image")](https://substackcdn.com/image/fetch/$s_!Umm_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8565c63c-84c5-4dde-9a1b-53752bea6e7e_680x323.png)
+[![Image](images/052cf2349bba2b24.png "Image")](images/db0ced57e27cac45.png)
 
 when we are doing a pair trade, we are looking to bet on that converging.
 
@@ -88,13 +88,13 @@ big forced or price-insensitive trades often make a mess of crypto charts.
 
 things like liquidations, fat fingers, and big lazy twaps will often push price temporarily away from where it would otherwise be.
 
-[![](images/81c3aae1b09bed46.png)](https://substackcdn.com/image/fetch/$s_!dOiP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53488a1c-a3ba-403d-b209-389f373f9ddc_1059x440.png)
+[![](images/81c3aae1b09bed46.png)](images/010bcb2aa61394cc.png)
 
 because this is just a technical effect based on nothing but someone doing some forced or dumb trading, we’d expect this divergence to revert when traders come in to close it.
 
 this is tradeable. like this:
 
-[![](images/10209ab7243a7b96.png)](https://substackcdn.com/image/fetch/$s_!VZWm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6fa8fff4-3ff1-43b6-91c3-cf93023923b1_969x465.png)
+[![](images/10209ab7243a7b96.png)](images/6faa5ed95552af56.png)
 
 **reason 2 - informed trading (or sustained market manipulation)**
 
@@ -102,7 +102,7 @@ the second reason the divergence might have happened is not tradeable.
 
 this is “someone knows something” and means that move you observed in one of the assets is genuine and ain’t gonna revert anytime soon.
 
-[![](images/01908cfbfadca75a.png)](https://substackcdn.com/image/fetch/$s_!Z3Aq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76380d83-9e77-4d5f-995a-3a2770f5baec_452x242.png)
+[![](images/01908cfbfadca75a.png)](images/7bc98423b1fc22e6.png)
 
 in grown up markets, it’s usually someone reacting to information and repricing one of the assets higher (or lower) for rational reasons.
 
@@ -120,7 +120,7 @@ this happens when you are comparing price moves in a naive way.
 
 predictable stuff that you haven’t modelled bites you on the ass, causing false positives that won’t revert.
 
-[![](images/404590b2259ff1a9.png)](https://substackcdn.com/image/fetch/$s_!HvpB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd308edd-ff08-463a-8292-a873f7b2afae_821x653.png)
+[![](images/404590b2259ff1a9.png)](images/7819246df2400608.png)
 
 . . .
 
@@ -175,7 +175,7 @@ slow and careful, always.
 
 ## 1a) vibes based brainstorming
 
-[![](images/9e6ad7f716e5020b.png)](https://substackcdn.com/image/fetch/$s_!2hgE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa01b4254-1c24-491c-b842-d12e30dadf4e_803x806.png)
+[![](images/9e6ad7f716e5020b.png)](images/33f522a582f0259e.png)
 
 our first mission is to come up with some places or themes in which you might find pairs of assets that are:
 
@@ -330,7 +330,7 @@ ok, that’s more than enough.
 
 i stuck it all in a tradingview watchlist, colour coded by theme.
 
-[![](images/238a131a8ef3649e.png)](https://substackcdn.com/image/fetch/$s_!iOOb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98207192-441a-4733-872a-19186ca25b9d_446x813.png)
+[![](images/238a131a8ef3649e.png)](images/0e06d7a6481cd326.png)
 
 the color coding is not just to look pretty. i want to look for similarities within and across themes. and, eventually, i want to assemble a balanced portfolio from some of this stuff.
 
@@ -338,7 +338,7 @@ the color coding is not just to look pretty. i want to look for similarities wit
 
 ## 1b) eyefecking relationships and spreads
 
-[![](images/2a2bd693ab7b8439.png)](https://substackcdn.com/image/fetch/$s_!QdWy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32dbfed2-8ae2-480a-aca3-b15f37446254_802x794.png)
+[![](images/2a2bd693ab7b8439.png)](images/46717e26783d00fb.png)
 
 next, we want to deal with “reason 3 - bad model” problems.
 
@@ -376,7 +376,7 @@ so i’m going to choose to look at:
 
 for each pair i look at, my screen is going to look like this, and i’m going to look over various time horizons to assess stability (this is a zoomed in view):
 
-[![](images/9f968d8ad8fa044c.png)](https://substackcdn.com/image/fetch/$s_!TsD-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9867cb00-cda5-44a0-98d3-d23f9c2e5d72_1008x701.png)
+[![](images/9f968d8ad8fa044c.png)](images/8e7f93d0e7e5f9ca.png)
 
 when i’m doing this, i’m thinking about similarities and differences within and across my trade themes, as well as the viability of each of the pair candidates themselves
 
@@ -400,7 +400,7 @@ on the chart, i’ve annotated what i was thinking about when i looked at our fi
 >
 > *we might expect any large persistent “reason 2” divergences to come from governance handbag dramas or whale rotations.*
 
-[![](images/0cf99ffb36b23133.png)](https://substackcdn.com/image/fetch/$s_!Btwd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e0d4e9e-3a37-4f6d-bdb1-ecb5a62a8ced_908x632.png)
+[![](images/0cf99ffb36b23133.png)](images/321c8bed6ab78b7b.png)
 
 . . .
 
@@ -412,7 +412,7 @@ as far as i know these have nearly identical business models.
 
 but the chart shows their time series characteristics to be more unstable and more differentiated than uni/sushi.
 
-[![](images/52410ee50a5efa0f.png)](https://substackcdn.com/image/fetch/$s_!LN09!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45bc0d6d-d2ef-4c65-99d1-976def66f552_784x775.png)
+[![](images/52410ee50a5efa0f.png)](images/22acd2f8500ef829.png)
 
 we’d be introducing “reason 3 - bad model” errors if we traded this as a simple equal weighted ratio of prices.
 
@@ -432,7 +432,7 @@ i went through the whole list - which was boring but important. and i noted some
 
 ## 1c) finger-in-air simulation
 
-[![](images/aca637e394070202.png)](https://substackcdn.com/image/fetch/$s_!ikg-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde05747a-f6db-4803-b8e8-a04c02d3fac8_802x801.png)
+[![](images/aca637e394070202.png)](images/60df3516b5affc55.png)
 
 having done all that boring work and given myself some context, i was now in a position where i wanted to look at some simulations for some of the pairs i like.
 
@@ -462,7 +462,7 @@ i created the following tradingview strategy to simulate these perps trades.
 
 <https://www.tradingview.com/script/bmRZwxAv-rj-temu-pair-trade/>
 
-[![](images/2c83f644bb6c2159.png)](https://substackcdn.com/image/fetch/$s_!H-5W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fce784828-3813-4177-ae66-9ea1e36e471f_1080x1109.png)
+[![](images/2c83f644bb6c2159.png)](images/39fc5c9c40e27377.png)
 
 they are very finger-in-air simulations.
 
@@ -490,7 +490,7 @@ here are some examples.
 
 #### simulation example 1 - uni / sushi
 
-[![](images/84eed65862fbd622.png)](https://substackcdn.com/image/fetch/$s_!DfKO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b93a4cf-e64f-4133-958f-0b6ca4dc940d_1082x1106.png)
+[![](images/84eed65862fbd622.png)](images/f4be1c3c8ced8e77.png)
 
 this is uni / sushi.
 
@@ -502,7 +502,7 @@ trading our simple strategy, on a simple ratio of prices spread, with our defaul
 
 as i suspected from my eyefecking of the spread and the statistical characteristics of the two assets, aave / comp would have performed significantly worse.
 
-[![](images/f8a3f8d52818e1b4.png)](https://substackcdn.com/image/fetch/$s_!xPTd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12a31bb1-b3da-4895-81b0-39bbae36dd4c_1080x1116.png)
+[![](images/f8a3f8d52818e1b4.png)](images/c53a40fe0b94b47f.png)
 
 it is pleasing and confidence boosting when evidence all aligns in the same direction.
 
@@ -562,11 +562,11 @@ here are some things that simulated particularly well:
 
 #### arb / pol **from the l2 scaling theme**
 
-[![](images/a1e1263fbca842c6.png)](https://substackcdn.com/image/fetch/$s_!JRmw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2a29196-cb62-43c3-9c8b-b3a2403a29ed_1081x1104.png)
+[![](images/a1e1263fbca842c6.png)](images/ee6dc1ed37e198d2.png)
 
 #### **sand / mana from the gaming infrastructure theme**
 
-[![](images/a7c3730aee96157d.png)](https://substackcdn.com/image/fetch/$s_!XV_c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd419e8fe-dcef-4781-9040-66f62c54ea4b_1081x1052.png)
+[![](images/a7c3730aee96157d.png)](images/fc6623092ed529c1.png)
 
 . . .
 
@@ -582,11 +582,11 @@ once again, we’re going to fudge this too.
 
 i’m going to assume it costs us 0.06% to round-trip a trade and fudge 0.03% as commission into the strategy properties.
 
-[![](images/74a36ebb92f968dd.png)](https://substackcdn.com/image/fetch/$s_!L6Yc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd64aacb6-599b-44cb-912d-42db3c12e809_485x541.png)
+[![](images/74a36ebb92f968dd.png)](images/8af8fa612223ce66.png)
 
 here’s that last simulation with those cost assumptions
 
-[![](images/c020d9591d44bef2.png)](https://substackcdn.com/image/fetch/$s_!iK1d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F715b9c81-0293-4d52-9512-ab1b6190a6aa_1079x1043.png)
+[![](images/c020d9591d44bef2.png)](images/499cad6c63af01db.png)
 
 it survived very well.
 
@@ -596,7 +596,7 @@ but it looks really good.
 
 here’s a more mediocre performing pair (uni / sushi) with the same cost assumptions.
 
-[![](images/66b4f82d828c9c71.png)](https://substackcdn.com/image/fetch/$s_!JZo_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a58d432-646c-4de1-b646-b3325eeead35_1080x1048.png)
+[![](images/66b4f82d828c9c71.png)](images/9f54f6d289ddcb09.png)
 
 again, it holds up well.
 
@@ -612,7 +612,7 @@ so i can throw out anything that looks like it might possibly be too hard.
 
 ## 1d) selecting a trading universe
 
-[![](images/41249b4c2d770956.png)](https://substackcdn.com/image/fetch/$s_!uBX0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e3ac21e-e4b2-44df-bbcb-2f5e418da91e_802x791.png)
+[![](images/41249b4c2d770956.png)](images/db06bd9854ffcb19.png)
 
 now, armed with a bunch more information, it is time to select a trading universe.
 
@@ -666,25 +666,25 @@ now i’m just gonna tell you the 5 pairs i arrived at.
 
 **1) uni / sushi** - dex / amm infrastructure
 
-[![](images/9760702649079144.png)](https://substackcdn.com/image/fetch/$s_!Q0os!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc3ace8ea-a38e-48c1-93f8-735bc2baf90d_1075x1051.png)
+[![](images/9760702649079144.png)](images/04d73c0716bac9be.png)
 
 **2) crv / fxs** - *dex/amm infrastructure*
 
-[![](images/4563be2d0a5796c2.png)](https://substackcdn.com/image/fetch/$s_!Z0Fn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff1b93802-3f7e-499b-b0cd-52fd60e9a834_1074x1046.png)
+[![](images/4563be2d0a5796c2.png)](images/d6e20ce7fbe311ee.png)
 
 > *the dex / amm infrastructure theme all worked consistently well (and was my favourite theme conceptually) so i took the liberty of including two pairs from that basket.*
 
 **3) arb / pol** - *l2 scaling*
 
-[![](images/187be62fa9e8a8ae.png)](https://substackcdn.com/image/fetch/$s_!5iW3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1af70c9-02f5-426c-9c55-ee693ddbedbb_1076x1044.png)
+[![](images/187be62fa9e8a8ae.png)](images/1022f0c2e1e66258.png)
 
 **4) ada / algo** - *non-evm smart contract infrastructure*
 
-[![](images/825875b19ab1d994.png)](https://substackcdn.com/image/fetch/$s_!gksC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61ed74f9-c688-4d57-98f4-ec81ea19c52a_1078x1109.png)
+[![](images/825875b19ab1d994.png)](images/1ca5d758fc567176.png)
 
 **5) sand / mana** - *gaming infrastructure*
 
-[![](images/e095c9fc0e5239c5.png)](https://substackcdn.com/image/fetch/$s_!gNzi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa295409d-994a-4b82-9024-7c66d0e1f608_1076x1042.png)
+[![](images/e095c9fc0e5239c5.png)](images/b5ef5a44ed9ff5ad.png)
 
 . . .
 
@@ -767,7 +767,7 @@ we’ll do the work together.
 
 so, now i’ve made you listen to that lecture, here is our (very finger-in-air) portfolio simulation.
 
-[![](images/70a741c74cd3a8ad.png)](https://substackcdn.com/image/fetch/$s_!M-l0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd9b18d8-113a-418a-b558-fa8240849843_960x720.png)
+[![](images/70a741c74cd3a8ad.png)](images/c318ac5b5a562c97.png)
 
 it looks extremely good.
 
@@ -799,11 +799,11 @@ for each pair we do the simple pair trade:
 
 here’s what it looks like from the long and the short side. *(copied from my previous post about reits, so ignore the tickers.)*
 
-[![](images/0df632102487f40e.png)](https://substackcdn.com/image/fetch/$s_!FCOW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffef4343d-38d0-4506-9129-cf6499ddab0a_895x615.png)
+[![](images/0df632102487f40e.png)](images/50aa45ac8c92ff04.png)
 
 long trade
 
-[![](images/fd322ec25557bd0d.png)](https://substackcdn.com/image/fetch/$s_!fw1K!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd7ec68c4-b80d-42c5-a9ad-6e1651f2d238_844x583.png)
+[![](images/fd322ec25557bd0d.png)](images/87e887b337ba1c3a.png)
 
 short trade
 
@@ -817,7 +817,7 @@ here are my suggested multipliers for your values of $X. (in case you forgot!)
 
 ## 3) Trading it live
 
-[![](images/115b4c8721e88681.png)](https://substackcdn.com/image/fetch/$s_!kDCO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14a6bd05-b620-4bbf-9502-92bed72e50cd_802x791.png)
+[![](images/115b4c8721e88681.png)](images/e1c0d8efc96d1325.png)
 
 add the following spreads to a watchlist on tradingview and add the strategy [“rj’s temu perp pair trade”](https://www.tradingview.com/script/VGfJvZgg-rj-s-temu-perp-pair-trade/) to your chart.
 
@@ -840,7 +840,7 @@ and do the trades i’ve explained above.
 
 as in the previous post, you can add alerts to your charts like this:
 
-[![](images/ab5556a56b304d8f.png)](https://substackcdn.com/image/fetch/$s_!r2uy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0f2beb12-b03c-40f2-b6b9-bd03b4d7fcec_476x463.png)
+[![](images/ab5556a56b304d8f.png)](images/1ad878bb116ff92f.png)
 
 . . .
 

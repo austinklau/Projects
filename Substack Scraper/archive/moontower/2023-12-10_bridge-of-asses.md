@@ -102,7 +102,7 @@ The entry later states that economist John Stuart Mill called [Ricardo's](https:
 
 Well…that’s just because he didn’t live to see option theory. I don’t mean the math details. I mean the conceptual rails of looking at a web of branching future payoffs, seeing how they could be replicated, and measuring the cost of that replicating portfolio today. It is the formalization of finance’s deepest truth — you cannot eradicate risk, but only change its shape.
 
-[![](images/10033afe8787ac60.png)](https://substackcdn.com/image/fetch/$s_!JwZ_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1a0ca0f-e052-407b-b297-511178913505_1024x1024.png)
+[![](images/10033afe8787ac60.png)](images/48eccfa4f1f61ba6.png)
 
 At least Dall-E didn’t spell Theor-E
 
@@ -129,7 +129,7 @@ Within that post you’ll find:
 
 My [response](https://x.com/KrisAbdelmessih/status/1733226702430675290?s=20) here is a useful test of your understanding of some of these concepts. Can you identify the posts that best embody my claim?
 
-[![](images/1745f7af0969fb08.png)](https://substackcdn.com/image/fetch/$s_!zm9v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fcc052e-4af5-426d-8c9c-0594c3e89e8d_462x380.png)
+[![](images/1745f7af0969fb08.png)](images/ea1c04eaaec41ce5.png)
 
 Stay groovy ☮️
 

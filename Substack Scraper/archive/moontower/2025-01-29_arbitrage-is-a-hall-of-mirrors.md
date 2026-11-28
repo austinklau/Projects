@@ -91,7 +91,7 @@ In TSLA’s case the 300 put has a -.20 delta while the 500 call has a .60 delta
 
 Here’s a summary table including the collar price if the IV was the same for the 300 put and 500 call:
 
-[![](images/19813eb3a3839e7e.png)](https://substackcdn.com/image/fetch/$s_!7O4-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5671a1c3-7843-4da4-aadd-71c38ddc615c_630x264.png)
+[![](images/19813eb3a3839e7e.png)](images/037a9b6cb93d7c69.png)
 
 💡**What this post “encompassed”**
 
@@ -170,7 +170,7 @@ The Oracle of Omaha engages in oracular activity — not arbitrage. Warren is we
 
 The option traders who trade against him can be right by hedging the option effectively replicating an offsetting option position at a better price than the one they trade with Berkshire. Warren is happy because he thinks the price of the option is “absurd”. In *[Warren Buffett is Wrong About Options](https://alphaarchitect.com/2018/12/warren-buffett-is-wrong-about-options-except/), we see this excerpt from a Berkshire letter during the GFC:*
 
-[![notion image](images/6e4269bceeaf59da.png "notion image")](https://substackcdn.com/image/fetch/$s_!VSaU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc712049-771c-4497-a4e4-f39e5485bdb5_815x592.png)
+[![notion image](images/6e4269bceeaf59da.png "notion image")](images/e1d7dcc988417d6c.png)
 
 Jon Seed writes:
 

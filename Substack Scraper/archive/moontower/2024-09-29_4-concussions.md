@@ -23,7 +23,7 @@ I was born in the 1900s.
 
 I follow lots of grew-up-in-the-80s/90s nostalgia accounts on Instagram because as much as I waaaaay prefer adulthood to childhood, I can’t resist stuff like this:
 
-[![](images/440f85253417e4de.jpeg)](https://substackcdn.com/image/fetch/$s_!evO1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fd86b58-9ba2-4fea-8370-c81c4aa03a4b_201x251.jpeg)
+[![](images/440f85253417e4de.jpeg)](images/d150104fd2e8ef1b.jpeg)
 
 Iced tea.
 

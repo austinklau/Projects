@@ -31,13 +31,13 @@ Looking at the ***Dashboard***, GLD 30d IV is in the 98th percentile (1 year loo
 
 (it’s 1 month-6 month vol term structure is descending which is what you would expect when vol is elevated)
 
-[![](images/2ef953d30e4fd66d.png)](https://substackcdn.com/image/fetch/$s_!Doq7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F958b126d-92f9-4cf7-9297-e772f22b69a5_1813x750.png)
+[![](images/2ef953d30e4fd66d.png)](images/fc604b5a10c55573.png)
 
 moontower.ai Dashboard
 
 How’s vol carrying lately for 30d options…
 
-[![](images/335e45dff27d941c.png)](https://substackcdn.com/image/fetch/$s_!vik1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35d77bcc-79ef-4bb4-9eaf-763f28b3af39_1841x729.png)
+[![](images/335e45dff27d941c.png)](images/918703d4fa169a94.png)
 
 The VRP or volatility risk premium is higher than most liquid names (more than 1 st dev from avg VRPs). This is using 1 month IV vs 1 month RV. Friday’s single day move is a 35% annualized vol, so the VRP would be overstated if you shrink the realized vol lookback period. But this is almost always true when VRPs get screen especially large (IV’s are forward looking and therefore weight recent moves more).
 
@@ -47,7 +47,7 @@ The ***Dashboard*** compared the term slope between 1 month and 6 month IV. The 
 
 But when we look at the term structure the 90d IV stands out as being relatively fat.
 
-[![](images/cddfd902eeef4b78.png)](https://substackcdn.com/image/fetch/$s_!3MuL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9307a3f0-ccc4-46be-a1a1-4f56274ecc43_913x426.png)
+[![](images/cddfd902eeef4b78.png)](images/b89ee00cfd1c6386.png)
 
 mooontower.ai
 
@@ -57,19 +57,19 @@ Not too surprising since it captures the election and I suspect based on vibes t
 
 The 3-month IV is implying a higher vol than has been realized by any historical vol over any 3-month period in the last 3 years:
 
-[![](images/45c96a76a4c1c7c9.png)](https://substackcdn.com/image/fetch/$s_!ph4J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb33393ed-fd57-4c05-af78-0979dfe5676b_907x403.png)
+[![](images/45c96a76a4c1c7c9.png)](images/23290e64052dc72e.png)
 
 moontower.ai
 
 The VRP is also fat considering how high the realized vol already is!
 
-[![](images/82a93e7df68704f9.png)](https://substackcdn.com/image/fetch/$s_!LjSg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f8b81fa-06a2-42c4-84de-d718109e1e0f_928x456.png)
+[![](images/82a93e7df68704f9.png)](images/1f0327fc547c73be.png)
 
 moontower.ai (1 year lookback)
 
 Here’s 3-month IV charted vs 3-month realized vol for the past year (all rolling so this overlapping data — a year of data is small sample but with the vol cone we already saw that even on 3 years of data, years that still included craziness, this IV is fat).
 
-[![](images/812d0e8b5866dad6.png)](https://substackcdn.com/image/fetch/$s_!fmS0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98cb70e7-ac9b-46e1-884c-b33aeaad38d8_928x494.png)
+[![](images/812d0e8b5866dad6.png)](images/e1342625fbade202.png)
 
 moontower.ai
 
@@ -81,13 +81,13 @@ Longer term bonds should also inherit the volatility of inflationary policy (the
 
 This is a scatterplot of TLT 3 month vol vs GLD 3 month vol over the past year:
 
-[![](images/90d37e8a28a7ca94.png)](https://substackcdn.com/image/fetch/$s_!Kpi0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a1667bd-8b69-42b1-aa66-2be418e5f597_917x502.png)
+[![](images/90d37e8a28a7ca94.png)](images/3158380ed2ca3cc5.png)
 
 For that dot to start walking to a more central part of the cloud either GLD vol needs to fall, or TLT vol needs to increase. There’s a caveat in that you can see that the ratio has had a skew where the GLD vol can become much higher than TLT vol (those dots all the way to the right show that the ratio has touched almost 2, driven by GLD vol being high as opposed to TLT vol being low).
 
 TLT vols was actually down on Friday on an absolute basis and way down relative to GLD. On the ***Dashboard*** chart above you can see that 1-month TLT vol is in the 23rd percentile. These are more charts of the 1 month TLT vols:
 
-[![](images/c26aa36175b37904.png)](https://substackcdn.com/image/fetch/$s_!fZBJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5d50db2-ce24-4b02-ae36-71f83a78ebb1_933x979.png)
+[![](images/c26aa36175b37904.png)](images/75be65cd8c3b764e.png)
 
 moontower.ai
 

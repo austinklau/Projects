@@ -67,7 +67,7 @@ Alpha in long-term investing is scarce for even more fundamental reasons. The na
 
 You have probably seen some version of the right/wrong vs consensus/contrarian 2x2 before. If you haven’t, you should sit under a tree with it for a while. It’s liberating in its proscriptiveness.
 
-[![](images/dac9d70871226a07.png)](https://substackcdn.com/image/fetch/$s_!I7kC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F698b6e4a-eb9d-47d5-9817-a527a2671535_886x457.png)
+[![](images/dac9d70871226a07.png)](images/9b4c2777b3a9d5d7.png)
 
 A looming annunciation of this problem comes from an interview VC Josh Wolfe had nearly a decade ago on Invest Like the Best.
 
@@ -125,7 +125,7 @@ Although sometimes that sqrt(round) trick isn’t quite right. The reason, to pu
 
 Corey’s comment is outstanding framing.
 
-[![](images/ebf1876b3d3497b6.png)](https://substackcdn.com/image/fetch/$s_!8QDy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd30a5fd-3b56-4589-87e3-56a6b9acbd53_666x558.png)
+[![](images/ebf1876b3d3497b6.png)](images/6bc9eb2e98ac777d.png)
 
 ## From My Actual Life
 

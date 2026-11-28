@@ -117,7 +117,7 @@ A note I wrote yesterday…
 
 *We moved into our rental in Nov 2020 after selling our house during COVID thinking we would leave CA.*
 
-[![Image](images/3fae0e8f8e2d0215.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!W5L1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F953f65ee-0078-4ff2-bf05-07b965fb8384_680x512.jpeg)
+[![Image](images/3fae0e8f8e2d0215.jpeg "Image")](images/2e45e0895bd7ec4b.jpeg)
 
 *The next few years had interesting twists...*
 
@@ -175,7 +175,7 @@ A note I wrote yesterday…
 
 *But today…the fence is mended.*
 
-[![](images/eb676a4d0986966e.jpeg)](https://substackcdn.com/image/fetch/$s_!DTyF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5cbbf799-b380-4bc4-97af-cf88b616573c_3600x2700.jpeg)
+[![](images/eb676a4d0986966e.jpeg)](images/8a5d9dc7663e49be.jpeg)
 
 *We sleep in the new house tonight. It's just around the corner, 3 min by bike, 8 walking. Kid goes to the same bus stop.*
 

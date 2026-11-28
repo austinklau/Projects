@@ -38,7 +38,7 @@ About the free stuff:
 * MoontowerGPT is incredibly useful. I prompt it myself as a "second brain" when I need to refer back to stuff and unlike ChatGPT it gives you the links it references to generate a response!
 * Of course, the GPT still inherits the possibility for hallucinations. For example, I asked it how to compute an implied forward volatility. It explained the steps accurately but then did the wrong math when it used numbers. Sometimes LLMs take🍄, I don’t know blame the nerds.
 
-[![](images/333dc41ad22b405d.png)](https://substackcdn.com/image/fetch/$s_!0R62!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd979f81e-bf46-4f35-a353-70a4d05725a4_645x440.png)
+[![](images/333dc41ad22b405d.png)](images/be90b2763f8fd9dd.png)
 
 **2) Primer**
 

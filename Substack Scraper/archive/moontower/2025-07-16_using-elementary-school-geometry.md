@@ -54,7 +54,7 @@ There are 2 graphs in particular that every kid learns that both show:
 
 **A time-distance graph**
 
-[![](images/18168f27211eab4e.png)](https://substackcdn.com/image/fetch/$s_!cbZk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa8cf21c-a1ea-420e-8836-69769091eb77_508x430.png)
+[![](images/18168f27211eab4e.png)](images/8a54fea24968212f.png)
 
 The slope is rise/run, or in this chart, distance/time. 400 miles in 10 hours = a speed of 40 mph
 
@@ -62,7 +62,7 @@ I know it’s hard to remember but there’s another chart they are subjected to
 
 **A speed-time graph**
 
-[![](images/02be0a42fa709014.png)](https://substackcdn.com/image/fetch/$s_!IcOf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fecff2429-b7ab-445e-ab6a-562acc4c60d1_487x441.png)
+[![](images/02be0a42fa709014.png)](images/bd6db38b627b34fd.png)
 
 There’s no acceleration as the speed is a constant 40 mph. The area of the rectangle under the curve is *base x height* or 400 miles. It represents the distance. Base x height maps to time x rate.
 
@@ -76,7 +76,7 @@ Averaging 40 mph for 10 hours covers the same 400 miles of distance as traveling
 
 **Constant Speed vs Acceleration**
 
-[![](images/5e510021783d7663.png)](https://substackcdn.com/image/fetch/$s_!f7JP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5da20db4-6836-4427-8d64-b6e1eae12183_1105x936.png)
+[![](images/5e510021783d7663.png)](images/5e3253c4427ff7c5.png)
 
 What to notice:
 
@@ -106,7 +106,7 @@ Or generally:
 
 *d(t) = 1/2 at²*
 
-[![](images/7f1f53cf8a6903d6.png)](https://substackcdn.com/image/fetch/$s_!zmI8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7cd63b0a-323c-453f-8564-759d72a3aed9_625x601.png)
+[![](images/7f1f53cf8a6903d6.png)](images/a359392810d3a739.png)
 
 https://physics.stackexchange.com/questions/234084/intuitive-explanation-of-the-half-in-the-frac12at2-distance-equation
 
@@ -139,7 +139,7 @@ In the zero gamma scenario, you start with 4,000 shares and the stock goes up $1
 
 In the 200 gamma scenario, you start with 3,000 shares and the stock goes up $10. That means your starting shares are 3,000 but ending shares is 5,000.
 
-[![](images/88c3647a024877cd.png)](https://substackcdn.com/image/fetch/$s_!DTcB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8faddd87-b272-4d9f-b62b-42b00d05d1f8_1087x909.png)
+[![](images/88c3647a024877cd.png)](images/f62ad1a737063d22.png)
 
 In the speed example:
 
@@ -151,7 +151,7 @@ The analog for options:
 
 This is exactly what we showed in [moontower on gamma](https://blog.moontower.ai/moontower-on-gamma/):
 
-[![](images/483deb8d6c4faef7.png)](https://substackcdn.com/image/fetch/$s_!HyG6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb4c55d5-8bec-4b06-a3d6-57e0d9a430e6_525x303.png)
+[![](images/483deb8d6c4faef7.png)](images/b38bc75a6b8aade8.png)
 
 Which explains why option p/l is a squared function of the stock price change. Hence the non-linear or “curved”p/l.
 

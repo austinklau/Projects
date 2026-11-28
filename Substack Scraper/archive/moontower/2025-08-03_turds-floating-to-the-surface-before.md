@@ -153,19 +153,19 @@ Our architect for the ADU we’re building is also doing design work for 3 of th
 
 This is the dining room as it was staged.
 
-[![Dining Room featured at 10 Candlelight Ln, Lafayette, CA, 94549](images/1b8fb387a91415b2.webp "Dining Room featured at 10 Candlelight Ln, Lafayette, CA, 94549")](https://substackcdn.com/image/fetch/$s_!WqBQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F94f3856f-46c0-4347-974d-c46ba45b91f7_2048x1365.webp)
+[![Dining Room featured at 10 Candlelight Ln, Lafayette, CA, 94549](images/1b8fb387a91415b2.webp "Dining Room featured at 10 Candlelight Ln, Lafayette, CA, 94549")](images/45a3a83ea1ccfa28.webp)
 
 She prompted it with several different looks organized around the chairs we like. It did a good job helping us visualize even of the room isn’t perfectly reproduced.
 
-[![](images/d1c8f6b67e0dd1a1.png)](https://substackcdn.com/image/fetch/$s_!vUw0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff1e1d47f-5805-45dc-ba8d-54ce5631ece7_875x394.png)
+[![](images/d1c8f6b67e0dd1a1.png)](images/bc587063b8b8cdb4.png)
 
 I asked it for an Ozzy Osbourne vibe and something more bat-friendly:
 
-[![](images/facf18126006aeb9.png)](https://substackcdn.com/image/fetch/$s_!jlsT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee79028d-0ba9-4bfe-a0f6-21d01ce2dd07_752x469.png)
+[![](images/facf18126006aeb9.png)](images/8a857d3059dee86b.png)
 
 And getting a bit weird by prompting “70s”:
 
-[![](images/474c972f04631c0a.png)](https://substackcdn.com/image/fetch/$s_!r9lv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ae3709b-55d8-4c9a-9afc-65f536fa6e6c_1024x1024.png)
+[![](images/474c972f04631c0a.png)](images/915e6cbbef235349.png)
 
 I’ve also been chatting with it about eras and aesthetics that I like (retro-futuristic, space age optimism days, mid-century Palm Springs, palmetto, atomic ranches, Americana, muscle cars, 80s LA neon vaporwave, 70s Boogie Nights or Once Upon A Time in Hollywood) just throwing everything against the wall and it’s pointing me to artists and photographers. I told it I like the look of Desert 5 Spot in LA and it pointed me to furniture stores that would suit the vibe. I look forward to this exercise before I go to bed every night — it feels like what the LLM is well suited for. Like free associating on squishy concepts where you lack the vocabulary but “know it when you see it”.
 

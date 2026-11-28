@@ -27,7 +27,7 @@ In the late 2010s. Ari founded Digital Gamma a crypto custodian enabling tri-par
 
 The new Substack series is called Market Jiujitsu.
 
-[![](images/89dba9e37cb760e4.webp)](https://substackcdn.com/image/fetch/$s_!ttMB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a972276-35d8-4ac4-8e42-c4f440ea0fe8_1024x1024.webp)
+[![](images/89dba9e37cb760e4.webp)](images/3bea61cca63eb289.webp)
 
 Prompting ChatGPT to combine Jiujitsu and the moon cause I’m corny like that
 

@@ -147,7 +147,7 @@ This was a killer issue with 2 great stories:
 
 PiQSuite is a dashboard for investors built on a dynamic grid where you can add various widgets and feeds. Mine:
 
-[![](images/6289bebadf68fa3e.png)](https://substackcdn.com/image/fetch/$s_!JMRB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4064125b-2177-4b1e-8494-49df83d38033_2308x828.png)
+[![](images/6289bebadf68fa3e.png)](images/8922040179a1d897.png)
 
 I’ve been chatting with their team about the features present and upcoming. I’m stoked about the roadmap…and who knows…maybe there’s going to be some moontower stuff inside :-)
 

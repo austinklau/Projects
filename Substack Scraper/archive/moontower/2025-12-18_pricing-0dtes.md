@@ -16,7 +16,7 @@ Friends,
 
 On the last day of November, [Kevin bought a bunch of cheap SPY options](https://x.com/KevinLMak/status/1994509915910803784) about 10 minutes to the close and scored. Trades:
 
-[![Image](images/75e4f7e94f4ee230.png "Image")](https://substackcdn.com/image/fetch/$s_!FyWw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcbbf2466-5a04-47b7-b5b3-cbd9233f0262_1038x289.png)
+[![Image](images/75e4f7e94f4ee230.png "Image")](images/c3730b89b3f41610.png)
 
 Looking at this prompted me to write this post which I’ve had on my mind for a long time: how to think about 0DTEs (or from the bulk of my historical experience — options on the last trading day).
 
@@ -97,9 +97,9 @@ But volatility passes unevenly. Sometimes in bursts. Think of earnings or Fed an
 
 Our calculations assumed time passes uniformly. Let’s extrapolate the calculations to see what that looks like:
 
-[![](images/1b3f8b62efe28873.png)](https://substackcdn.com/image/fetch/$s_!DJ5b!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b9e4310-ec87-4808-9672-6cd368bb08d1_248x764.png)
+[![](images/1b3f8b62efe28873.png)](images/59f613e69b6c296a.png)
 
-[![](images/7247d547a3f1e416.png)](https://substackcdn.com/image/fetch/$s_!MLBj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe712af0b-2da4-45fb-b359-50bd83235a8f_458x456.png)
+[![](images/7247d547a3f1e416.png)](images/17bf34f378059237.png)
 
 **Observations from the uniform time passage assumption**
 
@@ -124,13 +124,13 @@ It turns out that this volume profile is strongly linked to the intraday volatil
 
 Here is just [one](https://ijbss.thebrpi.org/journals/Vol_10_No_9_September_2019/10.pdf) of many papers that show not only volume profiles but how intraday volatility follows the same pattern. The authors summarize volume and volatility trends from 6 years of SPY tick data:
 
-[![](images/9c44eeb31e0f4745.png)](https://substackcdn.com/image/fetch/$s_!-WFT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7cf7f87a-490f-4ce5-a1a8-66cd7e52484e_426x619.png)
+[![](images/9c44eeb31e0f4745.png)](images/5d636841ff53a9ae.png)
 
 Notice the bottom of the U-shape showing the midday lull in volume and volatility.
 
 I made a table characterizing the mean volume curve by hour. It’s not directly from the paper, but derived by eyeballing, but it’s perfectly adequate for our purposes.
 
-[![](images/1ba68cee64590e08.png)](https://substackcdn.com/image/fetch/$s_!Ox4B!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b08ec49-d8a7-457a-bf6a-69104dc86bbe_248x285.png)
+[![](images/1ba68cee64590e08.png)](images/1e9af19ac41af0c6.png)
 
 When I was a market-maker, our option models “decayed” the day in a similar pattern. There are 13 half-hour periods, but by 10am we believe more than 1/13 of the “vol time” had elapsed, yet from noon to 12:30 pm, the straddle barely decays. Our Option City streaming software let you specify a curve for how much time remained in the day for any hour.
 
@@ -152,21 +152,21 @@ We prorate the passage of time so that overnight DTE sums to .30 and the remaini
 
 This table assumes the U-shaped profile for how much volume has elapsed as a stand-in for how much time remains. The volume profile:
 
-[![](images/748d507a9017f54c.png)](https://substackcdn.com/image/fetch/$s_!ad9R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdbd5c228-21d7-4eb3-bc2c-caea6d55cd8b_427x275.png)
+[![](images/748d507a9017f54c.png)](images/a11f09324ba2a936.png)
 
 We construct pricing for both types of overnight assumptions.
 
-[![](images/dcf6f5cbd89a1f71.png)](https://substackcdn.com/image/fetch/$s_!XbzG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e9a4ead-d67b-4fce-a96d-8e2b46013a09_525x922.png)
+[![](images/dcf6f5cbd89a1f71.png)](images/c69ed8eb7c76e163.png)
 
 Visually:
 
-[![](images/0ba13ab9cb5e642f.png)](https://substackcdn.com/image/fetch/$s_!QTYn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2bf4ce12-5df6-46ab-a5c6-ef43b99a41f3_422x817.png)
+[![](images/0ba13ab9cb5e642f.png)](images/c6b7053346502807.png)
 
 In the naive 0% overnight schedule, the straddle doesn’t start decaying until the open and the decay is steeper intraday since there’s only 6.5 hours to erode the entire straddle.
 
 Let’s zoom in on the straddle trajectories because this highlights just how different one’s valuations can be as soon as the clock starts ticking and traders’ assumptions of DTE start diverging:
 
-[![](images/3ef8e372d43010d4.png)](https://substackcdn.com/image/fetch/$s_!cYpV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20dfeba5-e756-40e1-9d52-b12f62708178_462x333.png)
+[![](images/3ef8e372d43010d4.png)](images/469e4541c2032659.png)
 
 The straddles start and end in the same place but the interim is where the buys and sells happen.
 

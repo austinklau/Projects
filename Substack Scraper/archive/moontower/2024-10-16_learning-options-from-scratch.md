@@ -31,7 +31,7 @@ My recommendation for basics is to check out all the free educational stuff on t
 
 Within, you shall find the **[OIC Academy](https://www.optionseducation.org/theoptionseducationcenter/occ-learning)**
 
-[![](images/3073225055a7112d.png)](https://substackcdn.com/image/fetch/$s_!t1J7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42489428-531a-4b11-9657-227bd5a52bad_1375x1020.png)
+[![](images/3073225055a7112d.png)](images/b7489bd28da3ca7e.png)
 
 You’ll need to create a login and password to access the educational materials, but it's free and excellent.
 
@@ -151,7 +151,7 @@ Which is approximated by:
 
 The post recommends remembering just a few values.
 
-[![](images/40d81743237757c9.png)](https://substackcdn.com/image/fetch/$s_!gZAk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22e8d222-081e-4b71-8ca4-4a85d2eaac63_912x357.png)
+[![](images/40d81743237757c9.png)](images/7d95d6fb3baeb810.png)
 
 d1 is just how many standard deviations you are from the strike.
 
@@ -177,7 +177,7 @@ Sound like we have a decent market!
 
 I put into an option calculator:
 
-[![](images/e2dfb244d2c61716.png)](https://substackcdn.com/image/fetch/$s_!iHmI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F619d975f-db4d-4149-814f-c091bf9b3665_1462x1027.png)
+[![](images/e2dfb244d2c61716.png)](images/1ecfb00e41a6e5a0.png)
 
 https://www.cboe.com/education/tools/options-calculator/
 

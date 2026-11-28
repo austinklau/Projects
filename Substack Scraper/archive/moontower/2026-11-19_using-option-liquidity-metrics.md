@@ -16,7 +16,7 @@ Friends,
 
 We spent the last couple months upgrading our moontower.ai backend. This has allowed us to expand our vol analytics coverage from ~400 tickers to over 3,000. This is much more fun as it unlocks a much larger universe for analysis and even doing things like computing implied and realized correlation for SPX and its sub-sectors.
 
-[![](images/bb52488380af845d.png)](https://substackcdn.com/image/fetch/$s_!ZgaC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd92100a9-6d33-4aff-90be-55f46b4c476d_2685x694.png)
+[![](images/bb52488380af845d.png)](images/da2831056ee5db8b.png)
 
 ![](images/cf45baa196555851.png)
 
@@ -70,7 +70,7 @@ One strike, one expiry, one side (call or put). Most of the interesting stuff ha
 
 Start with where the volume is. Line every name up from tightest to widest and add up the option volume as you go.
 
-[![](images/4a6d89a34e253f5b.png)](https://substackcdn.com/image/fetch/$s_!2nU1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F023a47b5-81d5-4c77-a854-7061e9cd4843_1920x1120.png)
+[![](images/4a6d89a34e253f5b.png)](images/7a4ceb9d49cf2c83.png)
 
 The solid line is the market. The dashed line is the ticker list.
 
@@ -83,7 +83,7 @@ Understanding how volume is distributed is important because we want the liquidi
 
 We settled on five graded tiers and an overflow:
 
-[![](images/c55a633e4d57b340.png)](https://substackcdn.com/image/fetch/$s_!Ivsq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2deb093f-3b1e-43a2-bd5c-506527d499fe_1920x736.png)
+[![](images/c55a633e4d57b340.png)](images/c0181422c3b95953.png)
 
 (Another 115 names don’t have enough quotes near the money to rate. This can be totally illiquid names or stocks with very low prices where the gap between strikes is a large percentage of the spot price.)
 
@@ -112,7 +112,7 @@ Which brings us to some fun questions around the relationship of market width, v
 
 #### activity is concentrated, and width tracks it
 
-[![](images/13660a8b74a878b8.png)](https://substackcdn.com/image/fetch/$s_!_zXp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F381ffa86-b0e8-4cde-b1bd-8cc9fb6ddca5_2400x1184.png)
+[![](images/13660a8b74a878b8.png)](images/55ef79c67b69adfb.png)
 
 This is expected.
 
@@ -122,7 +122,7 @@ Markets get tighter as activity rises, steeply at first. Past about 3,000 contra
 
 ### volume and OI [mostly] move together
 
-[![](images/ec08ec9f60626201.png)](https://substackcdn.com/image/fetch/$s_!QkmK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13149e23-ed08-423e-8672-9a92d98c7738_1920x1376.png)
+[![](images/ec08ec9f60626201.png)](images/1b5ae141d662c8e9.png)
 
 Volume and open interest line up remarkably well across the universe (correlation 0.94 in logs). What do we think is going on when they don’t?
 
@@ -200,7 +200,7 @@ A name that just listed options has OI building from zero. Turnover numbers (vol
 
 ### who quotes tighter or wider than their activity suggests
 
-[![](images/1d16f1940103a069.png)](https://substackcdn.com/image/fetch/$s_!E9e9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8a43344-c233-4eea-9f90-337b7c6f59dd_1760x1440.png)
+[![](images/1d16f1940103a069.png)](images/cb2e3d1601fa5e45.png)
 
 In this simple plot, volume and OI explain about 40% of the variation in width.
 
@@ -222,7 +222,7 @@ Compare a name’s average daily option volume over the past year to its median 
 
 This is a view of NVDA options expiring in 2027. The blue font highlights names where volume > OI.
 
-[![](images/c5c15a2d54ef3aea.png)](https://substackcdn.com/image/fetch/$s_!F322!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde83464e-3ec2-47e0-b0c5-d8a368e5b25f_2049x700.png)
+[![](images/c5c15a2d54ef3aea.png)](images/ecde8286fdac82be.png)
 
 NVDA 11/16 via moontower.ai
 

@@ -43,13 +43,13 @@ AMZN -5%
 
 Just looking at these giant companies, there’s certainly dispersion under the hood of these indices. This is expected to continue if you believe the CBOE implied correlation index:
 
-[![](images/d123ee1a03c05b98.png)](https://substackcdn.com/image/fetch/$s_!y89Q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F981c4665-8f0a-422a-8a2d-0cbb9cded30c_1324x711.png)
+[![](images/d123ee1a03c05b98.png)](images/6473a64050d06310.png)
 
 Despite the rally, and despite implied correlation getting smushed which usually coincides with SPX vols coming in hard, vols don’t seem especially low.
 
 The x-axis here is IV percentile for 1-month vol (1-year lookback). SPY is around the 35th. Less than median, but I would have sold the piss out of that percentile if you asked me to guess it with stocks at all-time highs and implied corr in the trash. But it’s holding up well.
 
-[![](images/331391ec37af73b0.png)](https://substackcdn.com/image/fetch/$s_!Qb1X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04df4b1d-7499-40fb-af4f-2b8e7aaa82fc_2154x1165.png)
+[![](images/331391ec37af73b0.png)](images/a9fc5691728f28c0.png)
 
 moonotwer.ai
 
@@ -79,19 +79,19 @@ Single stock vols are flying.
 
 Vol manager Noel Smith and everyone in the options market is noticing:
 
-[![](images/c5e9c652e96355e5.png)](https://substackcdn.com/image/fetch/$s_!0Ly5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7c8e826-596b-4c1d-9183-7b1bb39868a4_670x868.png)
+[![](images/c5e9c652e96355e5.png)](images/c35f1f1ede97db46.png)
 
 https://x.com/NoelConvex/status/1975210329140613176
 
 These are from Friday:
 
-[![](images/56a80fee3a050662.png)](https://substackcdn.com/image/fetch/$s_!xDsb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c0623a9-e5dd-4be8-970c-533003f4a1e7_675x1180.png)
+[![](images/56a80fee3a050662.png)](images/6d6c62231bdf5699.png)
 
 What’s driving all this?
 
 Record call buying:
 
-[![](images/634920e57882c810.png)](https://substackcdn.com/image/fetch/$s_!QH94!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F702041b3-07c9-4944-82f9-53a621c8d53c_664x913.png)
+[![](images/634920e57882c810.png)](images/57bf298a0db0c6fa.png)
 
 https://x.com/neilksethi/status/1973711812886515871
 
@@ -103,7 +103,7 @@ We are in a stock up, vol up scenario in the single names. This hasn’t bled in
 
 While the index is not having a spot up/vol up moment the SPY/VXX 21-day rolling beta is the smallest its been in the past year (meaning vols are not falling very much on up days):
 
-[![](images/5a85ae2574c64529.png)](https://substackcdn.com/image/fetch/$s_!3hn7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff140d41b-5289-4854-a03a-ed671c7f7a09_1102x1012.png)
+[![](images/5a85ae2574c64529.png)](images/91f1f1083fb2c9ac.png)
 
 moontower.ai
 
@@ -123,7 +123,7 @@ I wrote this on X Monday:
 
 *Another way to appreciate this is how a daily delta hedged position worked if you bought the 33d put back on 9/5 when I traded.*
 
-[![Image](images/6e8831927f0da345.png "Image")](https://substackcdn.com/image/fetch/$s_!MS92!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3e8067a-61d2-495f-905d-8eaa94b8aff0_2010x927.png)
+[![Image](images/6e8831927f0da345.png "Image")](images/5978c5e970f86f6f.png)
 
 *OFC the unhedged put buy is a loser.*
 
@@ -143,7 +143,7 @@ First, notice that options as measured by VRP are very expensive. Here’s that 
 
 Implied vols are pretty middish, certainly not low (ie they have room to fall) and they’re carrying like crap in the ETFs (which is why those dispersion traders are winning despite selling corrs low).
 
-[![](images/1dd28e85cd45489e.png)](https://substackcdn.com/image/fetch/$s_!PANv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee0f02a6-cfbe-4270-805d-b9aa5f7bd211_2116x999.png)
+[![](images/1dd28e85cd45489e.png)](images/56d318ab3d90dcda.png)
 
 In fact, the X-axis represents the realized vol percentile, which shows that despite IV being moderate, the daily-sampled realized vols are at rock bottom.
 
@@ -187,7 +187,7 @@ On a more uplifiting note, if you poke around you can find put skews that are in
 2. SPY put skew is a bit higher than normal. Given the moderate levels of vol, it is totally possible that while retail is buying single-name calls, institutions are buying puts to lock in gains at the index level. If the market turns lower and investors are hedged, this supports the idea that downside moves will be orderly (assuming the downside move isn’t triggered by some insane shock — it’s gonna be exhausting if I need to slap pandemic disclaimers on market comments).
 3. Putting the pieces together, I’d guess large vol traders have a giant dispersion riskie on…short downside corrs, long upside corrs. Which is probably a bit structural for them, with the limiting reagent in the construction being single-stock option liquidity.
 
-   [![](images/444c9d9dda045e12.png)](https://substackcdn.com/image/fetch/$s_!qRxK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdfa15e1d-fda9-4f49-9589-773065fbcbde_1309x391.png)
+   [![](images/444c9d9dda045e12.png)](images/1d14bb10a56b5d99.png)
 
 Stay groovy
 

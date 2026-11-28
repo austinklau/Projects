@@ -72,7 +72,7 @@ From the closing thought:
 >
 > ***It can be really easy to feel lost in the world’s problems like some great lake. You just have to get your feet underneath you and look for a bit of sand. Refuse to drown. Find a foothold and push.***
 
-[![](images/0611a4030ab94494.png)](https://substackcdn.com/image/fetch/$s_!6_tr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a1010dc-7005-4682-a5da-63656034e582_1024x1024.png)
+[![](images/0611a4030ab94494.png)](images/46b5e183ec77018b.png)
 
 Dall-E prompt: *It’s Not About Me — That’s The Point*
 

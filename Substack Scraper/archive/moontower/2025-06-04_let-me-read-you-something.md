@@ -30,7 +30,7 @@ It has a more uplifting slant (and it was a wildly popular post, another hopeful
 
 Just to play the “n of 1” anecdote game…I went to CBA in Lincroft, NJ. A LaSalle all-boys high school ([this section](https://youtu.be/XTTt8bcCt8U?si=lT7nF8glS0JzbLo3&t=1850) in my chat with Matt) because I knew it was academically strong and that was my best chance to go to a good college yadda yadda. CBA required “summer reading”. For the summer entering freshman year I had to read 7 books which I would be tested on early in the semester. I only remember a few of the titles (*Old Man and The Sea*, *Guns of Navarone*, some Catholic indoctrination including discussion of masturbation in *Becoming A Man*). I recalled this recently with my family as my kids and niece and nephew next door compiled their summer goals\*.
 
-[![](images/c0b8e3a34fd2399b.png)](https://substackcdn.com/image/fetch/$s_!OCWb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8deefda2-c315-4a19-9edd-dfdbb3a81a90_571x936.png)
+[![](images/c0b8e3a34fd2399b.png)](images/7e290d7dde3f0bd6.png)
 
 My niece is going into sophomore year. She’s at a public HS that is top 1% in the country based on US News. There’s zero “summer reading”.
 

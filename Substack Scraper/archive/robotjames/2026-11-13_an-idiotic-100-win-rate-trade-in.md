@@ -27,7 +27,7 @@ the whole source of edge was that dumb crypto traders can’t understand how a r
 
 *(we’ve discussed this before!)*
 
-[![](images/2c1f72ca116f5f91.png)](https://substackcdn.com/image/fetch/$s_!L0rN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1e8e0ea-4533-4bba-8b33-12c0d55827e6_1135x841.png)
+[![](images/2c1f72ca116f5f91.png)](images/7b243fa339cc17fd.png)
 
 rj's trading for dickheads is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
 
@@ -39,7 +39,7 @@ it’s also an excuse to teach you some things about vix, if you care.
 
 here’s the simple version of the trade that i’m going to show you first - this just trades single a single vx futures 1 lot.
 
-[![](images/3626e7738cba00a0.png)](https://substackcdn.com/image/fetch/$s_!kwOx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1ca27a0c-2ab6-457f-a423-be8520d4113f_694x398.png)
+[![](images/3626e7738cba00a0.png)](images/430a4a2ee24bdb9b.png)
 
 . . .
 
@@ -48,7 +48,7 @@ then i’ll show you how you can use:
 * futures spreads to better isolate the effect and reduce your short volatility exposure
 * out-of-the money vix call options to hedge against the risk of volmaggedon style blow ups.
 
-[![](images/6d966845784589fe.png)](https://substackcdn.com/image/fetch/$s_!_C9q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac83245d-1af8-4628-83ec-fc21ac14bd12_542x393.png)
+[![](images/6d966845784589fe.png)](images/5eef5460cf0d8178.png)
 
 and i’ll give you all the trades you need to be make to exploit it, all the way out to 2040 *(or whenever it stops working cos, err, i just wrote about it.)*
 
@@ -104,7 +104,7 @@ for example, **october 2024 contained 23 trading sessions** because:
 * the month started and ended on a market open day so there were only 8 weekend days in the month
 * there was no weekday market closure.
 
-[![](images/350c1036e9a43b49.png)](https://substackcdn.com/image/fetch/$s_!_KNd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd2e00dac-94a0-4571-92ed-14cdc7fab820_420x457.png)
+[![](images/350c1036e9a43b49.png)](images/d08ca215f4430754.png)
 
 . . .
 
@@ -114,7 +114,7 @@ but **june 2024 only contained 19 trading sessions** because:
 
 there market was closed on the 19th for the “juneteenth” holiday.
 
-[![](images/0ff86129093e0497.png)](https://substackcdn.com/image/fetch/$s_!OYkB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c85a08f-3801-4567-841b-686096a33035_414x458.png)
+[![](images/0ff86129093e0497.png)](images/1787e5573abbfc0e.png)
 
 **if you want to trade volatility you need a calendar.**
 
@@ -190,7 +190,7 @@ here’s what that weird code means.
 
 *the month codes can be confusing at first. here’s how you decode them:*
 
-[![](images/7e31cbaacddb8929.png)](https://substackcdn.com/image/fetch/$s_!vWSt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fb296b5-8a85-4440-bf02-7dba69817d6d_1672x941.png)
+[![](images/7e31cbaacddb8929.png)](images/87635eb81ec02529.png)
 
 . . .
 
@@ -252,9 +252,9 @@ but there are always exceptions to everything.
 
 here's a calendar of the relevant events for the vx/z6 (dec 2026 vx) contract:
 
-[![](images/906308164929bcf7.png)](https://substackcdn.com/image/fetch/$s_!O983!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1cc40128-d03a-4f19-8653-41296613bc5c_1026x565.png)
+[![](images/906308164929bcf7.png)](images/ef64b45300ad98b7.png)
 
-[![](images/8cf7b075735bcb6b.png)](https://substackcdn.com/image/fetch/$s_!Fi_w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd02d3543-dac4-4cc5-90b2-53045c567cb7_1052x620.png)
+[![](images/8cf7b075735bcb6b.png)](images/a848428aa85e4e67.png)
 
 * the vx/z6 contract settles in the morning of 16 november 2026
 * the next standard monthly SPX settlement is friday 15 january 2027.
@@ -277,7 +277,7 @@ at that time the vix index was 26.15
 
 the zx/z6 contract settled on its first day of trading at 23.68.
 
-[![](images/3060dbf33f68f2cf.png)](https://substackcdn.com/image/fetch/$s_!40V1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f112364-31cb-4f9f-a7aa-7fc83b6c413f_788x477.png)
+[![](images/3060dbf33f68f2cf.png)](images/e87b4c5f8bf7b599.png)
 
 > ***why the difference?***
 
@@ -295,7 +295,7 @@ or *“what is spx vol gonna be in the last half of december and first half of t
 
 you can see that here:
 
-[![](images/c914d735412f37ca.png)](https://substackcdn.com/image/fetch/$s_!7h4f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffdca622f-beca-4f22-8965-2d4a07aa7706_795x628.png)
+[![](images/c914d735412f37ca.png)](images/15367faacfd04556.png)
 
 vx/z6 is only sensitive to vol expectations between 16 dec - 15 jan.
 
@@ -333,7 +333,7 @@ the first obvious thing is that, just like with calendar months, the 30 calendar
 
 **vx/f4 (jan 2024) had 22 trading days in its forward window**
 
-[![](images/23857c5e1ef13013.png)](https://substackcdn.com/image/fetch/$s_!t64c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64a0a624-06b5-49f9-bc46-570efdd0afab_516x580.png)
+[![](images/23857c5e1ef13013.png)](images/0b6e016240c4d50c.png)
 
 the only non-trading days were the 4 weekends.
 
@@ -343,7 +343,7 @@ the only non-trading days were the 4 weekends.
 
 **vx/k4 (mar 2024) had 21 trading days in its forward window**
 
-[![](images/ace80de6971d95d8.png)](https://substackcdn.com/image/fetch/$s_!EB79!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69ab514d-c2b3-466c-93f0-ba13debc901e_546x577.png)
+[![](images/ace80de6971d95d8.png)](images/c4c5e6bdfa38a4ac.png)
 
 non-trading days included:
 
@@ -354,7 +354,7 @@ non-trading days included:
 
 **vx/z0 (dec 2010) had 20 trading days in its forward window**
 
-[![](images/b3cc5f01219d82a0.png)](https://substackcdn.com/image/fetch/$s_!UkGA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa0327129-83a8-4304-b419-31d239f6cdf9_539x673.png)
+[![](images/b3cc5f01219d82a0.png)](images/be4519aff4f60ebe.png)
 
 non-trading days included:
 
@@ -368,7 +368,7 @@ new year’s day fell on saturday this year so it wasn’t a market holiday.
 
 **vx/z3 (dec 2023) had only 19 trading days in its forward window**
 
-[![](images/74e0b4023a54eb41.png)](https://substackcdn.com/image/fetch/$s_!lyIW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d1a04ee-c6cf-400d-9f5b-d1556269667a_543x740.png)
+[![](images/74e0b4023a54eb41.png)](images/55420d29583121b3.png)
 
 this is what happens when all three dec/jan holidays are observed on a weekday.
 
@@ -383,7 +383,7 @@ non-trading days included:
 
 **vx/z6 (dec 2006) had only 18 trading days in its forward window!**
 
-[![](images/fbd5ce08fda58279.png)](https://substackcdn.com/image/fetch/$s_!KP0y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde91c282-cc31-4670-8395-6f8165638ee8_535x726.png)
+[![](images/fbd5ce08fda58279.png)](images/d153869ed8069e5e.png)
 
 this was a unique situation *(which is likely to reoccur again sometime.)*
 
@@ -399,7 +399,7 @@ most forward periods following vx settlement had 22, 21 or 20 trading days in th
 
 but 8of them had only 19 trading days.
 
-[![](images/d1e832971fc06181.png)](https://substackcdn.com/image/fetch/$s_!as0F!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6da1a9d-395c-4660-ba41-24462ee0e495_765x402.png)
+[![](images/d1e832971fc06181.png)](images/56ac30613f41b726.png)
 
 these are all december expiring vx contracts, and this occurs when all three dec/jan holidays are observed.
 
@@ -437,7 +437,7 @@ we:
 
 > *we aggregate into weeks, rather than days, because the fact that vx futures can settle on tuesday sometimes means we have very few observations on some days.*
 
-[![](images/ad5cea3b9ccadafb.png)](https://substackcdn.com/image/fetch/$s_!c-eJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a92302b-2c8d-464b-9c15-32f555a5d678_777x593.png)
+[![](images/ad5cea3b9ccadafb.png)](images/d153cc75dc35f172.png)
 
 **we see significantly more decay in the z contracts with only 19 trading days in their forward window (orange line) vs the average vx contract (blue line.)**
 
@@ -447,7 +447,7 @@ we:
 
 the picture becomes even more clear when we just isolate the z (december) contracts.
 
-[![](images/5e90a27ff87c6212.png)](https://substackcdn.com/image/fetch/$s_!4Ljm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a1d45d0-e7c7-41ad-9a03-e086a70c5605_818x593.png)
+[![](images/5e90a27ff87c6212.png)](images/e5a310a571bf53ea.png)
 
 again, we see significantly more decay in the z contracts with only 19 trading days in their forward window (orange line) vs the average vx/z contract (blue line.)
 
@@ -489,7 +489,7 @@ we know:
   + **sell vx/z around 60 days to final settlement**
   + **hold the short until it settles.**
 
-[![](images/3626e7738cba00a0.png)](https://substackcdn.com/image/fetch/$s_!kwOx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1ca27a0c-2ab6-457f-a423-be8520d4113f_694x398.png)
+[![](images/3626e7738cba00a0.png)](images/430a4a2ee24bdb9b.png)
 
 . . .
 
@@ -546,7 +546,7 @@ if we think z is expensive, we can:
 * long 1 vx/x (november) contract
 * long 1 vx/f (january) contract
 
-[![](images/b2a1990dbd251032.png)](https://substackcdn.com/image/fetch/$s_!1NK_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a529be4-8cf5-48cd-afe2-b93a6c31b0b8_547x256.png)
+[![](images/b2a1990dbd251032.png)](images/57c8476b7b1606d5.png)
 
 in this way, we remove most of the pure volatility exposure, and isolate the effect of the z contract being rich compared to its neighbor contracts.
 
@@ -561,7 +561,7 @@ this makes the structure look like this:
 * short 2 vx/z (december) contracts
 * long 2 vx/f (january) contracts
 
-  [![](images/0498fe3fee906f04.png)](https://substackcdn.com/image/fetch/$s_!eGiQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6040c65-df2f-43fb-8478-a0df747b527e_586x345.png)
+  [![](images/0498fe3fee906f04.png)](images/f95012042d3b916e.png)
 
 . . .
 
@@ -574,7 +574,7 @@ the trade would look like this:
 * around 60 days before settlement of the vx/z contract, sell vx/z and buy vx/f in equal contract units
 * let vx/z settle, then close vx/f in the market.
 
-[![](images/988578a37c15874c.png)](https://substackcdn.com/image/fetch/$s_!oLYA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faca607de-2834-4c30-9d9f-682cf828d542_702x404.png)
+[![](images/988578a37c15874c.png)](images/5a15b53c68c1b7b8.png)
 
 *in this simulation, i’ve assumed that vx/f is taken off at the close of the day, but you should sell it whenever you can,*
 
@@ -644,7 +644,7 @@ this tells us how much a vx contract is expected to move, relative to vix, at a 
 
 . . .
 
-[![](images/cf0946fcf603efea.png)](https://substackcdn.com/image/fetch/$s_!3phK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3cb05dd9-45ba-4ed7-8db9-80085e4f74b5_902x379.png)
+[![](images/cf0946fcf603efea.png)](images/d7c42048bce37cd9.png)
 
 * with one day to final settlement, a vx future will move about 70-80% as much as vix.
 * with 60 days to final settlement, a vx future will move about 25-40% as much as vix.
@@ -655,7 +655,7 @@ during the duration of the trade, the contract you are short will get about twic
 
 we can now look at the sensitivity of the consecutive month calendar structure in the same way.
 
-[![](images/978b3b131fbd94de.png)](https://substackcdn.com/image/fetch/$s_!-TCh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffda22581-b6b5-4a7f-b74a-0c9d1d6493e2_899x384.png)
+[![](images/978b3b131fbd94de.png)](images/65c5e563b0578acd.png)
 
 * with one day to final settlement of the contract you’re short, the long calendar will move about -25 to -35% as much as vix
 * with 60 days to final settlement of the contract you’re short, the long calendar will move about -5 to -10% as much as vix
@@ -719,7 +719,7 @@ they’ll likely expire worthless. that’s good. you paid for protection and yo
 
 > ***how much would that protection have cost?***
 
-[![](images/27d94286a7ac4b84.png)](https://substackcdn.com/image/fetch/$s_!Pek0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F750cad65-a6f3-4815-b982-b5aa2e641485_784x746.png)
+[![](images/27d94286a7ac4b84.png)](images/0915438606a3dbac.png)
 
 with this hedging program, you would have paid -$7,230 in option premium and made $140,029 in total profits, trading a 10 lot vx calendar.
 
@@ -733,7 +733,7 @@ here’s the breakdown for closed hedged trades, held to settlement:
 
 yeah.
 
-[![](images/96d76f6f277b5744.png)](https://substackcdn.com/image/fetch/$s_!p0qV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0c50296d-e7c5-43e4-b059-f6118cbd8737_589x653.png)
+[![](images/96d76f6f277b5744.png)](images/29576b01f45ffd23.png)
 
 we intentionally “over-hedged” the structure cos it’s unlikely all options would settle in the money.
 
@@ -771,13 +771,13 @@ so you don’t necessarily need to rush to close the calendar just because vix h
 
 #### the positions (historical and projected)
 
-[![](images/ca20d92a36e9e90c.png)](https://substackcdn.com/image/fetch/$s_!tx-E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e9328b7-8564-457f-a834-8686fff15b13_361x251.png)
+[![](images/ca20d92a36e9e90c.png)](images/219a744e40d0b797.png)
 
 . . .
 
 #### the orders you need to place
 
-[![](images/2a23d25624432074.png)](https://substackcdn.com/image/fetch/$s_!28_Q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a49ed87-3104-4dd6-a626-44a8b422bbcd_706x376.png)
+[![](images/2a23d25624432074.png)](images/0fc275b2393773b1.png)
 
 . . .
 

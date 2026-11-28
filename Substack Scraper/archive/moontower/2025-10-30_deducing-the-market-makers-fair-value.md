@@ -47,7 +47,7 @@ With the stock trading $368.18, the $367 strike is close to at-the-money while t
 
 This is a screenshot from IBKR. You can see from the annotations where I selected the specific strikes to display:
 
-[![](images/af364c8a96422eb9.png)](https://substackcdn.com/image/fetch/$s_!flgC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2809ba48-49dd-4cc1-abd2-ea6fd9803b68_1437x640.png)
+[![](images/af364c8a96422eb9.png)](images/b2be0d6874c4fba2.png)
 
 The columns and coloring are all customized. The Moontower Montage. Trademark pending. Just kidding, feel free to cop it.
 
@@ -95,7 +95,7 @@ We will tackle each leg in turn.
 
 For readability, here’s the relevant data from the screenshot above, highlighting our 3 strikes:
 
-[![](images/85ec37f37d904fa6.png)](https://substackcdn.com/image/fetch/$s_!8QxS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c59b4c4-46d5-4c11-a242-982ca3b1e2fa_1150x724.png)
+[![](images/85ec37f37d904fa6.png)](images/c752c09170a51acd.png)
 
 #### **367 call**
 
@@ -117,7 +117,7 @@ While we are roughly at-the-money let’s also compute the implied funding rate 
 
 *cost of carry (aka R/C or reversal/conversion) = synthetic future - stock price = 368.435 - 368.18 =* .255
 
-[![](images/d7e822712afdd796.png)](https://substackcdn.com/image/fetch/$s_!O_tb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa0110f6-0469-4fbd-9df1-128d7837d664_858x241.png)
+[![](images/d7e822712afdd796.png)](images/b2f09eb23acf5e40.png)
 
 Solving for r [with this calculator](https://www.moontower.ai/tools-and-games/implied-yield-calculator):
 
@@ -131,7 +131,7 @@ Anyway, we are going with the 367 call being worth $5.235
 
 You’d think we can simply trust the mid-market of this teeny call since the market is tight-ish, but what do you notice?
 
-[![](images/2ae92ac972ea5f99.png)](https://substackcdn.com/image/fetch/$s_!tV87!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9be5635-c111-4cdf-a54a-8467f86a0b4d_571x625.png)
+[![](images/2ae92ac972ea5f99.png)](images/b56a357ed17e70a4.png)
 
 The 417 call is marked at .05 rounding up from a mid of .045. But the 415 call which is a lower strike is offered at .05 which places an upper bound on the 417 call at .05 since you’d happily leg the 415/417 call spread for 0, the least it can be worth.
 

@@ -18,7 +18,7 @@ Today at 4pm ET I’ll host a webinar/happy hour. Paid subs can find the zoom li
 
 Just to give the fun some structure, I’ll talk about a “Day in the Life”, which is a glimpse into the mundane details of the trading job at least for me. I’ll talk about some of the stuff on these monitors that’s not YT or Twitter.
 
-[![](images/27099614761ca96f.png)](https://substackcdn.com/image/fetch/$s_!Ul9u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F92bce456-dd43-47aa-b4f8-9ba1677b345d_680x527.png)
+[![](images/27099614761ca96f.png)](images/6740fd069b809f0b.png)
 
 From there, I’ll discuss:
 

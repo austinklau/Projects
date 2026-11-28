@@ -54,13 +54,13 @@ You are an investor using options surgically to:
 
 Recall:
 
-[![](images/47175a53b3721854.png)](https://substackcdn.com/image/fetch/$s_!kmgB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcea5d3f1-770c-4f8d-bf2b-7dc44abd983b_369x466.png)
+[![](images/47175a53b3721854.png)](images/2940c2664a59d292.png)
 
 The Vol Trader’s Funnel
 
 Let’s modify the diagram to substitute the [moontower.ai](http://moontower.ai/) tools used for each function.
 
-[![](images/7c4b77e4784554e3.png)](https://substackcdn.com/image/fetch/$s_!e97c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fece44c56-51e3-48b0-b742-aec866ae5adb_339x514.png)
+[![](images/7c4b77e4784554e3.png)](images/b412caed535e2f01.png)
 
 Funnel with moontower.ai tools
 

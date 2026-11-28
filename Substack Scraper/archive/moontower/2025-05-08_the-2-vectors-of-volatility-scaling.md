@@ -89,7 +89,7 @@ Method:
 
 Here’s my work for the **equal-weighted portfolio**:
 
-[![](images/03e145a0c3cddac3.png)](https://substackcdn.com/image/fetch/$s_!_Oh-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Febe00909-9553-4518-87e6-ba6c92adf3a9_1587x708.png)
+[![](images/03e145a0c3cddac3.png)](images/99619005eba6f65f.png)
 
 **What to take note of:**
 
@@ -101,7 +101,7 @@ Here’s my work for the **equal-weighted portfolio**:
 
 A portfolio that equal weights IBIT and IEF sounds a bit comical. Let’s re-do the analysis with an **inverse vol-weighted portfolio**:
 
-[![](images/dd51070e640d67ec.png)](https://substackcdn.com/image/fetch/$s_!4vUP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01621609-bcfa-448b-a564-575b08145875_1591x697.png)
+[![](images/dd51070e640d67ec.png)](images/6312748c2b7fdeec.png)
 
 Now IEF has 10x the weight IBIT does. If you multiply each component’s weight by its vol you’ll notice they each have **equal risk contribution**.
 

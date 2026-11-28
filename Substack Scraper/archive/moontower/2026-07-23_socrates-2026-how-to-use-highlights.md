@@ -14,6 +14,8 @@ wordcount: 3485
 
 *Follows from [Part 1: uncovering the laws of nature](https://moontower.substack.com/p/uncovering-the-laws-of-nature)*
 
+*Follows from [Part 1: uncovering the laws of nature](https://moontower.substack.com/p/uncovering-the-laws-of-nature)*
+
 ---
 
 Friends,
@@ -66,7 +68,7 @@ I opened a chat and asked it to teach me Socratically, one small question at a t
 
 This is a snapshot of where I am in my Variance progression where I derive every formula from the already intuitive definition of “sum of squared deviations”:
 
-[![](images/2c98abba39bb84b5.png)](https://substackcdn.com/image/fetch/$s_!zsue!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b79fdcc-59a4-47bc-ae2b-702d12f34d87_742x715.png)
+[![](images/2c98abba39bb84b5.png)](images/b8f1a989950557e7.png)
 
 As the learning progresses, you build more cases. With practice, you see that the key to all the derivations is that you are building on things you already know:
 
@@ -92,13 +94,13 @@ The entire process is infused with the “**generation effect**” which takes a
 
 And finally, every topic is a branch of an overarching commitment to **interleaving**. Power functions are mixed into a learning practice that includes other topics I want a closer look at. The approach makes affordances for both variety and synergy.
 
-[![](images/3a60ac2dd8f6ec7d.png)](https://substackcdn.com/image/fetch/$s_!-QGj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaa9c892-0360-4782-a13b-742967dfb826_1743x823.png)
+[![](images/3a60ac2dd8f6ec7d.png)](images/19bdf53de521cf3d.png)
 
 Before getting back to Scale and power functions, I have one more remark on this whole personal project I’ve donned Socrates 2026.
 
 I really want AI companies to launch a Native Ink Surface with a submit button. Math derivation, music notation, art. All of these would be far less painful with a stylus. Is this too much to ask:
 
-[![](images/f5d31de4575f3ff1.png)](https://substackcdn.com/image/fetch/$s_!yYI4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e41ae7d-d67b-4630-be11-7f679bf4bc39_663x877.png)
+[![](images/f5d31de4575f3ff1.png)](images/b160f874a0a71c65.png)
 
 ---
 
@@ -165,7 +167,7 @@ For y = xᵃ:
 
 ### Interpreting the power
 
-[![](images/0d9004332d8538f3.png)](https://substackcdn.com/image/fetch/$s_!zyv-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F78fb641b-27a7-42d6-9e7f-72f88a376b14_922x496.png)
+[![](images/0d9004332d8538f3.png)](images/091bbc17dd079cad.png)
 
 * The sign tells you direction.
 * The magnitude tells you speed.
@@ -195,7 +197,7 @@ Power law: the variable is in the base. It cares about ratios. Multiply the inpu
 
 Exponential: the variable is in the exponent. It cares about differences. Add to the input, multiply the output.
 
-[![](images/04357ae24f25bb96.png)](https://substackcdn.com/image/fetch/$s_!1u0o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf0d2b1f-2991-4835-8490-bc4d5326d2ad_939x501.png)
+[![](images/04357ae24f25bb96.png)](images/850a8bba219f48bc.png)
 
 CAGR is a familiar exponential. Consider 10% CAGR. Going from year 5 to year 10 does not multiply your balance by the same factor as going from year 30 to year 60, even though both double the time. **The multiplier depends on where you are, not on the ratio.**
 
@@ -224,7 +226,7 @@ A bell curve places the move in the exponent and squares it, so its tail vanishe
 
 ### **Handy intuition (and trivia!)**
 
-[![](images/d382345ae65d3826.png)](https://substackcdn.com/image/fetch/$s_!AAXT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a65b352-a447-4980-9d23-e4e120112691_868x634.png)
+[![](images/d382345ae65d3826.png)](images/a70cafc681a49e21.png)
 
 ## Wrapping up
 

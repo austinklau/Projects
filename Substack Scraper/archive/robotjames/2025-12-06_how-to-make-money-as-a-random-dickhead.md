@@ -37,7 +37,7 @@ trading requires us to buy things cheaper than they should be / sell things rich
 
 > ***but, bro, how could you, some random guy from new zealand who trades in his underpants, know what things should be worth?***
 
-[![](images/0e11f14ed199578d.jpeg)](https://substackcdn.com/image/fetch/$s_!DB5o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32513d71-2bf8-456b-9080-db4d161cfd6d_680x279.jpeg)
+[![](images/0e11f14ed199578d.jpeg)](images/e9bb0390bb7935c4.jpeg)
 
 **the short answer is i don’t.**
 
@@ -49,7 +49,7 @@ it’s enough to be able to find when they’re likely to mispriced, on average.
 
 **i concentrate on simple technical supply/demand imbalances.**
 
-[![](images/b871546d393c5898.jpeg)](https://substackcdn.com/image/fetch/$s_!fSTj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F038890b0-f741-4d27-85cc-4bcde1cce994_680x336.jpeg)
+[![](images/b871546d393c5898.jpeg)](images/8e95e57776561950.jpeg)
 
 mostly, i look to get paid to do useful things in uncompetitive places: **“doing useful things that suck’**
 
@@ -61,7 +61,7 @@ i don’t think the price of a financial asset is a mystery.
 
 i think it can mostly be explained by the following ideas.
 
-[![](images/af5d66269630f435.jpeg)](https://substackcdn.com/image/fetch/$s_!nlW9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6909b60-04b8-4498-b8e2-2ff8c8cd2535_679x286.jpeg)
+[![](images/af5d66269630f435.jpeg)](images/c704c515d0788c08.jpeg)
 
 1. stuff that’s the same should have the same price
 2. predictable things about the future are incorporated in the price of the thing today
@@ -70,7 +70,7 @@ i think it can mostly be explained by the following ideas.
 5. forced or constrained people distort prices
 6. positional imbalances can create price distortions.
 
-[![](images/8f335f28f44e6195.jpeg)](https://substackcdn.com/image/fetch/$s_!vbJq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7e56ef7d-45f7-4810-b68e-dcfbaba87cae_679x347.jpeg)
+[![](images/8f335f28f44e6195.jpeg)](images/efadee3ddb46ab86.jpeg)
 
 if you’re in a hurry, the main point of this thread is that:
 
@@ -78,13 +78,13 @@ ideas 1, 2 mean that you can **assume that risk assets are fairly priced most of
 
 *(or, at least, they are on average and ppl like me can’t really tell when they’re not.)*
 
-[![](images/8f2c55523ee99bff.png)](https://substackcdn.com/image/fetch/$s_!VbzR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc723b486-6fe2-4976-bece-d9b4e936f374_680x371.png)
+[![](images/8f2c55523ee99bff.png)](images/0288cf6eb0568275.png)
 
 idea 3 means that **risk assets tend to trade below where the value implied by their** ***expected*** **returns, because they are risky.**
 
 we call this a **risk premium**. and it is why you expect to make money over the long run long stock indexes, bonds and other diversified risky assets.
 
-[![](images/fe06bf1ad0e6b423.png)](https://substackcdn.com/image/fetch/$s_!G0hJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e980633-e1fe-40bd-a894-302cbc5001c4_680x363.png)
+[![](images/fe06bf1ad0e6b423.png)](images/f7d78f65359a8c84.png)
 
 by the time we get to ideas 4 and 5, we can simplify to **“assets probably trade around where they should be most of the time, given how risky they are”**
 
@@ -92,7 +92,7 @@ this is good news because it means we can stop worrying about modelling this. Th
 
 and if we’re fishing for inefficiencies, as a random dickhead, we can focus on idea 4: **technical supply/demand imbalances created by forced or constrained actors are likely to create pricing distortions.**
 
-[![](images/772e728fed3c5782.png)](https://substackcdn.com/image/fetch/$s_!2E7U!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdecd58de-5789-42eb-9e1f-49729b937c88_680x364.png)
+[![](images/772e728fed3c5782.png)](images/883ba60f432cfcdf.png)
 
 *let’s go through the full list though, and discuss how edge can be extracted...*
 
@@ -100,7 +100,7 @@ and if we’re fishing for inefficiencies, as a random dickhead, we can focus on
 
 trivial example: if shares in the same asset trade on two different exchanges, they should have the same price on each of them.
 
-[![](images/89c9789051547a06.png)](https://substackcdn.com/image/fetch/$s_!SGzY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe077f83-7408-4b87-9f55-709af75ef1a7_679x343.png)
+[![](images/89c9789051547a06.png)](images/05ac3adf8cc434b5.png)
 
 if they didn’t you could:
 
@@ -118,11 +118,11 @@ they don’t sit around long.
 
 they don’t sit around long.
 
-[![](images/3894f88a973ad3ec.jpeg)](https://substackcdn.com/image/fetch/$s_!9Q9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3d6f2e9-7af7-4fe5-ae6f-966cbe1745c8_680x595.jpeg)
+[![](images/3894f88a973ad3ec.jpeg)](images/058030e8d62c3ef5.jpeg)
 
 opportunities like this don’t sit around long and are mostly out of reach to people like me, trading in my underpants from a bunch of excel and bad code and sticky tape and espresso.
 
-[![](images/d46aeab0020a8754.jpeg)](https://substackcdn.com/image/fetch/$s_!Mhu4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6609377c-baba-4b3a-8e22-29830934c0ff_680x309.jpeg)
+[![](images/d46aeab0020a8754.jpeg)](images/56b7a626d9aed0e9.jpeg)
 
 **but similar, riskier, ideas are available.**
 
@@ -130,19 +130,19 @@ for example, an american depository receipt (adr) is a certificate representing 
 
 they trade like stocks. and they’re why you can trade baba, sony, nio etc on us exchanges.
 
-[![](images/ed8b1d2872fdd89a.png)](https://substackcdn.com/image/fetch/$s_!Cl3T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1bf2f31a-dd50-4f0a-8c6c-d2db14e1dc1e_772x421.png)
+[![](images/ed8b1d2872fdd89a.png)](images/38b6d1906ee1b883.png)
 
 it’s pretty obvious what the value of the adr *should* be in ideal, frictionless circumstances (the usd value of the equivalent local shares.)
 
 but, if the adr is trading cheap, we can’t buy the adr cheap and convert it to foreign shares to sell.
 
-[![](images/d100bf4f6ca3996a.jpeg)](https://substackcdn.com/image/fetch/$s_!XvYb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9c7c95d-c77a-461e-bc60-cf991ddf5d58_680x530.jpeg)
+[![](images/d100bf4f6ca3996a.jpeg)](images/e4898852ba9e27f7.jpeg)
 
 instead we have to do a riskier trade where we long the adr, short the foreign shares.
 
 *(or, if you’re a degenerate like me, just trade the adr if you think it’s mispriced, and eat the risk or “dirty-hedge” it with a similar stock. and, in the real world, liquidity and funding issues make this trade more complicated than presented here.)*
 
-[![](images/41b3da9d7f11d9e2.jpeg)](https://substackcdn.com/image/fetch/$s_!ADqK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ae0572b-3ce8-44f4-8b98-c98aae819b20_678x353.jpeg)
+[![](images/41b3da9d7f11d9e2.jpeg)](images/e1fa541c91af8f42.jpeg)
 
 **more complicated ideas are also available.**
 
@@ -150,13 +150,13 @@ if you can recreate the payoffs of one thing with another thing, then those thin
 
 if they don’t, someone will trade the thing and the replicating basket of things for profit.
 
-[![](images/00e988053aaf29c4.png)](https://substackcdn.com/image/fetch/$s_!Jgqf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff091048e-33cd-4649-9ba2-182c7755a0a1_680x554.png)
+[![](images/00e988053aaf29c4.png)](images/2d2972b889743d3b.png)
 
 and the excess supply/demand generated by this trading will start to close the opportunity.
 
 you can think of it as the person doing the trade getting paid to push the market back towards equilibrium.
 
-[![](images/5a7be10a09c480c0.jpeg)](https://substackcdn.com/image/fetch/$s_!LSRF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1be24a92-94fd-44b2-b273-7d05d533a735_679x266.jpeg)
+[![](images/5a7be10a09c480c0.jpeg)](images/5b7444ab8ba42304.jpeg)
 
 examples include:
 
@@ -185,7 +185,7 @@ nobody can see how it traded in the past, cos it hasn’t traded.
 
 but often you can build a crude model for where it should trade relative to other stuff.
 
-[![](images/40c42b6226eb65e8.png)](https://substackcdn.com/image/fetch/$s_!bQ5h!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fb239d4-33d4-47b2-b502-255bbe7a2034_680x510.png)
+[![](images/40c42b6226eb65e8.png)](images/314737d554d214e4.png)
 
 and, **for a short while, you can often get away with trading large deviations from your (knowingly) crappy model.**
 
@@ -213,7 +213,7 @@ and “price discovery” doesn’t typically happen everywhere at once.
 
 it tends to happen in the most liquid asset/venue and then fan out, on a lag.
 
-[![](images/2a69463f013aa7da.png)](https://substackcdn.com/image/fetch/$s_!tvDa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F347d1b01-7782-4335-a575-c9c9f7e64ae4_680x665.png)
+[![](images/2a69463f013aa7da.png)](images/b827007d2d31836e.png)
 
 this meant that simple trades were available that looked like:
 
@@ -222,7 +222,7 @@ this meant that simple trades were available that looked like:
 
 i mostly did this on-chain on solana, where massive execution variance further advantaged opportinistic sniping.
 
-[![](images/b18ef57b458db038.png)](https://substackcdn.com/image/fetch/$s_!lDPm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98bfc0b9-80f6-4d13-8b22-95589826a4a2_680x440.png)
+[![](images/b18ef57b458db038.png)](images/e2a30c1391a6a741.png)
 
 this kind of obvious high risk-reward fun and games doesn’t last long for dickheads like me, cos they quickly attract other firms who are technically far more capable.
 
@@ -238,7 +238,7 @@ so, trades around Idea 1 (replication trades) are mostly out of reach. but they�
 
 we’ll get through this one quick.
 
-[![](images/af25a1d244ada2c5.png)](https://substackcdn.com/image/fetch/$s_!tVrn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ced196f-3880-4128-ae50-1430b5415cad_680x362.png)
+[![](images/af25a1d244ada2c5.png)](images/4554dd4cf6f434a3.png)
 
 we can look at what an asset is, model the fundamentals, forecast into the future, and build a securities pricing model to work out where an asset should be trading now, based on “rational expectations” about the future.
 
@@ -252,7 +252,7 @@ and, even if you could do this in one security, it’s very hard to do it with t
 
 so, the idea of me getting edge like this goes straight in the **“too hard basket”.**
 
-[![](images/5c86c73d802c0c72.png)](https://substackcdn.com/image/fetch/$s_!aCUG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdec59d1f-ef83-4753-a4dc-0d60b46fc5f0_547x680.png)
+[![](images/5c86c73d802c0c72.png)](images/d612cbff51f42cc2.png)
 
 i assume that most things are probably fairly priced, given the risk, most of the time, on average.
 
@@ -266,7 +266,7 @@ it’s about the “given the risk” part...
 
 when those people with the excel models come up with a price of an asset based on “rational expectations”, they’re going to come up with a number higher than the market price of the thing.
 
-[![](images/8160b51efc986884.png)](https://substackcdn.com/image/fetch/$s_!QSKd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21b0a2a9-83cb-476e-ba78-8985b13024e4_680x365.png)
+[![](images/8160b51efc986884.png)](images/70b8c663bbe3a35b.png)
 
 why?
 
@@ -281,7 +281,7 @@ the rational fair price of the bond is 90% of its face value.
 
 but, it’s risky, there’s 10% chance you’ll lose all your money.
 
-[![](images/e965ed60fa1affc6.png)](https://substackcdn.com/image/fetch/$s_!476c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4a7b2d7-01ad-494e-8e26-fb48a0ce10f5_680x557.png)
+[![](images/e965ed60fa1affc6.png)](images/bdc3ba0798aaaf19.png)
 
 nobody wants to make a risky bet like that, unless they think they’ll be rewarded for taking on that risk.
 
@@ -328,7 +328,7 @@ as a result, my pnl stylistically tends to look like this.
 
 short periods of high risk-reward profit broken up by noisy periods of carrywhoring.
 
-[![](images/e4efb349644d0fde.png)](https://substackcdn.com/image/fetch/$s_!B9EK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d9baa7b-4f0c-480b-a194-cd5ecc0aa10f_680x419.png)
+[![](images/e4efb349644d0fde.png)](images/658acb6ac87eac91.png)
 
 *(actually i intend to sit entirely in carrywhoring positions for a while right now because day job)*
 
@@ -344,7 +344,7 @@ by the time we got to idea 3, we determined we can assume most things are probab
 
 or, at least, I can’t tell when they’re not, based on fundamentals.
 
-[![](images/ca400bff39884b8d.png)](https://substackcdn.com/image/fetch/$s_!4Suq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f2c2440-f68f-4989-8ee0-f08055d7a6ff_679x361.png)
+[![](images/ca400bff39884b8d.png)](images/f857b6c3b3bc82dd.png)
 
 now, **markets are basically supply / demand balancing machines.**
 
@@ -353,7 +353,7 @@ now, **markets are basically supply / demand balancing machines.**
 
 most of the time, supply and demand is strongly dependent on perceived fair value.
 
-[![](images/99f37953dbbb7cb5.png)](https://substackcdn.com/image/fetch/$s_!hMS4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F522a12a8-28c4-4bb8-8dba-f4bb1f8e66d1_680x438.png)
+[![](images/99f37953dbbb7cb5.png)](images/698fbd493c9f6291.png)
 
 * more people will want to buy if they think it’s cheap.
 * more people will want to sell if they think it’s rich.
@@ -365,7 +365,7 @@ but people will trade for all kinds of reasons that have nothing to do with pric
 
 here are some ways we can take advantage of that.
 
-[![](images/5a476def9aaf5e26.jpeg)](https://substackcdn.com/image/fetch/$s_!13Qm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F334ee37b-72f1-4b73-bf2a-9c557d36b07d_680x452.jpeg)
+[![](images/5a476def9aaf5e26.jpeg)](images/11a408d00913e708.jpeg)
 
 We can:
 
@@ -379,7 +379,7 @@ imagine a less liquid asset is happily trading around a range, and some big donk
 
 what’s going to happen?
 
-[![](images/7c1264c74575b55f.jpeg)](https://substackcdn.com/image/fetch/$s_!Biab!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb02da420-9fa2-463f-b63d-4604786c2a25_680x422.jpeg)
+[![](images/7c1264c74575b55f.jpeg)](images/d75cab5f9e66e6f4.jpeg)
 
 well, it ain’t rocket surgery.
 
@@ -387,13 +387,13 @@ price is going to go up. way more than it “should”.
 
 **large, price-insensitive trading creates pricing distortions when it overwhelms the usual available liquidity.**
 
-[![](images/a3926a09f0e3e6bf.jpeg)](https://substackcdn.com/image/fetch/$s_!8V32!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F898e9d14-6359-42f0-a705-829eaa4f645e_680x362.jpeg)
+[![](images/a3926a09f0e3e6bf.jpeg)](images/a97cc0309166d1e7.jpeg)
 
 this is usually caused by large traders that don’t care about price, people who *have* to trade (rather than want to), or people with misaligned objectives.
 
 if you can identify this, **you can get paid to donk it back.**
 
-[![](images/9cde0fd74b3d134c.png)](https://substackcdn.com/image/fetch/$s_!3mER!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2694b89-8628-44dd-86c4-026936abfdb7_680x462.png)
+[![](images/9cde0fd74b3d134c.png)](images/d66e260ce03ec5e7.png)
 
 but you don’t necessarily need to know exactly when price dislocations have occurred: just be in position for them, on average.
 
@@ -405,7 +405,7 @@ this is typically done on a relative value basis.
 
 for example, consider the spread between spi (s&p/asx 200 futures) and es (s&p e-mini futures).
 
-[![](images/72be0afb09074cb1.png)](https://substackcdn.com/image/fetch/$s_!j4of!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04bc4629-31a9-4631-a5d5-86d81771cf31_680x511.png)
+[![](images/72be0afb09074cb1.png)](images/81c6b774de05a557.png)
 
 i’d plot the intraday spread.
 
@@ -427,11 +427,11 @@ sitting in roughly the right place, on average, to push back dislocations.
 
 pricing relationships between contracts are easier to quantify than between different equity index futures.
 
-[![](images/a5503b2239807da5.jpeg)](https://substackcdn.com/image/fetch/$s_!Imgc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4463c60-ba8f-44a0-be79-3bff7ba573ac_680x334.jpeg)
+[![](images/a5503b2239807da5.jpeg)](images/a74fc77a7ecc5918.jpeg)
 
 but the idea is basically the same.
 
-[![](images/e5642d24f8684617.jpeg)](https://substackcdn.com/image/fetch/$s_!V5P6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb312c991-ddc9-4d33-bd67-f7389e799dcd_680x292.jpeg)
+[![](images/e5642d24f8684617.jpeg)](images/6d197828662abe59.jpeg)
 
 get paid to donk back things that are likely, on average, to be dislocations caused by lumpy flow.
 
@@ -451,7 +451,7 @@ more interesting trades are available when you can predict when price-insensitiv
 
 here’s an obvious example...
 
-[![](images/bc4166b02407e9b7.png)](https://substackcdn.com/image/fetch/$s_!BjIJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69c1be16-9e27-4379-bbd4-bae8384b5ab0_680x447.png)
+[![](images/bc4166b02407e9b7.png)](images/7bd3f587daec0298.png)
 
 go back in time to before sbf stole your money.
 
@@ -465,7 +465,7 @@ well… we don’t need to overthink it.
 
 a ton of price-insensitive supply, if not fully absorbed, will make price go down.
 
-[![](images/410e50c7752a33e2.png)](https://substackcdn.com/image/fetch/$s_!FJQQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdeac53a0-7283-46ba-adfb-361488877e66_680x464.png)
+[![](images/410e50c7752a33e2.png)](images/529845e3bd6b2607.png)
 
 then, when selling completes, we’d expect price to rebound back.
 
@@ -485,13 +485,13 @@ if the market has gone up (down) today, the fund is buying (selling) futures on 
 
 and it’s doing it mechanically, in a price-insensitive way.
 
-[![](images/929374d0c2fdcaa0.png)](https://substackcdn.com/image/fetch/$s_!mrRd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd964b32d-a9da-4713-8c52-c57f5ff3cda7_629x360.png)
+[![](images/929374d0c2fdcaa0.png)](images/a9de8d7bdf9a3e48.png)
 
 and it had exactly the impact we thought it would.
 
 and, given we knew exactly when it was happening we could position ourselves in advance to front-run it, and then provide to it.
 
-[![](images/ecd53d01fee46860.png)](https://substackcdn.com/image/fetch/$s_!tHqU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a1e35aa-603d-4359-a9c5-c078aaeee595_679x474.png)
+[![](images/ecd53d01fee46860.png)](images/6eb8fa16f3eadebf.png)
 
 your trading here is balancing out an imbalance, leading to a slightly more orderly market, and slightly less terrible execution for the fund.
 
@@ -510,7 +510,7 @@ if we plot the mean total log returns for holding a tlt (treasury bond etf) posi
 * negative returns start of month
 * excess positive returns end of month
 
-[![](images/f9630e949182b353.jpeg)](https://substackcdn.com/image/fetch/$s_!7NoD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a5a6b97-a2eb-4479-9a2f-2a1903191a08_680x461.jpeg)
+[![](images/f9630e949182b353.jpeg)](images/e147821c80baa678.jpeg)
 
 why?
 
@@ -520,7 +520,7 @@ this would result in treasury bonds becoming too rich at month-end
 
 which we’d expect to revert at the start of the next month.
 
-[![](images/cf00182b31590014.jpeg)](https://substackcdn.com/image/fetch/$s_!-I2J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8550f4ab-5ea2-4425-98c1-a49904ca9123_680x384.jpeg)
+[![](images/cf00182b31590014.jpeg)](images/baa657d0f94436ef.jpeg)
 
 this might be due to:
 
@@ -544,13 +544,13 @@ for example:
 
 the precise rules don’t matter. these effects are just blunt, noisy tendency, not something you can ever be precise about.
 
-[![](images/6a99b4793efb4ca2.png)](https://substackcdn.com/image/fetch/$s_!AuEo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbe8f1b3-e9b0-4dca-a68d-47df3395c75c_680x340.png)
+[![](images/6a99b4793efb4ca2.png)](images/0f7d94e709cb171e.png)
 
 ### 3. take advantage of positioning imbalances and constraints which can exacerbate distortions.
 
 our final category is taking advantage of positioning imbalances and constraints:
 
-[![](images/a81452e6bc51d373.jpeg)](https://substackcdn.com/image/fetch/$s_!-SPh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F589f25d3-61c7-41f5-9b06-a0f6a2bce31b_680x381.jpeg)
+[![](images/a81452e6bc51d373.jpeg)](images/fd4a09744113a26e.jpeg)
 
 market prices generally stay close to where they “should” be because, if they are not, other traders will step in and get paid to push them back.
 
@@ -558,7 +558,7 @@ sometimes the traders who would do this are heavily constrained, so they can’t
 
 this can happen in extreme market environments or short squeezes.
 
-[![](images/a4b81d388c7e59d4.jpeg)](https://substackcdn.com/image/fetch/$s_!inPm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd7f8dee-766e-4f67-94e9-edc3d764b43e_679x308.jpeg)
+[![](images/a4b81d388c7e59d4.jpeg)](images/6ef7e3d69852d1d9.jpeg)
 
 it’s also the case with derivatives too.
 

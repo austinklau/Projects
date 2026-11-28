@@ -41,7 +41,7 @@ What’s the equivalent of “practicing scales” for other creative work?
 
 This poppin’ view pic of the [London Art Classes](https://www.londonartclasses.com/the-studio/) studio is how I imagine Raph’s workspace looks (sans guitars).
 
-[![The Studio | London Art Classes](images/d6cad6623c0add22.jpeg "The Studio | London Art Classes")](https://substackcdn.com/image/fetch/$s_!MvsW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F30098b52-4cde-4d8a-a47e-86ccd7254775_791x593.jpeg)
+[![The Studio | London Art Classes](images/d6cad6623c0add22.jpeg "The Studio | London Art Classes")](images/4e108450e9322e34.jpeg)
 
 **Nuance about the role of games in education**
 

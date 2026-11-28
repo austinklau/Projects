@@ -93,7 +93,7 @@ The mean of 1.1 and .9 is 1, but the geometric mean is less than 1 (ie when you 
 
 Summarizing:
 
-[![](images/d2f433a406ad059c.png)](https://substackcdn.com/image/fetch/$s_!LN54!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8feed28b-14b8-437c-9f84-60e905065729_777x271.png)
+[![](images/d2f433a406ad059c.png)](images/c003b296fb96f31c.png)
 
 Then with numbers that look like returns:
 

@@ -47,7 +47,7 @@ A Word From Moontower’s Sponsor…
 
 A large market-making firm is hosting PitBulls Sessions on May 17, 18, and 19 in Chicago. This is our 3rd series of doing these after NYC and SF. Come learn, have fun, and meet people with similar interests.
 
-[![](images/9dd5b29f96b57248.jpeg)](https://substackcdn.com/image/fetch/$s_!8ie5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee45171-708f-4739-aced-43ff90aff52e_1667x1667.jpeg)
+[![](images/9dd5b29f96b57248.jpeg)](images/7fb0b03be8fe62b8.jpeg)
 
 It's totally free…and even better our host is always hiring!
 
@@ -119,7 +119,7 @@ With this fuller context, you can re-visit the “galaxy brain” approach to tr
 
 Is this just a Bay Area thing?
 
-[![](images/4203d4c3905adda0.png)](https://substackcdn.com/image/fetch/$s_!v4QG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76221f21-43ff-48a9-bfba-400bdf0540a4_418x411.png)
+[![](images/4203d4c3905adda0.png)](images/1135ab9a1eef9c61.png)
 
 This is a promo to tour your rich neighbors’ homes.
 

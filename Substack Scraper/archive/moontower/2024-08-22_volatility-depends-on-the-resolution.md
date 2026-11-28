@@ -42,7 +42,7 @@ These short posts explain the relevant computations. If you have ever computed a
 
 It’s common to compute realized volatility or the standard deviation of returns.
 
-[![notion image](images/3fb6d8bd185ab968.png "notion image")](https://substackcdn.com/image/fetch/$s_!sNRC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4eeb308-2c56-4a40-b55f-48e6006b58f6_2000x1695.png)
+[![notion image](images/3fb6d8bd185ab968.png "notion image")](images/1c70b640745dc1de.png)
 
 * The formula commonly uses daily closing prices (ie daily returns). That’s the **1** in the formula. However, we can sample the volatility using longer windows. If you chose **5** instead of 1 you are “*sampling the volatility **weekly instead of daily***”.
 
@@ -109,11 +109,11 @@ Since volatility tends to “cluster” (low vol periods follow low vol periods 
 
 **This idea is echoed in the concept of a “vol cone”**
 
-[![via Colin Bennett’s Volatility Trading](images/d32aa596803014d0.png "via Colin Bennett’s Volatility Trading")](https://substackcdn.com/image/fetch/$s_!9elJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F86b8477c-11bc-47c4-8628-c9aaaf354c28_2000x2061.png)
+[![via Colin Bennett’s Volatility Trading](images/d32aa596803014d0.png "via Colin Bennett’s Volatility Trading")](images/158e0e533b40c7ea.png)
 
 via Colin Bennett’s *[Volatility Trading](https://notion.moontowermeta.com/vol-cone-shows-how-realized-is-more-volatile-than-implied)*
 
-[![GLD Vol cone on 8/21/24 (courtesy of moontower.ai)](images/6cb63403b8035f76.png "GLD Vol cone on 8/21/24 (courtesy of moontower.ai)")](https://substackcdn.com/image/fetch/$s_!DZVE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd610657f-e00e-454c-97b3-b639e6092c63_2000x1333.png)
+[![GLD Vol cone on 8/21/24 (courtesy of moontower.ai)](images/6cb63403b8035f76.png "GLD Vol cone on 8/21/24 (courtesy of moontower.ai)")](images/8a8389c77d96e27a.png)
 
 GLD Vol cone on 8/21/24 (courtesy of moontower.ai)
 
@@ -141,7 +141,7 @@ Let’s step through an example with **AAPL.**
 
    1. In the snippet below, we also compute the ratio vols from each sampling period to the realized vol computed from daily samples
 
-      [![notion image](images/7c4e370c7e1871b4.png "notion image")](https://substackcdn.com/image/fetch/$s_!Z3BR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb7c444f-03ef-4cac-a8f5-043e7e63ca5c_2000x1143.png)
+      [![notion image](images/7c4e370c7e1871b4.png "notion image")](images/846996d7aa92938f.png)
 
 2. Scatterplot the ratio of 40-day realized vol sampled at different frequencies vs 40-day realized vol sampled daily
 
@@ -149,16 +149,16 @@ Let’s step through an example with **AAPL.**
    2. If a point is above the line, the vol sampled at a slower frequency is higher than the vol sampled daily (you might interpret this as a market that was trending. For example if a market went up 1% per day, then the daily vol would be about 16% but the 5d vol would be approximately 5% x √52 or 36%!
    3. The regressions show that vol sampled at slower frequencies is lower than vol sampled at a higher frequency.
 
-      [![notion image](images/937d85310e1d394d.png "notion image")](https://substackcdn.com/image/fetch/$s_!FnGd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ddc9309-a54a-4247-b956-bb02de3d4dcd_2000x1218.png)
+      [![notion image](images/937d85310e1d394d.png "notion image")](images/dcd218b5f204e4a3.png)
 
 3. Compute the aggregate stats for over 11.5 years There are 2 observations worth noting:
 
    1. The longer the sampling period, the lower the vol for the same 40-day lookback
 
-      [![notion image](images/6b5ae99709fad166.png "notion image")](https://substackcdn.com/image/fetch/$s_!ics9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F696f2dfe-b329-4e52-bf19-427f3b7b9e90_2000x581.png)
+      [![notion image](images/6b5ae99709fad166.png "notion image")](images/881ef2b8d678cdc8.png)
    2. The standard deviation of that ratio grows with the sampling period. If sampling periods for the same lookback differ greatly there will be more variation in the measured realized vols relative to each other! The variation in the ratio by sampling period is easily seen with box-and-whisker charts
 
-      [![notion image](images/6ad35658465c6084.png "notion image")](https://substackcdn.com/image/fetch/$s_!edJc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62cf95fa-0f48-409f-b7bd-6c56aebec980_2000x1221.png)
+      [![notion image](images/6ad35658465c6084.png "notion image")](images/d614c76154539dd3.png)
 
 **[See the [main post](https://resources.moontower.ai/volatility-depends-on-the-resolution) for Chartbooks for various tickers]**
 
@@ -194,7 +194,7 @@ This was an example from QQQ over the last 2 years.
 
 *The left chart highlights VRP < 1 AND “Trend premium” > 1*
 
-[![notion image](images/bb2dcf5ed73c8abb.png "notion image")](https://substackcdn.com/image/fetch/$s_!iXCs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff85dc786-f289-4226-8159-21f27f546dc7_2000x592.png)
+[![notion image](images/bb2dcf5ed73c8abb.png "notion image")](images/dcb326c045e7b888.png)
 
 *The right chart shows how the lagged VRP a month later (so what is the ratio of IV today divided by the realized vol that was eventually realized)*
 
@@ -202,7 +202,7 @@ The realized vol underperformed the IV more than it usually does. So much for th
 
 * Finally, here’s a summary table of the 40-day realized vol sampled daily for the past 11.5 years from our studies:
 
-  [![notion image](images/93117420f1a9d5af.png "notion image")](https://substackcdn.com/image/fetch/$s_!eezw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7b7c405-e82e-4097-9604-d9e0fee221d6_2000x1752.png)
+  [![notion image](images/93117420f1a9d5af.png "notion image")](images/32827c76e8cb55aa.png)
 
 ☮️
 

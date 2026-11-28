@@ -21,7 +21,7 @@ i’m going to show you a few simple event trades in treasury options.
 
 this is the first of those: trading volatility over numbers days like fomc, cpi and nfp.
 
-[![Treasury vol numbers day trade](images/4725e3c8b94cce62.png "Treasury vol numbers day trade")](https://substackcdn.com/image/fetch/$s_!LPys!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F56827f78-8433-4399-9d30-397d3d2c2624_6222x3556.png)
+[![Treasury vol numbers day trade](images/4725e3c8b94cce62.png "Treasury vol numbers day trade")](images/ce43860a98a2447f.png)
 
 rj's trading for dickheads is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
 
@@ -92,7 +92,7 @@ in the next article, i’ll show you a simple “sell the news” skew trade you
 * cpi, nfp enter 08:15 ET and exit 08:45 ET
 * fomc enter 13:45 ET and exit 15:30 ET.
 
-[![](images/a2e47dbc0407bc4e.png)](https://substackcdn.com/image/fetch/$s_!aLlj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6edfdc89-8a5a-4ab8-bf67-09bebe6e253b_1402x1020.png)
+[![](images/a2e47dbc0407bc4e.png)](images/7df9c23add7b9652.png)
 
 have fun. love you.
 

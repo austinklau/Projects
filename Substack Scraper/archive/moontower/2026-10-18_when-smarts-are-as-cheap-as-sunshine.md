@@ -47,11 +47,11 @@ Anyway, instead of burying you more ahead of more investing posts, I’ll use to
 
 I feel like I’m getting a big hug when my readers tagged me in the replies to this amazing post by Noah because this is the exact kind of wishlist item I wanted in *[Socrates 2026: how to use highlights](https://moontower.substack.com/p/socrates-2026-how-to-use-highlights)*
 
-[![](images/ee67bbcb973d1309.png)](https://substackcdn.com/image/fetch/$s_!IM17!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10ad4ae1-2ae4-46d3-b203-884736cedde1_909x1224.png)
+[![](images/ee67bbcb973d1309.png)](images/016656749deb2723.png)
 
 Noah hacked this together for ~$100:
 
-[![](images/168a989d533e38d5.png)](https://substackcdn.com/image/fetch/$s_!pz4a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd49c09a5-58ae-4f5e-bf93-c4568169fba2_1986x729.png)
+[![](images/168a989d533e38d5.png)](images/f4b1fdf884256c0a.png)
 
 **Why the experience of AI feels so different between people**
 
@@ -63,7 +63,7 @@ I’d be very concerned about any well-paying job that looks like a computer joc
 
 This doesn't even account for how much work will be outright commoditized or immediately copied. My friend [Fonz](https://x.com/Elfonzerelli/status/2110595363736551659?s=20) was over this week and playtesting a game I’m developing called Market Maker.
 
-[![](images/b0df712188660462.png)](https://substackcdn.com/image/fetch/$s_!LTdY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F227395dd-3da2-441a-a6ee-7d8f26b55e05_1774x887.png)
+[![](images/b0df712188660462.png)](images/a0f3304834200db6.png)
 
 If it’s any good, it will be instantly copied. It’s a discouraging thought, but there’s no point in lingering on such a helpless feeling. Instead, you have to identify and orient towards what stays scarce and therefore valuable in the future: trust and distribution. Plus costly signals, like spending time with people in person and all the things that come with that.
 

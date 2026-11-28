@@ -31,7 +31,7 @@ OTM calls on the other hand can get very cheap in grinding rally like we’ve be
 
 Mark’s observation below highlights just how goofy the risk-reward on calls is screening.
 
-[![](images/113558ed9d4348a2.png)](https://substackcdn.com/image/fetch/$s_!wvv6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e5a1be4-6067-4f16-93a6-2b44830d8577_460x460.png)
+[![](images/113558ed9d4348a2.png)](images/447376a47858fa2d.png)
 
 https://x.com/KrisAbdelmessih/status/1812942588825247786
 
@@ -53,7 +53,7 @@ This post on mock trading offers a game-like, socratic description of the stream
 
 The collateral damage of this type of thinking is stuff like this will bother you:
 
-[![](images/b12f78485bd48e66.png)](https://substackcdn.com/image/fetch/$s_!yycZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F34cecc5e-4ec0-473e-be24-53672dbbf38c_456x753.png)
+[![](images/b12f78485bd48e66.png)](images/81ef2acfb47dcdab.png)
 
 [tweeted this pic when I saw it outside a cafe in Silves](https://x.com/KrisAbdelmessih/status/1806422341192417380?t=Z3kuOV0YlWQNFwWfBQ2tBA&s=19)
 
@@ -89,7 +89,7 @@ We are interested in sound back-of-the-envelope estimates so here are simplifyin
 
 With a volatility or standard deviation of 16% then the part of the distribution that is further down than 1 SD corresponds to a put strike that is 16% OTM.
 
-[![](images/5bc6fe528fa34f28.png)](https://substackcdn.com/image/fetch/$s_!Bs_P!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d6f8c74-5fce-44c3-8a37-88e730310a47_948x454.png)
+[![](images/5bc6fe528fa34f28.png)](images/83649ead5c4fc511.png)
 
 https://en.wikipedia.org/wiki/Standard\_deviation
 
@@ -194,7 +194,7 @@ Because we made these estimates assuming a Black-Scholes type world where:
 
 …we should see how our prices line up with a Black-Scholes model with flat vols (ie all strikes are 16% vol)
 
-[![](images/10ceb8037b402a55.png)](https://substackcdn.com/image/fetch/$s_!wgDp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2df9ec1-fefc-48d8-be34-5bb254b1d9a9_913x833.png)
+[![](images/10ceb8037b402a55.png)](images/828fdf6f7e48782b.png)
 
 **Our estimate** vs *Black Scholes*
 

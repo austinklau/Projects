@@ -106,7 +106,7 @@ When I asked the class what stock would have been all the rage during Covid (whe
 
 I pulled up ZM’s price chart:
 
-[![](images/92065ed2b9310285.png)](https://substackcdn.com/image/fetch/$s_!-K1o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff91c1534-381d-48ec-91f2-c7ae09bbfc9b_1018x684.png)
+[![](images/92065ed2b9310285.png)](images/341e260a988cd02f.png)
 
 I asked…”what do you think happened?”
 
@@ -114,7 +114,7 @@ Kids suggested that less people used Zoom as people went back to offices. I expl
 
 Look at the revenues from this [Twitter post](https://x.com/QualityInvest5/status/2008407111089160330?s=20):
 
-[![](images/da2c0303d2ba7ea8.png)](https://substackcdn.com/image/fetch/$s_!Xu33!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ad7bab7-48b6-4681-90ba-72ce534d0789_663x471.png)
+[![](images/da2c0303d2ba7ea8.png)](images/7e573307b2aac2c3.png)
 
 It’s not just the revenues that are up (although you can see how revenue growth has slowed). EPS has also skyrocketed.
 
@@ -193,13 +193,13 @@ I sent this to our moontower.ai list this week:
 * ***Skew Extremes** shows 25 delta calls and puts at extreme percentiles*
 * *Filters can exclude earnings and illiquid names to clean the cross-section.*
 
-[![](images/14c3ca65ba4262df.png)](https://substackcdn.com/image/fetch/$s_!LDkX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F479a5a35-a1f6-4bfd-8714-4570bb753dc4_2151x1290.png)
+[![](images/14c3ca65ba4262df.png)](images/0eefb7038d6181c2.png)
 
 ***Sector Performance*** can flag when vol moves against expectations.
 
 Today, the Sector Performance surfaced an unusual dynamic. Crypto implied vols are up on the rally, while SLV vols are down on an up day. Opposite of what you’d expect for both!
 
-[![](images/3a600233fefa913b.png)](https://substackcdn.com/image/fetch/$s_!cybQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05372ecc-9d62-41f2-aa6a-7d6112a53f20_2137x1222.png)
+[![](images/3a600233fefa913b.png)](images/f521a9fde1998da2.png)
 
 *The numbers **on the bar** show the price change in standard deviations;*at *the number on the **end of the bar** shows the change in implied strike vol for 1-month options.*
 

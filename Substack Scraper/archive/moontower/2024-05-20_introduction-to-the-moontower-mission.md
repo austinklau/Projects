@@ -116,7 +116,7 @@ Consider a few examples:
 
 These constraints and preferences show how prices cannot just be the consensus of expected value thinking. Nobody buys insurance hoping to win.
 
-[![](images/7540ba77382c27e3.png)](https://substackcdn.com/image/fetch/$s_!EutF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7d75091-e2ec-4cba-ba7e-db85baa150c1_504x682.png)
+[![](images/7540ba77382c27e3.png)](images/7b8ee77d7ba728d6.png)
 
 ## **Understanding your requirements**
 
@@ -166,7 +166,7 @@ Can you feel it coming?
 
 Yep. 4 quadrants
 
-[![](images/281200fda3d65e55.png)](https://substackcdn.com/image/fetch/$s_!3hfC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39e812ba-19f0-4542-bb91-29eda8289fd1_916x709.png)
+[![](images/281200fda3d65e55.png)](images/a666fbc3cf8755d0.png)
 
 Keys to note:
 

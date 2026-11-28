@@ -54,7 +54,7 @@ For all the course materials see:
 
 Here’s a summer reading book rec for investors:
 
-[![](images/d3ffe3ece31a44ff.jpeg)](https://substackcdn.com/image/fetch/$s_!jol9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F18c85135-8be6-4008-aece-412f89e4a01c_860x1530.jpeg)
+[![](images/d3ffe3ece31a44ff.jpeg)](images/3f7694a85d2de16b.jpeg)
 
 My wife and I are both reading this. It’s laugh-out-loud funny. Gary is an excellent writer. The novel is written from the point of view of an elite school’s endowment CIO. It presents as a series of meetings with prospective managers, deals with politics within the endowment but also with the external culture of the investing world. If you are in finance, Gary’s sharp eye will delight you til no end.
 
@@ -78,7 +78,7 @@ I found this recently reinforced by Jeremy Giffon in this terrific [interview](h
 
 *The outperformance of small-caps is a sign that the equity rally – which has long been dominated by the mega-cap Tech names – is starting to broaden out. In fact, over the past month, Tech has been the worst performing sector (-10%) while YTD laggards such as Healthcare and Financials have been the best performing (+12% and +8%, respectively). The calm at the index level (SPX Index -1.7% over the past month) belies these large rotations underneath the surface. This is why single stock volatility has been so elevated, even as the VIX® Index has fallen. The spread between the two, as measured by the VIXEQSM-VIX Index spread, widened to an all-time high of 31% last week.*
 
-[![](images/d3fbb1a16e5f75ff.png)](https://substackcdn.com/image/fetch/$s_!cCXy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe84be723-df7a-4ea0-bfdc-8ca768639e92_757x454.png)
+[![](images/d3fbb1a16e5f75ff.png)](images/23da90567256acf1.png)
 
 If the single stock volatility is high relative to the index volatility, that’s another way to say the realized correlation between the stocks is very low. The index is dampening volatility because it’s acting well-diversified. A so-called stock-pickers market.
 

@@ -69,7 +69,7 @@ Cirque du Soleil (Ka)
 Jabbowakeez  
 ATVs (we found a place out in the desert near the Solyndra solar farm that lets 8-year-olds have their own quad. 🤫)
 
-[![](images/f4b50951cc133b0c.png)](https://substackcdn.com/image/fetch/$s_!40um!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa52c53b7-0265-4293-80f6-476523adcff8_999x1158.png)
+[![](images/f4b50951cc133b0c.png)](images/d160b2b9a3077fff.png)
 
 Master Chief on the moon
 

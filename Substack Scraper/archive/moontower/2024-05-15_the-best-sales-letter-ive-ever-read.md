@@ -19,7 +19,7 @@ wordcount: 2086
 
 `They are free and embeddable.`
 
-[![Image](images/7f906e1099f00d8f.png "Image")](https://substackcdn.com/image/fetch/$s_!w3hu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff9d1ece6-917c-48f7-96ec-17429e3e7224_554x467.png)
+[![Image](images/7f906e1099f00d8f.png "Image")](images/282a36f10ed2c98f.png)
 
 Master link: <https://moontower.ai/options-calculators>
 

@@ -124,7 +124,7 @@ Conceptually, the largest difference between the volatility manager and the dire
 
 This funnel starts narrow, cross-references the idea against consensus fair pricing, then informs a course of action.
 
-[![](images/d8957845ce09b6b2.png)](https://substackcdn.com/image/fetch/$s_!7kz9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23cf83fa-59c8-4b88-ad3d-3b07503a4e80_644x474.png)
+[![](images/d8957845ce09b6b2.png)](images/fa7e5223a0ca38a6.png)
 
 ---
 

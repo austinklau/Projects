@@ -67,7 +67,7 @@ This question and its dependencies are at the heart of Elm Wealth’s latest:
 
 I just want to say that you people are sick. This is the most viral tweet I can remember sending in recent times.
 
-[![](images/683f6cc88d033c00.png)](https://substackcdn.com/image/fetch/$s_!fwwh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc99efbd3-1618-4b1f-b29c-201b6af8fdba_607x406.png)
+[![](images/683f6cc88d033c00.png)](images/94a4580c47f851b5.png)
 
 https://x.com/KrisAbdelmessih/status/1921957876043510247
 
@@ -79,11 +79,11 @@ Sprinkle in some trader math that condemns you to see the sqrt(251) as 16 and yo
 
 Step by step:
 
-[![](images/b8e01b2c49ae873f.png)](https://substackcdn.com/image/fetch/$s_!LAv2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61191691-bce0-4bea-8bed-a69ff937c9f8_612x680.png)
+[![](images/b8e01b2c49ae873f.png)](images/020eed4854a36aac.png)
 
 The real masochism in that thread happens further below…
 
-[![](images/d89dee4cc410f82c.png)](https://substackcdn.com/image/fetch/$s_!SRBO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64f4da21-b976-4145-8a42-ce1b22bfa141_619x1045.png)
+[![](images/d89dee4cc410f82c.png)](images/b7bb02172d8857c7.png)
 
 ---
 

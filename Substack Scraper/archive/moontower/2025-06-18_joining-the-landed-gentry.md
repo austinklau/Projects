@@ -51,7 +51,7 @@ All this said, how do we frame the finances and ***how does that relate back to 
 
 We start with this [tweet](https://x.com/DeepDishEnjoyer/status/1933736509599068345):
 
-[![](images/537e51e3bc6dc71f.png)](https://substackcdn.com/image/fetch/$s_!ThB_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c2a22f3-f16b-48c8-924f-e4d31d05477c_618x601.png)
+[![](images/537e51e3bc6dc71f.png)](images/bcb70b891c096014.png)
 
 My cost-of-living is going up with this purchase. We have accepted this in light of the qualitative benefits outlined above net of the lower-stress “renter” status. I don’t think it should have to be said but buying vs renting is mostly **not** a financial decision. The finances are a constraint in light of your broader goals but shouldn’t be the primary driver.
 

@@ -21,7 +21,7 @@ On Jan 28th, one of my favorite topics came up in the Moontower Discord: natural
 
 I was asked why the VRP was so low.
 
-[![](images/c6971e831cc9eb71.png)](https://substackcdn.com/image/fetch/$s_!t0Vf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4abebcf-c622-42f0-9bb1-1a12a7009670_1625x720.png)
+[![](images/c6971e831cc9eb71.png)](images/54055ed1e803c690.png)
 
 Recall VRP is the comparison of implied vol (forward looking) to realized vol (backwards) looking. In this datapoint,
 
@@ -89,23 +89,23 @@ You can learn a lot from its vol surface that can be applied to any asset with a
 
 **Exhibit A: [Natural Gas Inventory 5-Year Seasonality Chart](https://en.macromicro.me/collections/4854/mm-natural-gas/39418/natural-gas-inventory-five-year-inventory)**
 
-[![](images/ed5f598e3fec7122.png)](https://substackcdn.com/image/fetch/$s_!D11g!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F84766896-96e2-49cd-8cbf-a1c7aac76f88_1121x543.png)
+[![](images/ed5f598e3fec7122.png)](images/1fb834018a0639e8.png)
 
 **Exhibit B: A historical snapshot of the gas futures term structure**
 
-[![](images/522c873d9dbd5c24.jpeg)](https://substackcdn.com/image/fetch/$s_!dyFZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa342f66e-08d9-4604-ae36-0c4a7f138893_691x439.jpeg)
+[![](images/522c873d9dbd5c24.jpeg)](images/3fe1b67aec7df53c.jpeg)
 
 https://mansfield.energy/2018/01/03/natural-gas-news-january-3-2018/
 
 **Exhibit C: Realized vol by month**
 
-[![](images/0b18969622861bb1.png)](https://substackcdn.com/image/fetch/$s_!3PJD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd24b467e-3d43-447c-a704-37c0bdadbc78_701x449.png)
+[![](images/0b18969622861bb1.png)](images/9fba6dc6fed0e5bd.png)
 
 moontower
 
 **Exhibit D: Despite the strong realized vol seasonality the range of volatilities both** ***across*** **and** ***within*** **years is itself quite volatile.**
 
-[![](images/bd32fd179a66952c.png)](https://substackcdn.com/image/fetch/$s_!NU3u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45025b76-4701-4dcb-bec0-1e7c2c1b899c_706x445.png)
+[![](images/bd32fd179a66952c.png)](images/44a61ae906e99d15.png)
 
 **Exhibit E: The March/April futures spread**
 
@@ -117,25 +117,25 @@ You can see the “winter premium” come out of the spread as April is now trad
 
 This is typical behavior. The spread usually goes to parity as the fear of a cold winter subsides. But it’s dangerous to short early in the season because the spread can go extremely negative (if you’re looking at the price using the IB quoting convention…which burns my eyes but whatever).
 
-[![](images/80bf4bb9c8905233.png)](https://substackcdn.com/image/fetch/$s_!zqbG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01ae2ed2-287a-4aa5-a4ab-6ef90b4f13a4_1112x749.png)
+[![](images/80bf4bb9c8905233.png)](images/f09bbd96093142c6.png)
 
 H/J 2025 future spread
 
 Here you can see the spread for 2026. April is trading at about a 32 cent discount to /March (~10%). If next winter is mild, you’d expect the gap to close.
 
-[![](images/7cad51cf66e143a0.png)](https://substackcdn.com/image/fetch/$s_!Sg_Q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ca52713-d817-414f-a0fd-65c4218b161f_963x701.png)
+[![](images/7cad51cf66e143a0.png)](images/f9dc84fd1d745b09.png)
 
 H/J 2026 future spread
 
 In the below charts we respect tradition by using the quoting convention of *March - April*…you can see the destination of the spread is usually ~ 0:
 
-[![](images/adaed6200847e3b5.png)](https://substackcdn.com/image/fetch/$s_!lMd5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee3ec236-84fd-43b5-9575-32d8771e8676_1521x981.png)
+[![](images/adaed6200847e3b5.png)](images/5aa07dc08421cd46.png)
 
 https://spreadcharts.com/the-widow-maker-spread-ended-in-slight-backwardation/
 
 This was the spread in 2007 when John Arnold became a legend stuffing Amaranth’s Brian Hunter’s attempt to squeeze H/J:
 
-[![ngh07-ngj07_seasonality](images/2d4ad8bee56b909a.png "ngh07-ngj07_seasonality")](https://substackcdn.com/image/fetch/$s_!GYwp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f998839-8db5-40ad-9171-99c5802c5425_1521x981.png)
+[![ngh07-ngj07_seasonality](images/2d4ad8bee56b909a.png "ngh07-ngj07_seasonality")](images/1f847b605758f098.png)
 
 https://spreadcharts.com/the-widow-maker-spread-ended-in-slight-backwardation/
 
@@ -153,7 +153,7 @@ This is a chart of Feb gas options (note that Feb options expire in January…in
 
 💡Learning moment: Note how skew looks steepens when DTE is smaller. Much of this is an artifact of the X-axis being in strike space not delta delta space. Why does that matter? Because how “far” a strike is depends on time. If gas is $3.00, then the $3.20 strike is much further (ie lower delta) with 2 weeks to go than 3 months to go. Low delta options usually command premium IVs.
 
-[![](images/97d9bda5752962b7.png)](https://substackcdn.com/image/fetch/$s_!5u9M!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F78c803d0-e365-4e1e-8e29-a410d65de4b4_1487x647.png)
+[![](images/97d9bda5752962b7.png)](images/81b37280f2e2fb64.png)
 
 #### Term Structure Feature
 
@@ -161,7 +161,7 @@ This is a chart of Feb gas options (note that Feb options expire in January…in
 
 We know that realized vols are higher in the Winter. Look at the vol term structure I pulled from the futures options via CME.
 
-[![](images/4b0112db881450cb.png)](https://substackcdn.com/image/fetch/$s_!dsxq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7cafe6a-f898-48e3-ae45-90b588bd2b77_799x488.png)
+[![](images/4b0112db881450cb.png)](images/f5f43fb8471e167c.png)
 
 2 things to note:
 
@@ -190,7 +190,7 @@ The stronger the Samuelson effect, the more true term structure and forward vols
 
 Armed with this knowledge, I present the UNG vols.
 
-[![](images/d9a5977067be3988.png)](https://substackcdn.com/image/fetch/$s_!SG3E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F230c670d-1bde-46f1-a0df-48d7a096d489_959x1025.png)
+[![](images/d9a5977067be3988.png)](images/cfc19fbc518369d3.png)
 
 The bottom panel shows UNG vols ascending thru 2025, not descending like the futures options were.
 
@@ -212,19 +212,19 @@ Some food for thought:
 
 I’ll close this section with one more picture.
 
-[![](images/bc721a978a599805.png)](https://substackcdn.com/image/fetch/$s_!vGTJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f22583d-1968-4499-8934-b91c97b159f9_1645x420.png)
+[![](images/bc721a978a599805.png)](images/d86e60b732f02d8b.png)
 
 That is the forward vol matrix from UNG courtesy of moontower.ai on 2/4/2025
 
 Recall this chart:
 
-[![](images/0b18969622861bb1.png)](https://substackcdn.com/image/fetch/$s_!3PJD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd24b467e-3d43-447c-a704-37c0bdadbc78_701x449.png)
+[![](images/0b18969622861bb1.png)](images/9fba6dc6fed0e5bd.png)
 
 Winter vols average in the low 50s. The forward implied vols are pricing upper 50s. That is a normal premium and if you track the forward vols every day you’ll notice that winter vols 6-12 months out will price somewhere between mid 50s to mid 60s in the case that the upcoming winter supplies look tight.
 
 💡Winter volatility is right-skewed so if the realized avergaes low 50s the median can be assumed to be lower but sometimes the vol is much higher than the 50s. You can see the “polar vortex” in Feb 2014. You can also see just how low the vol can be in the winter:
 
-[![](images/bd32fd179a66952c.png)](https://substackcdn.com/image/fetch/$s_!NU3u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45025b76-4701-4dcb-bec0-1e7c2c1b899c_706x445.png)
+[![](images/bd32fd179a66952c.png)](images/44a61ae906e99d15.png)
 
 That chart shows how deferred forward vols are like fair point spreads but have giant error bars compared to the range of realized outcomes.
 

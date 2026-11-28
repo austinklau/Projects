@@ -105,7 +105,7 @@ As tech goes, expect to see a lot more initiatives like this from the giants:
 
 I highlighted the links you should check out in the screenshot.
 
-[![](images/7a4cc55e9dae78f5.png)](https://substackcdn.com/image/fetch/$s_!RRgr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d574c7a-54ff-431c-ba6e-d46aca9c390d_1543x754.png)
+[![](images/7a4cc55e9dae78f5.png)](images/8dc39974a4f28009.png)
 
 Stay groovy
 

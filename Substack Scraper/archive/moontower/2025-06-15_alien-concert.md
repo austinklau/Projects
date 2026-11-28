@@ -48,7 +48,7 @@ I’ve got a pile of dry-erase index cards scattered in my office as I try to or
 
 Nat’s tweet will need to haunt me for another day.
 
-[![](images/4251a3ce6fde09d4.png)](https://substackcdn.com/image/fetch/$s_!soaW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5642615-305e-4ff1-b9d8-18886dbaee97_594x664.png)
+[![](images/4251a3ce6fde09d4.png)](images/5b8eed48fc4e6377.png)
 
 https://x.com/nateliason/status/1933532158489944148
 
@@ -130,7 +130,7 @@ Stay groovy
   
 If the model implies the same dirty vol for Tuesday and Friday, we can infer Tuesday must have the higher clean vol bc it has relatively less vol time vis a vis a dirty model.
 
-[![](images/682d07e5e8bb8226.png)](https://substackcdn.com/image/fetch/$s_!uNYR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5eb99147-ed6f-41d6-9504-dea45b5993f8_640x382.png)
+[![](images/682d07e5e8bb8226.png)](images/55580bf47e44fbf5.png)
 
 **#2: The second Friday straddle must be $7.07**
 
@@ -156,7 +156,7 @@ But does that translate to the same clean vol the same as the first Friday strad
 
 **Yes** — the ratio of dirty to clean DTE is the same for both expiries!
 
-[![](images/89acd765b6491395.png)](https://substackcdn.com/image/fetch/$s_!xv9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8dd71048-86b7-4a11-bfec-1ad590b03af4_690x378.png)
+[![](images/89acd765b6491395.png)](images/0d3a6e577747a2a9.png)
 
 ---
 

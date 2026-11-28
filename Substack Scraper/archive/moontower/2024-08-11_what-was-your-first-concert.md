@@ -45,7 +45,7 @@ I lived in Park Slope my first year out of college. I’d get to Port Authority 
 
 How much of this was of my own making versus what was incepted in me by my upbringing? I don’t know. It probably isn’t healthy. But it was useful I guess. A decade later I got to meet Justin Tuck at a charity dinner in SF. He and his wife were seated at the table next to us. I remember telling Yinh, I’m gonna go talk to him — we’re at this fancy thing where rich techies would nonchalantly raise their paddle with 7-figure pledges during the “power raise” part of the evening. For all Justin knows I could be a baller. We are equals in suits even though inside I was fanboying. I was a fan of his from his first days in the league and even had his jersey. I only had a jersey of one other player:
 
-[![](images/417fb652dc774d3c.jpeg)](https://substackcdn.com/image/fetch/$s_!O3hD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe3af38c-be31-4e30-be0d-d1998f949cca_3072x4080.jpeg)
+[![](images/417fb652dc774d3c.jpeg)](images/723dab2abb0f6d19.jpeg)
 
 Boyakasha! Wearing my Shockey jersey dressed as Ali G for Halloween sometime in the early 2000s.
 
@@ -89,7 +89,7 @@ I took the liberty of trimming the audio for you:
 
 If you are interested in math puzzles, especially the kind trading firms ask, I have just the thing…I spoke to the founder of [Quant Questions](https://quantquestions.io/) this week. The site is self-explanatory:
 
-[![](images/4031856879ef3883.png)](https://substackcdn.com/image/fetch/$s_!QFwp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a5fc761-c0bf-427c-b200-fe081ef02369_1843x742.png)
+[![](images/4031856879ef3883.png)](images/b2c1f4841b51cc38.png)
 
 Most of the content is free. There is even a free Discord with over 950 users.
 
@@ -141,7 +141,7 @@ I’m using this section to boost a designer who is also a local friend.
 
 If you're looking for freelance design work you should meet Anna.
 
-[![Image](images/9286bac3305efa42.png "Image")](https://substackcdn.com/image/fetch/$s_!IXft!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8b7ccb9-7523-442b-83a8-07f1f92f64c5_450x527.png)
+[![Image](images/9286bac3305efa42.png "Image")](images/a4f42298cb0bb784.png)
 
 This is her site:
 

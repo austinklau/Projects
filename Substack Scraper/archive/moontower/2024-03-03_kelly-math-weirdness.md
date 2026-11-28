@@ -116,7 +116,7 @@ Consider 2 bets:
 
 My intuition is that Kelly conclusions are loaded on volatility as opposed to higher order moments of a distribution. I’ve discussed this many times but to find the links I asked [MoontowerGPT](https://app.moontower.ai/chat):
 
-[![](images/18f9662fd801bc24.png)](https://substackcdn.com/image/fetch/$s_!1mLL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facf1c5c7-d26c-4d58-bcd2-895717d8ba89_546x868.png)
+[![](images/18f9662fd801bc24.png)](images/b74a24d603a1b8ef.png)
 
 The first link of the responses is the most relevant (it’s embedded in the second link as well):
 

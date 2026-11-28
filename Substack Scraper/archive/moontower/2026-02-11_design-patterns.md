@@ -35,7 +35,7 @@ I sent this tweet Monday when my 7th grader wrapped the Math Academy course he‚Ä
 
 *A little shout out for [@\_MathAcademy\_](https://x.com/_MathAcademy_) and [@justinskycak](https://x.com/justinskycak). My 7th grader is an enthusiastic user. He does about 55 xp per day and just got promoted to his next course.*
 
-[![](images/cd8df2b0db3b4e59.jpeg)](https://substackcdn.com/image/fetch/$s_!Bdop!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98fdca67-6690-438c-80bb-6445a1feb8e0_864x539.jpeg)
+[![](images/cd8df2b0db3b4e59.jpeg)](images/27eeb3a63bbc5264.jpeg)
 
 *His recent math MAP score was 99.8% (according to Gemini). He fully acknowledges MA in his rising %tiles‚Äù*
 

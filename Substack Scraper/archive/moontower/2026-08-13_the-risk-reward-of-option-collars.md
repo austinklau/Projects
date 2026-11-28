@@ -103,7 +103,7 @@ Again, the dials are:
 * increasing the cost of carry (increases the forward by raising RFR or cutting dividends)
 * changing the skew
 
-[![Bar chart of the change in R:R from moving one parameter at a time](images/2d49c714862c0bf0.png "Bar chart of the change in R:R from moving one parameter at a time")](https://substackcdn.com/image/fetch/$s_!08Ek!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F155727d2-3ea8-4afb-8e15-7b619249324d_1500x750.png)
+[![Bar chart of the change in R:R from moving one parameter at a time](images/2d49c714862c0bf0.png "Bar chart of the change in R:R from moving one parameter at a time")](images/8be6ffac5f41fa91.png)
 
 **Observations**
 
@@ -129,7 +129,7 @@ Skew steepens with tenor and the collar gets more expensive in cash, the R:R sti
 
 Laying the textbook curves over the risk-reward of real 1-year collars:
 
-[![Scatter of 149 real collars with four textbook archetype curves overlaid](images/253eb017457cc2c4.png "Scatter of 149 real collars with four textbook archetype curves overlaid")](https://substackcdn.com/image/fetch/$s_!Ea7t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0558a8a-a244-4d91-b7d2-bd6076ade088_1875x1275.png)
+[![Scatter of 149 real collars with four textbook archetype curves overlaid](images/253eb017457cc2c4.png "Scatter of 149 real collars with four textbook archetype curves overlaid")](images/7532e0a2760cccd7.png)
 
 moontower
 
@@ -140,7 +140,7 @@ The cross-section is one day but here are 1-year collars through time on five li
 * Solid line is the ratio (left axis)
 * Dotted lines are the ATM vols and the normalized skew (right axis)
 
-[![Five stacked panels of R:R with ATM IV and normalised skew](images/48b01453fafc67d9.png "Five stacked panels of R:R with ATM IV and normalised skew")](https://substackcdn.com/image/fetch/$s_!n7IH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd072ede3-1b1a-4f8d-bad2-d1599cd6b231_1725x2475.png)
+[![Five stacked panels of R:R with ATM IV and normalised skew](images/48b01453fafc67d9.png "Five stacked panels of R:R with ATM IV and normalised skew")](images/32923106b413cc29.png)
 
 Eyeballing the charts, what pops out to me is how much more volatile skew is than the vol itself is for 1-year options and that variation is moving the R:R.
 

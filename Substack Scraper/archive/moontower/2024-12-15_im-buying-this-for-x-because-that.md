@@ -39,7 +39,7 @@ This past Wednesday I did an AMA with Kris Longmore's RobotWealth community. Kri
 
 This is all to say it was quite an honor to nerd out on his channel 🤓
 
-[![](images/997aeacc5e7e0b49.jpg)](https://substackcdn.com/image/fetch/$s_!9uop!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f87594f-2c2b-438f-b394-c8e9cc8c54aa_2736x3648.bin)
+[![](images/997aeacc5e7e0b49.jpg)](images/8f90a496146e88b4.jpg)
 
 *​📽️[Watch the replay of our conversation here.](https://robotwealth.com/from-the-pits-to-the-page-a-conversation-with-kris-abdelmessih/)*
 
@@ -57,7 +57,7 @@ Just a sampling of topics we discussed:
 
 This is a callback to *[Measurement Not Prediction](https://blog.moontower.ai/measurement-not-prediction/)* which explains why trading rests on “seeing the present clearly” as opposed to playing Nostradamus. The distinction might sound abstract or subtle. This section of a [thread](https://x.com/KrisAbdelmessih/status/1867615074762076268) I wrote this week is a concrete example:
 
-[![](images/afbd36d9d6b95ed5.png)](https://substackcdn.com/image/fetch/$s_!9x6-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e361a29-ebfd-4ae8-be79-07ef9dc10a28_718x1254.png)
+[![](images/afbd36d9d6b95ed5.png)](images/dd515a3ae9523534.png)
 
 2) On timing vol
 

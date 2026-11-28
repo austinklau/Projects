@@ -63,7 +63,7 @@ In other words, this reduces quite easily to things that are very hard. Invoking
 
 And as far as being methodical about the original question of trying to earn a return on $250k, John has said it well:
 
-[![](images/ede05ad85456cea2.png)](https://substackcdn.com/image/fetch/$s_!uVDQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a550189-74ba-40bf-8753-68b64d84db9e_483x283.png)
+[![](images/ede05ad85456cea2.png)](images/7c401ef87c4cab6f.png)
 
 One of my favorite writers,  just published an incisive [climate posture post](https://studio.ribbonfarm.com/p/my-climate-posture) [paywalled]. It has this amazing passage that can be ported from climate contexts to people’s need to trade (bold is mine):
 

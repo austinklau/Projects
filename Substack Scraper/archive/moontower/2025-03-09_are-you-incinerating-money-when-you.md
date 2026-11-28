@@ -29,11 +29,11 @@ I recruited my friend Rohit, fellow substack writer ([Strange Loop Canon](https:
 
 Screenshot:
 
-[![](images/20d9030ba11c0b82.png)](https://substackcdn.com/image/fetch/$s_!J2ac!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76b7d429-3038-4a28-8f4d-cf7e89aa4d68_1996x1135.png)
+[![](images/20d9030ba11c0b82.png)](images/ea65c82bee59536c.png)
 
 More LLM curation:
 
-[![](images/b800acf1b226b016.png)](https://substackcdn.com/image/fetch/$s_!T4os!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91f8b2fe-16f5-475f-b7eb-8ef808969b64_718x687.png)
+[![](images/b800acf1b226b016.png)](images/5023d78b19fd5fc1.png)
 
 https://x.com/david\_perell/status/1896759236081639569?t=ivzX65R1AYA7zbdnII6nZw&s=19
 
@@ -51,7 +51,7 @@ Jake mentioned that with his low locked in mortgage he scored a 76 (so leans tow
 
 Jake lives in my neck of the woods where the economics favor renting so it’s not shocking.
 
-[![](images/9ffbe41e8ef69a6e.png)](https://substackcdn.com/image/fetch/$s_!-eqg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffbb959e-1c7e-44c0-8cb6-f9fcb01e5ac9_715x451.png)
+[![](images/9ffbe41e8ef69a6e.png)](images/81af0e8dc1be3737.png)
 
 When he disclosed how much the mortgage rate affected his score I thought it would be educational to spell out the exact math of this.   
   
@@ -87,7 +87,7 @@ It did quite well. You can read the whole response here:
 
 But it was the citation that had me trippin’. That post had been up for about an hour and Gemini used it.
 
-[![](images/1c844a2802ecad8c.png)](https://substackcdn.com/image/fetch/$s_!0hI7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d57d6f4-7e1b-42f3-9f36-a6cb9e6de057_778x955.png)
+[![](images/1c844a2802ecad8c.png)](images/16d01b5857057f83.png)
 
 ### Money Angle For Masochists
 
@@ -95,11 +95,11 @@ Busy week in markets. I did some option trading and as usual share my thinking p
 
 🧵My reflex when I saw the options on these European names that screamed higher this week ([thread](https://x.com/KrisAbdelmessih/status/1897541535132238196))
 
-[![](images/0ef7a56a06893edc.png)](https://substackcdn.com/image/fetch/$s_!sWPt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6bfab572-af06-4877-bb1f-980c869fb0a0_688x1219.png)
+[![](images/0ef7a56a06893edc.png)](images/3184227f0da61909.png)
 
 🧵Awesome seeing non-option traders with a great understanding of vertical spreads! ([thread](https://x.com/KrisAbdelmessih/status/1897536337592700975))
 
-[![](images/6693d963028fce3e.png)](https://substackcdn.com/image/fetch/$s_!SJDB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbe5588c2-b170-4b02-a16d-98983e1b14cf_723x748.png)
+[![](images/6693d963028fce3e.png)](images/b2cf68d3f59bc39f.png)
 
 **Videos I published regarding trades on Monday and Tuesday**
 

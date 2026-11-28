@@ -25,7 +25,7 @@ There’s also the less egalitarian profit motive in that timing ceasefire game-
 
 This pattern or at least its vibe is almost a meme on twitter. Of course, when I want to dig up tweets from sensible accounts recounting the moves I can’t remember them and Grok only surfaces bot-quality examples:
 
-[![](images/11aaab5c4e3b329a.png)](https://substackcdn.com/image/fetch/$s_!FIgI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F03b245cc-7cba-443a-9b88-5e4ee5351363_885x643.png)
+[![](images/11aaab5c4e3b329a.png)](images/207158fed562e9b6.png)
 
 Whether there is manipulation or not is a matter for the CFTC (which is now a dictatorship, by the way, so don’t hold your breath on discovery), but the pattern is real. Recall this outstanding [interview](https://moontower.substack.com/p/slam-da-duh-duh) with Onyx, the world’s largest oil market maker, founder Greg Newman:
 
@@ -111,7 +111,7 @@ You can run versions with your own tickers and parameters here:
 
 #### **Results**
 
-[![](images/b54647e0db889428.png)](https://substackcdn.com/image/fetch/$s_!ETpT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f485a89-28d3-4ec4-86c6-dc408158bbf7_1089x449.png)
+[![](images/b54647e0db889428.png)](images/a59520130353b255.png)
 
 SPY averages **0.38** while USO averages **0.52**.
 
@@ -119,7 +119,7 @@ But in 2026, USO ran near **0.82**!
 
 Even with a full-quarter window’s smoothing, oil’s overnight variance ratio poked **above 1.0** in mid-April 2026, the most overnight-dominated stretch of the entire decade including COVID and the invasion of Ukraine. Oil’s overnight variance actually *matched* its full-day variance.
 
-[![](images/7d29df82fd3b2b19.png)](https://substackcdn.com/image/fetch/$s_!Fpmg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1444fb6-1901-4718-bc2f-21b01654785b_1003x421.png)
+[![](images/7d29df82fd3b2b19.png)](images/760d418ea09d646d.png)
 
 The combination of these overnight gaps moves clustering in a 2-week period and the emphasis that squaring returns puts on the sums was pushed the entire window’s ratio towards 1.0.
 

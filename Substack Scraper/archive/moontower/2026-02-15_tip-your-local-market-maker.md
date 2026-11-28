@@ -88,7 +88,7 @@ Now if I could only have my Twitter DMs accessible via this pipeline :-)
 
 Use each tool for what it’s good at. Search engines are good at retrieval, but LLMs are good at judgment.
 
-[![](images/b37990c2a4f51b95.png)](https://substackcdn.com/image/fetch/$s_!5_Jn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda8fa398-5f6a-4807-9fd0-77e6eab6ae20_1060x889.png)
+[![](images/b37990c2a4f51b95.png)](images/d6b177d1a6a866ba.png)
 
 10 minutes? lmao
 

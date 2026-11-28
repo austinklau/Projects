@@ -63,7 +63,7 @@ The post walks through the details.
 
 We checked our estimate vs a Black-Scholes model with a constant vol for each strike.
 
-[![](images/10ceb8037b402a55.png)](https://substackcdn.com/image/fetch/$s_!wgDp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2df9ec1-fefc-48d8-be34-5bb254b1d9a9_913x833.png)
+[![](images/10ceb8037b402a55.png)](images/828fdf6f7e48782b.png)
 
 **Our estimate** vs *Black Scholes*
 
@@ -187,7 +187,7 @@ Take special note of the following :
 1. The ***value of the put spread = weighted payoff*** (ie the sumproduct of density \* expiry value)
 2. The [put spread value] / [distance between the strikes] ~ ***the cumulative probability of the stock expiring below the midpoint!***
 
-[![](images/08b06505d21f7c2b.png)](https://substackcdn.com/image/fetch/$s_!3Yke!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1487e7c2-8882-4925-887b-f5c303666359_1676x514.png)
+[![](images/08b06505d21f7c2b.png)](images/be7ff9a96596b41a.png)
 
 open image in a new browser tab and increase zoom if you need
 
@@ -217,7 +217,7 @@ Put skew says: “This index is a favorite to rise, but if it falls, the distanc
 
 In other words, put skew pushes the left probabilities higher making the distribution look more normal than lognormal. It undoes or counterbalances the lognormal distribution.
 
-[![](images/c2438010999497e6.png)](https://substackcdn.com/image/fetch/$s_!S0vB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d9555be-9ad8-4f16-8336-e4c743047c26_754x561.png)
+[![](images/c2438010999497e6.png)](images/2edd8e121894aa2e.png)
 
 original chart via Investopedia
 
@@ -225,7 +225,7 @@ Let’s use a real-life 1-year vol skew to see how our put spread chart changes.
 
 On June 20, 2024 I looked at the closing surface for the SPY June 20, 2025 (1-year) expiry.
 
-[![](images/32d7f53a3f4d9b8e.png)](https://substackcdn.com/image/fetch/$s_!JCVK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F904bf819-2666-4533-97f7-63aeaca084c4_925x582.png)
+[![](images/32d7f53a3f4d9b8e.png)](images/a7ae4e4cad4b968a.png)
 
 via moontower.ai backend
 
@@ -233,7 +233,7 @@ The spot price at the snapshot was $547.43 but the forward price (where the call
 
 Instead of using the at-the-forward IV of 14.5% for every strike, we use the real-life IV surface to compute the values of the options at the re-centered strikes.
 
-[![](images/06f61b8f31c1f7fb.png)](https://substackcdn.com/image/fetch/$s_!HEFO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd029469-b67f-42a1-b857-303d0c55cb63_436x787.png)
+[![](images/06f61b8f31c1f7fb.png)](images/c28d8a656e991a34.png)
 
 The lower ATM vol (14.5% instead of 16%) pushing down the value of the 100 strike (ie ATM) put to $5.78 from $6.38 in our toy model. But the 100/85 put spread falls far more than $.60. It’s now worth only $3.82 vs $5.19. The difference is the 85 put is worth far more than our toy model with the 19.2% vol at the 85 strike reflecting a hefty skew premium.
 

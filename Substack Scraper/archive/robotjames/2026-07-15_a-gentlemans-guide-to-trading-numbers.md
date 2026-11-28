@@ -47,7 +47,7 @@ the most likely case is that nothing interesting happens.
 
 you know the meme.
 
-[![Nothing Ever Happens' - by Chris Alexander](images/5acc27511d204dc0.jpg "Nothing Ever Happens' - by Chris Alexander")](https://substackcdn.com/image/fetch/$s_!EH_N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64563ffb-ecd3-49bb-a43b-0a4ffb0b72a3_511x284.heic)
+[![Nothing Ever Happens' - by Chris Alexander](images/5acc27511d204dc0.jpg "Nothing Ever Happens' - by Chris Alexander")](images/eed90ddcfe9ac0d1.jpg)
 
 but it’s also possible that something unexpectedly good happens.
 
@@ -87,7 +87,7 @@ the reason this happens is that the unexpected bad outcome is usually worse than
 
 and collapse of the bearish probability to 0% causes our expectation to increase.
 
-[![](images/90b7ac52064b7382.png)](https://substackcdn.com/image/fetch/$s_!sGF9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26b85349-bc38-49ab-968d-d7ead9a37902_670x279.png)
+[![](images/90b7ac52064b7382.png)](images/87938bf19fa3a12e.png)
 
 the fact that the bad outcome is so scary leads to lots of traders to reach for protection over these days by buying options.
 

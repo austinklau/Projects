@@ -149,7 +149,7 @@ Now we can go to the next step and standardize returns based on an asset’s vol
 
 By the end of the post, you will have done nothing but a little logic and simple algebra to understand this picture:
 
-[![](images/8e9c4718a7fe29c3.png)](https://substackcdn.com/image/fetch/$s_!Y9CS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffeaeb795-6eab-4daf-9cbf-7aede0d261fd_715x521.png)
+[![](images/8e9c4718a7fe29c3.png)](images/b1d74f470a1fcfd8.png)
 
 The post concludes:
 

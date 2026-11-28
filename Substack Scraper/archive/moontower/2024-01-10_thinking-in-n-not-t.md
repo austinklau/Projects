@@ -31,7 +31,7 @@ In other words you should be “thinking in N not T” and admonition that ackno
 
 This is also why the concept of [attractor landscapes](https://ncase.me/attractors/) is important. Samples drawn from the same basin of activity are correlated to an underlying gravity that perpetuates the basin.
 
-[![](images/766718fa9f7755d2.png)](https://substackcdn.com/image/fetch/$s_!JZsf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b438713-edc9-4e51-8087-659be3215ee4_1024x1024.png)
+[![](images/766718fa9f7755d2.png)](images/0be434b4fe826dcd.png)
 
 Taleb's concept of the 'Turkey Problem' in relation to sample size based on data drawn for one regime — *the fattening*.
 
@@ -82,7 +82,7 @@ I gave GPT a break and let [Claude](https://claude.ai/chats) summarize the paper
 
 How to adjust for auto-correlation when translating single-period to multi-period volatilities:
 
-[![](images/50dec50265f16658.png)](https://substackcdn.com/image/fetch/$s_!GHX5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41fea660-f0bd-4aa6-9ead-91f3bdd7ef6a_627x555.png)
+[![](images/50dec50265f16658.png)](images/74b30b6e14d1bc10.png)
 
 I asked Claude for an intuitive explanation of the ***1 + 2 x (autocorrelation*****)** adjustment:
 

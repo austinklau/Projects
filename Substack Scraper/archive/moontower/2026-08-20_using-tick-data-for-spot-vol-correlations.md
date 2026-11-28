@@ -85,7 +85,7 @@ We are going to look at the change in strike vol vs change in spot for SPY, GLD,
 
 Eight ticker-fortnights. Here’s the board:
 
-[![](images/b16b62f6ead64b20.png)](https://substackcdn.com/image/fetch/$s_!0sAt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2be9bc64-5026-47bd-861f-5b35d1ce3e43_903x592.png)
+[![](images/b16b62f6ead64b20.png)](images/8a901833158b7f40.png)
 
 From the eight regressions, we observe a few striking stories (pun intended and without remorse).
 
@@ -103,7 +103,7 @@ We find a mixed tape.
 
 Three real down days (−1.0%, −1.2%, −1.2%), one +1.5% rally, and a lot of chop otherwise.
 
-[![](images/1e0667efcd282026.png)](https://substackcdn.com/image/fetch/$s_!1D5y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77bbc37c-afcf-4c99-b6d7-32fdfd3b832e_936x423.png)
+[![](images/1e0667efcd282026.png)](images/06fccc7525dea766.png)
 
 **The relationship shows up when spot actually moves.**
 
@@ -111,7 +111,7 @@ On the down days, the vol line is a rough mirror of the spot line.
 
 In interval space:
 
-[![](images/2fd8acbd8ae625c1.png)](https://substackcdn.com/image/fetch/$s_!Gdcp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54aced55-4f9d-494c-94d1-07ad0393ec2c_778x664.png)
+[![](images/2fd8acbd8ae625c1.png)](images/74b88bad0c6c6175.png)
 
 β = −2.66, bootstrap 95% CI [−5.15, −0.30] on the 330 surviving intervals.
 
@@ -129,7 +129,7 @@ Let’s look at August 3–14.
 
 Gold was the active market that fortnight while SPY chopped around on an 11-vol doing nothing.
 
-[![](images/a25cc198a0aba95e.png)](https://substackcdn.com/image/fetch/$s_!owXM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F27d1b9fe-541a-47e5-9f78-11cbb0c6f41c_778x664.png)
+[![](images/a25cc198a0aba95e.png)](images/c13923fa1cfe5b07.png)
 
 β = +1.35 [+0.50, +2.15]. Spot up, strike vol up. It’s not just movement along the vol curve.
 
@@ -139,7 +139,7 @@ We see the same behavior in silver, SLV printed +1.44, and to a lesser extent oi
 
 Just as we have a concept of “up beta” and “down beta” in delta-one investing, we can split every interval by the sign of the spot move and fit β separately on each half:
 
-[![](images/b89c9a913f45b3f3.png)](https://substackcdn.com/image/fetch/$s_!PdwB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f5fca29-d1c2-49de-975e-2bac43cfa207_936x512.png)
+[![](images/b89c9a913f45b3f3.png)](images/0d426a72108cb02e.png)
 
 In June, the down-move slopes are steeper across the board.
 
@@ -155,7 +155,7 @@ The pooled β you fit is an average over two different states. That means a pool
 
 SLV, June 8–22:
 
-[![](images/092971dcf9b0ddf5.png)](https://substackcdn.com/image/fetch/$s_!2kWi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5007b4a3-a4c2-4dc4-be93-fba62c40e1df_936x512.png)
+[![](images/092971dcf9b0ddf5.png)](images/fe66ca6caefa47df.png)
 
 On 6/9, SLV fell 4.4% and the day-β is −2.0. Vol up as silver fell. Equity-like behavior.
 
@@ -208,7 +208,7 @@ Are you flat?
 
 Let’s use the output of the regression to establish a lean.
 
-[![](images/d29cd57ecadd06ab.png)](https://substackcdn.com/image/fetch/$s_!_gqa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f8384a3-1a29-45d7-b3c0-09e538c7c66d_935x475.png)
+[![](images/d29cd57ecadd06ab.png)](images/de36748a5269119c.png)
 
 If you were long 1,000 vega, the lean flips to long $41k: your long vol position bleeds vega P&L on rallies, so you carry extra length against it.
 
@@ -216,9 +216,9 @@ Now run the same arithmetic on GLD in August, short 1,000 vega: β = +1.35, σ �
 
 I used to keep this in a spreadsheet, but now you can just feed this post into an LLM and have a PR to give you a web-based tool:
 
-[![](images/6dff1bae20424d0f.png)](https://substackcdn.com/image/fetch/$s_!6Ub8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7acca446-1230-471e-af0a-f8db4b962fae_935x537.png)
+[![](images/6dff1bae20424d0f.png)](images/406b3f37a1555836.png)
 
-[![](images/d0944c943dc12c0c.png)](https://substackcdn.com/image/fetch/$s_!Ow_D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff45ffafd-1375-4192-8055-bed432ce3c5c_936x530.png)
+[![](images/d0944c943dc12c0c.png)](images/d813b47913f449ee.png)
 
 #### **Possible extensions**
 

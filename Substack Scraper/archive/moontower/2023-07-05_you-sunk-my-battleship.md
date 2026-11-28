@@ -53,9 +53,9 @@ I’m repeating a recommendation from a few weeks ago because I keep introducing
 
 ☮️ Stay groovy!
 
-[![](images/b33009cbe12d568b.png)](https://substackcdn.com/image/fetch/$s_!TNI_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F926d4466-3503-49aa-a68c-20b7291a3793_1036x586.png)
+[![](images/b33009cbe12d568b.png)](images/4dc574ef50240754.png)
 
-[![](images/c8fe36b0b695fb74.png)](https://substackcdn.com/image/fetch/$s_!qXaF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45958189-7f79-4ae8-9bd3-d661273a012b_864x1872.png)
+[![](images/c8fe36b0b695fb74.png)](images/5b704810284d4c0e.png)
 
 ### **Substack Meetings**
 

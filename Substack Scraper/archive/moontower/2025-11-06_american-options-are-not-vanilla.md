@@ -22,7 +22,7 @@ The last time you bought a TV you encountered this problem — do I keep researc
 
 The Black-Scholes formula is elegant. It’s a closed-form equation that you can implement in a common financial calculator. As trainees, we programmed it into our bootcamp standard-issue 12C:
 
-[![](images/0a87550163cde464.png)](https://substackcdn.com/image/fetch/$s_!lT4H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0e5b187f-7d47-4ab2-92e0-ec0a2916bf95_679x424.png)
+[![](images/0a87550163cde464.png)](images/d4f7e98d06dea512.png)
 
 But Black-Scholes doesn’t work for American-style options.
 
@@ -96,7 +96,7 @@ Column explanations:
 * Test 1: *value of the call - total interest.* This is a **blunt total comparison** of the put I own’s time value (represented by the call) vs the interest I’m forgoing by not exercising
 * Test 2: 1 day interest that I forgo vs 1 day optionality represented by theta. This represents the **marginal comparison** of the interest vs optionality for 1 day.
 
-[![](images/df5eb42d5b4cb0a6.png)](https://substackcdn.com/image/fetch/$s_!7gzD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F145f6a15-93a8-4657-9318-7115ae90ca22_1045x1254.png)
+[![](images/df5eb42d5b4cb0a6.png)](images/6a2ee69919e5583e.png)
 
 At 12 DTE, the European model is telling us that the 105 put is worth LESS than its intrinsic value of $5. That’s a clue!  
   
@@ -106,7 +106,7 @@ That’s the point at which the time value of the put (ie represented by the cal
 
 At 12 DTE, the 105 put has passed Test 1 (interest > option value). Visually, you can see this on the upper chart. But look at the lower chart…
 
-[![](images/abb1db1985518bfb.png)](https://substackcdn.com/image/fetch/$s_!ydwo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69d563ef-1333-48a1-a040-b0df1446c91c_895x1056.png)
+[![](images/abb1db1985518bfb.png)](images/f449c04a434ea9b8.png)
 
 The lower chart is the visual of Test 2 (1-day interest exceeding 1-day optionality).
 
@@ -116,7 +116,7 @@ Let’s do this again a bit faster with the 108 strike.
 
 Since this put is deeper ITM, the corresponding 108 call is headed to zero earlier and the interest one earns on $108 is a bit more than the interest on $105 so without working through any math we expect to exercise the 108 put sooner than 5 DTE.
 
-[![](images/c219959a71d1bb26.png)](https://substackcdn.com/image/fetch/$s_!pbSG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F132eb40e-9d49-48a0-b00a-baf220cd8b01_892x1062.png)
+[![](images/c219959a71d1bb26.png)](images/9291a6e85ce08f0d.png)
 
 For the 108 strike, Test 1 (total interest exceeds the call value) is satisfied with 55 days until expiry, but the optimal exercise point isn’t until 20 DTE.
 
@@ -128,7 +128,7 @@ For the 108 call, it has no value several days before expiry so there’s nothin
 
 For reference, this is a visual of theta vs DTE for strikes of various moneyness. Remember, the stock is fixed at $100. The closer the option is to ATM, the later it experiences its steepest decay. With a week to go, the far OTM 109 call has no decay. It’s already worthless.
 
-[![](images/7ac98958faa6487c.png)](https://substackcdn.com/image/fetch/$s_!w95Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa83942ee-3d38-4f06-b683-0b91fd5ae331_787x468.png)
+[![](images/7ac98958faa6487c.png)](images/24cc70358e7dbb83.png)
 
 #### Optimal exercise of American calls
 

@@ -67,7 +67,7 @@ I gave it one simple prompt:
 
 I swear I heard it laugh at me before [responding with this deck](https://manus.im/share/file/fec66ab1-c853-4ec5-b614-fb281bcd20b7):
 
-[![](images/2342244ce30ff759.png)](https://substackcdn.com/image/fetch/$s_!xhyq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd81fccc9-967f-412c-9b59-333beebd56b5_1443x790.png)
+[![](images/2342244ce30ff759.png)](images/bab522c395add804.png)
 
 ---
 
@@ -122,7 +122,7 @@ My grandmother was half Greek and a mix of Syrian/French/Lebanese. I remember he
 
 At least I didn’t start greying in my early 20’s. Then again, we all end up in the same place.
 
-[![](images/a7a94a8868d9376a.png)](https://substackcdn.com/image/fetch/$s_!5hMU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7653b5f-49ee-4dfd-8c88-ea47b7bb1df2_1003x1258.png)
+[![](images/a7a94a8868d9376a.png)](images/c58a15b47d9b7c57.png)
 
 Brooklyn ~1981
 
@@ -130,7 +130,7 @@ Brooklyn ~1981
 
 As a matter of facts, the Bank of Alexandria story is probably the faintest morsel of reality passed down through a generational game of telephone until reaching this sensational proportion. From the [Wikipedia entry](https://en.wikipedia.org/wiki/Bank_of_Alexandria):
 
-[![](images/8e7929d2aaac3d8d.png)](https://substackcdn.com/image/fetch/$s_!kant!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b03a3fe-3198-42aa-831a-37509277bc78_1171x906.png)
+[![](images/8e7929d2aaac3d8d.png)](images/42d4113b28dd6bf3.png)
 
 I do know that my grandmother grew up wealthy in Egypt and I know her father is from a town in Greece about an hour from Athens because my uncle who has a place in Greece tracked down his birthplace. I don’t know how these bits intersect to create the lore.
 

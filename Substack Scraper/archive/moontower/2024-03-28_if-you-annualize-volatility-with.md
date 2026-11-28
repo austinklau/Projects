@@ -51,7 +51,7 @@ The central question is:
 
 The answer is a satisfying mix of reasoning and arithmetic.
 
-[![](images/2a3911c0063c35fa.webp)](https://substackcdn.com/image/fetch/$s_!0ff0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F615d997d-4b6c-4f5f-9071-79e610e42cc2_1024x1024.webp)
+[![](images/2a3911c0063c35fa.webp)](images/394145f85a352036.webp)
 
 Traders measuring clocks with rulers
 
@@ -143,7 +143,7 @@ Assume the stock price never changes and the option price every day is the price
 
 I populated a table including the 2024 NYSE holiday schedule.
 
-[![](images/ebf62491bdba99b2.png)](https://substackcdn.com/image/fetch/$s_!Dxha!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fecd823f9-2931-4a31-b083-d9b28efa7691_986x778.png)
+[![](images/ebf62491bdba99b2.png)](images/1b37d730218dd4df.png)
 
 Earlier when we stepped through the first week of the year, you could sense a sawtooth tug-of-war between “DTE % remaining” between the 2 models.
 
@@ -156,7 +156,7 @@ If we use the time remaining in the default 365-day model as a baseline, we can 
 
 This is a plot of the option’s life where the time spread means the difference in time remaining from the 252-day model vs the 365-day model:
 
-[![](images/b851e1abe04eb5a4.png)](https://substackcdn.com/image/fetch/$s_!hVf9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dca4e9e-edd8-4fba-9a74-3bbd42f11443_689x570.png)
+[![](images/b851e1abe04eb5a4.png)](images/142000dbfc9d6263.png)
 
 Note that the IV difference (orange line) for the first 10 months is less than 1/4 of a vol point. It’s not until you get into the last 60 days, that the IV differences get more significant and themselves volatile. This makes sense…when you have just a few weeks until expiration a business day rolling off has a larger impact on the “business-to-calendar days remaining ratio” (the ~~self-loathing~~ astute reader will have noticed that this ratio is exactly what drives the volatility difference. Technically, it’s the square root of that ratio — again the volatility vs variance thing).
 
@@ -164,11 +164,11 @@ Let’s zoom in on the IVs. Remember, we chose an option price that makes the 36
 
 This is the first 9 months. The IVs are fairly close.
 
-[![](images/a86a19c9b09d98fc.png)](https://substackcdn.com/image/fetch/$s_!ib8T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf13cdb9-8688-4dbb-a9b8-ffae03177756_919x564.png)
+[![](images/a86a19c9b09d98fc.png)](images/fa3d17c6ba2c394c.png)
 
 The last 3 months:
 
-[![](images/0ca441ed3d578bd7.png)](https://substackcdn.com/image/fetch/$s_!HVbP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F768b0e76-388c-4a98-aec8-05fd5b574614_941x567.png)
+[![](images/0ca441ed3d578bd7.png)](images/dbebdc8cd914410d.png)
 
 The same option price is creating a 5 vol point difference in IVs between the 2 models.
 

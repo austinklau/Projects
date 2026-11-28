@@ -35,7 +35,7 @@ I looked up Lexile scores for Harry Potter or Dan Brown stuff. It’s all in the
 
 For context, I highlighted those mid to upper 800s [here](https://hub.lexile.com/lexile-grade-level-charts/):
 
-[![](images/a476f2eb6a1b015a.png)](https://substackcdn.com/image/fetch/$s_!Jl0w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64e45fe3-8ff0-4500-87ab-95c0266a4d83_780x1086.png)
+[![](images/a476f2eb6a1b015a.png)](images/824d74e7a44319f3.png)
 
 A top decile 3rd grader reads the same as a bottom decile 9th grader. Popular writing is about 4th-grade level. I asked my 7th grader to read a page from Screwtape and he liked it! He started it this past Thursday, after wrapping the Unwanted series he was addicted to. I looked them up. Only about 800 Lexile. Confirming my frustration that while he reads a ton, it all seems below grade level.
 
@@ -45,7 +45,7 @@ If interested, years ago, I compiled this table of books for kids based on reade
 
 <https://notion.moontowermeta.com/book-ideas-for-kids>
 
-[![](images/2de10a27d79b3b08.png)](https://substackcdn.com/image/fetch/$s_!WBTU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6afa1ef-9c3e-4087-afb0-eceaa0178d6b_797x1051.png)
+[![](images/2de10a27d79b3b08.png)](images/60cfdab14825be6f.png)
 
 ---
 
@@ -119,7 +119,7 @@ The Theta Pig Letters
 
 [Download](https://moontower.substack.com/api/v1/file/cc11cffc-a00a-4c68-961e-12bdb532d4d9.pdf)
 
-[![](images/8d428d7a1f874d05.png)](https://substackcdn.com/image/fetch/$s_!vMbb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd9919fe-ab44-42e9-8c54-5990e90acd00_431x436.png)
+[![](images/8d428d7a1f874d05.png)](images/8a536aa408cf3863.png)
 
 A selection of excerpts:
 

@@ -59,7 +59,7 @@ In sum:
 
 In a related note, Andy [posted](https://x.com/dampedspring/status/1899939624853635350):
 
-[![](images/49f614fe5ef5b4e6.png)](https://substackcdn.com/image/fetch/$s_!Uhwv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe244daf6-b6b3-4a05-b3bd-c3df7e01275e_664x565.png)
+[![](images/49f614fe5ef5b4e6.png)](images/1e89e6e2eec31946.png)
 
 I’d buy size on that. I wouldn’t consider hedging until I got at least 6 figures of volume on my hedge. But regardless of whether I hedge, I am trading vol.
 
@@ -106,7 +106,7 @@ I’ve gotten a lot of requests for that spreadsheet. You can find it below.
 
 As usual, open the sheet, save a copy and have fun.
 
-[![](images/107668d550f9a4d3.png)](https://substackcdn.com/image/fetch/$s_!uiKK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff72e19a4-0cf1-452a-897a-6c28a141babc_695x478.png)
+[![](images/107668d550f9a4d3.png)](images/745d59479326b346.png)
 
 Download and Save:
 

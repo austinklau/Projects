@@ -106,7 +106,7 @@ I spent the last week in NYC with my family, seeing friends, getting my Ezra Ful
 
 Recall the Warriors PSA in 2024. The CT scans are cheap. Please don’t die out of the blue. Get one.
 
-[![](images/33f328803bf69056.png)](https://substackcdn.com/image/fetch/$s_!B8KJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F09084639-0351-4b46-9f47-2a4252f621cf_778x907.png)
+[![](images/33f328803bf69056.png)](images/21d10f02c443e4b8.png)
 
 During the weekend we were in Ithaca for my 25-year Cornell Reunion with about 15 friends. I haven’t been back since 2009 when my sis and bro-in-law got married at Sage. It is a special place.
 
@@ -114,9 +114,9 @@ I don’t remember anything I learned in school but my college crew manages to s
 
 Some love from Ithaca:
 
-[![](images/3928fe89bfe5a436.jpeg)](https://substackcdn.com/image/fetch/$s_!ko65!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca374626-e3f5-4fb8-b3c4-85557ff9ea68_1600x1200.jpeg)
+[![](images/3928fe89bfe5a436.jpeg)](images/21dc3380ea99e26f.jpeg)
 
-[![](images/1529fe29b5d635aa.jpeg)](https://substackcdn.com/image/fetch/$s_!lEKN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9bfbc6f9-a1ed-41f6-bcd4-d4430f3c4dc4_1536x2048.jpeg)
+[![](images/1529fe29b5d635aa.jpeg)](images/1d66a107daebcb75.jpeg)
 
 Stay groovy
 

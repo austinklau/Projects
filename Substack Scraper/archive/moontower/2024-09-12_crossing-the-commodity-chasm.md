@@ -119,14 +119,14 @@ We start with a couple high level charts. They are useful when inspecting a comm
 
 **Term structure time series chart**
 
-[![](images/f5f3b79e1ba31e57.png)](https://substackcdn.com/image/fetch/$s_!-nQZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b957865-e482-46a5-9e8d-da1c3d751c1d_989x610.png)
+[![](images/f5f3b79e1ba31e57.png)](images/46558d5bd26011ca.png)
 
 * To keep it legible, I just chose 3 ordinal months — M1, M8, M15. You can see how steep the contango was in April 2020 when the front month went negative!
 * You can also see how for the past 5 years, the oil price has been backwardated (descending term structure) whenever the prompt price has been at least $45. I didn’t load the data from the 2010s but the last few years have been regime. Perhaps reflecting the idea that oil-demand in the future is uncertain with the focus on alternative fuels. (Personally I keep my core oil length in the deferred futures incentivized by an implied positive roll return and because the mandate also comes with a lowered incentive to invest in supply. In other words, vibes. I don’t know anything about the future but energy is part of my asset allocation. Hedgers sell the back so that’s where there should be a compensation for providing liquidity which manifests in a roll return. If I have to pick a spot on the curve to fill that bucket, that’s where I’m going.)
 
 **Term structure cloud chart**
 
-[![](images/8061d37fcc229911.png)](https://substackcdn.com/image/fetch/$s_!2kfr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc3fc9f16-d8eb-442f-b622-bf5bf990d157_913x633.png)
+[![](images/8061d37fcc229911.png)](images/ffa19f11b290b054.png)
 
 * I group term structures by month and average them. Looks like a vol cone doesn’t it.
 * The back end has a tighter range than the front. It’s less volatile. Supply and demand are more elastic with a year to go than with a month to go.
@@ -145,7 +145,7 @@ Instead of an answer, I’ll offer a clue:
 
 **The vol ratio cloud**
 
-[![](images/442ce991d1efe337.png)](https://substackcdn.com/image/fetch/$s_!Cp8V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F27ac60d7-ee3c-469f-9f5a-51d2b71c9d37_911x636.png)
+[![](images/442ce991d1efe337.png)](images/30c9c95b27604b1b.png)
 
 * This is a chart of 1 month realized volatility for each contract divided by M1’s realized volatility (grouped by month)
 * Notice how some periods of time the back months are far less volatile than the near months. I think of this as volatility in the futures spread absorbing the volatility from the back months as the near month is being driven by some current concern that is not propagating to the backs. May 2020 being the archetypical example as we were running out of near term storage during COVID.
@@ -153,7 +153,7 @@ Instead of an answer, I’ll offer a clue:
 
 **Zooming in on spread volatility**
 
-[![](images/4b87ed7c2b91978e.png)](https://substackcdn.com/image/fetch/$s_!4tjr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c735aab-d57a-46aa-9e8b-471272f1c03b_695x1057.png)
+[![](images/4b87ed7c2b91978e.png)](images/73cabe9cb775babe.png)
 
 To reduce the noise from M1 a tad we focus on the M2/M12 futures behavior from Jan2021 until last week.
 
@@ -171,7 +171,7 @@ In the bottom panel:
 
 **Spread “delta”**
 
-[![](images/fceabc1dad57db74.png)](https://substackcdn.com/image/fetch/$s_!K-W7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1bb8c2a3-6cc1-46de-adf7-8ed9d43deb02_743x524.png)
+[![](images/fceabc1dad57db74.png)](images/eff6e915463a3fec.png)
 
 This is a scatterplot of spread price vs M2 price.
 
@@ -201,7 +201,7 @@ Notice that the high spread delta of 2024 corresponds to a low M12/M2 vol ratio.
 
 In 2021, when the spread delta is a mere .18, the vol ratio between the 2 months spends plenty of time above 80% and even goes above 100% as the futures curve moved in parallel rather than flattening/steepening.
 
-[![](images/8ddad545bc9e624c.png)](https://substackcdn.com/image/fetch/$s_!602L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefee9389-95f2-48ea-87ff-89c83735ff1d_746x1048.png)
+[![](images/8ddad545bc9e624c.png)](images/5f0bbb25d2324d10.png)
 
 Can you see how spread volatility and vol ratio would have profound influence on how to interpret the options term structure on these contracts?
 

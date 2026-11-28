@@ -178,7 +178,7 @@ If you started with “I’m certain that the Fed Funds curve reflects my fundin
 
 You will find that you are earning less than Fed Funds on your short stock proceeds.
 
-[![](images/c4945b5e1951952f.png)](https://substackcdn.com/image/fetch/$s_!Pcm7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68f3cf75-9f2c-4581-917b-aab552971d0f_957x960.png)
+[![](images/c4945b5e1951952f.png)](images/9466b0a02f3c3305.png)
 
 But this gets better.
 

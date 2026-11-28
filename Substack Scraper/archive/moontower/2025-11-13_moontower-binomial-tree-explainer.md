@@ -52,11 +52,11 @@ I used an LLM to help me code up both a tutorial and simulator so you can learn 
 
 #### Step 1: Build the Stock Price Tree (forward in time)
 
-[![](images/a5b731dbd031fa62.png)](https://substackcdn.com/image/fetch/$s_!_76l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F18b35e74-3d9b-48c0-9e55-d8d2ac1350ba_733x480.png)
+[![](images/a5b731dbd031fa62.png)](images/35406cbe99fb6e81.png)
 
 **💡CRR Parameters — where they come from**
 
-[![](images/221f58e428b08733.png)](https://substackcdn.com/image/fetch/$s_!Cq_O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a7e42bf-fab0-42b3-b74e-818850368e54_756x414.png)
+[![](images/221f58e428b08733.png)](images/19154e3124003b38.png)
 
 I’ve written a step-by-step explainer of the risk-neutral probability formula if you want to build up from intuition to math:
 
@@ -64,7 +64,7 @@ I’ve written a step-by-step explainer of the risk-neutral probability formula 
 
 #### Step 2: Backward induction (the magic)
 
-[![](images/20e99eef427bedc5.png)](https://substackcdn.com/image/fetch/$s_!6Uab!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05782d3a-9171-4916-96d6-5cdf066d9b35_762x268.png)
+[![](images/20e99eef427bedc5.png)](images/f2587b17d1189c42.png)
 
 *For European options, you skip the max with intrinsic (no early exercise), using only the Hold value.*
 
@@ -87,13 +87,13 @@ Claude’s “rule of thumb” shows diminishing returns since you’re doing ro
 
 🌲[Moontower Cox-Rubinstein Binomial Tree Lab](https://www.moontower.ai/tools-and-games/crr-binomial-tree): A self-explanatory demo
 
-[![](images/1675316a1964606e.png)](https://substackcdn.com/image/fetch/$s_!_Y4h!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0f0ef13-3cb0-4fb8-85e1-bed1d2712742_1074x725.png)
+[![](images/1675316a1964606e.png)](images/a4d734ba3dc3ce9e.png)
 
 The green nodes represent early-exercise candidate conditions. A nice way to explore the tool is to see where the clustering occurs based on the inputs to build your understanding of what makes an option more or less likely to be exercised early.
 
 🖥️[Black-Scholes and Cox-Rubinstein side-by-side calculator](https://www.moontower.ai/tools-and-games/option-pricing-calculator)
 
-[![](images/be61ed3ef36d2919.png)](https://substackcdn.com/image/fetch/$s_!eSBb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcab2e22a-c661-460b-8ae8-580cfbeba619_378x251.png)
+[![](images/be61ed3ef36d2919.png)](images/6d66115fe5e004d6.png)
 
 Stay Groovy
 

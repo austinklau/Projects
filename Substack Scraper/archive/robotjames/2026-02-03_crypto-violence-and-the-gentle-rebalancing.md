@@ -65,17 +65,17 @@ you want to do it gently, smoothly, little by little.
 
 ideally whilst listening to some smooth jazz.
 
-[![](images/f2f7bdeeb3cbe178.jpeg)](https://substackcdn.com/image/fetch/$s_!YX7_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd31e7b89-799e-423a-add2-4f96d95b0359_956x725.jpeg)
+[![](images/f2f7bdeeb3cbe178.jpeg)](images/72127f800d77adc6.jpeg)
 
 if you’re honest about your views on asset returns, it’s unlikely they switch between discrete states of wanting to be long, flat, or short.
 
-[![](images/349d3c46758699ac.jpeg)](https://substackcdn.com/image/fetch/$s_!tvQZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf578a94-4666-4d90-986d-ea84517c6cad_921x664.jpeg)
+[![](images/349d3c46758699ac.jpeg)](images/aefaf3a9d4c41f05.jpeg)
 
 they’re more likely to evolve more continuously than that, as old information becomes stale and new information arrives.
 
 (you might say that your forecasts are “autocorrelated”.)
 
-[![](images/429f4cd56abde90a.jpeg)](https://substackcdn.com/image/fetch/$s_!PGHI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65ac1ccc-7e60-4d16-b5d5-cd37088f0969_1091x679.jpeg)
+[![](images/429f4cd56abde90a.jpeg)](images/e71d4f6fed9473d9.jpeg)
 
 if your views evolve slowly, there’s no reason your exposures should change abruptly  
 between in or out or short.
@@ -102,7 +102,7 @@ in this case, if his views look like this, he’d be positioned:
 * 50% Short A
 * 50% Short C
 
-[![](images/bbad0cae7497d76e.jpeg)](https://substackcdn.com/image/fetch/$s_!6j7A!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F450f9b1a-110b-44ba-bc1e-52cf04f16528_1007x747.jpeg)
+[![](images/bbad0cae7497d76e.jpeg)](images/4e5f58e273a609da.jpeg)
 
 now stuff happens in the market.
 
@@ -117,7 +117,7 @@ now B has (slightly) higher expected returns than A, so according to his rules, 
 * Sells A
 * Buys B to replace it.
 
-[![](images/7c3f267c304f8c67.jpeg)](https://substackcdn.com/image/fetch/$s_!Mqyx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F18e91544-5b8c-46a5-a96f-4c716a0c091b_919x621.jpeg)
+[![](images/7c3f267c304f8c67.jpeg)](images/95332f8193ee741c.jpeg)
 
 but that’s an awful lot of trading for a tiny increase in expected returns.
 
@@ -127,7 +127,7 @@ that’s abrupt. unnecessary.
 
 that’s no way to make love to a beautiful woman.
 
-[![](images/f12575468e3112f9.jpeg)](https://substackcdn.com/image/fetch/$s_!hvRw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17c23501-c161-4605-af02-82539e1d04e2_945x639.jpeg)
+[![](images/f12575468e3112f9.jpeg)](images/d9a969fd1168f42d.jpeg)
 
 you want to be gentler than this.
 
@@ -147,7 +147,7 @@ s﻿o, following your first set of trades, you might now be positioned like this
 * 10% Long B
 * 50% Short C
 
-[![](images/ae2ce6763844451a.jpeg)](https://substackcdn.com/image/fetch/$s_!vnRU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F879a608a-e12c-4f35-ab5f-50e51df57b02_985x709.jpeg)
+[![](images/ae2ce6763844451a.jpeg)](images/a9735239c1041afb.jpeg)
 
 gently, gently.
 

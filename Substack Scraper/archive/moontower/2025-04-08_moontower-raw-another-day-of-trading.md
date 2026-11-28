@@ -24,7 +24,7 @@ These are my threads for today. The waves are good for vol surfing these days. (
 
 *Rally this am mostly not covering cost of gamma via moontower.ai cockpit:*
 
-[![Image](images/353a2d216fcd6f1e.png "Image")](https://substackcdn.com/image/fetch/$s_!2ykG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52140282-c227-4ca5-9d24-37a5c05a42ef_680x294.png)
+[![Image](images/353a2d216fcd6f1e.png "Image")](images/a3e74c17f2e93bae.png)
 
 *my VIX tab*
 
@@ -52,7 +52,7 @@ These are my threads for today. The waves are good for vol surfing these days. (
 
 from moontowwer.ai:
 
-[![Image](images/5076167f767b08c6.png "Image")](https://substackcdn.com/image/fetch/$s_!sf41!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e0d0287-7a2d-47d7-b523-5f6efe4ab737_680x507.png)
+[![Image](images/5076167f767b08c6.png "Image")](images/78abd5796a2d2ffb.png)
 
 *The vanilla options book is down small but it's also long delta in everything so the relative vol p/l's are working (it's theta-neutral so i'm long more OTM units than i'm short meat which gives me my bias towards a rip)*
 
@@ -72,7 +72,7 @@ from moontowwer.ai:
 
 *Cockpit view of why I'm rolling the NKE shots down:*
 
-[![Image](images/54709010912a0c4f.png "Image")](https://substackcdn.com/image/fetch/$s_!FsEc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9fc3e2e-94ed-4a6e-bfe2-c7aa1d1fdf3d_422x544.png)
+[![Image](images/54709010912a0c4f.png "Image")](images/38734b3058a93aae.png)
 
 *upside shots + let the long VIX futures ride*
 

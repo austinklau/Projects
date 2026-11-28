@@ -36,7 +36,7 @@ That post steps through derivations and the basics of correlation math but in my
 
 We actually have a calculator in the app but you need to supply the inputs.
 
-[![](images/a4b7960271450e26.png)](https://substackcdn.com/image/fetch/$s_!uCt6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F260b849b-257b-443d-913e-53c460dfdf2f_400x346.png)
+[![](images/a4b7960271450e26.png)](images/1fd5fe56731035c2.png)
 
 However I realized with Excel’s built-in *=stockhistory* I could not only get the inputs, but easily plot time series and scatterplots to understand the shape of the “idio” risk and variation in the beta over time.
 
@@ -56,11 +56,11 @@ The spreadsheet link below has 2 bonus items not shown in the video:
 
 1) A widget for spitting out the hedge ratio not just running data
 
-[![](images/cb76e2c1cbc2d029.png)](https://substackcdn.com/image/fetch/$s_!w1sx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feaafa034-878c-4bda-af98-da02bcad2f6c_298x255.png)
+[![](images/cb76e2c1cbc2d029.png)](images/aa1e7f9ae65dd82b.png)
 
 2) A little position radar template on a separate tab to keep your gameplan organized
 
-[![](images/62cfc4ee3c44b8c1.png)](https://substackcdn.com/image/fetch/$s_!TYPl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ec0c0f8-3551-49f7-81a4-ae965b33c311_1722x1038.png)
+[![](images/62cfc4ee3c44b8c1.png)](images/a08caa70ebf84f45.png)
 
 ---
 
@@ -87,7 +87,7 @@ It’s view only but you can save a copy for yourself and do what you like from 
 1. When you click the link it the link will open in your browser.
 2. *Download a Copy*. (see pic)
 
-[![](images/5f98ec7aaaac9a1e.png)](https://substackcdn.com/image/fetch/$s_!LbJG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5d532176-fbdb-44b0-bdb3-7e0cf7ef04e4_715x453.png)
+[![](images/5f98ec7aaaac9a1e.png)](images/6b0bea262cebf579.png)
 
 Enjoy:
 

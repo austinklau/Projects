@@ -89,7 +89,7 @@ Yinh was blown away at how Zak was so calm and methodical breaking down Max’s 
 
 Yinh captured the moment when cooler heads prevailed:
 
-[![](images/bedefd37c2fd8c53.jpeg)](https://substackcdn.com/image/fetch/$s_!l8XR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42ebdac1-4cb3-4752-b5e5-8496c7124d56_373x680.jpeg)
+[![](images/bedefd37c2fd8c53.jpeg)](images/2e83b8ce9a293417.jpeg)
 
 ---
 
@@ -140,11 +140,11 @@ All this financial, umm, innovation does get a little chuckle from me (levered e
 
 The chuckle:
 
-[![](images/86854144d0a26de5.png)](https://substackcdn.com/image/fetch/$s_!_86e!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5feae499-ef04-4c07-ac01-8b0290bbc897_462x319.png)
+[![](images/86854144d0a26de5.png)](images/8f6e216774e2496d.png)
 
 I’m not the only wiseguy feeling this way. This wiserobot is less lazy than me in its skepticism:
 
-[![](images/b19cdd5822cf8708.png)](https://substackcdn.com/image/fetch/$s_!GcvJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F007c6367-07c7-48f4-9a8d-887177d0869f_455x488.png)
+[![](images/b19cdd5822cf8708.png)](images/b2118c52d07be75b.png)
 
 The thread [continues](https://x.com/therobotjames/status/1840584238489628672)…
 
@@ -237,7 +237,7 @@ But be aware…”diversification always means having to say you’re sorry” s
 
 And sometimes almost everything loses. This was Wednesday. Eww.
 
-[![](images/9350eb105106a0ff.png)](https://substackcdn.com/image/fetch/$s_!a3hU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04aa070c-6cc9-4caf-88f3-5bbe4ca589b2_554x674.png)
+[![](images/9350eb105106a0ff.png)](images/7eb2678ecb5f605c.png)
 
 Stay Groovy
 

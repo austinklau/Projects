@@ -100,7 +100,7 @@ If a market-maker and specialist disagreed, they could trade with each other. If
 
 It is hard to find a picture of what this looks like on the web, I had to dig this up from the AMEX Alumni Group on Facebook.
 
-[![](images/3f2792e72d80d5b9.png)](https://substackcdn.com/image/fetch/$s_!Nt20!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7647265b-5e8f-4f62-a01a-a4e3a0aa02ff_676x538.png)
+[![](images/3f2792e72d80d5b9.png)](images/cbdbe7eb572b760a.png)
 
 Floor brokers would receive orders from trading desks and investment funds, walk over to the post, and either request a quote or expose their bid/offer. If they announced a bid or offer, this is now legally public information. It was not public before it was vocalized. Similarly, an electronic order is not public until it routes to the exchange and is represented on the order book. A specialist had a waterfall view of the orders arriving and had to represent it to the crowd so that the market-makers, the specialist, and any broker in the crowd had an opportunity to fill it inside the NBBO. If they chose not to, the order if it could, would be matched with any customer bid or offers resting on the order book. At those prices, the resting customer orders had priority over market-makers but any imbalance could be filled by the traders, routed to another exchange, or if there was no marketable opposing order, it is left to rest unfilled, assuming it had a limit. Market orders, of course, always find a price.
 

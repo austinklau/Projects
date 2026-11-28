@@ -48,7 +48,7 @@ in australia, if you're serious about getting the job done effectively and effic
 
 "i'm not here to f\*\*\* spiders"
 
-[![](images/bc165f8b1e99a105.png)](https://substackcdn.com/image/fetch/$s_!1RUp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0849400b-a944-4f3c-96d7-01893fb68e6b_480x338.png)
+[![](images/bc165f8b1e99a105.png)](images/fcce2245e9964f29.png)
 
 many traders act like they are, indeed, here to f\*\*\* spiders.
 
@@ -84,7 +84,7 @@ it's a lousy business case. i wouldn't lend you money to do that.
 
 throwing features into a machine learning algorithm and hoping it can figure out when to buy and sell is a similarly lousy business case.
 
-[![](images/6d4792a5cfd0341c.png)](https://substackcdn.com/image/fetch/$s_!0goh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F79530838-498f-4842-942f-c10e9d7e5158_371x439.png)
+[![](images/6d4792a5cfd0341c.png)](images/c8e7dbc15eac392e.png)
 
 there's no reason to think that would work. why would you expect to get paid for that?
 
@@ -164,7 +164,7 @@ This was exploited by:
 * trend-following
 * securitization of commodity futures into wealth management products (ultimately killing it in the mid 00s)
 
-[![](images/8e2cd5ea79939308.png)](https://substackcdn.com/image/fetch/$s_!n4BS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6cba5d3e-68cb-40c9-91a0-690c0a0303e0_611x467.png)
+[![](images/8e2cd5ea79939308.png)](images/a57b1526386d10a1.png)
 
 ...
 
@@ -184,7 +184,7 @@ the fomo demand for leveraged long exposure to crypto is enormous.
 
 massive demand from relatively price-insensitive bullish traders has resulted in BTC futures trading far above the spot price. (As high as 40% annualized, on some venues, back when i wrote this in 2022)
 
-[![](images/330b43f8946da0da.jpeg)](https://substackcdn.com/image/fetch/$s_!M5J5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98c96b7c-98f6-445f-a3ef-ec1baca79611_1200x670.jpeg)
+[![](images/330b43f8946da0da.jpeg)](images/6193ed85bc8d379a.jpeg)
 
 this is the opposite situation to commodity futures in the 1980s.
 
@@ -206,7 +206,7 @@ a classic "stonkingly obvious" high probability edge that nearly everyone should
 
 assets that are sensitive to certain risks are unattractive compared to those that are not.
 
-[![](images/8fe22d83dde64676.png)](https://substackcdn.com/image/fetch/$s_!JngS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eea135-e499-4041-82fb-e0ef8d677381_1200x604.png)
+[![](images/8fe22d83dde64676.png)](images/0d42e9a2d71b944e.png)
 
 this means simply being the person prepared to "hold" these assets is a useful service.
 

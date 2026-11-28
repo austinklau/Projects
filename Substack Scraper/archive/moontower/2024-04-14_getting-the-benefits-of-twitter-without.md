@@ -93,7 +93,7 @@ I didn’t pile on so much as try to point out some of the subtleties that were 
 
 [I try to be nice](https://moontowermeta.com/my-simple-rules-for-social-media/) on the internet but Tina and several of the attacked are friends so the need to subtweet the clown got the better of me. I chose the GI Joe “learning is half the battle” PSA format which ties back to using Twitter to improve without the side effects:
 
-[![](images/216ad6d3fe054d7f.jpeg)](https://substackcdn.com/image/fetch/$s_!fT2X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6996e44f-aef1-4b7c-9fc6-43a576f16f93_2000x2613.jpeg)
+[![](images/216ad6d3fe054d7f.jpeg)](images/b34437a184ba5931.jpeg)
 
 ---
 

@@ -157,19 +157,19 @@ I sent them some inspiration pics/ideas. Their artist sent me back a pencil sket
 
 I got the pedal last week in this lovely box:
 
-[![](images/e940cb652c081343.png)](https://substackcdn.com/image/fetch/$s_!Ggvv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F34a70ad3-fc61-404b-8d1e-9d346dc6c47c_493x316.png)
+[![](images/e940cb652c081343.png)](images/8fb6e72ce12b0d35.png)
 
 The contents of the box was a mean little mass of circuits known as a Fat Fuzz Factory. It’s a versatile Fuzz pedal that you can hear in Jack White or Matt Bellamy’s sound (Bellamy actually has one built into the body of some of his guitars. You can hear it on the intro to *Plug In Baby.* Technically he has a regular Fuzz Factory but the “Fat” ones are newer ones that include the old circuits as well as settings for bass.)
 
-[![](images/fce5ea92bcf1b697.png)](https://substackcdn.com/image/fetch/$s_!WaK8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa7a45ce-9166-4014-b1f6-5b230d5297d6_586x351.png)
+[![](images/fce5ea92bcf1b697.png)](images/5563a9b51f55d0d3.png)
 
-[![](images/aa750ef5e919c61d.png)](https://substackcdn.com/image/fetch/$s_!55Gh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb38740f9-c33a-43a1-9265-f2415071a637_555x640.png)
+[![](images/aa750ef5e919c61d.png)](images/74c4e581ca7d997b.png)
 
 One of one…I dig it:
 
-[![](images/dfecdc4912fae56d.png)](https://substackcdn.com/image/fetch/$s_!xYdR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a088b3d-ce0d-4222-a399-d080fe90ff5a_690x415.png)
+[![](images/dfecdc4912fae56d.png)](images/9dfc76884b9af22d.png)
 
-[![](images/befaaf5183de6c01.jpeg)](https://substackcdn.com/image/fetch/$s_!1H0t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2d4bc7b-0984-41d1-a1b5-ec3d1036366f_4080x3072.jpeg)
+[![](images/befaaf5183de6c01.jpeg)](images/91d2f642f9f0deea.jpeg)
 
 Stay groovy
 

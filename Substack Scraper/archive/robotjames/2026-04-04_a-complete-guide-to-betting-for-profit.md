@@ -531,7 +531,7 @@ this lets us see when and how we are wrong.
 
 and tells us what we need to improve.
 
-[![](images/7fd60eca753a44b3.png)](https://substackcdn.com/image/fetch/$s_!0DAJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b092c5e-b651-44a1-b47a-adae8cde4f9c_800x521.png)
+[![](images/7fd60eca753a44b3.png)](images/28c582643f7d9676.png)
 
 we’ll investigate this from lots of different directions, and produce a gameplan for improving the model, **prioritizing the easiest things that will make a big difference.**
 
@@ -571,7 +571,7 @@ so each point answers:
 
 > *“in matches like this, what did the model think, what did the market think, and what actually happened?”*
 
-[![](images/7fd60eca753a44b3.png)](https://substackcdn.com/image/fetch/$s_!0DAJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b092c5e-b651-44a1-b47a-adae8cde4f9c_800x521.png)
+[![](images/7fd60eca753a44b3.png)](images/28c582643f7d9676.png)
 
 the market (green line) matches reality (blue line) much better than our model (orange line.)
 
@@ -599,7 +599,7 @@ we clearly need to increase the dispersion (spread) of our predictions, either b
 
 next we do the same thing but, instead of grouping by edge, we group by the goal differential we are predicting.
 
-[![](images/8b4d56ca7fec0804.png)](https://substackcdn.com/image/fetch/$s_!zFUN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13bce155-f445-4ee5-9b56-26ac24970409_1017x596.png)
+[![](images/8b4d56ca7fec0804.png)](images/77ef44edc198b162.png)
 
 again we see the market closer to reality, especially on the left hand side.
 
@@ -626,7 +626,7 @@ then we plot:
 * the model’s (or market’s) expected total goals on the x-axis
 * the actual or implied goals on the y-axis.
 
-[![](images/3d2ab2521ed24d80.png)](https://substackcdn.com/image/fetch/$s_!r9wO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f7bf0b4-f121-4fbf-b2d1-3337d7491d50_994x598.png)
+[![](images/3d2ab2521ed24d80.png)](images/453ca09c5cd15564.png)
 
 again, the market fits reality much better than our model.
 
@@ -651,7 +651,7 @@ and plot:
 * model draw probability on the x-axis
 * the observed rate of draws, or model or market probability on the y-axis
 
-[![](images/d585979e30379465.png)](https://substackcdn.com/image/fetch/$s_!YPgr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0dd9bfdc-b7bd-4f44-8569-0ee49cfcd601_1020x581.png)
+[![](images/d585979e30379465.png)](images/a70a899e0fa63220.png)
 
 generally we see that draws are noisy.
 

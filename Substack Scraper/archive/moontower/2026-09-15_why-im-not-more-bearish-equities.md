@@ -23,7 +23,7 @@ Friends,
 
 I’ll start with updating some broad market observations I laid out in March and then square that with what option surfaces are telling us in the context of the Fed meeting and beyond. The Fed meeting is a highly skewed event with a 25 bp hike more than about 90% priced in.
 
-[![](images/36861e5c38182e2f.png)](https://substackcdn.com/image/fetch/$s_!pzi_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7c937f69-e145-4a60-9b45-925a40c16cd7_1717x892.png)
+[![](images/36861e5c38182e2f.png)](images/011aa5eb59ec3e12.png)
 
 The probability of Fed target rate between 3.75% and 4% has shot from 35% to 90% in under 3 weeks
 
@@ -57,7 +57,7 @@ First, the updated numbers.
 
 *Market quotes below are September 14 intraday observations, taken at different times. The equity calculations use the same snapshot as the charts.*
 
-[![](images/8ad5f6ed90e22c34.png)](https://substackcdn.com/image/fetch/$s_!3aPS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8d92ca8-1f29-4abf-be05-3d9f1838c8c2_1666x944.png)
+[![](images/8ad5f6ed90e22c34.png)](images/0faadf229f14e26c.png)
 
 WTI oil is up 18.5% since the March post (March price from 3/27/26)
 
@@ -100,15 +100,15 @@ How close are we to earning that much?
 
 The first-half figures total approximately **$181 per share**, up **39%** from the same quarters in 2025. Second-half estimates total approximately **$183**. The forecast calls for roughly maintaining the first-half earnings level through the rest of 2026, which represents **26% growth** over the second half of 2025. Historically high, but a slower pace vs the first half’s increase over the same period a year earlier.
 
-[![](images/d0798b27b7bb7867.png)](https://substackcdn.com/image/fetch/$s_!6iaQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d6f56e2-b026-43c2-8fd9-b81b0e989ac1_1672x941.png)
+[![](images/d0798b27b7bb7867.png)](images/2ef0ddd7a847fe56.png)
 
 For the full calendar years, consensus is **$362 in 2026 and $417 in 2027**. That’s another **15% growth** after this year’s expected **32% increase**. Together, those forecasts take annual earnings from $275 in 2025 to $417 in 2027—**52% growth in two years**. These figures come from the same FactSet earnings series.
 
-[![](images/731d3c5885a252b5.png)](https://substackcdn.com/image/fetch/$s_!RvJR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fead793aa-f681-4244-89a8-1d5455e8f00c_2400x1350.png)
+[![](images/731d3c5885a252b5.png)](images/03cc1ff8ef393460.png)
 
 Back to the valuation. The calendar-2027 estimate already gets us almost exactly to our $417 target and assumes EPS growth of 15%, much more reasonable compared to historical changes and far slower growth than 2026 experienced.
 
-[![](images/125efbe0ff397f30.png)](https://substackcdn.com/image/fetch/$s_!-8WQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1247a3a0-6eb9-4476-a5b6-88bf165aa251_1672x941.png)
+[![](images/125efbe0ff397f30.png)](images/e9261c571a302be5.png)
 
 Despite the rise in yields and inflation, consensus equity pricing offers an earnings path that supports approximately the original 50 bp spread benchmark. It requires delivering the rest of 2026 plus “only” 15% subsequent growth next year.
 

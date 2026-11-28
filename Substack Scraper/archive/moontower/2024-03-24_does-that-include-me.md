@@ -117,7 +117,7 @@ Here’s another free resource I found for the codex that aspiring quants might 
 
 50 pages of nerdom
 
-[![](images/834309f2b5e5fca0.png)](https://substackcdn.com/image/fetch/$s_!B303!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb06b1c05-a7dc-4164-9916-5916a7a06153_644x682.png)
+[![](images/834309f2b5e5fca0.png)](images/357fda6ba37d8134.png)
 
 ---
 
@@ -125,7 +125,7 @@ Here’s another free resource I found for the codex that aspiring quants might 
 
 We took the boys and ourselves to the Warriors/Pacers game Friday night at Chase.
 
-[![](images/75396c8d0e35c3eb.jpeg)](https://substackcdn.com/image/fetch/$s_!ywF0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F74f3ab5a-1c77-443b-82ad-fed9d9a49914_1600x1200.jpeg)
+[![](images/75396c8d0e35c3eb.jpeg)](images/eaea25d82ef583f1.jpeg)
 
 I got the tickets for face value from a friend. We didn’t pay for parking (my friend game me a nice tip that just requires a 14-minute walk). We didn’t buy gear or booze but we did get food.
 

@@ -83,7 +83,7 @@ In Monday’s bulletin, CBOE’s Mandy Xu wrote:
 
 I made a watchlist for the names last week.
 
-[![](images/9f3974edbcd68a12.png)](https://substackcdn.com/image/fetch/$s_!rgh1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3c260dff-ce62-40cf-942e-bf93a1d97732_1801x972.png)
+[![](images/9f3974edbcd68a12.png)](images/975d7334a8f9fce2.png)
 
 **Exercise**
 

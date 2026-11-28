@@ -22,7 +22,7 @@ First, perplexity.ai provides not only a decent start. In fact point #5 is quite
 
 The trading implication, point #6, is somewhere in between *incomplete* if you know what you’re talking about to *dangerous* if you are a novice reader. I’ll address later in the post.
 
-[![](images/adc1b998202205f4.png)](https://substackcdn.com/image/fetch/$s_!Ce3-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F55331a6b-abfa-428d-aebb-f2d07cc65b01_609x670.png)
+[![](images/adc1b998202205f4.png)](images/553706e1ce7544e7.png)
 
 Perplexity does admirably but it doesn’t get to the core.
 
@@ -218,7 +218,7 @@ The blended model says time passes at 2/3 the rate of the calendar day model.
 
 ### Bringing it altogether in an illustration
 
-[![](images/feca805986dd96a3.png)](https://substackcdn.com/image/fetch/$s_!Feba!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F781b386a-aca7-4dfb-9452-4f734f73d82f_2161x858.png)
+[![](images/feca805986dd96a3.png)](images/253cdf9248080943.png)
 
 The percent of theta added back is in the ballpark of 1/3 depending on DTE but if you look at the error in vol points, it’s quite small (10% of 10 cents theta is a penny…for an option with 8 cents of vega this is .12 of a vol point).
 

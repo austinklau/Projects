@@ -29,7 +29,7 @@ Friends,
 
 Earlier this summer, while still in the midst of reading, I recommended this book:
 
-[![](images/d3ffe3ece31a44ff.jpeg)](https://substackcdn.com/image/fetch/$s_!jol9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F18c85135-8be6-4008-aece-412f89e4a01c_860x1530.jpeg)
+[![](images/d3ffe3ece31a44ff.jpeg)](images/3f7694a85d2de16b.jpeg)
 
 I wrote:
 
@@ -53,7 +53,7 @@ It’s not a spoiler to say that the story is all a set-up for a showdown with a
 
 I’ll leave things a tad vague as I don’t want to ruin anything, but this book’s mark of greatness is that you are left to tangle with a particular instance of the Witch illusion.
 
-[![](images/dc09367b8ae94d81.gif)](https://substackcdn.com/image/fetch/$s_!4wZ4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c661855-dee1-4b4a-aa5d-d956fbd955e3_265x300.gif)
+[![](images/dc09367b8ae94d81.gif)](images/bb56e575b2869acd.gif)
 
 You might never unsee the possibility that free-thinking and excellence might be exclusionary of all else.
 
@@ -87,7 +87,7 @@ You’re welcome to read that article but the Matt Levine post *[Bilateral Goat 
 
 Excerpt of note:
 
-[![](images/b3390635777407a0.png)](https://substackcdn.com/image/fetch/$s_!_bx9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a39293b-e259-4cdd-b7a8-20118da6272f_549x1068.png)
+[![](images/b3390635777407a0.png)](images/4da119bf19990372.png)
 
 #### Trading vs Gambling
 
@@ -109,11 +109,11 @@ Well, dust off the discussion.
 
 10-year bond yields are near 20-year highs.
 
-[![](images/59f60c5c783403f7.png)](https://substackcdn.com/image/fetch/$s_!VZRZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F07c20372-c108-4af5-9fc7-bca0ab966545_1180x718.png)
+[![](images/59f60c5c783403f7.png)](images/32bfb4dedec940ac.png)
 
 but also…TIPs breakevens are on the skinny side of their 5-year range, meaning the TIPs yield is relatively attractive versus the nominal bond yield. If that’s confusing, just imagine they both had the same yield (ie the breakeven inflation were 0)…in that case you’d definitely prefer the TIPs.
 
-[![](images/b12d68c4b049b206.png)](https://substackcdn.com/image/fetch/$s_!0-2W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8bc75da1-1ffa-40b9-a707-cbf8490b507b_1606x655.png)
+[![](images/b12d68c4b049b206.png)](images/9bb2728a461775b4.png)
 
 Here’s Nick’s post from a few weeks ago regarding the 30-year:
 
@@ -125,7 +125,7 @@ I focus on the 10-year because my bias is that the term premium for the 30-year 
 
 And this is Elm Wealth’s most recent model [update](https://elmwealth.com/capital-market-assumptions/):
 
-[![](images/3b0247236771dd9b.png)](https://substackcdn.com/image/fetch/$s_!K3Rj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6f1de29-f7bb-40ba-9fea-f7e3963d6073_1032x382.png)
+[![](images/3b0247236771dd9b.png)](images/3a758b4b71104954.png)
 
 I have my eye on more TIPs for my IRA. I know it’s boring stuff. If you want more excitement, remember all the collar stuff I published this week. The high rates improve the collar risk-reward profiles.
 
@@ -181,7 +181,7 @@ The agent used something it called **Fisher’s fix** to move to a coordinate sy
 
 **4.** Recover each endpoint separately: tanh(z\_low) and tanh(z\_high)
 
-[![](images/106bcab012df3006.png)](https://substackcdn.com/image/fetch/$s_!W1J4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51e44c1a-2d6f-40b3-ad8b-03938b06c602_810x438.png)
+[![](images/106bcab012df3006.png)](images/599623fcdf766984.png)
 
 **Broadly educational bits to notice**
 

@@ -47,7 +47,7 @@ I hate to have a message that aligns with grindset merchants but I do think itâ€
 
 A similar energy:
 
-[![](images/22ec831d007bdea2.png)](https://substackcdn.com/image/fetch/$s_!0j4H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a76dd53-9ea3-421d-b8cf-936750352418_745x613.png)
+[![](images/22ec831d007bdea2.png)](images/725fa0b76438e907.png)
 
 https://x.com/nabeelqu/status/1897091269291373005
 

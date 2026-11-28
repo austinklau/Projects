@@ -31,11 +31,11 @@ Her little bro Jeff was like my own little bro and now he’s living a nightmare
 
 I went to Twitter and found that the follower community there is amazingly generous and I promised to put this in the letter as well. There’s no pressure. Even an equivalent gesture to a cup of coffee multiplied by the number of readers is an enormous help:
 
-[![](images/57e4f72a82f6952f.png)](https://substackcdn.com/image/fetch/$s_!7M50!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ed15c70-a627-4db2-b1a5-8e4c8db8bd06_1044x861.png)
+[![](images/57e4f72a82f6952f.png)](images/1387f091d34f106b.png)
 
 My friend Jamie is a nurse and the best equipped in the family to coordinate care. She’s applied to multiple foundations for help and this is the [GoFundMe](https://www.gofundme.com/f/support-rachels-battle-against-leukemia?attribution_id=sl:9c865ddf-c8aa-426a-bc85-bc4b09b3841f&utm_campaign=pd_ss_icons&utm_content=amp13_c-amp14_c&utm_medium=customer&utm_source=copy_link):
 
-[![](images/b50a4744b052376f.png)](https://substackcdn.com/image/fetch/$s_!VxkU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F44613b41-9b19-4c6b-bf22-1c51d41cd8bf_1477x765.png)
+[![](images/b50a4744b052376f.png)](images/c60c95c43765f4e8.png)
 
 *On March 19, just 8 days before her 10th birthday, Rachel was admitted to Children's Hospital of Philadelphia and diagnosed with Acute Myeloid Leukemia. **She is currently on a ventilator in the ICU at CHOP, and will be admitted for at least the next 5 months for an intensive regimen of daily chemotherapy.** Jeff and Sam have been left reeling as their entire lives were upended, and the road ahead is going to be the hardest of their lives, both emotionally and financially. They are struggling to do the impossible: spend every minute by Rachel's bedside while still being present as a support system for Rebecca. The medical bills are already racking up and there is no end in sight. Any help during this heartbreaking ordeal would be incredibly appreciated and certainly utilized, and we would be beyond grateful if this page could be shared as widely as possible. Please send love and prayers for our sweet girl as she fights the hardest battle of her life.*
 

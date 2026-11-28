@@ -72,7 +72,7 @@ As tech zooms forward, do social norms loop back to prehistory?
 
 I made this joke a couple weeks ago. Except for it wasn’t a joke. I really multiplied 25x35 this way while sitting at my desk.
 
-[![](images/060af647e573ad26.png)](https://substackcdn.com/image/fetch/$s_!pXmt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F89de7ac4-2fe2-4649-b85c-1bd8cd815908_685x298.png)
+[![](images/060af647e573ad26.png)](images/7988c6ff1a82f245.png)
 
 To spell out the link to investing math:
 
@@ -198,7 +198,7 @@ Finally I published this tool on the website to estimate slippage:
 
 **📱***[Square Root Impact Calculator](https://www.moontower.ai/tools-and-games/sqrt-impact-calculator)*
 
-[![](images/dfd6187a690ab7f8.png)](https://substackcdn.com/image/fetch/$s_!JIaB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14aeaafc-7570-4cd8-a772-ed41884ee50d_979x904.png)
+[![](images/dfd6187a690ab7f8.png)](images/8e28caecacdf11ef.png)
 
 #### This Week In The Options Trench
 

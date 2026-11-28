@@ -17,7 +17,7 @@ wordcount: 981
 
 Friends,
 
-[![](images/d5587a3f08681117.png)](https://substackcdn.com/image/fetch/$s_!8D3J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41e53333-f3d1-41f9-ba06-5e21438d4b6a_2214x693.png)
+[![](images/d5587a3f08681117.png)](images/73b8faa5af9dad90.png)
 
 moontower cockpit
 
@@ -51,7 +51,7 @@ We’ll talk about the cockpit view briefly before using it to describe Q3.
     
   I bought oil and sold stocks back on 9/11/24 when it seemed like a nice rebalance entry. I was wrong on the oil vol sale, but right on direction…I synthetically sold puts in oil vs selling railroad shares (CP)…see *[commodity kamikaze](https://moontower.substack.com/p/commodity-kamikaze)*
 
-[![](images/99e714b41a122d41.png)](https://substackcdn.com/image/fetch/$s_!kM0g!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2af26eb-dea7-4719-a766-91f48070521d_2400x1240.png)
+[![](images/99e714b41a122d41.png)](images/133f8227ea46c6c3.png)
 
 * Short vol did well last week (see lagged VRP) in US index and sector index. It got WRECKED in China ETFs with weekly return Z-scores greater than 3 standard deviations (Return Z-Score column).
 * Quarterly returns in SPY and IWM were close to 1 standard deviation (return / implied vol from 3 months ago). QQQ flattish as gains in TSLA, AAPL, META were washed by flat or losing results in semis, MSFT, AMZN.
@@ -74,7 +74,7 @@ I threw [this](https://x.com/KrisAbdelmessih/thread/1841155406300921965) on Twit
 
 *But notice what's uncomfortable...*
 
-[![Image](images/3f0103bc740b3f08.png "Image")](https://substackcdn.com/image/fetch/$s_!XZ47!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec0f1a0a-d96a-4f79-966c-e908b7b84cf3_680x536.png)
+[![Image](images/3f0103bc740b3f08.png "Image")](images/1b893b5f6215a97b.png)
 
 *GLD is up nearly 5% since then (as of 9/30)*
 
@@ -88,7 +88,7 @@ A 1-minute video:
 
 Lots of fields:
 
-[![Click Insert Data to View a List](images/cc67b149b84f34fb.png "Click Insert Data to View a List")](https://substackcdn.com/image/fetch/$s_!2Ckg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde381dc0-3ca4-45fc-9e99-d48e9e6c993f_523x624.png)
+[![Click Insert Data to View a List](images/cc67b149b84f34fb.png "Click Insert Data to View a List")](images/c4083922cb8834b9.png)
 
 [via Howtogeek.com](https://www.howtogeek.com/703580/how-to-use-the-built-in-stocks-feature-in-microsoft-excel/)
 

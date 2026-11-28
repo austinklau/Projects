@@ -25,7 +25,7 @@ My love of the movie is not just nostalgia, but the myth. The struggle Superman 
 
 Superman’s response is profoundly human. He rationalizes his step-father’s words, “you must be here for a reason”, to mean “I should save Lois”. A goal that’s hard to argue against as bad, yet conveniently flatters Superman’s romantic self-interest.
 
-[![](images/e0d12c9158048643.jpeg)](https://substackcdn.com/image/fetch/$s_!_IE1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5cb693be-6fa9-4af3-87c7-fba6b8f5b470_1920x800.jpeg)
+[![](images/e0d12c9158048643.jpeg)](images/a752c0086b485fb1.jpeg)
 
 He’s not a god.
 
@@ -39,7 +39,7 @@ The imbalance is breathtaking.
 
 The feat of imagination required to subdue Superman with kryptonite, hijack 2 warheads, one as a backup plan to distract Superman in New Jersey, and the other to send CA into the Pacific by triggering the mother of earthquakes along the San Andreas Fault…so Luthor’s central valley land purchases would become valuable resorts on the new waterfront “Costa del Lex”. Really. This is the long game.
 
-[![r/MovieDetails - a collage of Valerie Perrine standing in front of a map](images/1c4add6bde6ec345.jpeg "r/MovieDetails - a collage of Valerie Perrine standing in front of a map")](https://substackcdn.com/image/fetch/$s_!74ID!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F737af687-3915-4a2e-a13d-792adb9d67d2_640x731.jpeg)
+[![r/MovieDetails - a collage of Valerie Perrine standing in front of a map](images/1c4add6bde6ec345.jpeg "r/MovieDetails - a collage of Valerie Perrine standing in front of a map")](images/a184f9539e6f970f.jpeg)
 
 I mean are you even a supervillain if you don’t have a resort named after your gal’s boobs (screencaps via Reddit)
 
@@ -71,7 +71,7 @@ The silver lining: doing math at breakfast before school. We talked about the Ri
 
 This pic is from a [tweet](https://x.com/AdamRackis/status/1971587635887145410) saying, “Honestly some of the best life advice I’ve ever heard.”
 
-[![Image](images/2d49eb6aa15cd1ca.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!UZzc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff68d1e7-3941-432c-ba9b-7d8e6ce9b5e4_1536x2048.jpeg)
+[![Image](images/2d49eb6aa15cd1ca.jpeg "Image")](images/70c4c63ba6ca78ea.jpeg)
 
 I’ll stop short of ranking life advice, but this one was timely because it was a not-so-subtle lesson in what I was trying to teach my 4th grader.
 
@@ -173,7 +173,7 @@ It’s been 76 biz days since June 9th or .30 of a 251-day year.
 
 For a 100 vol name, 1 standard deviation is 100%\*√.30 = 54% so the move is well within the range one might expect given its vol.
 
-[![TradingView chart](images/760cf9a305307fd8.png "TradingView chart")](https://substackcdn.com/image/fetch/$s_!XzFH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1be4d40-71de-4f07-8fd2-77a7c5ced723_986x726.png)
+[![TradingView chart](images/760cf9a305307fd8.png "TradingView chart")](images/19e23102d789e5be.png)
 
 Created with [TradingView](https://tradingview.com)
 

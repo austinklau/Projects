@@ -85,7 +85,7 @@ Let’s harp on this “merit cannot exist independent of price” idea. We’ll
 
 The griftiness of insurance sales as a function of complexity is an inverted U curve. Term insurance is not complex, it’s highly competitive and low margin. Private placements, [which I’ve written about](https://moontowermeta.com/using-insurance-for-tax-free-investment-growth/), are sold to very wealthy people who likely have a CFO-type managing their money. It’s the [midwit crowd](https://philo.substack.com/p/the-midwit-trap) from all ends of the income spectrum that express their snowflake exceptionalism in exactly the wrong place and end up paying for their agents’ kids’ private school tuition.
 
-[![](images/c3f5c06a27500eee.png)](https://substackcdn.com/image/fetch/$s_!CYoX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9671785-1f52-4f00-a46b-c0d77a019a91_656x355.png)
+[![](images/c3f5c06a27500eee.png)](images/8fbaddac73965eed.png)
 
 Many insurance products are complex and seriously difficult to understand — every now and then I’ll take a hard look at one and just think, “they expect the average person to comprehend what’s actually going on inside this black box?!” And of course, the answer is “no”. That’s actually the point.
 
@@ -103,7 +103,7 @@ And one more related bit — an option manager I know is friends with a fund man
 
 A final aside on the usefulness of option thinking…in *[Option Theory As A Pillar Of Decision-Making](https://moontowermeta.com/option-theory-as-a-pillar-of-decision-making/)*, I include this:
 
-[![](images/247daec44a2b5a84.png)](https://substackcdn.com/image/fetch/$s_!Khaz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69721ca3-007b-4afa-8827-1826efce475e_498x575.png)
+[![](images/247daec44a2b5a84.png)](images/154bf1c7336ae024.png)
 
 **Getting to The Price**
 

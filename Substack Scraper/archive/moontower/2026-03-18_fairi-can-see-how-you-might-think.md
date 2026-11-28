@@ -27,7 +27,7 @@ You can see the math visually if you arrange, say, A to J in a 10x10 matrix.
 
 There are 100 boxes, but the 10 “on the diagonal” are the same, and of the remaining 90 boxes, only 45 are unique (since the correlation of A to B is the same as B to A).
 
-[![](images/a1c3182afd99bbab.png)](https://substackcdn.com/image/fetch/$s_!C3Kt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd43bddd5-019e-47e6-aabd-eb658811acc4_772x336.png)
+[![](images/a1c3182afd99bbab.png)](images/3709e6eb462082a3.png)
 
 12x12
 
@@ -57,7 +57,7 @@ Anyway, I told Claude that the rebalance factor for a levered ETF is x²-x where
 
 I asked if there was a conceptual throughline between these algebras taking the form of x²±x and it said things:
 
-[![](images/1a4d4c53d7285b41.png)](https://substackcdn.com/image/fetch/$s_!vBxg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2535eb8d-dd54-420d-b2bd-cfbc6741531a_958x465.png)
+[![](images/1a4d4c53d7285b41.png)](images/2b5d9efe7a3d61de.png)
 
 Then I said things:
 

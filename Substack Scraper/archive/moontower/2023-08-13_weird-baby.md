@@ -143,15 +143,15 @@ Finally, my internet friend Andrew is an independent trader who came out of the 
 
 We had a pair of 15-year-old Japanese exchange students stay with us this past week. Our kids have new older brothers — this crew loved each other. Play is a universal language.
 
-[![](images/bc4cf034d2e6b757.png)](https://substackcdn.com/image/fetch/$s_!k1-k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a34f0f1-fcc7-4100-9b78-562ea8a18f2b_1721x1042.png)
+[![](images/bc4cf034d2e6b757.png)](images/6e69b9b5ddf66107.png)
 
-[![](images/19487734f1206e5d.jpeg)](https://substackcdn.com/image/fetch/$s_!M-UV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F740a3246-c75a-4164-aba0-d548a0504ed6_828x685.jpeg)
+[![](images/19487734f1206e5d.jpeg)](images/91a6260b58f3cdb0.jpeg)
 
-[![](images/1bd8425c5dd5f0ba.jpeg)](https://substackcdn.com/image/fetch/$s_!Toxp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F235d7152-9ff9-4a2b-b8ca-7119285b7427_2048x1536.jpeg)
+[![](images/1bd8425c5dd5f0ba.jpeg)](images/8342ac46dd18f9bb.jpeg)
 
-[![](images/4753908a1f6d36b3.jpeg)](https://substackcdn.com/image/fetch/$s_!pbBX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec340d0a-3e09-4b19-af19-6cab5096a5b9_908x1024.jpeg)
+[![](images/4753908a1f6d36b3.jpeg)](images/90d17433c84cd7ea.jpeg)
 
-[![](images/0c9db37e6c1c0660.jpeg)](https://substackcdn.com/image/fetch/$s_!GeyU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9180f303-40f0-48c5-bec8-111957e93b4b_2048x1536.jpeg)
+[![](images/0c9db37e6c1c0660.jpeg)](images/31baf60e8ad7a8d4.jpeg)
 
 Stay groovy ☮️
 

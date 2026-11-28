@@ -14,6 +14,8 @@ wordcount: 633
 
 **Reminder:**
 
+**Reminder:**
+
 *I’m taking a break to have some fun family time for the next couple weeks. Paid posts will still go out.*
 
 ---
@@ -26,7 +28,7 @@ The 10-year-old is into art. Ahead of our Rome trip, he’s telling me all about
 
 This was taken years ago:
 
-[![Image](images/a60fd9ec5aee1865.png "Image")](https://substackcdn.com/image/fetch/$s_!LHOg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F131dc83a-c043-47ac-8649-da7f705acf65_864x673.png)
+[![Image](images/a60fd9ec5aee1865.png "Image")](images/c28e9bc54df58e1b.png)
 
 Juan Pablo is surprised at how mature the kid’s questions and knowledge are. We already went through that suprise. The reward he chooses for fulfilling his monthly Math Academy quotas is going to the Blick Art store in Oakland for supplies. When he talks to the clerks in the store they are stunned about how specific he is about what he’s looking for and they just look at us like “who is this guy?”
 
@@ -52,47 +54,47 @@ As I eavesdrop from the neighboring room, the detail of the conversation is awes
 
 A few pics from the week, including in-class and homework:
 
-[![](images/1b2c3b6366090136.jpeg)](https://substackcdn.com/image/fetch/$s_!fjsJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4d896d7-5d33-4156-8216-a2308cd98642_3072x4080.jpeg)
+[![](images/1b2c3b6366090136.jpeg)](images/7192d2a1dba1c6d5.jpeg)
 
 inspiration station
 
-[![](images/f8c6604514ca050f.jpeg)](https://substackcdn.com/image/fetch/$s_!vBHm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec9bf13e-6d63-4660-ade7-ecccfab22cfe_3840x5120.jpeg)
+[![](images/f8c6604514ca050f.jpeg)](images/5e5c8146077f3a6e.jpeg)
 
 class is in session
 
-[![](images/1db71b3d5ac72cf5.png)](https://substackcdn.com/image/fetch/$s_!J1vU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5fbb456f-f88d-4c5a-bc36-8b847b7d0871_864x1535.png)
+[![](images/1db71b3d5ac72cf5.png)](images/51a6c60f433f6eb7.png)
 
-[![](images/a8ced875ce32d31a.png)](https://substackcdn.com/image/fetch/$s_!h3zi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F480335ce-a1e9-46d9-ac6c-f35a4fd4ee83_863x1383.png)
+[![](images/a8ced875ce32d31a.png)](images/8b059f4b2ce7e259.png)
 
-[![](images/39632b3a80b08268.jpeg)](https://substackcdn.com/image/fetch/$s_!qKLv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24b54231-01d8-4f77-ab2a-84bb230d2779_3024x4032.jpeg)
+[![](images/39632b3a80b08268.jpeg)](images/8781ba10205a19ed.jpeg)
 
-[![](images/8cf88fa5ac9ba076.jpeg)](https://substackcdn.com/image/fetch/$s_!b-_y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F169d91c8-ca1e-4e08-b0fc-bb8d98100521_3072x4080.jpeg)
+[![](images/8cf88fa5ac9ba076.jpeg)](images/9577ce150aa85865.jpeg)
 
-[![](images/d4d048aaf1a13589.jpeg)](https://substackcdn.com/image/fetch/$s_!5Ykq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F74722e8a-b886-4562-b0c6-f4a6b9262bd9_3072x4080.jpeg)
+[![](images/d4d048aaf1a13589.jpeg)](images/2064ac9ae4a28e02.jpeg)
 
 i swear the kid doesn’t know who @pmarca is
 
-[![](images/54c9a0252aed3b2d.jpeg)](https://substackcdn.com/image/fetch/$s_!LEkT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd98ba215-1ecd-452c-8e49-42af90873302_3072x4080.jpeg)
+[![](images/54c9a0252aed3b2d.jpeg)](images/bb223327b4327647.jpeg)
 
 A few older works from the spring…
 
-[![](images/03c66f5535565cec.jpeg)](https://substackcdn.com/image/fetch/$s_!NeuE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b8cc319-4288-4c9b-8ff2-9d621df76ed4_3072x4080.jpeg)
+[![](images/03c66f5535565cec.jpeg)](images/d5701375cb8a989b.jpeg)
 
-[![](images/7e8a852750bde4d7.jpeg)](https://substackcdn.com/image/fetch/$s_!0433!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc54cc76-6838-4bdf-8405-67ba7725a30f_768x1024.jpeg)
+[![](images/7e8a852750bde4d7.jpeg)](images/b57980773a8aee04.jpeg)
 
-[![](images/9aef8f1a01eb3fdd.jpeg)](https://substackcdn.com/image/fetch/$s_!dFih!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc28a03e4-8de9-4ca9-af2f-43dd87040da2_3072x4080.jpeg)
+[![](images/9aef8f1a01eb3fdd.jpeg)](images/f7d3e8966866ba0d.jpeg)
 
-[![](images/79f5bc5b96d56548.jpeg)](https://substackcdn.com/image/fetch/$s_!lfK7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33810797-df21-4942-b569-dee26495ba02_3072x4080.jpeg)
+[![](images/79f5bc5b96d56548.jpeg)](images/911923eea07bddc9.jpeg)
 
-[![](images/b6967efdc86b5a8d.jpeg)](https://substackcdn.com/image/fetch/$s_!Zq70!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8bf5fe12-64c7-4310-b0c7-680bb0595b12_4080x3072.jpeg)
+[![](images/b6967efdc86b5a8d.jpeg)](images/395d6dbc45d274cd.jpeg)
 
-[![](images/1abcb25c7c2427d4.jpeg)](https://substackcdn.com/image/fetch/$s_!gxAb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54df37cd-4805-4c2a-99c7-623fbbfabfc0_4080x3072.jpeg)
+[![](images/1abcb25c7c2427d4.jpeg)](images/2a9aaa3037b51e27.jpeg)
 
-[![](images/3de1ffc03a30a0f5.jpeg)](https://substackcdn.com/image/fetch/$s_!mPyp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff413e7c2-5dfe-45aa-a908-278ac6449ccb_3072x4080.jpeg)
+[![](images/3de1ffc03a30a0f5.jpeg)](images/f491ae7bac80bb5b.jpeg)
 
 sushi dragon
 
-[![](images/184bb58e7a90aa26.jpeg)](https://substackcdn.com/image/fetch/$s_!_XeN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6ee8fc9-4766-495a-b088-fca43bef2e5a_3072x4080.jpeg)
+[![](images/184bb58e7a90aa26.jpeg)](images/4e66833bfa210bfd.jpeg)
 
 Stay groovy
 

@@ -61,7 +61,7 @@ I’m sorry but if you’re actually rich you don’t think of these people as r
 
 Let’s just get to the sauce already.
 
-[![](images/fba7c909fbe884fd.jpeg)](https://substackcdn.com/image/fetch/$s_!cl39!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3bd21814-f023-4059-81e7-71c669e4dcaf_665x680.jpeg)
+[![](images/fba7c909fbe884fd.jpeg)](images/80ccf06ff4d4ee32.jpeg)
 
 https://awealthofcommonsense.com/2024/10/high-earner-not-yet-rich/
 

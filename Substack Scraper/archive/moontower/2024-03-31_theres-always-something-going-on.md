@@ -75,7 +75,7 @@ Gambling culture is corralling Americans into a holding pen in preparation for t
 
 Here, I’ll glimpse you one of my cards — this is a bummer. They’ll beat you down for saying that because FREEDOM you commie. But it’s not actually freedom. It’s a monopolistic rigged game. But the devil is in the nuanced details. I’m not the messenger for that — instead browse Voulgaris’ recent timeline:
 
-[![](images/dbdc62765a5a8ccd.png)](https://substackcdn.com/image/fetch/$s_!aS0U!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6993612d-d70f-4037-9a4b-62a243b2a68b_461x506.png)
+[![](images/dbdc62765a5a8ccd.png)](images/cbe97c4eddbec641.png)
 
 https://x.com/haralabob/status/1771188734081298809?s=20
 
@@ -124,7 +124,7 @@ A few highlights:
 
 📈 We've added a few new charts to the [Pairs](https://app.moontower.ai/compare) page, thanks to a request from Euan Sinclair (thanks, Euan!). Aside from the IV scatter chart, you now also have a RV and a VRP version of that visualization. You can see a short demo [here](https://www.loom.com/share/557a797ad1ac40918edaed566131670a?sid=ca0c4dee-e426-4956-aef7-0062f6deeade).
 
-[![](images/6a23ef07c894d33f.png)](https://substackcdn.com/image/fetch/$s_!Az4E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc540cf1f-eb9f-4c8a-aee4-a156d458a76a_587x346.png)
+[![](images/6a23ef07c894d33f.png)](images/fd57cca4ef3e1ca3.png)
 
 ✨Getting ready to add more ETFs, and start adding single stocks. We'll add more ETFs in April, with single stocks (we'll start with the top 25 - 50 by market cap) coming in May.
 
@@ -132,7 +132,7 @@ And we answer a common question:
 
 ***Do you think moontower.ai is worth the investment for someone who has limited option knowledge or time?***
 
-[![](images/bfe89a34e582eb0b.png)](https://substackcdn.com/image/fetch/$s_!KILt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26d07bc1-d20b-4c37-b4a4-7a04dcbcb680_565x960.png)
+[![](images/bfe89a34e582eb0b.png)](images/ac7fbf9bbd589250.png)
 
 [link](https://resources.moontower.ai/do-you-think-moontowerai-is-worth-the-investment-for-someone-who-has-modicum-of-option-knowledge-but-limited-time)
 
@@ -142,13 +142,13 @@ And we answer a common question:
 
 I taught my 5th grader’s math class on Thursday ([lesson plan](https://notion.moontowermeta.com/ncaa-binary-trees-more)). I did a dry-run with a group of 3rd-5th graders the night before.
 
-[![](images/eb401ed4dbeeda1b.png)](https://substackcdn.com/image/fetch/$s_!qI_7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8332b37b-df60-4e33-a883-4b321bf3e7a0_586x429.png)
+[![](images/eb401ed4dbeeda1b.png)](images/8ed58ddcc5ddcaea.png)
 
 Yinh was like “baby Boiler Room” vibes. I promise I didn’t throw my car keys on the table. My favorite [comment](https://x.com/sentientETF/status/1773429067745759555?s=20): *Illegal SF Algebra Speakeasy*
 
 The following morning: [I survived!](https://x.com/KrisAbdelmessih/status/1773427792438530460?s=20)
 
-[![](images/d887688a1d3d618e.png)](https://substackcdn.com/image/fetch/$s_!M0mN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05f4b027-257c-484a-a332-cccd87a9250d_620x460.png)
+[![](images/d887688a1d3d618e.png)](images/adb277361fb63ff8.png)
 
 Look, today’s letter was admittedly dystopian. Guilty as charged. But that’s no way to start a week. And I heard there’s a void in lifehacking advice this week what with the no-alcohol guy putting out fires with the ladies and all. So I’ll step in with an antidote to the *exhaustion —> [try new morning routine] —> end up where you always* do cycle:
 

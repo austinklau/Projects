@@ -85,7 +85,7 @@ I bought the domain name on **Namecheap**, Max found gallery sites he liked that
 
 🔗[maxen-art.com](https://www.maxen-art.com/)
 
-[![](images/426393b3afa32324.png)](https://substackcdn.com/image/fetch/$s_!lWk3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb4b5f0e-40c8-4009-8821-48cfebf873c1_1051x1204.png)
+[![](images/426393b3afa32324.png)](images/a886f40e2285e96d.png)
 
 ---
 
@@ -172,11 +172,11 @@ At expiration, the stock expired at $114.87
 
 So how did it work out to buy the premium IV?
 
-[![](images/0f87731c9bd831d7.png)](https://substackcdn.com/image/fetch/$s_!2wxH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8668d0bf-5bc9-40e8-a5d1-66bc443d5b7f_1255x673.png)
+[![](images/0f87731c9bd831d7.png)](images/5f3d212880869899.png)
 
 moontower.ai
 
-[![](images/79629ca8b0067b50.png)](https://substackcdn.com/image/fetch/$s_!aKnL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b766d1a-7502-4704-b2a2-aa04de54d1bc_1249x580.png)
+[![](images/79629ca8b0067b50.png)](images/a1bc33da0ba50e85.png)
 
 moontower.ai
 
@@ -192,11 +192,11 @@ The $190 call! 58% OTM for 101% IV. Now you collect a $2.17 credit to own the ca
 
 The trade still loses, but it fares much better as the loss is *only* $1.29.
 
-[![](images/b2e7ea903eb033a6.png)](https://substackcdn.com/image/fetch/$s_!IETB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38782b4a-f4c9-4d0d-810e-8c8d1ffc4e13_1748x1976.png)
+[![](images/b2e7ea903eb033a6.png)](images/ce7d6ba903bef45c.png)
 
 It’s tempting to conclude paying a premium vol doesn’t work. But if you bought the much cheaper call and shorted the put on a hedged riskie in SPY before the war started, then you got smoked if you chose April 30th expiry (SPY bottomed the last day of Q1), recovered once the market started rallying, only to lose again as the market…continued rallying! SPY riskie:
 
-[![](images/3990a2aab61d2bbe.png)](https://substackcdn.com/image/fetch/$s_!-eOo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3103c7f9-c2ac-4a6f-b777-b898756e0607_1254x598.png)
+[![](images/3990a2aab61d2bbe.png)](images/9bb6164dd058662c.png)
 
 moonotwer.ai
 
@@ -206,7 +206,7 @@ I’ve said it repeatedly over the years in different ways, but riskies are the 
 * the stock’s closing prices stayed inside the range of $675-$700
 * the call you bought was 10.2% IV and the put you sold was 16.8% IV
 
-[![](images/36d21d7d970986fb.png)](https://substackcdn.com/image/fetch/$s_!qfaU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F15e4a7c8-604d-4cb6-b440-06d8e4b6ec13_1329x589.png)
+[![](images/36d21d7d970986fb.png)](images/772e0ae3781dfe9f.png)
 
 moontower.ai
 

@@ -34,7 +34,7 @@ They got the printer set up by Wednesday.
 
 By Thursday, Zak sold his classmate this fish for $1:
 
-[![](images/bc3ac269594abed5.jpeg)](https://substackcdn.com/image/fetch/$s_!CVD8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e9adaa7-7379-45e5-99e9-1516c873edf0_3072x4080.jpeg)
+[![](images/bc3ac269594abed5.jpeg)](images/4364530ada055f21.jpeg)
 
 next to a Milano cookie for scale
 

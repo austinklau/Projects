@@ -46,7 +46,7 @@ We don’t use volatility to price tails.
 
 *See the table mapping ATM vol relationship to the likelihood of ~10% selloff in a Black-Scholes world:*
 
-[![](images/1fc834a77e3c65b3.png)](https://substackcdn.com/image/fetch/$s_!d-df!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F526b20d8-95b8-49d7-b510-4ffba2fbbad0_725x406.png)
+[![](images/1fc834a77e3c65b3.png)](images/f625f171cbbd878e.png)
 
 *But a lesson that is far more important jumps out:*
 
@@ -64,7 +64,7 @@ I’ll walk you through the logic I used to identify, price and size a tail hedg
 
 How much do various expressions of oil drop to go back to pre-war levels:
 
-[![](images/dc6c2f17a40905ad.png)](https://substackcdn.com/image/fetch/$s_!EppG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F153494b4-d3c8-470b-836f-ea85ab16df45_2400x770.png)
+[![](images/dc6c2f17a40905ad.png)](images/18c9c92b54d548fb.png)
 
 WTI for Dec 2026 delivery spent time as a 12 -month future, 11-month future, 10-month future, and so on until now, when it has about a month til expiry.
 
@@ -72,7 +72,7 @@ Meanwhile, the continuous front-month future, which is the closest contract to s
 
 Finally, XLE, a basket of energy stocks is up the least.
 
-[![](images/86e47e521c3ca8d9.png)](https://substackcdn.com/image/fetch/$s_!Hmdc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe30458ee-c470-43dc-b0cc-f05d06240942_2348x1146.png)
+[![](images/86e47e521c3ca8d9.png)](images/eafc5fdc99637eb1.png)
 
 WTI futures Dec 2026 via IBKR
 
@@ -95,7 +95,7 @@ beta = correlation × (XLE vol ÷ USO vol) = 0.62 × (23.1% ÷ 54.3%) = **0.26**
 
 So, on a day USO moves 5%, XLE typically moves 1.3%.
 
-[![](images/1b4793887c5bcb20.png)](https://substackcdn.com/image/fetch/$s_!v7_u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97b2c7b5-bae1-481f-8554-761d70b5cc4b_2400x1536.png)
+[![](images/1b4793887c5bcb20.png)](images/93336e896a4d48bf.png)
 
 Square the correlation and you get the share of XLE’s daily moves that oil explains: 0.62² = 0.38. Oil explains 38% of XLE’s vol.
 
@@ -114,7 +114,7 @@ To check, take the oil out of XLE and see what’s left:
 3. For example, if USO is up 10% for the week, the prediction is XLE +2.4%. XLE actually rose 4%. The leftover is +1.6%.
 4. Line up all the weekly leftovers next to SPY’s weekly moves and measure the correlation.
 
-[![](images/d91466efc7247184.png)](https://substackcdn.com/image/fetch/$s_!owyM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9057da2d-91d6-4b7d-a54f-9d1a772bb20f_2400x1536.png)
+[![](images/d91466efc7247184.png)](images/312d3f3cca1cabdf.png)
 
 The remaining correlation is **−0.44**. It’s only 41 weeks, but with oil stripped out, XLE tends to fall in weeks the market rises. I don’t know if it’s an overreach to call it rotation, but money seems to be passing hands between energy and everything else.
 
@@ -159,7 +159,7 @@ An oil company is worth what it earns over many years, so next month’s oil pri
 
 In sum:
 
-[![](images/f90cafa7b03cd07a.png)](https://substackcdn.com/image/fetch/$s_!A0Ts!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72fdf8bb-4085-48c7-885e-d9edb36eb052_2400x1230.png)
+[![](images/f90cafa7b03cd07a.png)](images/253ae447abacd479.png)
 
 **What this means for the hedge**
 
@@ -169,7 +169,7 @@ XLE is part long-dated oil, part rotation trade. Rewinding means XLE −33.5% an
 
 Using the moontower.ai [Verticals workflow](https://moontower.ai/blog/introducing-verticals-workflow), I filtered for a −1.5 SD move to December 2027 (corresponds to XLE falling **−34.2%**), which represents the “rewind”.
 
-[![](images/1c9bcd21adf28451.png)](https://substackcdn.com/image/fetch/$s_!Yj6M!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd09b6b51-50e2-4304-8a62-8b3b3a3e26cb_2139x581.png)
+[![](images/1c9bcd21adf28451.png)](images/7608becfe1e2b875.png)
 
 The screen’s XLE pick is the **45/44.5 put spread**: 0.04 for a 0.50-wide spread, an **11.5×** payout. Tied with COP for the richest on the list. For reference, SPY’s 610/605 pays 8.4x, IWM’s 200/195 pays 10.1x.
 
@@ -177,7 +177,7 @@ The screen’s XLE pick is the **45/44.5 put spread**: 0.04 for a 0.50-wide spre
 
 I used moontower.ai’s IBKR connector (this is still in testing, so not rolled out to everyone) in our agent to get a current quote for the XLE 45/44.5 put spread.
 
-[![](images/3dcdcaba720bac37.png)](https://substackcdn.com/image/fetch/$s_!g_gf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe572e5e4-c40f-4baf-8a8b-da299562679a_896x954.png)
+[![](images/3dcdcaba720bac37.png)](images/bf25dd88061c44ed.png)
 
 * 45 put: 0.48 bid / 0.56 ask, 30,401 open interest
 * 44.5 put: 0.44 bid / 0.61 ask, **36** open interest
@@ -195,13 +195,13 @@ The leg quotes are too wide to price from, but we can estimate a value for the s
 * Time: 431 days, 1.18 years.
 * Vol: about 27%. That’s the market’s vol out at these strikes, and it prices the 45 put at 0.485, right inside its 0.48 / 0.56 market. The 45 put is about a 5-delta put.
 
-[![](images/5043cb0a51d593c3.png)](https://substackcdn.com/image/fetch/$s_!GQWI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8a815bb-2c22-40b0-a444-9871c3ee5752_2400x992.png)
+[![](images/5043cb0a51d593c3.png)](images/e6dca43e00e5a11f.png)
 
 At 27% vol the spread is worth **0.043**.
 
 Notice how little the vol assumption matters. Move vol 2 points and the 45 put alone changes by about 0.14 (0.07 per point). The spread changes by about 0.01 (0.005 per point). The long 45 and short 44.5 cancel almost all the vega. Which also means the spread is immune to implied skew levels.
 
-[![](images/551f466cf8078ac1.png)](https://substackcdn.com/image/fetch/$s_!nrlW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef3dfddd-284f-4a16-b72f-c0014c9cc7cf_1730x1023.png)
+[![](images/551f466cf8078ac1.png)](images/1b9fca0370fb5424.png)
 
 XLE’s 10-delta put skew is only around the 20th percentile of its history. Not shocking since energy is in a spot-up, vol-up regime, so the market expects a selloff to come with *lower* vol, not higher. This departure from the typical inverse spot-vol correlation keeps downside puts from carrying much too much of a premium. Near-zero vega means the spread’s price is simply about the odds of XLE giving back the year.
 
@@ -223,7 +223,7 @@ Feel free to price the spread in any option calculator, using one vol for both s
 
 ### The position
 
-[![](images/58290699f79b4dfa.png)](https://substackcdn.com/image/fetch/$s_!LdmZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7fc5e5b1-4a92-4cee-86f8-367f29b11212_2400x954.png)
+[![](images/58290699f79b4dfa.png)](images/b2172f47d3929371.png)
 
 200 spreads cost $800. At exactly the rewind, $5,800. Below $44.50, $10,000.
 

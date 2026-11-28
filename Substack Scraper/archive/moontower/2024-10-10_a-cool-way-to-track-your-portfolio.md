@@ -22,7 +22,7 @@ We are working on a couple new pages in moontower.ai
 
 This is a page that I used and explained in *[A Cockpit View Of Q3](https://moontower.substack.com/p/a-cockpit-view-of-q3).* A very moontowery view into what’s happening in the market.
 
-[![](images/d5587a3f08681117.png)](https://substackcdn.com/image/fetch/$s_!8D3J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41e53333-f3d1-41f9-ba06-5e21438d4b6a_2214x693.png)
+[![](images/d5587a3f08681117.png)](images/73b8faa5af9dad90.png)
 
 ***Moontower Portfolio***
 

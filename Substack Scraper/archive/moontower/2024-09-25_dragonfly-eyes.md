@@ -73,7 +73,7 @@ The title of this post is a tribute to Phil Tetlock’s phrase in *Superforecast
 
 Dragonflies have compound eyes with thousands of lenses “synthesized into vision so superb that the dragonfly can see in almost every direction simultaneously, with the clarity and precision it needs to pick off flying insects at high speed.”
 
-[![](images/9d203b038d43233a.webp)](https://substackcdn.com/image/fetch/$s_!TmAX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9c06aa2-1323-4763-8401-b0f1fd26a14d_800x567.webp)
+[![](images/9d203b038d43233a.webp)](images/9df5800d7f77a34d.webp)
 
 Stay Groovy
 

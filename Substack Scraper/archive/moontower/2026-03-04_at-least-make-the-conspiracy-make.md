@@ -47,7 +47,7 @@ This is what ZeroHedge posted after NVDA earnings:
 
 > *and now NVDA is flat. straddles were pricing in 4.4% move. options worthless, dealers win.*
 
-[![](images/4815488392bcb647.png)](https://substackcdn.com/image/fetch/$s_!bCub!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F352345dd-46f8-42d2-89df-a80d12a1bdff_501x387.png)
+[![](images/4815488392bcb647.png)](images/bf20c2baec44d332.png)
 
 Huh?
 
@@ -55,7 +55,7 @@ Earnings were priced cheap and you think the dealers were… short?
 
 And by what mechanism are they engineering a short pin? Texas hedging their gamma scalps?
 
-[![](images/a728e70e51729488.gif)](https://substackcdn.com/image/fetch/$s_!9sYv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4f06884-bea8-414f-8fb2-e904e381f827_640x358.gif)
+[![](images/a728e70e51729488.gif)](images/8cb50845ebae4f5d.gif)
 
 The dealers were probably sitting there lamenting how smart the rest of the market to stuff straddles down their throats after the earnings announcement being a nothingburger (at least based on the early reaction).
 
@@ -71,7 +71,7 @@ This is the f’ing definition of NOISE. Pure static. Hanging around, blathering
 
 It reminds me of an old [Farnam Street post](https://fs.blog/batesian-mimicry/) about Batesian mimicry. Several species of snakes mimic the appearance of the venomous coral snake.
 
-[![Image](images/fddd9534cc34eba6.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!W7sP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5eab89bf-3cc3-49d1-8806-ebee92e11f7e_440x283.jpeg)
+[![Image](images/fddd9534cc34eba6.jpeg "Image")](images/e0febb0cd69458c3.jpeg)
 
 This is a common defense in nature. And a common offense on Twitter/X to gain clout.
 

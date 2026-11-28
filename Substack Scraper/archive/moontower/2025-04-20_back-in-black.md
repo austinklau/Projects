@@ -127,7 +127,7 @@ If futures are trading at full carry and you think such a ban is possible it's a
 
 On Friday night, we saw AC/DC at the Rose Bowl for nephews first concert and my boys second (they liked this one more than the Foo Fighters).
 
-[![](images/d67924af70d1f6e6.jpeg)](https://substackcdn.com/image/fetch/$s_!VsO2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F525c5873-1923-44d5-b5c1-c4f8b57bda75_836x627.jpeg)
+[![](images/d67924af70d1f6e6.jpeg)](images/592392543f82c139.jpeg)
 
 My 8-year old started playing the guitar in December. He has the spark of obsession. He performs his first song with a band next Sunday (7 Nation Army “including the solo” which he emphasizes). We have cute video of him dancing when he was 3 with a small Loog guitar mimicing Angus Young. He was especially psyched to see him. So I play it up a bit. “The band is in a bus behind the tunnel, keep your eyes out for them when the lights go out, maybe you’ll see them coming to the stage…”
 

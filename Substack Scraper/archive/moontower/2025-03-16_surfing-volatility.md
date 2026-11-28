@@ -36,7 +36,7 @@ With GLD at $275, the April 251/249 put spread is similar to a binary bet that G
 
 You get 39-1 odds.
 
-[![](images/03bcf93d93817f93.png)](https://substackcdn.com/image/fetch/$s_!UV6C!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fed9269-eabb-404c-ba9a-fc10b7cf5bf4_1527x895.png)
+[![](images/03bcf93d93817f93.png)](images/88c63bf25a404cb0.png)
 
 This is using market-based pricing, net of skew.
 
@@ -48,7 +48,7 @@ I wouldn’t expect that for SPX puts, but gold downside doesn’t have that muc
 
 See the table mapping ATM vol relationship to the likelihood of ~10% selloff in a Black-Scholes world:
 
-[![](images/cec6c73889563762.png)](https://substackcdn.com/image/fetch/$s_!ipJt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F093834d1-686c-4115-8910-e87ebb6e5e3f_1575x883.png)
+[![](images/cec6c73889563762.png)](images/1dc27f9fe2f38ece.png)
 
 But a lesson that is far more important jumps out:
 
@@ -137,7 +137,7 @@ Personal bit of commentary about the art of vol trading. Open to discussion on t
 
 That’s not what option trading feels like, at least how I practice. It’s “surfing with an alien”.
 
-[![](images/6ebf7953cda14fb0.png)](https://substackcdn.com/image/fetch/$s_!jIru!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9105de7b-2813-4cca-8289-0501cade51d1_627x420.png)
+[![](images/6ebf7953cda14fb0.png)](images/d5806eaba2b78165.png)
 
 The cover of Joe Satriani’s most popular album. It was released in 1987 and sold over a million copies.
 
@@ -159,7 +159,7 @@ When it doesn’t, it’s usually because it’s a crowded day in the lineup wit
 
 A last aside: there’s some weird real-world bleed from my way of seeing things. I have very little respect for most opinions. Not in a hateful way, just that “your thoughts are nothing more than entertaining curiosities wrapped around the insecurities that dotted your particular path to being wherever you are today”. I think the same of my own opinions. Notice how I usually call them biases. An area where I differ from a lot of traders I’ve known — I do yap a lot. Tens of thousands (sounds fancy like that eh?) see my ramblings. But traders know that words are confessions. Listen, say little. Everytime you open your mouth you give away info, just as every bid or offer leaks an opinion, and just as the lack of a bid or offer leaks a consensus.
 
-[![](images/769e9d4f54f027a9.png)](https://substackcdn.com/image/fetch/$s_!zgRx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a446d73-5312-4ce1-9881-94f28910915d_676x1036.png)
+[![](images/769e9d4f54f027a9.png)](images/6e342fac7dc437ea.png)
 
 https://x.com/KrisAbdelmessih/status/1895944556962857039
 

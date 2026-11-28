@@ -21,7 +21,7 @@ A few things I’m reading:
 
 1. The [working draft](https://www.justinmath.com/books/) of the scientific and pedagogical foundation of Math Academy. It’s free in pdf format if interested. I’m giving a small talk about MA at my local social club this week. A few weeks ago I published *[Principles of Learning Fast](https://notion.moontowermeta.com/principles-of-learning-fast)*, a distillation from Justin’s blog posts which turned about to be popular. (I thought this would be more like a nerdy side-quest with narrow appeal but it turns out many of you were also gripped by it. I mostly stay away from culture topics and stick with things I’m interested in so I’m often surprised by what lands from the leftovers.)
 
-   [![](images/209533bef18d8a97.png)](https://substackcdn.com/image/fetch/$s_!nAKn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0483fd30-6314-4661-a9c9-0eff13a9c3db_1051x736.png)
+   [![](images/209533bef18d8a97.png)](images/00c370c62bff138e.png)
 2. ***The Buried: An Archaeology of the Egyptian Revolution*** by Peter Hessler  
      
    In 2011, we booked a large family trip to Egypt (17 people!). We canceled within a few months of travel because of the Arab Spring (since everyone had already secured the time off we audibled into an amazing African safari vacation including visits to Capetown, Krueger National Park, and Zambia where I got to take a microlight flight over Victoria Falls which is would be totally out of the question for me today given the progression of my fear of heights).   
@@ -31,7 +31,7 @@ A few things I’m reading:
 
    *the software company best known for making Basecamp, HEY, and ONCE; writing business and software books (Getting Real, REWORK, REMOTE, It Doesn't Have to Be Crazy at Work, and Shape Up); and inventing the Ruby on Rails framework.*
 
-[![](images/02784c258f680a79.png)](https://substackcdn.com/image/fetch/$s_!xe_8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4011a38c-ea33-4153-ab0c-405ef18355c2_1221x1290.png)
+[![](images/02784c258f680a79.png)](images/7f837516bc4f0b40.png)
 
 ---
 
@@ -52,7 +52,7 @@ Instead, let’s reframe:
 1. A rally is expected therefore as it happens it's "stabilizing". Doesn't catch anyone off guard, frog slowly boils. Vol dampening.
 2. A small pullback in the interim also not too crazy given how much we've rallied (broad indices up 1.5 standard devs in past 3 months)
 
-[![](images/6ad310d70991b4bd.png)](https://substackcdn.com/image/fetch/$s_!XtEL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7c487246-0e4c-4b6e-9d81-f47fbb035081_1480x885.png)
+[![](images/6ad310d70991b4bd.png)](images/2fdff93e964e2c90.png)
 
 **In sum, the coin feels biased upward but left tail holds extra surprise (highly “destabilizing”) because its even more unexpected.**
 
@@ -78,7 +78,7 @@ As I'm thinking about it, it makes me want to construct some canned structures t
 
 All this said, I haven't "looked up the price" which means wrangling data to see what the option market says about the full package but with SPY skews are all at middle of the road percentiles it’s probably average which means somewhat attractive if you think the distribution is more tilted than average.
 
-[![](images/a25021986ea41e6a.png)](https://substackcdn.com/image/fetch/$s_!NISl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F719fdcfe-0479-48e4-a173-e5ecfe81b52c_899x436.png)
+[![](images/a25021986ea41e6a.png)](images/5fc57ffd8a2d4395.png)
 
 moontower.ai: 90d SPY skews time series confirming average levels
 

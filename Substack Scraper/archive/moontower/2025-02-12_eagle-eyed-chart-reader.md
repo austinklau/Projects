@@ -19,7 +19,7 @@ Friends,
 
 Benn [posted](https://x.com/bennpeifert/status/1887748965204160943) a great question:
 
-[![](images/4267fda3c15c33ad.png)](https://substackcdn.com/image/fetch/$s_!estE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10d78eb5-c319-4a17-99de-e1a8779fb66e_609x607.png)
+[![](images/4267fda3c15c33ad.png)](images/90e2b03cfc3b7286.png)
 
 First, there are many responses in the thread that bring up terrific points regarding how taxes and transaction costs would treat these strategies very differently. Those were the caveats I thought of too.
 
@@ -31,7 +31,7 @@ Try to find it yourself.
 
 Alright, I’ll hand it off to [Nick](https://x.com/dollarsanddata/status/1887851573868478603), one of the few who saw it right away:
 
-[![](images/ea24c76784d1173c.png)](https://substackcdn.com/image/fetch/$s_!NEJt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f80e2ce-4f11-42a7-8fe0-1166d0995cef_408x1037.png)
+[![](images/ea24c76784d1173c.png)](images/7f05547a14ddb1aa.png)
 
 What’s tricky about this comes back to what Benn says…it’s not an intentional chart crime. We probably get fooled by this all the time. As Nick and Benn explain in the thread, the trick is to use log scaling on the y-axis because we are dealing with a compounding (ie exponential) process.
 
@@ -41,7 +41,7 @@ Let’s do that.
 
 I pasted the chart in the app, labeled the axes, and simply click on a date in early January each year. The app returns the x and y coordinates for export. (It’s tedious because I had to do it for each line separately but I think you can buy the software and it will auto-trace it.)
 
-[![](images/26ad4493a36bfa73.png)](https://substackcdn.com/image/fetch/$s_!bXXD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9d49b18-bcb8-4216-8dee-96181eacff5a_1292x731.png)
+[![](images/26ad4493a36bfa73.png)](images/ab86b64c3fa2808c.png)
 
 **Step 2:** Chart in Excel
 
@@ -49,13 +49,13 @@ I simply charted the tables starting from the start of 1998 when the lines were 
 
 The log scaling reveals that the early lead of the call overwriting-strategy does not widen over time as the original chart suggests. In other words, all the gains were in the beginning.
 
-[![](images/6ff240e4a3c46870.png)](https://substackcdn.com/image/fetch/$s_!Ok6q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f72d1f7-150d-4870-8fe4-bf6a0990bbfa_960x891.png)
+[![](images/6ff240e4a3c46870.png)](images/6b3f685d9bd91c08.png)
 
 This is not surprising to option traders. Vol selling has been wildly in vogue since the current millennium became a teenager. The asset management world noticed that it performed well and then created a ton of product based on those results.
 
 Using the same data, here’s a rolling 5-year CAGR which shows the story. The yellow section is the outperformance/underperformance of call-selling vs buy-and-hold.
 
-[![](images/50622c022bba9814.png)](https://substackcdn.com/image/fetch/$s_!7Ww3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F228435bb-1b6f-4565-b722-ddbbeddef676_960x413.png)
+[![](images/50622c022bba9814.png)](images/2505117243166709.png)
 
 The broader lesson: your eyes will be more trustworthy, if you plot compounded returns with log scaling.
 

@@ -59,11 +59,11 @@ Related:
 
 Corey Hoffstein [chimes](https://twitter.com/choffstein/status/1756371495138251059?t=auxhxmN5Tf9Q4HG3LspDfg&s=19) in on the passive debate with trademark equanimity:
 
-[![](images/64da141bcfe8e1d8.png)](https://substackcdn.com/image/fetch/$s_!K2sf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F913f574b-f783-42bd-8096-5bb3515d3bd7_445x1088.png)
+[![](images/64da141bcfe8e1d8.png)](images/b1f102c9fa1bedde.png)
 
 I’ll bring extra attention to @econompic’s tweet:
 
-[![](images/477becf667d71ed8.png)](https://substackcdn.com/image/fetch/$s_!oVPa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48bf3b76-6006-4f52-aebe-c04d949c223b_446x394.png)
+[![](images/477becf667d71ed8.png)](images/06d735a658252e16.png)
 
 This take is highly congruent to Jeff Yass’ argument in favor of indexing — the fact that by trading in public markets you are relatively safer than private markets.
 

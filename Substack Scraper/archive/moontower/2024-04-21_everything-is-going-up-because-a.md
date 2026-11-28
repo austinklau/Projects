@@ -62,7 +62,7 @@ In my market-making life, I often had positions that were net short extrinsic op
 
 With that niche bit of trivia, I present this week’s sponsor: **Helium**
 
-[![](images/de99519f169d8489.webp)](https://substackcdn.com/image/fetch/$s_!J24v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4e906dd-3194-4c49-bea7-821059719294_350x350.webp)
+[![](images/de99519f169d8489.webp)](images/90836caabde21748.webp)
 
 **Elevate Your Trading with AI**  
   
@@ -94,7 +94,7 @@ Ben Carlson
 >
 > *In fact, over the long run, fundamentals still play an important role in the stock market’s success.*
 >
-> [![](images/2d1387f0339938c6.png)](https://substackcdn.com/image/fetch/$s_!MK-c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0707128d-4f86-4574-a165-5a28b01d6595_566x594.png)
+> [![](images/2d1387f0339938c6.png)](images/0f3e78d3cf284e5c.png)
 >
 > *There have been times when prices have gotten ahead of themselves but for the most part stock prices have been going up because earnings have been going up.*
 >
@@ -110,7 +110,7 @@ Ben Carlson
 >
 > *Bogle published the data through the 2000s so I’ve been updating his work into the 2010s and 2020s. Here’s the latest data through the end of 2023:*
 >
-> [![](images/cbc10ef302a21b83.png)](https://substackcdn.com/image/fetch/$s_!m4_W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc63758b-0f2b-4c8a-9e45-5592532539a4_603x459.png)
+> [![](images/cbc10ef302a21b83.png)](images/d83b5c41baec3357.png)
 >
 > ***There has been some multiple expansion in the 2010s and 2020s but nothing like the 1980s, 1990s or even the 1930s. Earnings growth has been the main driver of stock market returns since the end of the Great Financial Crisis.***
 
@@ -141,13 +141,13 @@ While sympathetic, I don’t yet subscribe to Waldman’s deeper suspicion becau
 
 Waldman himself includes this chart of corporate profit margins in the post:
 
-[![](images/308132b94b36fe88.png)](https://substackcdn.com/image/fetch/$s_!XeW8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4b05ef2-c069-47ac-8ee5-bd544668fbd4_1318x450.png)
+[![](images/308132b94b36fe88.png)](images/966dc9d03045df0d.png)
 
 A conspiratorial mindset should should be pulled away from the derivative of the function (stock prices) and focused on the function itself — profits margins. Profits varied around 2.5% while the boomers were still hippies, bounced about 5% when I was a kid, found a new home around 10% in the age of smartphones, and then nearly doubled again since covid. The time for profit margins to double roughly halving along the way. There are so many forces that could go into a picture like this plus technicalities of how accounting and tax laws may have changed that I’m not going to embarrass myself with any guesses.
 
 But the output is unmistakable: earnings are growing from both the top\* and bottom lines. Again the chart Ben Carlson posted:
 
-[![](images/dcee496cf5f41950.webp)](https://substackcdn.com/image/fetch/$s_!l_f-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7a9d6ad-3307-4b23-89aa-30216b228cd2_566x594.webp)
+[![](images/dcee496cf5f41950.webp)](images/2f7c7dcae932cabf.webp)
 
 When you zoom out, the SPX time series is still tracing what it always has.
 

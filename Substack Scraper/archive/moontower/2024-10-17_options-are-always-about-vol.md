@@ -64,7 +64,7 @@ Synopsis:
 
 [This appears to fly in the face of zero-sumness of options but zero-sumness holds at the aggregate level — the vol trader’s distributed counterparties who sold stock to the hedge trades “lost”]
 
-[![](images/7debe7ffbb6a8347.png)](https://substackcdn.com/image/fetch/$s_!9DY5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8fce954b-a37c-4e56-a66a-e1127b7c246d_1078x863.png)
+[![](images/7debe7ffbb6a8347.png)](images/7f1b64661e8b29b1.png)
 
 Notable quantities in the picture:
 
@@ -118,7 +118,7 @@ But I think this harsh self-evaluation might also be a bit too much Monday morni
 
 Time for the visual:
 
-[![](images/8b3a3b02fa427bd8.png)](https://substackcdn.com/image/fetch/$s_!qhjB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F145baae4-a758-4d0e-aac1-c351a57764f8_1169x948.png)
+[![](images/8b3a3b02fa427bd8.png)](images/e9c9a32708e2331b.png)
 
 If I can get you to take one thing away from today’s post it’s:
 
@@ -194,9 +194,9 @@ I posted this in the moontower.ai community:
 >   
 > (separately I did a post-mortem on my oil trade in today's letter. it was a bad vol trade but a good directional trade)*
 
-[![](images/41da05f485416492.png)](https://substackcdn.com/image/fetch/$s_!fPGR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdda04e05-04bd-4755-8be0-807f18553491_2012x504.png)
+[![](images/41da05f485416492.png)](images/5ad46a6444c30a45.png)
 
-[![](images/67c21eeadee24c41.png)](https://substackcdn.com/image/fetch/$s_!Yj5y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72ab741b-89c4-4f7b-a0d1-624fd214de04_887x404.png)
+[![](images/67c21eeadee24c41.png)](images/e26a2ca065707984.png)
 
 ---
 
@@ -232,14 +232,14 @@ We seed a simulation with a geometric brownian motion stock diffusion process. S
 
 1. *When you expire near $100 you lose more and more often…*
 
-   [![](images/a55e4f4beaa3519b.png)](https://substackcdn.com/image/fetch/$s_!CsgG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf637764-c6ae-4009-acf4-2227ab025623_576x416.png)
+   [![](images/a55e4f4beaa3519b.png)](images/7cf471dc2b1b932a.png)
 
    …but if we expire near $100 that could mean the RV was just less than 24% so we need to disentangle:  
      
    Did I lose because the stock expired near the strike or is low realized vol the culprit which might also lead to expiring near the strike? After all, if the realized vol is low we don’t expect the stock to go too far.
 2. Turns out there’s not much relationship between terminal price and realized volatility
 
-   [![](images/5bc085a60e78d7d7.png)](https://substackcdn.com/image/fetch/$s_!2jzQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7623aab8-d810-411d-9dbc-0968b4d632f4_573x411.png)
+   [![](images/5bc085a60e78d7d7.png)](images/a9b7e20bfb550d74.png)
 
    It’s a separate topic but this hints at something that option traders are deeply familiar with — a name that trend son low-realized volatility. To be dramatic, it’s the stock that goes up 50 bps a day for a month.   
      
@@ -250,7 +250,7 @@ We seed a simulation with a geometric brownian motion stock diffusion process. S
      
    Zoom in closer. Let’s only look at the years when volatility realized between 23.5% and 24.5%
 
-   [![](images/c52488d95d43fb9e.png)](https://substackcdn.com/image/fetch/$s_!WeHS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff118b0ee-3fcc-4580-af8e-357eac90a343_587x832.png)
+   [![](images/c52488d95d43fb9e.png)](images/6e723cdbc0749a78.png)
 
    We see no relationship between the realized vol and terminal price confirming the zoomed out view.   
      
@@ -261,7 +261,7 @@ We seed a simulation with a geometric brownian motion stock diffusion process. S
      
    What it looks like in a picture:
 
-   [![](images/58a685fff0e32fb8.png)](https://substackcdn.com/image/fetch/$s_!trc1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4484488-10b2-4926-9fbc-f328c8a42c7c_576x410.png)
+   [![](images/58a685fff0e32fb8.png)](images/5d58997a7a842249.png)
 
    Remember, this is restricted only to years where the stock realized close to 24%…the average p/l across those years is negligible (-.50%) **but the distribution of that p/l is highly dependent on whether you expired near the $100 strike.**
 

@@ -19,7 +19,7 @@ Friends,
 
 This tweet rubbed me the wrong way.
 
-[![](images/3d14754c8031f877.png)](https://substackcdn.com/image/fetch/$s_!NRP7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a5d8662-35db-4b4f-87af-b54b3eb322a8_479x299.png)
+[![](images/3d14754c8031f877.png)](images/2cd8fbc82d19834b.png)
 
 No shade to the author. He’s just making an observation. I have no bone to pick with its truth value. The tweet bugs me because it is a poignant reminder of how easily we are manipulated.
 

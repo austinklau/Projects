@@ -20,7 +20,7 @@ I shared this in our subscriber discord.
 
 *it's an impressionist painting but ngl i am pondering this*
 
-[![Image](images/8ac13c73a3f209b1.webp "Image")](https://substackcdn.com/image/fetch/$s_!93P4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3aba0a4c-18ce-44e5-a3fd-8fbab96d7bb7_548x420.webp)
+[![Image](images/8ac13c73a3f209b1.webp "Image")](images/5fd6405483a2545f.webp)
 
 https://x.com/weaponizedFOMO/status/1908363871733375051
 
@@ -58,6 +58,6 @@ stay groovy
 
 From Mike Green’s post:
 
-[![](images/a176710ab4088b9a.png)](https://substackcdn.com/image/fetch/$s_!a8Vu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13e7632c-2b0a-4706-9a39-eaa86cf41917_598x807.png)
+[![](images/a176710ab4088b9a.png)](images/5c4a624b6008259d.png)
 
-[![Image](images/9356205a36dc4f9e.webp "Image")](https://substackcdn.com/image/fetch/$s_!FMs9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d17a071-3c10-46e2-bfdc-1c5e9a730c75_328x328.webp)
+[![Image](images/9356205a36dc4f9e.webp "Image")](images/dc6729dbe6dbb71b.webp)

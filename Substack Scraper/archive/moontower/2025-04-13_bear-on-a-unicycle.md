@@ -42,7 +42,7 @@ Just look at some of [these](https://www.watchmojo.com/articles/top-10-dumbest-g
 
 No other species does this. When a bear rides a unicycle, it’s because a human made her do it.
 
-[![](images/6b11e338bbd5e174.png)](https://substackcdn.com/image/fetch/$s_!aBdt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61bd73c0-235d-43e5-932f-97662bd1b842_1024x1536.png)
+[![](images/6b11e338bbd5e174.png)](images/d6341d784fb07ec9.png)
 
 The Guinness Book impulse feels like a law of nature. A reliable feature of homo sapiens. Presumably, it’s been adaptive.
 
@@ -50,7 +50,7 @@ Acceleration is accelerating. Faster than institutions, our psyches, our underst
 
 Which curve is in charge?
 
-[![](images/b8359a82f0f8a447.png)](https://substackcdn.com/image/fetch/$s_!Ly36!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe13236fc-2eb9-48b4-bd89-841c15095ceb_2356x977.png)
+[![](images/b8359a82f0f8a447.png)](images/30bb6bfe0a3a105c.png)
 
 Everyone is on a unicycle now.
 
@@ -76,7 +76,7 @@ When I graduated, options trading was a relative backwater compared to banking. 
 
 Today, new hires make like 10x that. That’s 10% inflation per year. I talk about the forces that drove that. But the larger point is that trading and market-making are now high-status. There are trading competitions, interview brainteaser forums, and legible stages to getting hired. The competition is claws-out. In other words, all the conditions for massive disappointment. It’s hard to have the experience I had — getting into an industry that sounds pretty cool and needed bodies because it was quietly on the cusp of roofing. It was not in vogue. Susq’s recruiter asked me to come over as I wandered the career fair. “Hey kid, you like games?”
 
-[![](images/fb4ddd138cff61da.png)](https://substackcdn.com/image/fetch/$s_!k_6z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbe97f39c-6f31-4f86-924f-63d718556070_1024x1536.png)
+[![](images/fb4ddd138cff61da.png)](images/c831a504fb2ea81f.png)
 
 Today, the kids show up knowing the interview questions.
 
@@ -122,7 +122,7 @@ A couple questions I answered in the moontower discord:
 
 It started with Benn’s [observation](https://x.com/bennpeifert/status/1910076982404272169):
 
-[![](images/73fa5c871c0749c7.png)](https://substackcdn.com/image/fetch/$s_!a1K_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facdc78dc-9b33-44cf-8505-86da0398c984_664x631.png)
+[![](images/73fa5c871c0749c7.png)](images/4bdc1df4ebc7e1ed.png)
 
 **What do you think about crude with something like this? Would you be something like long vega vs long deltas rolling up the curve? idk what even would be optimal to exploit a term like that due to the gamma problem.**
 

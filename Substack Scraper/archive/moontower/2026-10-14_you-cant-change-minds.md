@@ -62,7 +62,7 @@ His rule of thumb: cost of risk = γσ²/2.
 
 This formula comes from something called the “Merton Rule” and it’s basically Kelly adapted for non-discrete-style betting, more akin to typical investing contexts in stocks and bonds.
 
-[![](images/f29eaf581fa3dd2a.png)](https://substackcdn.com/image/fetch/$s_!Aifq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea379e2d-0f0d-4916-ba31-de1806df14a7_826x484.png)
+[![](images/f29eaf581fa3dd2a.png)](images/98943e9620129e72.png)
 
 A typical investor (γ ≈ 2) pays σ² while a Kelly bettor (γ = 1) pays σ²/2. Remember prescribed Kelly sizing is optimal for maximizing long-term CAGR, but it’s also very risky.
 

@@ -50,7 +50,7 @@ Without much of a rooting interest either way in the Super Bowl, we made it fun 
 
 Here are some of the [cards](https://www.playpartyplan.com/wp-content/uploads/2023/02/2023-Commercial-Bingo-12Set-New.pdf) we used:
 
-[![](images/88c51b1dd8bb33ff.jpeg)](https://substackcdn.com/image/fetch/$s_!tluV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53fb988b-9321-4199-9645-70bea3845327_1536x2040.jpeg)
+[![](images/88c51b1dd8bb33ff.jpeg)](images/e7dc8428123fdded.jpeg)
 
 The high price of Super Bowl commercials is well-advertised.
 

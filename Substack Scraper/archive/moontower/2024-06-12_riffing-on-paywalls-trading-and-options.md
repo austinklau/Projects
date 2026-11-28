@@ -44,11 +44,11 @@ Although I didn’t share the trade idea in the free substack, I did share lots 
 
 *Messing around a bit. Used an option calculator and ran 300% flat vol sheets vs skewed vol sheets that roughly fit the market just to see how different the distributions are (stock ref $25 in [$GME](https://x.com/search?q=%24GME&src=cashtag_click))*
 
-[![](images/cbebae255c13c6e4.png)](https://substackcdn.com/image/fetch/$s_!yXha!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe39d681e-452b-4380-a2d7-cedeb142d0c5_1297x587.png)
+[![](images/cbebae255c13c6e4.png)](images/7868e5e3c1cee2ad.png)
 
 Which was a follow-up to:
 
-[![](images/2e8cfd9663d34182.png)](https://substackcdn.com/image/fetch/$s_!NANH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0c8fc6e1-aea8-4afd-90c3-bdaf7f69b4ba_431x527.png)
+[![](images/2e8cfd9663d34182.png)](images/ef6a444b1e62efb4.png)
 
 *Flat vol is what old people would call flat sheets. As if you ran the same vol on every strike. My gut market on this call spread if I'm allowed to be wide would have been $7.75-$8.75 knowing it was volatile squeeze stock with 2 weeks to expiry.*
 
@@ -64,7 +64,7 @@ Back to the butterflies:
 
 *Here's one more this time including what a regular 30% stock distribution looks like to the picture (again using flat vols):*
 
-[![Image](images/056c1f200a341290.png "Image")](https://substackcdn.com/image/fetch/$s_!KVNK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e52198b-6c1f-40ee-8643-ca86606c3a2b_615x498.png)
+[![Image](images/056c1f200a341290.png "Image")](images/7ffa4106b5ded2aa.png)
 
 *You are getting unusually high odds to bet the stock is **not** going down by June expiration.*
 
@@ -78,7 +78,7 @@ Back to the butterflies:
 
 This account had good questions. I gave my best answers.
 
-[![](images/26455dc23f30c9d5.png)](https://substackcdn.com/image/fetch/$s_!gxv6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60d5bb43-7c58-4205-b424-b0efc1832bd5_454x516.png)
+[![](images/26455dc23f30c9d5.png)](images/956e726d198e33c4.png)
 
 One account rebutted that options don’t just sit overnight with positive EV sitting in them.
 
@@ -120,7 +120,7 @@ And finally, we couldn’t resist…
 
 while we are about to double our ETF coverage on moontower.ai we just had to add GME.
 
-[![Image](images/aa67010fc0d6a583.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!lm1Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3783eca-8871-4556-a1dc-b514079fb667_2433x973.jpeg)
+[![Image](images/aa67010fc0d6a583.jpeg "Image")](images/06e891f357165d6e.jpeg)
 
 Seriously, I’m stoked about how moontower.ai is coming along.
 

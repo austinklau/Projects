@@ -61,7 +61,7 @@ so you might decide to only do this every quarter or every year.
 
 or, probably better, albeit a bit more time consuming, only do it when a position deviates outside of an acceptable range you have defined.
 
-[![](images/e5abbdcd130a1757.png)](https://substackcdn.com/image/fetch/$s_!g3jT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd29203bf-9956-43d6-974b-492e0f52ee21_1236x578.png)
+[![](images/e5abbdcd130a1757.png)](images/d0cc01d0b554c7f7.png)
 
 **long only investing is the easy case here**. your position gets smaller as you lose money and your account gets smaller. so portfolio risk basically stays the same.
 

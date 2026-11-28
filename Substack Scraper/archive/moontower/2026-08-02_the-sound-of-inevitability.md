@@ -363,7 +363,7 @@ If you don’t mix Leverage + Concentration, you never have to get in the water.
 
 📺**[Leopold Aschenbrenner’s Probability of Ruin Explained](https://www.youtube.com/watch?v=O-Y_xVij1v0&feature=youtu.be)** | The Options Trench
 
-[![](images/9161d5b09a722f7e.jpeg)](https://substackcdn.com/image/fetch/$s_!zaci!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4912ce07-5c57-4428-b815-f885eb871218_583x287.jpeg)
+[![](images/9161d5b09a722f7e.jpeg)](images/dc400ce9b30104a8.jpeg)
 
 Leo might be Neo. The One. Because the fund is still standing. Given the leverage, they only needed to lose a fraction of its vol to be zeroed. If he emerges as a great fund manager, it’ll be a story for the investing ages. This episode goes a bit more into the brutal inevitability of the math.
 

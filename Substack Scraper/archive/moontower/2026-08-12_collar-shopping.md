@@ -27,7 +27,7 @@ Moving on.
 
 At the end of July, Dean Curnutt [tweeted](https://x.com/Alpha_Ex_LLC/status/2082788196052619310):
 
-[![](images/3867ff2e5a73eb11.png)](https://substackcdn.com/image/fetch/$s_!IpZF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16cb8a12-9a27-4742-8a29-953cbcc7a0fd_589x939.png)
+[![](images/3867ff2e5a73eb11.png)](images/41ce361b94356672.png)
 
 The thread should sound familiar. Weeks earlier, Dean tweeted about SNDK vols presenting attractive collar pricing for hedgers.
 
@@ -64,7 +64,7 @@ If the collar costs $2 or 2% of the stock price, we can roll that into the basis
 
 This is a snapshot from the Moontower Collars Workflow on 8/11/26 for options with about 3 months to expiry.
 
-[![](images/46f8783f8a720e46.png)](https://substackcdn.com/image/fetch/$s_!ujh7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2ab4816-e2a2-4b22-aa78-395b4221f0ca_2143x715.png)
+[![](images/46f8783f8a720e46.png)](images/977399ee08231386.png)
 
 Every row on the screen prices the package of buying the .25 delta put, selling the .25 delta call, and buying the stock.
 

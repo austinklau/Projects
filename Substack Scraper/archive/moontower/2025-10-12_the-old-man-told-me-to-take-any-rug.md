@@ -86,11 +86,11 @@ When I was a teen, the Jeff Lebowski played by David Huddleston’s character wa
 
 > *Your revolution is over, Mr. Lebowski. Condolences. The bums lost.*
 
-[![](images/6f7d06200dfbc8c8.jpeg)](https://substackcdn.com/image/fetch/$s_!cnk3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc7cddd8-4d32-4812-9fe7-253d6d567355_512x306.jpeg)
+[![](images/6f7d06200dfbc8c8.jpeg)](images/85abae34c77a82f7.jpeg)
 
 The dude extracts a mini-revenge when he tricks Brandt into giving him an expensive rug.
 
-[![](images/299d7d7854bb8897.webp)](https://substackcdn.com/image/fetch/$s_!TFYY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F06f6c821-c400-4b08-9118-a85dd886ef1e_640x423.webp)
+[![](images/299d7d7854bb8897.webp)](images/d7fc03b4f6213424.webp)
 
 The spirit of today would be to lock the Dude up for pulling one over on a guy who turned out later to be an empty suit:
 

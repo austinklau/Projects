@@ -19,7 +19,7 @@ Friends,
 
 I saw this chart on LinkedIn and the call of mental math immediately lured me onto the rocks.
 
-[![](images/a87924085f77a2bf.jpeg)](https://substackcdn.com/image/fetch/$s_!b50s!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F926adccf-9c21-41ce-972e-8fc026089d39_864x444.jpeg)
+[![](images/a87924085f77a2bf.jpeg)](images/d40ebd74bf23aee1.jpeg)
 
 Since 1972, the SP500 is up 250x.
 
@@ -71,7 +71,7 @@ From *[Using Log Returns And Volatility To Normalize Strike Distances](https://m
 >
 > *A key insight is that we don’t need to assume a 100% rate and x to be time. We can simply think of x as the product of “rate multiplied by time”. This allows us to substitute any rate for the assumed rate of 100% to find the time. Once again we turn to BetterExplained:*
 >
-> [![](images/ddd49b3146999aff.png)](https://substackcdn.com/image/fetch/$s_!zveI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4751440e-117f-4eec-a84d-ad26ed78f709_581x965.png)
+> [![](images/ddd49b3146999aff.png)](images/28c9bafdd0890080.png)
 
 If you review that section of the post a few times and make up a few examples for yourself, you’ll never get confused about e or ln again. You might even start thinking about all numbers in terms of their logs.
 
@@ -109,13 +109,13 @@ Testing it remembering that the SP500 250x return was about 8 doublings in 50 ye
 
 ## Today’s Moontower is brought to you by **Helium**
 
-[![](images/de99519f169d8489.webp)](https://substackcdn.com/image/fetch/$s_!J24v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4e906dd-3194-4c49-bea7-821059719294_350x350.webp)
+[![](images/de99519f169d8489.webp)](images/90836caabde21748.webp)
 
 ### Generate Steady Profits with Short Volatility Trades!
 
 Turbocharge your investment portfolio by leveraging Helium's adaptive short volatility trades. These trades are selected daily to provide the best reward:risk and have defined max losses to reduce risk exposure.
 
-[![Short volatility options trades with long tail convexity.](images/12420f746cc7c1ca.png "Short volatility options trades with long tail convexity.")](https://substackcdn.com/image/fetch/$s_!3VZy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c934715-d7f4-4746-969d-5b4d6ab55f16_1302x473.png)
+[![Short volatility options trades with long tail convexity.](images/12420f746cc7c1ca.png "Short volatility options trades with long tail convexity.")](images/725201ca309cc0ec.png)
 
 * **Defined Max Loss** - Manage your risk effectively. Long tail convexity.
 * **Odds of Profit** - Trades that balance high probability outcomes + high annual return.

@@ -23,7 +23,7 @@ the chart below shows the mean cumulative return path of all new binance perp li
 
 basically, it’s the path that the “average” perp takes after listing.
 
-[![](images/680bd7ec192b43c6.png)](https://substackcdn.com/image/fetch/$s_!yp-i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d7550f0-8596-4403-9642-f8c1342fbfae_1019x566.png)
+[![](images/680bd7ec192b43c6.png)](images/645c5e8d4a238263.png)
 
 the average perp:
 
@@ -61,7 +61,7 @@ and then i’m going to show you how we can make a few dead-simple modifications
 * dramatically improve strategy performance
 * mitigate the chances of getting blown the feck out.
 
-[![](images/46128a92adf50e8d.png)](https://substackcdn.com/image/fetch/$s_!QRH1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F233658c4-7465-4522-8f9e-8144423479aa_1324x599.png)
+[![](images/46128a92adf50e8d.png)](images/409558a2b6e3c15b.png)
 
 it’s a very simple trade that requires zero math and very little attention.
 
@@ -69,7 +69,7 @@ you can trade it with a potato.
 
 it worked well in the past and it will likely continue to make money as long as scammy token deals are a thing.
 
-[![](images/2c71e9653fa24d6e.png)](https://substackcdn.com/image/fetch/$s_!svg0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61709843-7e5d-4b2b-bab4-48580b1163d3_693x443.png)
+[![](images/2c71e9653fa24d6e.png)](images/9d18c77e3934a3e1.png)
 
 in total the strategy would have made over $40,000 betting $1,000 on each new listing that passes certain criteria.
 
@@ -86,7 +86,7 @@ we focus on the following elements:
 * minimizing trading costs
 * a simple rule to find the listings that are likely to get hammered, without having to know anything about the token or its deals.
 
-  [![](images/2c15e26b9a04e5d0.png)](https://substackcdn.com/image/fetch/$s_!qfpk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8bab8a1c-d107-47fe-b990-7cfd50dfb25a_855x608.png)
+  [![](images/2c15e26b9a04e5d0.png)](images/37d52e4a80653201.png)
 
 . . .
 
@@ -98,7 +98,7 @@ clearly, that’s untradeable for a few reasons.
 
 **first**, you can’t manipulate time like that. regardless of what this guy says.
 
-[![Three months on tret 0.1%](images/20a868b1aa5cdd7a.jpeg "Three months on tret 0.1%")](https://substackcdn.com/image/fetch/$s_!Q5Q5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd060faa-7b52-4008-8188-4cac355d3458_1170x980.jpeg)
+[![Three months on tret 0.1%](images/20a868b1aa5cdd7a.jpeg "Three months on tret 0.1%")](images/8cd9aac3e3b336e7.jpeg)
 
 **second**, that’s the average return of a bunch of perp returns compounded like a single instrument. you definitely can’t do that either. all the perp returns compound individually.
 
@@ -120,7 +120,7 @@ here’s a simple simulation:
 * short $1k of each new perp at 0UTC after the listing date
 * hold each position for 30 days and then close it in full.
 
-[![](images/28f3d7f3c511be2c.png)](https://substackcdn.com/image/fetch/$s_!E7yr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2321f1d3-488e-453f-bbbf-59b0128b9acb_726x448.png)
+[![](images/28f3d7f3c511be2c.png)](images/1cc1f1e77da3ce23.png)
 
 it would have made money *(which is good.)*
 
@@ -159,7 +159,7 @@ so, if the perp goes up and you notice that your short exposure is now $1.25k, y
 
 that looks like this:
 
-[![](images/b75684b63124958f.png)](https://substackcdn.com/image/fetch/$s_!DAbJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31c750c5-2b05-4efc-93c5-df9ef8a2378b_1020x498.png)
+[![](images/b75684b63124958f.png)](images/d4c2f5b6ced91acc.png)
 
 . . .
 
@@ -171,7 +171,7 @@ maybe you make money on the short and your exposure reduces further towards the 
 
 there’s nothing to do then.
 
-[![](images/888463205d7480f6.png)](https://substackcdn.com/image/fetch/$s_!Z9Yj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41905195-fe1c-4dd4-a265-6a80d65a0e49_1097x447.png)
+[![](images/888463205d7480f6.png)](images/d05b22a46556bc98.png)
 
 . . .
 
@@ -179,7 +179,7 @@ maybe the perp keeps going up and you lose on the short. in this case, you just 
 
 buy some perp to trim your short position to $1.2k
 
-[![](images/a2f45f3dd10dd715.png)](https://substackcdn.com/image/fetch/$s_!-FJv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb082e09-3544-47e3-a48e-354a11c20abb_1080x431.png)
+[![](images/a2f45f3dd10dd715.png)](images/d451b010f6e5c6c0.png)
 
 . . .
 
@@ -197,7 +197,7 @@ we can simulate the impact doing this would have on the past performance of the 
 
 that’s the green line here. *(the red line is the original strategy of putting on each short and leaving it alone.)*
 
-[![](images/4e2b939a2daa5373.png)](https://substackcdn.com/image/fetch/$s_!_6DS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2166f334-4673-4c29-9737-b1afae3ba50d_706x448.png)
+[![](images/4e2b939a2daa5373.png)](images/ad52566aa3dbad7a.png)
 
 unsurprisingly, things look a little better when we control our risk.
 
@@ -219,11 +219,11 @@ we set a minimum acceptable exposure, say $8k. then if any position shrinks to b
 
 now things look like this:
 
-[![](images/e5abbdcd130a1757.png)](https://substackcdn.com/image/fetch/$s_!g3jT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd29203bf-9956-43d6-974b-492e0f52ee21_1236x578.png)
+[![](images/e5abbdcd130a1757.png)](images/d0cc01d0b554c7f7.png)
 
 that also improved things a little bit.
 
-[![](images/69516c92f015b21d.png)](https://substackcdn.com/image/fetch/$s_!afxw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98c6bfdc-bf8c-40d0-8dcd-ce5cd466b25e_745x442.png)
+[![](images/69516c92f015b21d.png)](images/b3a7c98004724708.png)
 
 not much - cos these trades are short and don’t usually have time to shrink or grow that much. but a little bit.
 
@@ -231,7 +231,7 @@ the effect is a little more marked if we tighten the bands a bit.
 
 here’s rebalancing when we deviate from target by +/- 10%
 
-[![](images/47caaf47c539b916.png)](https://substackcdn.com/image/fetch/$s_!hfYz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4f6c8a3-204e-43fd-918d-922f89cd5ff6_713x436.png)
+[![](images/47caaf47c539b916.png)](images/a164d489cfc56763.png)
 
 . . .
 
@@ -247,7 +247,7 @@ here’s an example:
 
 [uprise](https://www.theblock.co/post/156031/uprise-lost-99-of-client-funds-while-shorting-luna-during-its-price-crash), a korean bucket shop algorithmic investment manager *(or something like that)* managed to blow up client funds shorting the terra (luna) crash.
 
-[![](images/7b12f7f7aa7c1b29.png)](https://substackcdn.com/image/fetch/$s_!A5wd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa14762c-b8b8-4d8c-a5b5-5d253c445436_937x520.png)
+[![](images/7b12f7f7aa7c1b29.png)](images/ceded3ab8a1aba5e.png)
 
 > *how on earth?*
 
@@ -265,7 +265,7 @@ you absolutely can’t be doing that with this kind of trash.
 
 if you do, all it takes is a move from $1 to $2 to erase all the profit you made shorting it from $100 to $1.
 
-[![](images/2240da0f28d39a9b.png)](https://substackcdn.com/image/fetch/$s_!uRle!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb9201d53-9175-4b1a-b238-f8187121278e_781x521.png)
+[![](images/2240da0f28d39a9b.png)](images/d4ae2f6a4acf1b78.png)
 
 this is how those korean bots blew up: blindly doing what we just tried here. adding to shorts to hold a constant dollar short exposure, even after an enormous crash.
 
@@ -309,7 +309,7 @@ so, instead, we can try to proxy it by looking at how the perp trades immediatel
 
 here’s a histogram of the returns of a new perp from its listing to 0UTC the following day.
 
-[![](images/4ac215dc93d68981.png)](https://substackcdn.com/image/fetch/$s_!bbOI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F979daa29-e229-4886-9e16-55b39d289242_713x447.png)
+[![](images/4ac215dc93d68981.png)](images/ba8d69caa66ceccd.png)
 
 * the mean return on the first day of listing is positive
 * some perps move **big** on listing
@@ -323,7 +323,7 @@ so a simple way to look at this might be **“did the perp go immediately down o
 
 here we recreate the path the average perp takes 1 to 100 days after listing, conditional on whether the perp went up or down on the first day.
 
-[![](images/13d61ade958bc77e.png)](https://substackcdn.com/image/fetch/$s_!RLKF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72dba570-1cd6-49e7-a0ab-cddd02179b99_925x589.png)
+[![](images/13d61ade958bc77e.png)](images/9922d2ffe1d7654a.png)
 
 the dumb proxy works!
 
@@ -342,7 +342,7 @@ adding this one simple rule dramatically improves things.
 
 we get similar total returns, better risk-adjusted performance, and we take less risk.
 
-[![](images/bec3634f5ec326b3.png)](https://substackcdn.com/image/fetch/$s_!raV2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63c36ddd-2e6c-4e26-9458-c3ea5ed904c9_720x458.png)
+[![](images/bec3634f5ec326b3.png)](images/74396b6b3763e7db.png)
 
 . . .
 
@@ -369,7 +369,7 @@ i know it’s a dirty hedge but i wanna keep things simple for you.
 
 here’s what it looks like:
 
-[![](images/d9d7952d4b42588d.png)](https://substackcdn.com/image/fetch/$s_!jLwx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54b32148-e036-4827-a711-ef5f84551857_722x438.png)
+[![](images/d9d7952d4b42588d.png)](images/f3d47f2c8e257f0d.png)
 
 now it looks like a very good use of your risk capital.
 
@@ -404,13 +404,13 @@ and when you add a new trade, or take one off, add or reduce your hedge to the e
 
 that looks like this:
 
-[![](images/5d34e0118d56a9c8.png)](https://substackcdn.com/image/fetch/$s_!iXZQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffcbc68a3-86be-4ce5-865d-d7ebe5c254fa_1039x614.png)
+[![](images/5d34e0118d56a9c8.png)](images/04c7df732c77e186.png)
 
 note that, if you’re trading fixed dollar size for each new trade then your exposure is going to fluctuate quite a bit over time because sometimes there are lots of new listings and sometimes there are not.
 
 your total dollar short exposure in the simulation looks like this, for example:
 
-[![](images/b4b0c24c90d5eae2.png)](https://substackcdn.com/image/fetch/$s_!YAOn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F877d1e83-60b4-4cc2-9462-77798699d3d9_719x440.png)
+[![](images/b4b0c24c90d5eae2.png)](images/5e9f5aa5155c45a0.png)
 
 you could smooth this out if you wanted to.
 

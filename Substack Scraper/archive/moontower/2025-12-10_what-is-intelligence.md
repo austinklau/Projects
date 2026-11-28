@@ -185,7 +185,7 @@ I listened to the interview with Sutton twice and I’ll share the excerpts that
 
 I was taking my 9-year-old to school and as we were putting our shoes on he noticed this device:
 
-[![](images/8934b42e1c7e9621.jpeg)](https://substackcdn.com/image/fetch/$s_!h09c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd1cb867-f798-4ee8-b633-25a256babc3f_1600x1204.jpeg)
+[![](images/8934b42e1c7e9621.jpeg)](images/f6e5672df357b013.jpeg)
 
 He looks at me and asks “Can I talk to it?”
 

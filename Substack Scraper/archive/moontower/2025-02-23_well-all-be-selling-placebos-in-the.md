@@ -27,7 +27,7 @@ It’s a comically reductionist view but its directionality occupies a pied-à-t
 
 I’m harboring all these strange notions. Then, as an example of confirmation bias in real life, Liv’s [tweet](https://x.com/Liv_Boeree/status/1888644357449802183) interrupts my mindless scroll.
 
-[![](images/b200f798b39b57d2.png)](https://substackcdn.com/image/fetch/$s_!2a1e!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b802ed-b0b0-4481-9509-3bfccf345af3_718x637.png)
+[![](images/b200f798b39b57d2.png)](images/4a6d4c94a323021a.png)
 
 My interest in the tweet is the part which gestures at market efficiency — “better than any human at maximizing their own capital”. It echoes the theme I opened with — that acquiring substantial capital in the future will become nearly impossible against a master robot race.
 

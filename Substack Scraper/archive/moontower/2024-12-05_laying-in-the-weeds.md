@@ -20,7 +20,7 @@ The moontower.ai holiday sale continues.
 
 The Starter Plan includes the new Cockpit view, the relaunched and improved Moontower CoPilot, and more:
 
-[![](images/5421086634c4794a.png)](https://substackcdn.com/image/fetch/$s_!ZvoD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa23cedc9-6691-4898-ae05-2a5b3d84bfab_1389x882.png)
+[![](images/5421086634c4794a.png)](images/bea90be246fc152e.png)
 
 ---
 
@@ -52,7 +52,7 @@ Right now the market optimism thermometer is Sahara hot.
 
 I charted SPX earnings using data from Gurufocus:
 
-[![](images/eda261593844f397.png)](https://substackcdn.com/image/fetch/$s_!QrDk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16b62cbc-7ac5-4105-96f1-44adfea61cf7_589x383.png)
+[![](images/eda261593844f397.png)](images/26ae0553efccc89b.png)
 
 https://www.gurufocus.com/economic\_indicators/4202/sp-500-operating-eps-with-estimate-ttm
 
@@ -62,7 +62,7 @@ SPX total return over that period is 110% or 16% per year so multiple expansion 
 
 And now for 2025, forward earnings expectations are expected to grow 16% after being fairly flat from late 2021 until late 2023. Forward p/e has actually dipped despite SPX at all-time highs because of the animal spirits baked into the denominator.
 
-[![](images/bb38fc2376ce11ce.png)](https://substackcdn.com/image/fetch/$s_!knRB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc0503ec-1521-414f-a192-45155954e12c_1242x430.png)
+[![](images/bb38fc2376ce11ce.png)](images/4396b6b939a5424b.png)
 
 I’m just using this as an example of divining sentiment. You could use [option surfaces](https://moontower.substack.com/p/the-grammar-of-trading), COT reports, the “is my aunt or Uber driver talking about investments” indicator to get a pulse. (See *[Staring At The Window](https://moontowermeta.com/staring-out-the-window/)* for an example of thumb-in-the-air vibe detection).
 

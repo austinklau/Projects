@@ -21,7 +21,7 @@ It’s been a heavy week. I wrote more up top here so Money Angle is just one se
 
 First, here’s one small thing you can do to not feel helpless.
 
-[![](images/ab50eb5805672d5b.png)](https://substackcdn.com/image/fetch/$s_!axgC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3a90b89-464b-4fb3-a4b7-4f9f93753eb6_706x283.png)
+[![](images/ab50eb5805672d5b.png)](images/3082a08ea69aab4d.png)
 
 https://x.com/khemaridh/status/1878140050778870176
 
@@ -159,19 +159,19 @@ I narrated what I was doing which I though could be a nice “over-the-shoulder�
 
 Regarding TLT, I decided to toe into some bond delta with TLT being down more more than 2 st devs over the past month, more than any other liquid name in the Cockpit view.
 
-[![](images/fe1153141834389c.png)](https://substackcdn.com/image/fetch/$s_!hZ7u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a12c898-2bb0-432a-a168-5e9b72587e88_680x429.png)
+[![](images/fe1153141834389c.png)](images/9702bdd2e4cd0078.png)
 
 I decided to express the delta through short vol as TLT vols in the belly of the term structure look attractive enough to sell on both our DASHBOARD and REAL view.
 
-[![](images/d36595b0df7204f5.png)](https://substackcdn.com/image/fetch/$s_!is1j!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba9b8b0c-55e7-47c3-abc6-5ad2552e6b0b_900x440.png)
+[![](images/d36595b0df7204f5.png)](images/cc8886cdb86cdbb2.png)
 
-[![](images/1b41169cf5fe2213.png)](https://substackcdn.com/image/fetch/$s_!rTN7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F455d5e41-52d4-4269-8f3e-7f66efb4df27_900x381.png)
+[![](images/1b41169cf5fe2213.png)](images/6ba444db96a371c1.png)
 
 I chose a 35d put...skew is a bit elevated and the strike vol on the options were up a lot that morning.
 
 ![](images/de0ff5a09b71e55e.png)
 
-[![](images/5dd8caca498536d5.png)](https://substackcdn.com/image/fetch/$s_!y21d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F716c87ff-6f82-4af5-9c3f-b6c6b210ee74_588x680.png)
+[![](images/5dd8caca498536d5.png)](images/f906f824c29629c4.png)
 
 ATM vol relationship to realized vol history
 

@@ -22,7 +22,7 @@ let's walk through it...
 
 pull up a chart of the vix index.
 
-[![](images/2d0d22972a708e2d.jpeg)](https://substackcdn.com/image/fetch/$s_!_NiK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d7e514-28b0-4430-b536-0bbb7212205a_680x306.jpeg)
+[![](images/2d0d22972a708e2d.jpeg)](images/7c4c129640293f91.jpeg)
 
 if you're an experienced trader, you'll recognize immediately that this is not a thing you can trade.
 
@@ -37,7 +37,7 @@ cos, just by eyeballing the time series chart, you can tell vix is very predicta
 * and if it's high it's more likely to go down
 * it has a floor under which it's unlikely to go lower.
 
-[![](images/87901d8e62e95062.jpeg)](https://substackcdn.com/image/fetch/$s_!RcvP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6fdbf392-c7a6-4218-bdd1-a26c602f3116_680x348.jpeg)
+[![](images/87901d8e62e95062.jpeg)](images/2df25596c3701731.jpeg)
 
 so trading it would be really easy.
 
@@ -48,13 +48,13 @@ trading real instruments ain't that easy.
 
 if everyone who can look at a chart thinks it's gonna go up, there will nobody to sell it cheap.
 
-[![](images/be543055a2f9315f.jpeg)](https://substackcdn.com/image/fetch/$s_!-V0E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdee1bf0e-fc63-4e51-9f06-0fc5503d9468_680x352.jpeg)
+[![](images/be543055a2f9315f.jpeg)](images/851025cf88076031.jpeg)
 
 so we come toimportant point 1: ***vix is a calculation. it's not a real thing you can trade***
 
 that's why the chart looks like that.
 
-[![](images/22478182fbe90709.jpeg)](https://substackcdn.com/image/fetch/$s_!7P6L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F78592d5b-e72c-43c2-8aba-013bb733cce3_680x348.jpeg)
+[![](images/22478182fbe90709.jpeg)](images/e420fdb8787c5c9d.jpeg)
 
 we'll discuss what vix actually is in a sec.
 
@@ -71,7 +71,7 @@ the long is easier, right?
 
 vix essentially never goes below 9 - but it can spike to very large values.
 
-[![](images/9847f07f85d51c24.jpeg)](https://substackcdn.com/image/fetch/$s_!tQHR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a5fa62c-4209-4253-92ef-856b8e0db434_680x348.jpeg)
+[![](images/9847f07f85d51c24.jpeg)](images/a035080af006671c.jpeg)
 
 so you, as imaginary trader of untradeable indices, would rather long vix when it's low than short vix when it's high.
 
@@ -79,7 +79,7 @@ and you'd be happier sizing the long bigger.
 
 cos you're relatively confident that vix isn't going to go much lower than 9.
 
-[![](images/204dcd9d6238ee1a.jpeg)](https://substackcdn.com/image/fetch/$s_!0NSN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0c77fb0b-744e-445c-bb8f-5c178bb0a5d4_680x348.jpeg)
+[![](images/204dcd9d6238ee1a.jpeg)](images/7bd060f168958e49.jpeg)
 
 but who knows how high vix could go on a spike?
 
@@ -89,7 +89,7 @@ important point 2: **if you could trade vix you'd rather buy it than sell it.**
 
 *(what might this imply about the price of tradable vix bets?)*
 
-[![](images/ff19b73ce1623c7d.jpeg)](https://substackcdn.com/image/fetch/$s_!kFUU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f513f31-701c-444c-bfc0-35339c412e83_680x348.jpeg)
+[![](images/ff19b73ce1623c7d.jpeg)](images/2c6173af85746216.jpeg)
 
 > *probably time to explain what vix actually is, eh?*
 
@@ -99,7 +99,7 @@ and we don't wanna get lost in the weeds.
 
 but we're traders, not neanderthals. so - here comes the science bit...
 
-[![](images/f4a43ff6807fe764.png)](https://substackcdn.com/image/fetch/$s_!jMpp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F936f4a55-931d-4eee-80b0-91d37b26829f_680x383.png)
+[![](images/f4a43ff6807fe764.png)](images/cf376701bc32f643.png)
 
 vix is an index calculation from the cboe designed to estimate the option market's expectation of the "volatility" of spx over the next 30 days
 
@@ -113,7 +113,7 @@ they get all spx option contracts, expiring in 30 days.
 
 then they ask *"what would the variance of spx returns need to be over the next 30 days to justify these prices (if we expect that spx only goes up, on average, by the risk-free rate?)"*
 
-[![](images/fe28707a3378c445.jpeg)](https://substackcdn.com/image/fetch/$s_!TPwc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F689bf145-414a-4bed-bfb2-58061707c9bd_680x338.jpeg)
+[![](images/fe28707a3378c445.jpeg)](images/7fb89f0340025999.jpeg)
 
 then they take the square root of that to get a number that looks like volatility.
 
@@ -133,7 +133,7 @@ at expiry, that contract will be worth $1,000 x the vix index.
 
 *(the $1,000 is called the contract size - it's arbitrary.)*
 
-[![](images/2f3faac086a30d27.jpeg)](https://substackcdn.com/image/fetch/$s_!yb10!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22d00b2b-3964-4571-82d7-438313c23b57_680x298.jpeg)
+[![](images/2f3faac086a30d27.jpeg)](images/2276b204e1d0c93f.jpeg)
 
 the vix future contract is quoted in vix terms.
 
@@ -143,11 +143,11 @@ on 19th october expiry, if the vix index is at 21 - then the nominal value of yo
 
 you made $1k
 
-[![](images/a795f4b0ec46824b.jpeg)](https://substackcdn.com/image/fetch/$s_!XY9Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9adeec7e-9142-4647-a826-4d8f83bd47b8_680x304.jpeg)
+[![](images/a795f4b0ec46824b.jpeg)](images/9df593cd7bdc936c.jpeg)
 
 **stay with me...**
 
-[![](images/790ec15dba1dc33c.png)](https://substackcdn.com/image/fetch/$s_!i_um!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91ea19cf-39d4-484e-beb2-d80b8bc29da9_680x406.png)
+[![](images/790ec15dba1dc33c.png)](images/eefcaa7e6e6d8c28.png)
 
 i know that was boring, but i thought that detail was important to cover.
 
@@ -161,7 +161,7 @@ and we know we can't trade vix, so there's no arb trade between index and future
 
 **so there's no invisible force tethering the vix futures to the** ***current*** **vix index value.**
 
-[![](images/b83243de77991f29.jpeg)](https://substackcdn.com/image/fetch/$s_!-CnZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6653d5c2-c044-4ec3-8ce3-3e79819d99ac_680x303.jpeg)
+[![](images/b83243de77991f29.jpeg)](images/09b30a24d1c5f2df.jpeg)
 
 **so vix futures are really just bets on the** ***future*** **value of vix.**
 
@@ -180,7 +180,7 @@ it's 3rd jan 2018. vix closes at 9.2 - the lowest close ever.
 
 the jan vix futures expire in 15 days, what price do they trade at?
 
-[![](images/778cc3f3e210ea53.jpeg)](https://substackcdn.com/image/fetch/$s_!MHxN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F56e401ca-f2d4-4a8a-a9f3-40a9facdbb4b_680x350.jpeg)
+[![](images/778cc3f3e210ea53.jpeg)](images/34428c13894c4283.jpeg)
 
 consider that, for them to trade, a buyer and seller must both be happy to trade at that price.
 
@@ -194,7 +194,7 @@ and it's unlikely to go much lower, but it could go a lot higher!
 
 long at 9.2 would be a nice positive expectation bet with limited downside and huge potential upside.
 
-[![](images/e288341cfe1f9cd3.jpeg)](https://substackcdn.com/image/fetch/$s_!n_98!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F878eee96-e86b-415d-80a1-9e089c56f9c1_680x350.jpeg)
+[![](images/e288341cfe1f9cd3.jpeg)](images/c88138657e0699bd.jpeg)
 
 *would you be happy to sell jan vix futures at 9.2?*
 
@@ -206,7 +206,7 @@ and it's unlikely to go much lower, but it could go a lot higher!
 
 shorting at 9.2 would be a negative expectation bet with huge potential downside and very limited upside.
 
-[![](images/d2f0c8d5ffde28eb.jpeg)](https://substackcdn.com/image/fetch/$s_!zfCz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9e51da9-4b0e-403a-a566-0dc138cb3260_680x350.jpeg)
+[![](images/d2f0c8d5ffde28eb.jpeg)](images/ac9caf0d707ab26b.jpeg)
 
 for vix futures to trade, we need a price that both buyers and sellers are happy with.
 
@@ -230,7 +230,7 @@ and click "historical prices" and go back to 3rd jan '18.
 
 the jan futures contract, expiring in 15 days, is priced at 10.7 - which is 1.5 points higher than the vix index.
 
-[![](images/e1bd263193b515e9.png)](https://substackcdn.com/image/fetch/$s_!r7C9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac68f2bc-9c77-441f-97e7-ad836f1b6b79_680x375.png)
+[![](images/e1bd263193b515e9.png)](images/463144dd984229bb.png)
 
 sellers were only prepared to sell at a premium cos the bet was so unattractive.
 

@@ -21,7 +21,7 @@ I really hope to be helpful today so bear with me as this isn’t the rosiest wa
 
 This tweet halted my scroll:
 
-[![](images/b0810843f3b7d835.png)](https://substackcdn.com/image/fetch/$s_!IgEF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc63f0df1-d483-44ad-ac72-2b8855404660_673x640.png)
+[![](images/b0810843f3b7d835.png)](images/152e0302f8b6a16e.png)
 
 For whatever reason, AOL (what year is this?) has an unpaywalled copy of the article:
 
@@ -45,7 +45,7 @@ Here’s Jared’s [firsthand experience as a teacher](https://x.com/dailydirtna
 
 This should remind you of this [quiz from 2 weeks ago](https://moontower.substack.com/i/178200572/money-angle)…
 
-[![](images/32e7ffc975bbe16a.webp)](https://substackcdn.com/image/fetch/$s_!Avm1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fadc631fc-710c-4517-bcb9-3ce359c6cf32_864x1296.webp)
+[![](images/32e7ffc975bbe16a.webp)](images/a237470cc019dfaf.webp)
 
 Victor Haghani referring to the quiz (**emphasis mine**):
 

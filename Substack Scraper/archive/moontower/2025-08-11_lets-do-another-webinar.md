@@ -16,7 +16,7 @@ Friends,
 
 Thursday, 8/14/2025 at 4pm est I’ll host another webinar.
 
-[![](images/9bf057fe4a52da6d.png)](https://substackcdn.com/image/fetch/$s_!ybnb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2df73995-fca8-40f6-920d-18049886a20c_835x277.png)
+[![](images/9bf057fe4a52da6d.png)](images/c014b97d4378fa90.png)
 
 guh-ross 🤮
 

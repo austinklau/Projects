@@ -43,7 +43,7 @@ Onwards…
 
 We start with the change in the Jan2025 vol surface from 7/10/24 to 7/16/24
 
-[![](images/bc6274d29c4417ba.png)](https://substackcdn.com/image/fetch/$s_!X2pb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5333dd4e-7181-4f2d-96c3-9c97e85673bc_714x592.png)
+[![](images/bc6274d29c4417ba.png)](images/3da5cdfcca8ea8f0.png)
 
 moontower.ai backend
 
@@ -51,7 +51,7 @@ In both examples, we will buy an option on 7/10/24 and ***hedge its delta once p
 
 As a reminder this was IWM’s price chart for that period in which it rallied >10%:
 
-[![](images/6e7022e663045514.png)](https://substackcdn.com/image/fetch/$s_!zolq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6950c95f-b164-4a73-9b02-8def93edf606_782x507.png)
+[![](images/6e7022e663045514.png)](images/94d7502587056f55.png)
 
 ### Buying the 185 put delta-neutral
 
@@ -190,7 +190,7 @@ Again:
 
 Now we can zoom in on the decomposition by day for the 185 put:
 
-[![](images/c526408a6f37290d.png)](https://substackcdn.com/image/fetch/$s_!LNFN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0388332e-33c0-4d12-b014-6c005bbd96ad_1398x408.png)
+[![](images/c526408a6f37290d.png)](images/40dee558282efd49.png)
 
 If we zoom in on the *Error* section we see that the the approximations for the p/l attributable to the greeks work very well as measured by the error/extrinsic value:
 

@@ -19,7 +19,7 @@ Friends,
 
 I’d let this [thread](https://x.com/DylanoA4/status/2113654221623169059?s=20) seep into your cells before we continue.
 
-[![](images/17474c7ba0072e9b.png)](https://substackcdn.com/image/fetch/$s_!c9Zn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F15419456-ca1a-400a-8e59-4a3878d5ba1a_473x303.png)
+[![](images/17474c7ba0072e9b.png)](images/c83b41c1c91554d2.png)
 
 Ok, now you are ready.
 

@@ -27,7 +27,7 @@ on that note, here are some words and pictures about pairs trading. . .
 
 when an online “kwant trader” starts writing about pairs trading i usually want to stab myself in the dick.
 
-[![](images/4f358f1842dd0fe4.jpeg)](https://substackcdn.com/image/fetch/$s_!zgBc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F816741d6-94d1-418b-8b0c-dc55e4b14563_912x500.jpeg)
+[![](images/4f358f1842dd0fe4.jpeg)](images/a7666370d2158c03.jpeg)
 
 but, since i am both an enormous hypocrite and a better writer than the rest of you, i am going to talk about pairs trading today.
 
@@ -39,7 +39,7 @@ and why and when it doesn’t work.
 
 we’re going to run through a simple example. and i’m going to give you everything you need to trade it yourself, with nothing more than tradingview and a pair of hands.
 
-[![](images/2816278ca7ffb683.png)](https://substackcdn.com/image/fetch/$s_!mF8V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31333db9-e2ea-4b9c-a26c-b7e449c8f9a0_924x1023.png)
+[![](images/2816278ca7ffb683.png)](images/308de0a7cf84d25f.png)
 
 actually, one hand would be fine.
 
@@ -81,13 +81,13 @@ so the core idea for a trade is simple.
 
 we track the relative price paths of the visa and mastercard. and, most of the time, we expect these paths to wiggle noisily together.
 
-[![](images/a7f60f0220c29e87.png)](https://substackcdn.com/image/fetch/$s_!pZpe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc39169f6-8c6f-419e-995f-033515a2e8cd_749x301.png)
+[![](images/a7f60f0220c29e87.png)](images/36942afb66fe85b3.png)
 
 we would sit on our hands when they do that. there’s no trade without some kind of divergence.
 
 sometimes, tho, they’re gonna diverge from one another. and that might make us excited.
 
-[![](images/f25ce2b933292a61.png)](https://substackcdn.com/image/fetch/$s_!WdQE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ba8ae4e-ba7e-4890-bbdb-9647c5d3c4f4_831x395.png)
+[![](images/f25ce2b933292a61.png)](images/2a515bbb6944646f.png)
 
 ***but we should think about why this divergence might happen.***
 
@@ -105,7 +105,7 @@ the **first reason (technical effect)** looks like this.
 
 an imbalance of supply and demand *(usually caused by big price-insensitive trades, like forced unwinds or large rebalances)* pushes price temporarily away from where it would be if that hadn’t happened.
 
-[![](images/81c3aae1b09bed46.png)](https://substackcdn.com/image/fetch/$s_!dOiP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53488a1c-a3ba-403d-b209-389f373f9ddc_1059x440.png)
+[![](images/81c3aae1b09bed46.png)](images/010bcb2aa61394cc.png)
 
 because this is simply a technical effect, based on no real important information, **this divergence will tend to revert** as traders (like you) come in and sell it, closing the gap.
 
@@ -115,7 +115,7 @@ the **convergence is tradeable**, by stepping in to sell the stock that got too 
 
 this **convergence** is what you are hoping to capture when you do a pair trade.
 
-[![](images/10209ab7243a7b96.png)](https://substackcdn.com/image/fetch/$s_!VZWm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6fa8fff4-3ff1-43b6-91c3-cf93023923b1_969x465.png)
+[![](images/10209ab7243a7b96.png)](images/6faa5ed95552af56.png)
 
 . . .
 
@@ -125,7 +125,7 @@ if new information becomes available about one of the companies *(either public 
 
 and the price of that stock will get repriced vs the other one. as it should. and we wouldn’t expect it to revert.
 
-[![](images/01908cfbfadca75a.png)](https://substackcdn.com/image/fetch/$s_!Z3Aq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76380d83-9e77-4d5f-995a-3a2770f5baec_452x242.png)
+[![](images/01908cfbfadca75a.png)](images/7bc98423b1fc22e6.png)
 
 this is markets doing their efficiency thing.
 
@@ -168,7 +168,7 @@ this means that, if we are just comparing raw price moves between the two stocks
 
 and we’re going to see a lot of “fake divergences” whenever the index moves a lot. because visa is just going to move more than mastercard, in both directions, whenever anything interesting happens.
 
-[![](images/404590b2259ff1a9.png)](https://substackcdn.com/image/fetch/$s_!HvpB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd308edd-ff08-463a-8292-a873f7b2afae_821x653.png)
+[![](images/404590b2259ff1a9.png)](images/7819246df2400608.png)
 
 when we do a pairs trade, we want to remove any predictable drivers of relative price moves so we can try to isolate reason 1 (technical stuff that is gonna revert.)
 
@@ -236,7 +236,7 @@ we think these things are “basically the same”. let’s see if they have sim
 
 here i’ve done this in [portfoliovisualizer](https://www.portfoliovisualizer.com/factor-analysis). just whack the tickers in and set the benchmark to be spy.
 
-[![](images/ac8b870eb58fa8ef.png)](https://substackcdn.com/image/fetch/$s_!u4Nh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77e654ce-24f8-436a-803f-6ea31c977602_1235x802.png)
+[![](images/ac8b870eb58fa8ef.png)](images/1aa5bf94261871d7.png)
 
 we see that the long term betas are pretty similar: 0.97 vs 0.93.
 
@@ -246,7 +246,7 @@ similar enough for this simple example that we can pretend they’re basically t
 
 for example, we might plot this as “PLG/REXR” in tradingview
 
-[![](images/2385c066f0a689ca.png)](https://substackcdn.com/image/fetch/$s_!uzX8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd57a35c7-6ca2-410b-8621-6f3b7922401c_1115x773.png)
+[![](images/2385c066f0a689ca.png)](images/ee951241c5fa64f2.png)
 
 . . .
 
@@ -260,7 +260,7 @@ and some divergences will certainly be caused by reason 3 *(crappy model)* becau
 
 we can see it’s not true because, when we zoom out, we could hardly say the ratio of prices is stable.
 
-[![](images/4a507e33d5f2c456.png)](https://substackcdn.com/image/fetch/$s_!C8fJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32651cb7-7f24-4bd8-bb47-731d512536a7_1130x770.png)
+[![](images/4a507e33d5f2c456.png)](images/5e950f98e7e9a912.png)
 
 we can’t have an approach that assumes a fixed relationship in that spread cos it obviously ain’t fixed.
 
@@ -268,7 +268,7 @@ we need something adaptive to the fact that the relationship between the assets 
 
 so we might apply bollinger bands to the ratio of the two prices.
 
-[![](images/34b22c290e39ddfd.png)](https://substackcdn.com/image/fetch/$s_!lULG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4665c7b-3165-41b8-b4d0-c1753267c15b_1096x616.png)
+[![](images/34b22c290e39ddfd.png)](images/8ff6fb131b83d90b.png)
 
 the bollinger band is useful because it takes into account the fact that the relationship between the two assets is not static, but time varying.
 
@@ -282,7 +282,7 @@ let’s plot the bollinger bands in tradingview.
 
 here i’ve used a 20 day lookback for the bollinger band cos that is the tradingview default, and it also seems like a sensible enough default for something you could plausibly trade by hand.
 
-[![](images/22c21ce7e3c5163c.png)](https://substackcdn.com/image/fetch/$s_!YYE1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F367f5c32-3106-42b8-9d47-630c942f254a_1137x772.png)
+[![](images/22c21ce7e3c5163c.png)](images/0bb7ec41d4e96419.png)
 
 by eyeball, we can see that the spread seems to be noisily static and kinda volatile.
 
@@ -290,7 +290,7 @@ when things are moving, the distance between the edge of the band and the middle
 
 when things are moving less, that distance can be less than 2%.
 
-[![](images/a9062fd251b06cb2.png)](https://substackcdn.com/image/fetch/$s_!HOy2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa71d575-8245-424e-9210-0bba39de2592_914x634.png)
+[![](images/a9062fd251b06cb2.png)](images/92c46098dccf0255.png)
 
 if we estimate our costs getting in and out of both legs at about 0.1%, that might give us enough wiggle room to be wrong sometimes.
 
@@ -331,17 +331,17 @@ you can find it here:<https://www.tradingview.com/script/bmRZwxAv-rj-temu-pair-t
 
 you can see the signals and trades it makes on the chart. i’ve zoomed into a single long trade so you can see what’s going on.
 
-[![](images/0df632102487f40e.png)](https://substackcdn.com/image/fetch/$s_!FCOW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffef4343d-38d0-4506-9129-cf6499ddab0a_895x615.png)
+[![](images/0df632102487f40e.png)](images/50aa45ac8c92ff04.png)
 
 and here’s a short trade, just to make sure you really get it.
 
-[![](images/fd322ec25557bd0d.png)](https://substackcdn.com/image/fetch/$s_!fw1K!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd7ec68c4-b80d-42c5-a9ad-6e1651f2d238_844x583.png)
+[![](images/fd322ec25557bd0d.png)](images/87e887b337ba1c3a.png)
 
 the most important thing though, is the actual backtest.
 
 *would trading it in the past, under idealized conditions, have made money?*
 
-[![](images/2816278ca7ffb683.png)](https://substackcdn.com/image/fetch/$s_!mF8V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31333db9-e2ea-4b9c-a26c-b7e449c8f9a0_924x1023.png)
+[![](images/2816278ca7ffb683.png)](images/308de0a7cf84d25f.png)
 
 the answer is yes. we’d have made over 100% betting a fixed full stack on this spread on every trade.
 
@@ -366,11 +366,11 @@ that’s a 0.2% round trip and it might sound way too big but:
 
 so go into the strategy settings and set the commission to 0.1%
 
-[![](images/0d905080aa9d2477.png)](https://substackcdn.com/image/fetch/$s_!Sv1h!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca522a33-4f08-41c1-8dc7-6ea2b77f4874_467x528.png)
+[![](images/0d905080aa9d2477.png)](images/bd51584ab990a2bf.png)
 
 you’ll see it survives these costs pretty well. total returns come down to 86% and conservative post-cost sharpe ratio was about 0.8
 
-[![](images/c8f5e132df397e9b.png)](https://substackcdn.com/image/fetch/$s_!atNd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52a219ab-559b-467e-9427-bfbe4b9a92f5_935x1017.png)
+[![](images/c8f5e132df397e9b.png)](images/3030400c48f1af09.png)
 
 this is all good.
 
@@ -398,11 +398,11 @@ i’ll assume you have the PLD/REXR spread up in tradingview.
 
 now, set some alerts, like this, selecting rj\_temu\_pair trade as the condition and “alert() function calls" only”.
 
-[![](images/4a74094fcac2be09.png)](https://substackcdn.com/image/fetch/$s_!ruj7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd337308e-d66f-48ab-8a5b-10b85eb35a8a_474x465.png)
+[![](images/4a74094fcac2be09.png)](images/68118f2accfb8b95.png)
 
 then select how you want to be notified:
 
-[![](images/579df10bb29b8bd7.png)](https://substackcdn.com/image/fetch/$s_!T94Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2166ecb7-12fa-402f-a157-4371eed4b4b0_480x607.png)
+[![](images/579df10bb29b8bd7.png)](images/308983a297ff2024.png)
 
 when you get an alert to open a “long” position in the spread:
 

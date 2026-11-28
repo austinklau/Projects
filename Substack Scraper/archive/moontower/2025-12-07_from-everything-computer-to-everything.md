@@ -33,7 +33,7 @@ Fermat allegedly had a proof but hadn’t written it down. Turns out Wiles’ pr
 
 I taught both my boys backgammon this past week. This is the younger guy playing with mom.
 
-[![](images/8518c8780e139fb9.jpeg)](https://substackcdn.com/image/fetch/$s_!3zmJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e037aef-035e-4855-9f32-4ae76c7a273d_1876x1412.jpeg)
+[![](images/8518c8780e139fb9.jpeg)](images/0123e28368cf2d86.jpeg)
 
 I used to play a lot with my colleagues during the year I was a broker on the NYSE floor. Every time I came back to the “booth” (that’s the area with the phones on the sides of the exchange floor where clerks take orders from customers), I’d make a move on the Jellyfish software. When I was at Parallax, I worked with 2 of the best backgammon players in the world (one of them was the best in the world iirc) and Parallax was actually founded by Roger Low, who was a world-class player himself. Roger had retired by the time I joined so I never got to know him.
 
@@ -63,7 +63,7 @@ By the time the poll closed with 750 votes, BTC had garnered 2/3 of the votes.
 
 I don’t know if me a jerk had anything to do with this but when I saw that the vote was almost a coin flip [I chimed in](https://x.com/KrisAbdelmessih/status/1993710487738151282?s=20).
 
-[![](images/2cf70538c7fad22c.png)](https://substackcdn.com/image/fetch/$s_!V7Vh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7063d57d-1ce9-4200-b528-f9642621288c_690x886.png)
+[![](images/2cf70538c7fad22c.png)](images/5c1d7df79cc23ae2.png)
 
 Focus on the last part.
 

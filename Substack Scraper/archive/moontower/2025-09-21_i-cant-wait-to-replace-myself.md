@@ -60,7 +60,7 @@ As we learned from Wednesday’s *[making the most of your time on earth](https:
 
 \*I didn’t share it in that post but my top 4 values on the values bridge assessment are below. Belovedness is about the primacy of your partner relationship and family-centrism were high — it feels horoscopic, I personally think the exercise of doing the questions is better than the output. The “voice” and “non-sibi” explain the newsletter, I guess.
 
-[![](images/b30626ac37138a0c.png)](https://substackcdn.com/image/fetch/$s_!UTJ9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4716c64-c8a1-4bb3-89d0-ff5e222740e2_2404x1267.png)
+[![](images/b30626ac37138a0c.png)](images/1ce91de0471bf0b6.png)
 
 ---
 
@@ -70,7 +70,7 @@ Speaking of partner, this week was a rare public glimpse of the investment manag
 
 One of the heads of the investment team, Adrian Meli, went on Ted Seides show and I hear it was one of the most listened to episodes despite the vanilla category of “long only” investment manager.
 
-[![](images/c6c83806b047d68c.png)](https://substackcdn.com/image/fetch/$s_!yCmK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20512655-74a5-4ada-896d-05d6b2defb6a_1996x1333.png)
+[![](images/c6c83806b047d68c.png)](images/7fa2d352ebfa0953.png)
 
 They fly under the radar but I know many on the team. Very clever cats. When you hear Adrian you’ll understand.
 
@@ -108,7 +108,7 @@ RC = cost of carry til expiry (ie “reversal/conversion” value)
 
 In the game you are given the strike price and 3 out of 4 of the remaining variables. Solve for the 4th. The game is timed.
 
-[![](images/725013691d44bb1a.png)](https://substackcdn.com/image/fetch/$s_!kf1J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd802057d-ef50-4266-9f04-8c0b8ef997bf_879x877.png)
+[![](images/725013691d44bb1a.png)](images/464878c5c1651121.png)
 
 Try it for yourself:
 
@@ -134,7 +134,7 @@ Speedy mental math was more important back then. Different era obviously, but in
 
 It only took about 20 minutes of iteration to make the game with Claude. Which is not much longer than it takes me to play :-(
 
-[![](images/043dffe03fce9508.png)](https://substackcdn.com/image/fetch/$s_!CnYC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9ebd7597-6656-4d60-8781-b055520b59e3_591x982.png)
+[![](images/043dffe03fce9508.png)](images/141bfecd0d860abd.png)
 
 I used to get perfect accuracy in the 30-40 second range at my best. My friend [Tina](https://x.com/moreproteinbars) was the firm champ at about 18 seconds. Just over 1 second per question.
 

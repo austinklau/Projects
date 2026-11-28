@@ -73,21 +73,21 @@ These are the materials I used.
 
 This introductory lesson opens with a question:
 
-[![](images/631695aea9475476.png)](https://substackcdn.com/image/fetch/$s_!uxHY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd3753ca-ce32-418a-b824-ba8083328bd0_1767x961.png)
+[![](images/631695aea9475476.png)](images/c4183f0dd8445163.png)
 
 ***What can you do? What can go wrong? What’s your best-case scenario?***
 
 Then pose a new question…
 
-[![](images/4971d5fb59bba9b5.png)](https://substackcdn.com/image/fetch/$s_!l9g1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c75ba45-3913-436d-a48c-155081a4ed5b_1746x853.png)
+[![](images/4971d5fb59bba9b5.png)](images/24c8954469918b10.png)
 
-[![](images/716d795bbc01901b.png)](https://substackcdn.com/image/fetch/$s_!cKjK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ff05e48-bc89-4a7e-aa61-d33513377c52_1801x1021.png)
+[![](images/716d795bbc01901b.png)](images/087176308d58c3f9.png)
 
 From there, the lesson begins…
 
 There were 18 youths, mostly 12-17 years old, and a bunch of interested parents as well.
 
-[![](images/7060c69cb18dc06e.png)](https://substackcdn.com/image/fetch/$s_!jae5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2f1487e-d81e-4722-a2f1-065944fb28d2_1342x1006.png)
+[![](images/7060c69cb18dc06e.png)](images/6c1a3cbcf1a93540.png)
 
 The next session will be in a few weeks, I’ll share the materials as we go along and consolidate it all on this page:
 
@@ -137,7 +137,7 @@ In a typical environment, silver volumes are mostly split between London’s spo
 
 At the NY close, SLV and COMEX represent all the liquidity that’s open.
 
-[![](images/5f97817eff49fcfc.png)](https://substackcdn.com/image/fetch/$s_!0Ay6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F584ea88f-826f-4953-bb07-e0e4772fbe51_1089x489.png)
+[![](images/5f97817eff49fcfc.png)](images/1ff9519af63c930c.png)
 
 Claude
 

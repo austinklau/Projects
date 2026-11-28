@@ -41,7 +41,7 @@ I got nothing rigorous or data-driven to add. This is no obstacle to shooting fr
 
 Immediately after reading Green’s article, I texted my mother.
 
-[![](images/fe2a4b2948018cc8.png)](https://substackcdn.com/image/fetch/$s_!bLmq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea143a49-70b6-453f-bf12-d83d414ea3a8_546x826.png)
+[![](images/fe2a4b2948018cc8.png)](images/4c4cc4d722c69cc9.png)
 
 The median household income in the US in 1990 was $29k or about $70k in 2025 dollar ([source DQYDJ](https://dqydj.com/household-income-by-year/)). It was about 30% higher in New Jersey. Our household income was $40k. Solidly middle class.
 
@@ -97,7 +97,7 @@ I also whipped up this calculator in response to a question I am asked often —
 
 [Option Pair Trade Calculator](https://www.moontower.ai/options-calculators/options-pair-hedge)
 
-[![](images/8a1d20438b219c6c.png)](https://substackcdn.com/image/fetch/$s_!uhDK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F44b240c6-ff29-43ce-94d4-bec3aa0ad8f9_1306x1375.png)
+[![](images/8a1d20438b219c6c.png)](images/ff191e1374604534.png)
 
 ---
 

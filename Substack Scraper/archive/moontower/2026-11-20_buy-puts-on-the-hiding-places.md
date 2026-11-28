@@ -46,14 +46,14 @@ If the leaders are down a third and the index is down high single digits, someth
 * Implied is at the 96th percentile of its 1-year range. The 1-year high is 41.5% (April).
 * Realized was in the low single digits as recently as September.
 
-[![](images/30b024b9a5b3d910.png)](https://substackcdn.com/image/fetch/$s_!PZE8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22bc83f1-3a83-453b-b631-f312105169e2_2110x610.png)
+[![](images/30b024b9a5b3d910.png)](images/ce911d60b97f0573.png)
 
 By sector:
 
 * XLP realized correlation is **55.9%**, at the top of its 1-year range. The staples are trading as one basket. That’s what rotation flow looks like.
 * XLU and XLC have the widest spreads on the board: implied 48.8% vs realized 22.4%, and 43.4% vs 16.7%.
 
-[![](images/0e1ac0ca24a847cb.png)](https://substackcdn.com/image/fetch/$s_!lkOQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb736c516-4f95-4319-83a1-e9e72000cf04_2070x787.png)
+[![](images/0e1ac0ca24a847cb.png)](images/9ad42d6b812bfacb.png)
 
 ## the trade: buy puts on the hiding places
 

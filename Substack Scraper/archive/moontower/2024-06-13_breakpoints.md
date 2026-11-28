@@ -23,7 +23,7 @@ He mentioned that the call skew in GME was higher this time around then back in 
 
 After publishing *[Scatterplot Gallery](https://moontower.substack.com/p/scatterplot-gallery)*, Dave (not David Boole but an options market-maker) responded:
 
-[![](images/953ca495bc5f9d4c.png)](https://substackcdn.com/image/fetch/$s_!PImE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F130bd5eb-a677-4146-b4fb-8888371675e8_461x530.png)
+[![](images/953ca495bc5f9d4c.png)](images/fa5f08a48adcdae0.png)
 
 Dave is right. Sell side research likes normalized skew as a measure. So do I. We use it in moontower.ai. It’s how I looked at skew during my days at the fund and it’s the parameter I used at the spline points for my vol surfaces. I built up an intuition for those ratios over time per name. It’s also easy to compute.
 
@@ -66,7 +66,7 @@ Skew models allow traders to parameterize a vol surface. In other words, fit an 
 
 Us knuckle-draggers who think an ecole is something you get from bad burger meat are just going to throw a line through some points. This is an example from the famous TT software:
 
-[![Vol Curve Manager overview | Vol Curve Manager Help and Tutorials](images/d21d0e515f4b7dd6.png "Vol Curve Manager overview | Vol Curve Manager Help and Tutorials")](https://substackcdn.com/image/fetch/$s_!0hXS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facc16187-a989-4b5e-8f3a-688ecf3bf992_789x633.png)
+[![Vol Curve Manager overview | Vol Curve Manager Help and Tutorials](images/d21d0e515f4b7dd6.png "Vol Curve Manager overview | Vol Curve Manager Help and Tutorials")](images/2cbc46433b08ce5c.png)
 
 https://library.tradingtechnologies.com/trade/Content/vcm-display-overview.png
 
@@ -101,7 +101,7 @@ This is why normalized skew is fine for cross-sectional comparison. It answers t
 
 Consider a made-up $20 stock with a 6-month IV of 40%. I fit a dumb skew model to it (it’s an Easter egg for a certain group of people, all of whom likely have reading glasses by now).
 
-[![](images/3797284f8cc38dee.png)](https://substackcdn.com/image/fetch/$s_!Iwas!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F977bc9ef-79d4-4846-bcc0-0e4e6de81256_614x601.png)
+[![](images/3797284f8cc38dee.png)](images/4ecb78d93593808d.png)
 
 Things to notice:
 
@@ -147,7 +147,7 @@ Summary:
 
 Pictures are always better for these things:
 
-[![](images/5650e0d02a4ce558.png)](https://substackcdn.com/image/fetch/$s_!xLQv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb63fdd09-76e6-4508-8c8a-2eb9bce48c45_605x462.png)
+[![](images/5650e0d02a4ce558.png)](images/c65a9294fd5125f1.png)
 
 The nuances of tracking skew changes are to finance what Equus Erotica is to sex. Like 40 people care.
 

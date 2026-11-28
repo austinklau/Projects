@@ -242,7 +242,7 @@ I always think about Yglesias’ *[Dentists are bad](https://www.slowboring.com/
 
 I should emphasize that it was also out of character for me to do an audit. I don’t keep track of spending or bills or frankly daily money matters stuff in any way. If our annual nut is within some general range I don’t sweat the rounding. I’m not a fancy spender in general, so splurges aren’t slippery slopes.
 
-[![](images/99c7086344884b6c.jpeg)](https://substackcdn.com/image/fetch/$s_!ZGlh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85cfa88f-5be1-4f7b-b6be-36756a58d522_1152x2048.jpeg)
+[![](images/99c7086344884b6c.jpeg)](images/22f1e79ca15a770f.jpeg)
 
 If you squint you see my new toy is a highly economical squier
 

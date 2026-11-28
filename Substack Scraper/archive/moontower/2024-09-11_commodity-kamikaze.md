@@ -91,7 +91,7 @@ I checked with my favorite oil trader, [Tina](https://x.com/moreproteinbars) (wh
 
 I pulled up the managed money and producers COT on CME Quik Strike:
 
-[![](images/7d5390d0d6c6b347.png)](https://substackcdn.com/image/fetch/$s_!q7gX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14b84c87-6922-4dee-861b-65de62f0544e_1192x808.png)
+[![](images/7d5390d0d6c6b347.png)](images/f08806fb5d382c01.png)
 
 The managed money length is on the low end of its 5-year range and the producers’ length is at a 5-year high.
 
@@ -101,7 +101,7 @@ A recipe for being caught in the middle like Chewie in the trash compactor ([RRR
 
 USO via moontower.ai on 9/10:
 
-[![](images/872ebf6724cde861.png)](https://substackcdn.com/image/fetch/$s_!Gy5R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dc85074-5435-416e-b7bb-cba5172f3f0f_2131x565.png)
+[![](images/872ebf6724cde861.png)](images/5b15a7af1746082e.png)
 
 Oct vol is up even more than Sep
 
@@ -111,11 +111,11 @@ Especially in the near-dated options (ie 1-month).
 
 This is USO on the moontower.ai dashboard:
 
-[![](images/b78e495c1501e998.png)](https://substackcdn.com/image/fetch/$s_!E004!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5ad409d-6fb1-4969-b203-b2533d533db5_2179x1299.png)
+[![](images/b78e495c1501e998.png)](images/221840b1bf3a5388.png)
 
 Vol is elevated even above the high realized, the vol curve is sharply descending (ie steepness < 100), and the put skew is jacked.
 
-[![](images/9aa09318e40c41f5.png)](https://substackcdn.com/image/fetch/$s_!p4RT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa66d3a3f-6178-4409-af92-9b72158be36a_2170x1297.png)
+[![](images/9aa09318e40c41f5.png)](images/13b7ccf5bcb6be93.png)
 
 from the Tickers page in moontower.ai
 

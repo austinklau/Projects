@@ -56,7 +56,7 @@ My correction (overcorrection?) now is that I tell my kids the world doesn’t n
 
 So what is school good for? What can you salvage from the private school or the better school district? It’s a hard question. And I’m at least a little concerned that my impulsive but deeply sincere reply [below](https://x.com/KrisAbdelmessih/status/2034038223199211551) represents the bulk of my answer.
 
-[![](images/6459445468d6bd7a.png)](https://substackcdn.com/image/fetch/$s_!1IjF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F417e0789-f00d-42a6-8cc0-b0b84cdab4aa_598x894.png)
+[![](images/6459445468d6bd7a.png)](images/61d4aa316721545c.png)
 
 I’m not trying to manufacture contempt in my kids for their smuggest peers, but I assure you I’m going to look the other way while their mom does.
 

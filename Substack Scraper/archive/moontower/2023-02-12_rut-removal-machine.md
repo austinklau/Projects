@@ -196,7 +196,7 @@ Now we move on to witnessing how the math theory fits actual SP500 history.
 
 *This was the percentile distribution of terminal wealth:*
 
-[![](images/d3fb7ab2d1beae96.png)](https://substackcdn.com/image/fetch/$s_!isEU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60d6694a-77a5-4aa3-ad2d-90d2beecd7b7_638x442.png)
+[![](images/d3fb7ab2d1beae96.png)](images/468a69e16c33ce0b.png)
 
 *The mean wealth outcome is 5x the median wealth outcome due to a 2% gap between the arithmetic and geometric returns. The geometric return compounded corresponds exactly to the **median** terminal wealth which is why we use CAGR, a measure that includes the punishing effect of volatility.*
 
@@ -204,7 +204,7 @@ Now we move on to witnessing how the math theory fits actual SP500 history.
 
 *The chart was calculated from this table:*
 
-[![](images/2d9ca9fb4feaa7c6.png)](https://substackcdn.com/image/fetch/$s_!KAgK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfc66777-d262-4b79-b303-316e4abb3384_276x632.png)
+[![](images/2d9ca9fb4feaa7c6.png)](images/5a56fedf312adfa4.png)
 
 *Note that, also 20% of the time, your $100 compounded for 97 years turns into $257,498 or a CAGR of 8.4%. A result that is 1/5 of the median and 1/20 of the mean. Ouch.*
 

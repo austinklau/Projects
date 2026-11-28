@@ -20,7 +20,7 @@ The post explains how a “vol path” takes a slope parameter that dictates how
 
 A stylized view of how this works:
 
-[![](images/bb6db3bc33deb1dc.png)](https://substackcdn.com/image/fetch/$s_!0M5E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdae57e4d-be1e-4499-8e7a-d717991132b2_1465x1035.png)
+[![](images/bb6db3bc33deb1dc.png)](images/d5167a870e8f237c.png)
 
 The vol path only affects the ATM vol. If the smile remains the same shape along the path, the vols of all the options also change. That’s not all. The skew, measured as normalized skew or the percent premium/discount of OTM strike vs the ATM strike, is also changing if the shape stays the same but ATM changes.
 
@@ -74,11 +74,11 @@ We also maintain the -3.0 vol path (ie a 1% rally drops ATM vol ~3% and vice ver
 
 Looks sensible if we plot vols by delta for green (stock up ~1% to $702) and red (stock down ~1% to $688):
 
-[![Smile by delta floating](images/d2081f5c66020305.png "Smile by delta floating")](https://substackcdn.com/image/fetch/$s_!AYUE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4f33f46-7c77-460a-ab97-87b03a9fc9df_1339x895.png)
+[![Smile by delta floating](images/d2081f5c66020305.png "Smile by delta floating")](images/c02597817be330d8.png)
 
 Let’s plot vol by strike:
 
-[![IV curve full](images/ef680bb0ab3ccf5d.png "IV curve full")](https://substackcdn.com/image/fetch/$s_!1gYv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a225006-243c-4efd-8a0a-18fe133c7638_1228x960.png)
+[![IV curve full](images/ef680bb0ab3ccf5d.png "IV curve full")](images/a455c57889608502.png)
 
 Hmm.
 
@@ -86,7 +86,7 @@ Let’s look closer. Again, the purple curve is the base curve. The green curve 
 
 I’ll narrate observations, but it’s best to pre-load your own observations if you’re trying to learn (you’re enabling the technique of ‘hypercorrection’ or ‘surprise learning’).
 
-[![IV curve zoomed](images/ec40c1192521a25b.png "IV curve zoomed")](https://substackcdn.com/image/fetch/$s_!fbQ2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9df7473-50ff-4872-89e8-1e72f7d616bf_796x705.png)
+[![IV curve zoomed](images/ec40c1192521a25b.png "IV curve zoomed")](images/3c655d644aab9a5e.png)
 
 **Observations and notes on breaking**
 
@@ -97,7 +97,7 @@ I’ll narrate observations, but it’s best to pre-load your own observations i
 
 By asserting the same percent skew premiums/discounts across the curve, **the strike vols themselves are left to vary** as our chart shows. This view shows how the strike vols change from the base curve depending on whether the stock went up or down:
 
-[![Change in strike vols](images/12e39ab6cba52122.png "Change in strike vols")](https://substackcdn.com/image/fetch/$s_!v2TM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F230c0279-c17d-43da-b124-8bfec7d50d58_1435x859.png)
+[![Change in strike vols](images/12e39ab6cba52122.png "Change in strike vols")](images/96c9364e9b3acb95.png)
 
 ---
 
@@ -111,15 +111,15 @@ If strike vols are fixed but spot rallies 1%, your 25-delta put is now a 20-delt
 
 This chart is percent skew by call delta for the base curve. For the shape rotators in the audience, go ahead and guess what happens to the skew at the .75 delta when it becomes a higher delta call after a stock rally.
 
-[![Skew by delta](images/7080092131c4381d.png "Skew by delta")](https://substackcdn.com/image/fetch/$s_!7n0n!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F09c8978d-0981-4cb8-b5a4-9096a1c314f9_853x621.png)
+[![Skew by delta](images/7080092131c4381d.png "Skew by delta")](images/9a60e7037d0d0781.png)
 
 As a wordcel myself, I’m just going to display the answer.
 
-[![Sticky strike ATM](images/8e48a546308af446.png "Sticky strike ATM")](https://substackcdn.com/image/fetch/$s_!I8yo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffe96e6b-d3e7-42fb-b49c-ed561ef57606_801x745.png)
+[![Sticky strike ATM](images/8e48a546308af446.png "Sticky strike ATM")](images/6adfef3e13ccf405.png)
 
 Zooming in on the actual skew changes:
 
-[![Sticky strike skew change](images/c535bf8e285e4354.png "Sticky strike skew change")](https://substackcdn.com/image/fetch/$s_!y6Zt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa98782bb-bd76-4aaf-9bb0-58d11f79e98a_985x868.png)
+[![Sticky strike skew change](images/c535bf8e285e4354.png "Sticky strike skew change")](images/4b3f4292c4f2952f.png)
 
 Put skew flattens (ie gets smaller) on sell-offs while call skew gets trashed. On rallies, put skew firms\* and call skew flattens (becomes much less discounted).
 
@@ -127,13 +127,13 @@ Put skew flattens (ie gets smaller) on sell-offs while call skew gets trashed. O
 
 Picture of SPY 1m .25d skew for the past year:
 
-[![Skew timeseries](images/97ce797d36f1ac86.png "Skew timeseries")](https://substackcdn.com/image/fetch/$s_!f7qw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa359fe0c-0123-4405-99e2-275ed8a9fd35_1918x657.png)
+[![Skew timeseries](images/97ce797d36f1ac86.png "Skew timeseries")](images/306b9acbed18e5f7.png)
 
 Zoomed in, you can see how it flattened during the late Feb to late March sell-off and bottoming ahead of Liberation Day before spiking!
 
 I’m not making stories, but pointing out that it collapsed again on the second leg-down, marking the bottom for the remainder of the year. All hindsight stuff, but overall you can see the range for .25d put skew was about 15% for the year(from about 14 to 29% premium to ATM vol).
 
-[![](images/f350cb528e06fef4.png)](https://substackcdn.com/image/fetch/$s_!ek9l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffe652b4-9a54-44f6-8ad1-0fa2392c71db_1386x952.png)
+[![](images/f350cb528e06fef4.png)](images/29a55b5453033dfe.png)
 
 In case you need a reminder for why I don’t like trading skew for vol reasons:
 
@@ -159,7 +159,7 @@ This was a SPY snapshot on 1/20/26 with shares down ~2%
 
 Strike vols are up across the board.
 
-[![SPY IV visualizer](images/e7f67e15d94113a4.png "SPY IV visualizer")](https://substackcdn.com/image/fetch/$s_!gMb4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fced16236-802f-4df4-8d88-3318d17b1227_2000x520.png)
+[![SPY IV visualizer](images/e7f67e15d94113a4.png "SPY IV visualizer")](images/6e953b62ee205db9.png)
 
 Notice:
 
@@ -173,7 +173,7 @@ Let’s look at IBIT March expiry on Monday’s selloff. IBIT fell ~6%, about a 
 
 Here’s the change in strike vols.
 
-[![IBIT IV visualizer](images/ce4a50f81032972c.png "IBIT IV visualizer")](https://substackcdn.com/image/fetch/$s_!eB5q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5d575b61-a5b0-45c7-9ad0-de291c81bd9a_1980x631.png)
+[![IBIT IV visualizer](images/ce4a50f81032972c.png "IBIT IV visualizer")](images/ecf7b79448109f66.png)
 
 In the belly of the curve, sticky strike was a great description of what happened. Strike vols barely budged, while the signature of the strike vol changes for options that are now OTM calls and puts looks like what a down move with a floating strike model would predict. Call vols up and puts vols down. **Sticky strike in the belly, floating skew for OTM.**
 
@@ -207,7 +207,7 @@ Sometimes interest rates rise because of growth expectations. But stagflation wi
 
 I’ll leave you with this summary that captures what I generally, but loosely, expect when I see the stock market up or down and whether I think the move is stabilizing vs destabilizing:
 
-[![](images/06f3c50e9d0f13d5.png)](https://substackcdn.com/image/fetch/$s_!X6HR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F381f2fa8-9208-438f-b69d-656a284719f3_1065x784.png)
+[![](images/06f3c50e9d0f13d5.png)](images/eabcebe4f1e24743.png)
 
 Stay groovy
 

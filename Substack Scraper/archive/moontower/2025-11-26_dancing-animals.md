@@ -115,9 +115,9 @@ Happy Thanksgiving…I’ll be back next week.
 
 There’s so much to be thankful for. These are just a couple of shots from this past Sunday. The little guy came up to play teen spirit after our set at the music school. Last Xmas, on a lark that he might like it, I got him that guitar. By this Xmas he’s asking for a wah. How can I say no to that? F’n A kid let’s go!
 
-[![](images/47cdd3e1fb1c6fcf.jpeg)](https://substackcdn.com/image/fetch/$s_!E2aQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fabd1b665-0cf4-4c12-9955-8265cfec2713_864x832.jpeg)
+[![](images/47cdd3e1fb1c6fcf.jpeg)](images/962e924852dd53b4.jpeg)
 
-[![](images/4a278e428dc97ae3.jpeg)](https://substackcdn.com/image/fetch/$s_!D34H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc8fc9c1-5288-4d5e-93be-465349610683_864x1217.jpeg)
+[![](images/4a278e428dc97ae3.jpeg)](images/0107917d9409dbaa.jpeg)
 
 Stay groovy
 

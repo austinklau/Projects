@@ -44,7 +44,7 @@ Ok here’s the simulator…
 
 🤖[Delta Hedged Simulator](https://gemini.google.com/share/e1ebb65a4a93)
 
-[![](images/79760817c1a853d2.png)](https://substackcdn.com/image/fetch/$s_!QU9l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf94399b-d7a8-457d-b588-09a99ba9febc_1801x1228.png)
+[![](images/79760817c1a853d2.png)](images/36b89ff0d1f4e8fb.png)
 
 Stay groovy
 

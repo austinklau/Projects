@@ -19,13 +19,13 @@ Friends,
 
 Today is the release of the new Moontower.ai!
 
-[![](images/794e6d7cc83df407.png)](https://substackcdn.com/image/fetch/$s_!nKgi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52867d39-14c6-4c75-87b5-ff6a6334d852_1194x835.png)
+[![](images/794e6d7cc83df407.png)](images/b995cef069daf100.png)
 
 # The All New Moontower.ai
 
 *[Ask the Moontower Agent a question now →](https://moontower.ai/)*
 
-[![](images/691fd7abac3b6982.jpg)](https://substackcdn.com/image/fetch/$s_!pnFY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b9111e9-8975-48f8-baec-2ef8dd6ffb7d_1062x628.bin)
+[![](images/691fd7abac3b6982.jpg)](images/0f653957e669595d.jpg)
 
 Moontower.ai is now faster, dark mode by default, and has the Moontower agent to assist you in research, analysis, and learning.
 
@@ -79,7 +79,7 @@ The Feedback button enables you to tell us what did or did not land, which is co
 
 * *Trade Ideas* algorithm is now also available via the API and callable from the Agent
 
-[![](images/cc0d9ca479636918.jpg)](https://substackcdn.com/image/fetch/$s_!Pnrp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F698aaa5d-8994-4b36-95e9-8e19a87be56e_2218x1144.bin)
+[![](images/cc0d9ca479636918.jpg)](images/ab7c89c6fb06920a.jpg)
 
 **Core Moontower features remain**
 

@@ -70,7 +70,7 @@ Its double-levered version will be up ~144x not just 24x
 
 I’m the only person who “liked” this [tweet](https://x.com/OptionAlpha3/status/1950360399120912488). A damn shame (but that’s [another topic altogether](https://x.com/KrisAbdelmessih/status/1950236027811160557).)
 
-[![](images/9b90dc271d98032c.png)](https://substackcdn.com/image/fetch/$s_!2uWP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd61c8f3-378e-42a3-908d-9d824236d407_586x262.png)
+[![](images/9b90dc271d98032c.png)](images/640481261ebc988e.png)
 
 I have covered this before in *[Path: How Compounding Alters Return Distributions](https://blog.moontower.ai/path-how-compounding-alters-return-distributions/)* in my own Pascal’s Triangle kinda-way. Part of being undereducated in ze maths means I like to look at pictures so for better or worse depending on your leaning there’s no formal notation in that post. Arithmetic and crayons.
 
@@ -118,7 +118,7 @@ I vibe-coded an [interactive 2x leveraged ETF simulator](https://claude.ai/publi
 
 (if positive it’s a bonus, negative a drag)
 
-[![](images/7734cfcd0b2e4d30.png)](https://substackcdn.com/image/fetch/$s_!CIvm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a651c0e-5834-471b-8cbf-7668804ca32b_1380x1120.png)
+[![](images/7734cfcd0b2e4d30.png)](images/ad94893e28082260.png)
 
 ## Final words
 

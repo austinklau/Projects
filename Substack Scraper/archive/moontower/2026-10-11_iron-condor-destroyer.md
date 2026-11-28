@@ -183,7 +183,7 @@ The obvious price is the spread’s mid, but it’s far too noisy if each leg is
 
 Collecting an accurate mark for a spread is a bit of an art, combining curve fitting and option pricing. In the app, the **Price** you see for the spread is not mid but a *Moontower fair value* which lives within the bid-ask.
 
-[![](images/6a0ea42d69667b93.png)](https://substackcdn.com/image/fetch/$s_!3iN1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe887351d-c25a-4258-a908-2b324da229a2_2362x817.png)
+[![](images/6a0ea42d69667b93.png)](images/21a66395331a31f5.png)
 
 moontower.ai
 
@@ -218,7 +218,7 @@ This tool will let you look at the market and answer where the cheapest put spre
 
 You can also just reverse sort if you’re looking for spreads to sell. Knowing how much people love to sell options, I should probably rebrand this as the iron condor destroyer (an iron condor is a package of 2 OTM vertical spreads typically marketed as a less risky way to sell a strangle).
 
-[![](images/1e7e4a67e9252e31.png)](https://substackcdn.com/image/fetch/$s_!7vMD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F199742ad-80aa-4cb9-a965-9fc3c0c30ab2_1690x1039.png)
+[![](images/1e7e4a67e9252e31.png)](images/3209422b8220d93a.png)
 
 Stay groovy
 

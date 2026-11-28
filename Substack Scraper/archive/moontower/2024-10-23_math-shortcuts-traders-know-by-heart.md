@@ -30,13 +30,13 @@ The title is maximally descriptive so I’ll just add a few housekeeping notes:
 
 A few screenshots:
 
-[![](images/765f19b17844845b.png)](https://substackcdn.com/image/fetch/$s_!Y5cR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0497e25d-3649-45e3-a44c-99f98f8e10db_636x531.png)
+[![](images/765f19b17844845b.png)](images/5536f6a443cfcf5b.png)
 
-[![](images/9e4cec54c5f72ac3.png)](https://substackcdn.com/image/fetch/$s_!edAX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7fea688-7414-4a4a-81e8-e101af66d325_616x410.png)
+[![](images/9e4cec54c5f72ac3.png)](images/783f6408b6300970.png)
 
-[![](images/468f398c515eedc0.png)](https://substackcdn.com/image/fetch/$s_!5yTO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aed61b3-1798-4635-8046-8a99a2a9f9e9_614x808.png)
+[![](images/468f398c515eedc0.png)](images/a51ec3b925dae60b.png)
 
-[![](images/11bbee13c48dd561.png)](https://substackcdn.com/image/fetch/$s_!pZZW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe63be2d1-2071-45e1-99a7-a0405bb51e59_600x723.png)
+[![](images/11bbee13c48dd561.png)](images/c671d807e42434d3.png)
 
 I will leave you with a quote that grabbed me while scrolling. I never saw this quote before but it’s now pasted on the affirmations front page.
 

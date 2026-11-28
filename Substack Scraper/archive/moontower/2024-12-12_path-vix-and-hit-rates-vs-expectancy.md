@@ -175,7 +175,7 @@ That was the end of my response. But a skeleton for pricing VIX as an option is 
 
 Think of the lognormal distribution (bounded by zero, positive skew, fatter right tail). As you increase volatility, the distribution “squishes” to the left.
 
-[![](images/d743d99ba39f32a4.png)](https://substackcdn.com/image/fetch/$s_!xeaM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F350c195c-cc27-403d-817e-eb37d0cbecce_486x487.png)
+[![](images/d743d99ba39f32a4.png)](images/d435e4baabd46bbc.png)
 
 wikipedia commons
 
@@ -183,7 +183,7 @@ wikipedia commons
 
 Here’s a condensed view of the Mar2025 options chain using mid-market for calls and puts.
 
-[![](images/4859593111d42519.png)](https://substackcdn.com/image/fetch/$s_!RvQn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6202f201-b937-41d8-9a7f-d16ef1350f70_313x770.png)
+[![](images/4859593111d42519.png)](images/b8a02845a890599d.png)
 
 Things to note:
 
@@ -202,7 +202,7 @@ By looking at the spread of adjacent spreads (ie the butterfly) we estimate the 
 
 [It’s a bit noisy because of market widths and strike distances not being uniform but I normalized in a reasonable way for these artifacts]
 
-[![](images/dda5e39a5cd989d5.png)](https://substackcdn.com/image/fetch/$s_!HiGp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d893332-57cb-4ae1-a6e8-c8eadd9e5470_741x487.png)
+[![](images/dda5e39a5cd989d5.png)](images/9c176090d4e23d2b.png)
 
 Even though the future is 17.35, the put spreads are expensive and the call spreads are very cheap telling us that March VIX is most likely to expire between 12 and 14.
 

@@ -26,7 +26,7 @@ So why look at 2 measures, vol ratio and implied forward vol, if they both tell 
 
 Remember, we were looking at GLD 1m/6M vols for the 1-year range 10/2/23-9/23/24:
 
-[![](images/d6e5c28815def7cc.webp)](https://substackcdn.com/image/fetch/$s_!8Ay8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6d34ff5-e9d5-4bab-822e-4ca5bbc9e197_682x595.webp)
+[![](images/d6e5c28815def7cc.webp)](images/507630a0746a2f76.webp)
 
 moontower.ai backend
 
@@ -81,7 +81,7 @@ Another way to say this:
 
 For any implied forward vol there are many pairs of vols that can produce it. This is why the straddle spread and forward are not overlapping measures of term structure.
 
-[![](images/9d7f17200075ea27.png)](https://substackcdn.com/image/fetch/$s_!6H-m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feac36d4f-adcd-4523-b2dd-0f3475cffec9_399x357.png)
+[![](images/9d7f17200075ea27.png)](images/5b9e2fa072e4dd39.png)
 
 The table shows:
 
@@ -93,13 +93,13 @@ Observing GLD vol data for the past year we can see the many-to-one relationship
 
 ***a) vol ratio and forward vol***
 
-[![](images/48c49bd637c6dee4.png)](https://substackcdn.com/image/fetch/$s_!KlYf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12229ae8-6e82-4400-a7f7-b9fe93dfc61a_685x614.png)
+[![](images/48c49bd637c6dee4.png)](images/aa0d9f759153c1a9.png)
 
 For any given vol ratio there are many forward vols. It’s not a function.
 
 ***b) vol pairs and forward vol***
 
-[![](images/d2a7647f09823163.png)](https://substackcdn.com/image/fetch/$s_!6c7S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d5bab3c-97c0-407a-94ee-2aa8176dbe5e_685x594.png)
+[![](images/d2a7647f09823163.png)](images/8f7182ba093721f3.png)
 
 For any given forward vol, the 6M vol can be a fairly tight range while the 1M vol could be far above or below the 6M vol!
 
@@ -115,13 +115,13 @@ Remember that weighting our vega by month is analogous to beta weighting a stock
 
 We can regress GLD 6M vol vs 1M vol to see the sensitivity. Remember a sensitivity of .41 would be √t or constant straddle spread scaling.
 
-[![](images/0012ef6863625011.png)](https://substackcdn.com/image/fetch/$s_!ymMi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83c68c06-939d-4418-994f-546aff6e99a0_686x597.png)
+[![](images/0012ef6863625011.png)](images/db8f3dde550a31e9.png)
 
 √t scaling seems to underestimate the beta of 6M vol to 1M vol. A long straddle spread would be long weighted vega not just raw vega.
 
 We can also compute the standard deviation of vol changes to see the vol of vol. You can see that the empirical 6m vol of vol is less than 1M vol of vol (totally expected) but it’s higher than what √t predicts.
 
-[![](images/7b4a00d2868c1da3.png)](https://substackcdn.com/image/fetch/$s_!EIN-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5b43782-4194-4db6-9065-cc1949f99894_685x596.png)
+[![](images/7b4a00d2868c1da3.png)](images/a5d12e2b100328f8.png)
 
 If you truly wanted to be flat weighted vega you’d need to ratio the spread to have less units of the deferred straddle.
 
@@ -131,7 +131,7 @@ Vol ratios are common ways to represent the steepness of a term structure.
 
 A tradeable expression of a vol ratio is the price of a vega-neutral straddle spread (using our example from today, if you buy 1 6M straddle and sell 2.45 1M straddles). Its performance mimics the vol ratio chart at the beginning of the post!
 
-[![](images/df2e420a112994af.png)](https://substackcdn.com/image/fetch/$s_!cjTq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf62e69f-bc72-4f9c-8cc3-0cebe19adffd_684x596.png)
+[![](images/df2e420a112994af.png)](images/d4c2546c554e995c.png)
 
 Ratios just like beta-weighting sterilizes a position from the price level to isolate the slope.
 
@@ -139,7 +139,7 @@ You can even track or trade straddle butterflies to bet on the curvature of the 
 
 These are popular ideas from the futures and yield curve worlds:
 
-[![Methodology – Yield Curve Spreads](images/f8843e8abc30b343.jpeg "Methodology – Yield Curve Spreads")](https://substackcdn.com/image/fetch/$s_!8YBq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9929bdb1-3b48-44e6-8017-e021f3e49c9d_782x652.jpeg)
+[![Methodology – Yield Curve Spreads](images/f8843e8abc30b343.jpeg "Methodology – Yield Curve Spreads")](images/69ba5f5b05421689.jpeg)
 
 https://yieldcurvespreads.com/methodology/
 
@@ -155,13 +155,13 @@ We’ve been talking about vol ratios along the term structure but we can combin
 
 In moontower.ai we have this vol ratio tool. Here USO vol looks rich compared to XLE
 
-[![](images/b3fcb24ad3726d07.png)](https://substackcdn.com/image/fetch/$s_!_FjF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e207868-e10f-4801-9e56-c52003fe7a60_1135x439.png)
+[![](images/b3fcb24ad3726d07.png)](images/ce9bb52d8c68399c.png)
 
 But you could also compare forward vol to forward vol difference in a matrix view.
 
 These are cobbled together from 2 screenshots but you can imagine a UI which shows a matrix of all the individual forwards. Those implied forward ratios could then be compared to a vol cone of realized vol ratios between XLE and USO.
 
-[![](images/99d8667ed5caaeca.png)](https://substackcdn.com/image/fetch/$s_!3jU0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa4098f0-2639-4425-85f5-231a4b1dc37b_1120x548.png)
+[![](images/99d8667ed5caaeca.png)](images/84e7fd803371450d.png)
 
 via moontower.ai
 

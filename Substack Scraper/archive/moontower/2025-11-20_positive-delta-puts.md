@@ -58,7 +58,7 @@ Listening to Euan explain this on the podcast got it rattling around my skull ag
 
 Let’s consider the $10 strike put of a meme stock that has surged to bubble territory. Maybe it was $10 and shot to $50. Its vol explodes. Let’s look at a matrix of spot and implied vol pairs for the $10 strike with 30 DTE.
 
-[![](images/e2a58db3074b0b71.png)](https://substackcdn.com/image/fetch/$s_!XmnA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61688a27-ea0b-4dc6-81be-7faf9fb3e1c1_490x262.png)
+[![](images/e2a58db3074b0b71.png)](images/a8f7d0a5f5098ee7.png)
 
 If the stock is $50, we’ll pretend the ATM vol is 500%
 
@@ -126,7 +126,7 @@ In the SPX upside situation, the market maker was long vanna, so their long delt
 
 That these puts don’t perform for longs (and pay off the put sellers) is the vanna effect winning. Consider the delta of those options we looked at earlier for different pairs of vols and stock price.
 
-[![](images/606dee86d40cbe77.png)](https://substackcdn.com/image/fetch/$s_!PlY_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4ea9a6a-625e-463c-9acd-30bbaca2d99b_487x260.png)
+[![](images/606dee86d40cbe77.png)](images/a68ec786f5ce62c3.png)
 
 If the IV falls from 450% to 250%, the $10 put has the same delta despite the stock being 40% lower. Again, we assumed no passing of time. If time passed, those puts would be even “further OTM” in delta or standard deviation terms.
 

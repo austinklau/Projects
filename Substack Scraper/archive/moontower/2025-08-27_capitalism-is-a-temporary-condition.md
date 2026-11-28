@@ -69,7 +69,7 @@ Have we used the Frankenstein logic to allow attention-merchants to harvest esca
 
 Consider Liberty’s [blurb](https://www.libertyrpf.com/p/583-rip-social-networking-will-the) about the death of social networking (pardon my snarky highlight/emoji combo):
 
-[![](images/1787ad6681f96f8a.png)](https://substackcdn.com/image/fetch/$s_!yrJJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe42ef76e-b5a8-4d4e-a0c7-83d876c2b450_428x675.png)
+[![](images/1787ad6681f96f8a.png)](images/f7b436cd55343f37.png)
 
 I non-ironically believe Zuck had to make this change to grow. When it comes to social media or maybe media broadly, the growth imperative means no good deed goes unpunished.
 
@@ -89,7 +89,7 @@ You can count on it.
 
 Go get what’s yours.
 
-[![](images/b2e610c6f0a4d4a6.png)](https://substackcdn.com/image/fetch/$s_!szUn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe453ba38-be27-4571-b9e0-c89d52ed4876_556x391.png)
+[![](images/b2e610c6f0a4d4a6.png)](images/7d070460b7ef28a0.png)
 
 ---
 

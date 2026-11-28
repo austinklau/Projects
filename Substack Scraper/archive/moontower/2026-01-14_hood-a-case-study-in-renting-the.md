@@ -53,11 +53,11 @@ Here’s a handy secret. A good first guess what the market’s estimate for an 
 
 I just asked Gemini.
 
-[![Title: Historical Earnings Moves - Description: HOOD historical moves](images/2dd445da983db814.png "Title: Historical Earnings Moves - Description: HOOD historical moves")](https://substackcdn.com/image/fetch/$s_!BlKQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a3c1bb0-e545-4771-898f-452f45084706_750x525.png)
+[![Title: Historical Earnings Moves - Description: HOOD historical moves](images/2dd445da983db814.png "Title: Historical Earnings Moves - Description: HOOD historical moves")](images/5ed469253719674f.png)
 
 It’s a good first guess but then you run that number through our *[Event Volatility Extractor](https://www.moontower.ai/options-calculators/event-volatility-extractor):*
 
-[![](images/000e888f7594cff4.png)](https://substackcdn.com/image/fetch/$s_!T_uL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fd72e42-4c8d-4962-9c51-78492d97684c_1090x658.png)
+[![](images/000e888f7594cff4.png)](images/169a8a47b144e01d.png)
 
 Once you’ve extracted the lump of variance that comes from an 8.55% move on a single day, the remaining variance until expiry is then divided over the remaining days. That’s what that calculator does. It tells you that the ex-earnings implied vol is 54% IF you accept that the earnings move is 8.55%
 
@@ -86,11 +86,11 @@ A few views into its history:
 
 The current IV curve is lower than median realized vols,and a bit higher than current realized vols. BUT…current realized vols are also less than 25th percentile. They only need to sneeze up to median levels for these options to price much higher (especially if they maintain the same VRP ratio which is totally reasonable).
 
-[![Title: Event Volatility Extractor - Description: HOOD event vol decomposition](images/35f899790075f0c9.png "Title: Event Volatility Extractor - Description: HOOD event vol decomposition")](https://substackcdn.com/image/fetch/$s_!gNdZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb338142b-8db3-4c83-b836-7a4116b423b0_901x600.png)
+[![Title: Event Volatility Extractor - Description: HOOD event vol decomposition](images/35f899790075f0c9.png "Title: Event Volatility Extractor - Description: HOOD event vol decomposition")](images/0250e6219cf0716c.png)
 
 If you prefer time series, the current 30-day IV is sitting near the 1-year low for 1-month implied vol (red line).
 
-[![](images/1fc9ff761b25d5c6.png)](https://substackcdn.com/image/fetch/$s_!vcV3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77920b5a-8b12-4823-81f8-c27144bd1736_2149x613.png)
+[![](images/1fc9ff761b25d5c6.png)](images/661e24555bde7fb4.png)
 
 #### **Recapping some of the more challenging points:**
 

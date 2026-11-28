@@ -85,13 +85,13 @@ I won’t go into our details here but the recent rally holds a clue as to why m
 
 This is my custom list in the app as of Friday’s close. I point you to the **30d VRP** (“volatility risk premium”) column…all those negative numbers mean the 1-month implied vols are trading at a large discount to the 1-month realized vol. In other words, the options market expects the next month to be much calmer than the Vitamix-on-max-speed market Liberation market of April 2025.
 
-[![](images/5dc966a0b7b6e505.png)](https://substackcdn.com/image/fetch/$s_!i3Wt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fabb82590-3235-48a6-b479-30267757bb1b_1114x865.png)
+[![](images/5dc966a0b7b6e505.png)](images/de7ef118f07a9c58.png)
 
 It’s a bit like looking at VRP after earnings — it’s “low” because they divide a large price move into a volatility that anticipates a more normal environment.
 
 A manual adjustment to our VRP calcs in the app is to look at our vol cone chart. This is TSLA. You can see that the current 30d realized vol (green line is current daily RV readings of various lookback) is way above the 30d IV…but the 1 week IV has vol premium to the 1-week realized vol…in other words, realized vol has crashed (also obvious from the green line):
 
-[![](images/b6ef8933890368f8.png)](https://substackcdn.com/image/fetch/$s_!WjCR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5165d6e3-c0a2-4f17-8314-57e42e6136bf_1087x532.png)
+[![](images/b6ef8933890368f8.png)](images/83f312f6987bec3e.png)
 
 Traditional VRP measures struggle both ahead of known events (that’s why pro’s [“extract”](https://blog.moontower.ai/how-an-option-trader-extracts-earnings-from-a-vol-term-structure/)) and after a period of insanity that the market feels is at least partially resolved. We are working on enhancements to automate the adjustments you should make coming out of high vol periods.
 
@@ -111,7 +111,7 @@ We divide by 6m IV which is a stable enough ruler to compare across names. If TS
 
 I saw this on Kalshi back on 4/25:
 
-[![](images/5aa59fe7ac429e84.png)](https://substackcdn.com/image/fetch/$s_!JKEw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f75a877-798d-47db-b2b8-90e1e98ca1aa_634x1315.png)
+[![](images/5aa59fe7ac429e84.png)](images/8766bf66b0b06784.png)
 
 Do you interpret that as bullish?
 
@@ -119,7 +119,7 @@ Simmer on it a bit.
 
 I’ll come back to it in a sec but before that I want to point out that it reminds me of this tweet:
 
-[![](images/95ca0b2a8d01253d.png)](https://substackcdn.com/image/fetch/$s_!ktAa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc080f4c0-a639-4c0d-9fb2-dbf48fe28911_612x992.png)
+[![](images/95ca0b2a8d01253d.png)](images/d42771d5e4abdbbc.png)
 
 In both the Kalshi market and the tweet a normal person sees a delta bid.
 
@@ -141,7 +141,7 @@ My reason for my mom’s visit, as she does every year at this time, is for my l
 
 Of the kids in our wider family he’s known for long phases. My wife misses his Avengers phase which lasted 2 years, which handed off to a car phase where he would check if every Dodge Challenger on the road was a Hellcat or Demon, but his longest phase has been otters which is going on 2.5 years.
 
-[![](images/5ef274a2ac6394df.jpeg)](https://substackcdn.com/image/fetch/$s_!u1A6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b4b144d-f140-4ac9-96c7-0d4993503963_1255x948.jpeg)
+[![](images/5ef274a2ac6394df.jpeg)](images/0ec0a3e28f373bbf.jpeg)
 
 I’m doing my best to influence the next phase — I’m taking him to see Jack White in 2 weeks to follow up on our recent pilgrimage to see Angus.
 

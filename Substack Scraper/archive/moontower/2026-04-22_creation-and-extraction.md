@@ -29,7 +29,7 @@ The mediation of value created vs extracted is also downstream of rules, some of
 
 Finally, there are externalities. There’s a lot of rich Lee Garner Jrs out there. Or how about this one:
 
-[![](images/a384293a4e32c97b.png)](https://substackcdn.com/image/fetch/$s_!SMPN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2463f488-dd56-4a05-ac93-aa2a355bfadc_804x1278.png)
+[![](images/a384293a4e32c97b.png)](images/6b2d7c8c4915ffa3.png)
 
 If you want a spicy example, just remember that a decent portion of the population would put pharma companies producing vaccines on this list.
 

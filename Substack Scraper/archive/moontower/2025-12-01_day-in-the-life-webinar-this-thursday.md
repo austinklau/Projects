@@ -30,7 +30,7 @@ Friends,
 
 I threw this pic on X [while I was trying to find masochists](https://x.com/KrisAbdelmessih/status/1994481791311528030?s=20).
 
-[![](images/a3d95af7b7fc0abf.jpeg)](https://substackcdn.com/image/fetch/$s_!Xgy4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3090a33-606e-4ed4-8614-a87efa620072_680x527.jpeg)
+[![](images/a3d95af7b7fc0abf.jpeg)](images/bfc8a261fcf88e5e.jpeg)
 
 Leave it to the masochists to pinch their little phone screens to zoom in on the monitors. “Hey what’s that, how do I make money with it?”
 

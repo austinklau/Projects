@@ -49,7 +49,7 @@ Logs undo exponents by repeatedly dividing by the same number (ie the base).
 
 In infographic form:
 
-[![](images/7b9d4120ad0b0efe.png)](https://substackcdn.com/image/fetch/$s_!qaU9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faac09550-b6c4-4994-a924-778d0d66acff_1020x976.png)
+[![](images/7b9d4120ad0b0efe.png)](images/8121fd3a26ee06ff.png)
 
 moontower
 
@@ -183,7 +183,7 @@ One of the activities we did during this visit was a blind taste test of Diet Co
 
 We haven’t done a taste test night since our first batch of Japanese exchange students visited several years ago. That was a pizza night. In any case, taste tests are engaging activities to bolt on to or make central to your next get-together. Let me know if you’ve done any fun ones!
 
-[![](images/37a97050ebd45616.jpeg)](https://substackcdn.com/image/fetch/$s_!m4ZV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05fd85e6-513d-4b9b-b3bc-ce388a9fb195_1876x1412.jpeg)
+[![](images/37a97050ebd45616.jpeg)](images/f2b0df935c3220dc.jpeg)
 
 The kids administered the study on the condition that they could participate after the adults
 

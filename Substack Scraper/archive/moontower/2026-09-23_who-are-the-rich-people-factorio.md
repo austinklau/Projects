@@ -41,7 +41,7 @@ I’m late to the party. I recently discovered **Mr. and Mrs. Psmith’s Bookshe
 
 This is the post from the tweet. I was primed to notice the tweet because [I’m currently reading a Smil book](https://moontower.substack.com/p/macro-is-just-chemistry). If this whatsapp exchange between me and a friend piques your curiosity in any way, it’s a sign that the review is going to be an extremely rewarding use of time.
 
-[![](images/123a25e9f22df2f8.png)](https://substackcdn.com/image/fetch/$s_!D7Qc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc318b19d-5380-4cae-a8fe-ed04345781f9_1567x1191.png)
+[![](images/123a25e9f22df2f8.png)](images/b859071bb398bb96.png)
 
 A few more reviews I really enjoyed:
 

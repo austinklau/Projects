@@ -32,7 +32,7 @@ If curious here is 75% SPY vs JEPI since it launched:
 
 The rally has people confused. What about the war? What about oil? What the f is happening in this chart:
 
-[![TradingView chart](images/3b507934797c6349.png "TradingView chart")](https://substackcdn.com/image/fetch/$s_!UIMd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a533343-6881-443d-95ad-bfed53a81abf_986x726.png)
+[![TradingView chart](images/3b507934797c6349.png "TradingView chart")](images/53744debdf7ac07e.png)
 
 Created with [TradingView](https://tradingview.com)
 

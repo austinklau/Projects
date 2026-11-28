@@ -80,7 +80,7 @@ Then each lane gets its own specialist.
 
 One for writing, one for Moontower ops, one for coding, one for travel, one for household logistics, and one that reads my X lists so I can check X less. They can message each other while each maintains its own memory.
 
-[![](images/42eb4563b81cece1.png)](https://substackcdn.com/image/fetch/$s_!jVHQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff98767b5-db0d-4b49-8ed0-3cd0da017b91_379x622.png)
+[![](images/42eb4563b81cece1.png)](images/e63206c65b466b07.png)
 
 **Why split them up?**
 
@@ -180,7 +180,7 @@ Andrej is telling you that:
 
 I took the liberty of making his block of text easier on your eyes:
 
-[![](images/6957aadc19668227.png)](https://substackcdn.com/image/fetch/$s_!uNl8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21e123c9-3a56-4584-ad3b-7b8285bf15b8_922x444.png)
+[![](images/6957aadc19668227.png)](images/4553425eaa2f5ae8.png)
 
 Look at the .2% number. 20 mm people. That’s less than the number of millionaires in the US alone.
 

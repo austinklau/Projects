@@ -119,7 +119,7 @@ b) If you did delta hedge daily, your P&L would have been +$0.84.
 
 This output is from a daily delta hedge simulation assuming you were filled at market mid-prices. Note, it's from the perspective of a long option holder, so the cumulative P&L is -$0.84 but I just flipped the sign since shorted the option.
 
-[![](images/30c109e3ac41ce52.png)](https://substackcdn.com/image/fetch/$s_!5nXk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1fa5b98-5577-4331-8d29-0796815710bf_445x679.png)
+[![](images/30c109e3ac41ce52.png)](images/87315531df794f1b.png)
 
 moontower.ai backend
 

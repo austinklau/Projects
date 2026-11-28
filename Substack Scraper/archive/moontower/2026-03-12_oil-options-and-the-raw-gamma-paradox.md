@@ -40,7 +40,7 @@ Still, without getting into forward vols, there is a lot to understand about the
 
 Here’s a snapshot of 1M and 12M constant maturity IVs from CME QuikStrike. On March 9th, the ATM vol spread was 80 points wide. Prefer ratios? Fine, M1 was 3.5x the IV of M12
 
-[![](images/7d702160da2a0263.png)](https://substackcdn.com/image/fetch/$s_!1Zpg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe9c0acaf-fe8b-450e-8d2f-dbd189b65429_1189x814.png)
+[![](images/7d702160da2a0263.png)](images/244f729b67c5d8d5.png)
 
 I’m going to look at realized vol data for the past year, data that is more conservative than this insane snapshot, to show how crazy you would be to think that this time spread is any way tradeable in a relative value sense.
 
@@ -64,7 +64,7 @@ You’re looking at crude oil options. We’ll take the vols down a notch, but i
 
 Say M1 implied vol is sitting north of 60%. M12 is under 20%. You come from equity vol land, every instinct screams *buy the back, sell the front.* Look, this section is behind the paywall so there shouldn’t be any kids around:
 
-[![](images/7c8ac1d02096395c.png)](https://substackcdn.com/image/fetch/$s_!L9sY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6780aa0b-3a9c-41eb-8f96-7fcde43b6b90_592x583.png)
+[![](images/7c8ac1d02096395c.png)](images/8b5784bc39ac4000.png)
 
 Well, minister, don’t sully the cloak for a dream. The only prophesy your filling is the inevitable penance when M1 vol rips higher and M12 just sits there. Two things are working against you simultaneously. One of them shows up in your vega P&L.
 
@@ -132,7 +132,7 @@ This allows us to express M12 exposures entirely in terms of M1 price moves.
 
 **This chart pulls all of this together.**
 
-[![](images/cda3e1ed69f4b62a.png)](https://substackcdn.com/image/fetch/$s_!nOPN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35aba06b-1228-492b-99de-f667f6923c6a_1105x391.png)
+[![](images/cda3e1ed69f4b62a.png)](images/f355c8693e9af17f.png)
 
 * **We see that the # of M12 contracts (1/h) you need to hedge M1 is exploding as the beta collapses.**
 * **Beta is collapsing mostly due to the vol ratio plummeting as opposed to the dip in price ratio and correlation.**
@@ -172,11 +172,11 @@ Notice how:
 
 Based on our data, and letting realized vols also stand-in for implied vols, we get this table:
 
-[![](images/31866ed8d96f0a91.png)](https://substackcdn.com/image/fetch/$s_!7ZAm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F87bd49c9-88ef-461e-be36-9170361ac014_492x364.png)
+[![](images/31866ed8d96f0a91.png)](images/d69c154b941ffe12.png)
 
 h² has collapsed to its all-time low in this dataset. The 1-year mean is 38.6%. We’re at 2.15%:
 
-[![](images/6141e64c1cf4e5f2.png)](https://substackcdn.com/image/fetch/$s_!eZ5r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa95df906-7e9c-4b5c-b887-be77ee695f63_1171x392.png)
+[![](images/6141e64c1cf4e5f2.png)](images/5efccb12e09e6572.png)
 
 We have a very practical question we need to answer with all this arithmetic:
 
@@ -202,7 +202,7 @@ Remember the formula: Γ ≈ .4 / (S · σ · √T)
 
 M12 has a lower price ($67 vs $85) and much lower vol (18.7% vs 66.9%). Both of those boost gamma. The price and vol effects are swamping the time-to-expiry effect. M1’s 30-day option *should* have screaming gamma from the short DTE, but the vol is so high it crushes the curvature. Meanwhile, M12 is a lower-priced, lower-vol contract where the gamma can concentrate even at the 1-year tenor.
 
-[![](images/9b5f89a5f81072b5.png)](https://substackcdn.com/image/fetch/$s_!737m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b6bf318-74b1-46bf-b226-245dbac42df2_1177x389.png)
+[![](images/9b5f89a5f81072b5.png)](images/7612eb6d8da321c2.png)
 
 You might look at that and think: great, I’m long the gamma-rich leg…until, of course, we impose the h² adjustment.
 
@@ -212,7 +212,7 @@ M12 1y gamma in M1-equivalent terms = 0.0315 × 0.0215 = 0.000677.
 
 Instead of the back month having 30% more raw gamma per contract (ie .0315 vs .0241) it has 97% less (.00067 vs .0315).
 
-[![](images/d57dac22bd6069c9.png)](https://substackcdn.com/image/fetch/$s_!Pxgu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1a96f07-f8b8-4cb9-88e1-6a37d8a5aba2_1177x433.png)
+[![](images/d57dac22bd6069c9.png)](images/95d09c2d185d5aa2.png)
 
 You need .0315/.00067 or about 46x more M12 contracts than M1 contracts to be “gamma-neutral”. In other words, you need “the square of the hedge ratio” quantity of contracts to be gamma neutral.
 

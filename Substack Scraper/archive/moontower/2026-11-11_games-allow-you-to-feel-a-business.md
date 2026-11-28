@@ -23,15 +23,15 @@ Friends,
 
 I saw this [tweet](https://x.com/patrick_oshag/status/2118453876294566010?a=ynbiM24D4hm6dEt97co&s=20) from Patrick.
 
-[![](images/b532a511ac00cf26.png)](https://substackcdn.com/image/fetch/$s_!M0z2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F99c90489-7660-4cf1-b33b-91f74aacb6d8_480x1045.png)
+[![](images/b532a511ac00cf26.png)](images/919767a3c9eaae5e.png)
 
 I pasted the tweet to AI and asked what boardgame would make you feel this descent through the capital curve where you are investing for later rounds but must still deal with the present. It gave a great list. I have all these games except Food Chain Magnate (although it’s been on my BGG [wishlist](https://boardgamegeek.com/wishlist/Moontower) which I need to update). Brass and Agricola are some of my favorite games, Age of Steam is also fun, but I haven’t played that in forever. I have 1830 (part of the 18xx series) and bought it because it’s considered one of the most ruthless stock market mechanic games but I still haven’t played it.
 
-[![Image](images/fd2cfe82d51d8952.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!RtYW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbcd83a61-5638-498c-bb9a-8cdff548e316_856x1469.jpeg)
+[![Image](images/fd2cfe82d51d8952.jpeg "Image")](images/af1c76ed79b67b88.jpeg)
 
 Consider this a PSA ahead of Black Friday/CyberMonday if you’re shopping for the dork in your life.
 
-[![](images/fa636e9801177311.png)](https://substackcdn.com/image/fetch/$s_!kyLO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdde2353d-b5fb-4c99-9472-a5c46b548619_2273x611.png)
+[![](images/fa636e9801177311.png)](images/5052eee80656c620.png)
 
 ## “Compounding Through Risk, Not Return”
 

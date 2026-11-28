@@ -77,17 +77,17 @@ Anyway, after the weekend we were sharing back photos from the trip in our chat.
 
 Speaking of blindspots, I have one for a certain breed of crypto pumping:
 
-[![](images/d98b5fe92e14d4bf.jpeg)](https://substackcdn.com/image/fetch/$s_!OUzg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb8a1795-6083-429e-9296-e37c1d32f7a1_864x738.jpeg)
+[![](images/d98b5fe92e14d4bf.jpeg)](images/627003601e059b2c.jpeg)
 
 earmuffs kiddos
 
 Here’s a self pic from 7 or 8 years ago…
 
-[![](images/a92ad2b68f076d1e.png)](https://substackcdn.com/image/fetch/$s_!hfiv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd549bdbd-5c32-48a9-b108-5a8c8a1167af_2386x1381.png)
+[![](images/a92ad2b68f076d1e.png)](images/31128db615ba9be1.png)
 
 This is from the show in Vegas Saturday:
 
-[![](images/24d0f1f2289dddda.jpeg)](https://substackcdn.com/image/fetch/$s_!aBT-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b26ffa7-c3cb-4808-b457-e67c28c62ee7_1204x1600.jpeg)
+[![](images/24d0f1f2289dddda.jpeg)](images/7a690a87c8a0c5bd.jpeg)
 
 I guess I gotta rip the sleeves off my shirt now.
 

@@ -61,13 +61,13 @@ See Benn’s [tweet](https://x.com/bennpeifert/status/1908926852842049733?t=L5Yi
 
 2) The app is shining in this environment. Without this lens, I wouldn’t be able to “see” what sticks out without our opinionated metrics.
 
-[![](images/cbfa15d3fa8ce5fc.png)](https://substackcdn.com/image/fetch/$s_!YqxE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fa21665-e732-4aba-9964-85367088532b_461x335.png)
+[![](images/cbfa15d3fa8ce5fc.png)](images/c268b1c57b01416e.png)
 
 Speed round…
 
 ### VIX Complex
 
-[![](images/ea0edacca0fd0a97.png)](https://substackcdn.com/image/fetch/$s_!tRHa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa37d44e-72b0-4dbb-a45e-d5afb7bdeca2_468x649.png)
+[![](images/ea0edacca0fd0a97.png)](images/37710f4338737f85.png)
 
 Remember *[Path, VIX, & Hit Rates vs Expectancy: ways to price VIX and what we can learn from it](https://blog.moontower.ai/path-vix-hit-rates-vs-expectancy/)?*
 
@@ -127,7 +127,7 @@ I’m not a quant running a dispersion book, back of the envelopes is fine. We�
 
 Here’s the calculation with these assumptions:
 
-[![](images/b0f45a61f0b8b9ab.png)](https://substackcdn.com/image/fetch/$s_!kOks!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F28f3cf63-b4b3-4605-839a-79f7dfd0d221_772x476.png)
+[![](images/b0f45a61f0b8b9ab.png)](images/9eabca85be9a00f7.png)
 
 You can see that with these assumptions, April 11th looks cheap, all the other months are a touch high but given the vol levels, that feels like noise. It makes sense that April 11th is cheap if we assume a 7% move this week!
 
@@ -137,7 +137,7 @@ What if we use other straddle assumptions:
 
 In hindsight, the vols were cheap…IF you think those base vols are reasonable estimates for how we’ll move. What does that base vol term structure look like and what forwards doe sit imply? I came up with the base vol curve from 40% down to 30% by fitting to a orderly forward curve.
 
-[![](images/7dcb621bdebd66b8.png)](https://substackcdn.com/image/fetch/$s_!c45t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd8724d5-ff94-41d1-a1b1-38e8a8e3b738_1067x312.png)
+[![](images/7dcb621bdebd66b8.png)](images/995952fc458a35cd.png)
 
 So if you thought a 7% straddle is fair, then you can isolate your opinion on whether a forward vol curve that descends into the mid 20s seems cheap or expensive. Notice how quickly, that seemingly insanely “high vol” starts to resemble very reasonable assumptions once you learn how to extract.
 
@@ -157,7 +157,7 @@ The short answer is I made some money on all the trading but it could have been 
 
 I was looking for it to hit rip into that gap on the headline, hopefully I panicked oversold vibes. But live by vibes, die by vibes.
 
-[![](images/505917ab96874bbf.png)](https://substackcdn.com/image/fetch/$s_!siBi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F08d49073-9341-448d-a793-6b54173330dd_866x308.png)
+[![](images/505917ab96874bbf.png)](images/d30f3b394d7f39a4.png)
 
 It didn’t get there so I sold the deltas and rolled it into ES, I have no interest in extra idiosyncratic risk now that the “event” I was playing for is over.
 

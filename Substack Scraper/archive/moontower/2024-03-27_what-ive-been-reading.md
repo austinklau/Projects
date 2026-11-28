@@ -21,7 +21,7 @@ A couple quick hits before ripping open today’s bag of munchies:
 
 1) A week ago [Euan Sinclair](https://twitter.com/SinclairEuan) requested a few charts for moontower.ai. We got them into production yesterday. Here’s a short [video](https://www.loom.com/share/557a797ad1ac40918edaed566131670a?sid=f4fdcaa8-6f2f-44f5-941d-0372c4ae3715) using them to compare USO and XLE. We also added a zoom feature to the scatterplots.
 
-[![](images/9bbf49a2c85edf70.png)](https://substackcdn.com/image/fetch/$s_!knt4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F507967c8-3bfb-4288-a203-c28f2e318769_954x619.png)
+[![](images/9bbf49a2c85edf70.png)](images/bd98f208fca6ef2b.png)
 
 [link to vid](https://www.loom.com/share/557a797ad1ac40918edaed566131670a?sid=f4fdcaa8-6f2f-44f5-941d-0372c4ae3715)
 
@@ -31,7 +31,7 @@ A couple quick hits before ripping open today’s bag of munchies:
 
 ## **Q1 Books**
 
-[![](images/e29dafe79f55432c.webp)](https://substackcdn.com/image/fetch/$s_!lnxl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf7a9bbf-9ed5-4a67-abf5-b129ecc8cf72_1024x1024.webp)
+[![](images/e29dafe79f55432c.webp)](images/33df56ef80202262.webp)
 
 I have an aspirational goal to read 2 books a month. Last year I read 20 books the most I’ve pulled off since my commute-by-subway days in NYC. Exactly a year ago I also joined my first book club ever ([Khe](https://twitter.com/khemaridh) was reading *The Sympathizer* with another friend and when he noticed I was in Vietnam suggested I join in). What I learned about book clubs is they use a pretense to route around our grindset habits that prohibit us from blocking out 2 hours on a calendar to “talk about whatever”. Highly recommend.
 
@@ -70,7 +70,7 @@ Anyway, here are some books I have read this quarter until the end:
     
   It even inspired Khe’s recent writing about how we approach what we do with our lives. But this book is written with the care and caveat you might expect from an academic philosopher (Nguyen is a professor) but overkill for a mass audience. My expectations were probably miscalibrated since the pop cover belies the logical rigor buried in the pages, replete with references to arcane theorists and theories about games (to be contrasted with game theory which this book is not about).
 
-  [![](images/379048685b11ffa8.png)](https://substackcdn.com/image/fetch/$s_!Ex_v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Facbf6056-1dfe-46be-a3ac-b3d2db04cdb7_254x380.png)
+  [![](images/379048685b11ffa8.png)](images/65eb8d43cbff9b29.png)
 
   The book’s highs are high and it shines most when the discourse details specific games (I immediately bought a few of them and [wishlisted](https://boardgamegeek.com/collection/user/Moontower) others) but the abstract arguments invite skimming for the casual game hobbyist.
 

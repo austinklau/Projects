@@ -69,11 +69,11 @@ Options twitter came alive this week since GME gapped higher on Monday after Roa
 
 I used some print data to reconstruct the implied vols he paid (source [here](https://x.com/KrisAbdelmessih/status/1797661898504307010)).
 
-[![](images/a707e21444862e5f.png)](https://substackcdn.com/image/fetch/$s_!K-9A!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0d47b2a-55b4-485e-a47b-c293e3ad4a35_691x501.png)
+[![](images/a707e21444862e5f.png)](images/af2d509e28d7a496.png)
 
 [IVs by moontower; print data via Unsusual Whales](https://x.com/KrisAbdelmessih/status/1797661898504307010)
 
-[![](images/6522638aaab8762f.png)](https://substackcdn.com/image/fetch/$s_!TFKq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ea16114-dd11-4c98-a2b7-da00cb2f719d_649x384.png)
+[![](images/6522638aaab8762f.png)](images/c486ce3dfb1f6cf7.png)
 
 chart by moontower
 

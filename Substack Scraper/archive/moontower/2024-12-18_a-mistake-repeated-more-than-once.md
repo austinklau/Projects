@@ -47,7 +47,7 @@ I’ll close my discussion of this with this banger quote from the interview:
 
 > *A mistake repeated more than once is a decision.*
 
-[![](images/8ddd053e1a8710b5.webp)](https://substackcdn.com/image/fetch/$s_!On1t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f991fa5-d9f1-4a7d-b7fc-854a227823cb_1024x1024.webp)
+[![](images/8ddd053e1a8710b5.webp)](images/8ad8e924576a7f94.webp)
 
 ### 2) Getting started with coding
 

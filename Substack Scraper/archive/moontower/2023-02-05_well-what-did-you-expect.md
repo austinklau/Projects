@@ -136,7 +136,7 @@ The formula tells us that the arithmetic and geometric mean (“CAGR”) will di
 
 This is a table of CAGRs where you can see the destructive power of volatility:
 
-[![](images/ffea5a35157154f1.png)](https://substackcdn.com/image/fetch/$s_!qcaX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3bb1e11a-3e9a-4fc9-a034-6264bd421322_368x242.png)
+[![](images/ffea5a35157154f1.png)](images/b2f768f1be736e57.png)
 
 **Why is volatility so impactful on a compounded return?**
 
@@ -221,7 +221,7 @@ It’s 50/50 to be up or down.
 
 Let’s look at the distribution of the stock after 4 years (with the probabilities of each price below it)
 
-[![](images/0ad4f23e6fbcd4e9.png)](https://substackcdn.com/image/fetch/$s_!tPPv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf13513b-df8b-4a51-ad1a-e014ba0bcc69_598x263.png)
+[![](images/0ad4f23e6fbcd4e9.png)](images/eedca679b6544b0d.png)
 
 Look at the extremes after 4 years:
 

@@ -19,7 +19,7 @@ good day friends.
 
 market sold off a lot yesterday. ugh. hope you’re doing ok.
 
-[![](images/71a414290032fb95.png)](https://substackcdn.com/image/fetch/$s_!8M6u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a745ce1-d7bd-4291-a039-cb489380986c_1244x784.png)
+[![](images/71a414290032fb95.png)](images/f1173a395b42a938.png)
 
 as you know, i’ll very rarely tell you to panic.
 
@@ -49,7 +49,7 @@ then we’ll “build a better bitcoin” which you can use as a diversifier usi
 * combining it with a similar diversifying asset
 * a slow low-turnover defensive trend rule.
 
-[![a better bitcoin allocation](images/79d9814dedafc20c.svg "a better bitcoin allocation")](https://substackcdn.com/image/fetch/$s_!B1Dg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05846594-7505-474c-acff-b039e41e5589_800x440.svg)
+[![a better bitcoin allocation](images/79d9814dedafc20c.svg "a better bitcoin allocation")](images/8dc2e0bad8676fa1.svg)
 
 then at the end, i’ll give you a colab notebook so you can do it yourself if you want.
 
@@ -139,7 +139,7 @@ that is not normal.
 
 and you can see why people keep coming back to it.
 
-[![](images/08a4d6ddea4a6d0d.png)](https://substackcdn.com/image/fetch/$s_!rfK-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbdac126e-b0e7-4a57-86fb-8e6982731a49_798x439.png)
+[![](images/08a4d6ddea4a6d0d.png)](images/a6f4132ea723bf1d.png)
 
 . . .
 
@@ -151,7 +151,7 @@ but the line only really looks neat cos we’ve squished the y-axis with the pow
 
 on a normal scale, bitcoin looks much more like what it feels like to own.
 
-[![](images/913d022ce4d88e11.png)](https://substackcdn.com/image/fetch/$s_!xxol!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa8c917b-66d2-4a75-924f-3d197a11a319_803x630.png)
+[![](images/913d022ce4d88e11.png)](images/69ab2394fc09c9fc.png)
 
 * huge runs up.
 * big collapses down.
@@ -191,7 +191,7 @@ for example, we might hold 30% of our money in bitcoin and 70% of it in cash (an
 
 the result is a much more usable-looking equity curve.
 
-[![](images/4051e315adef0732.png)](https://substackcdn.com/image/fetch/$s_!I_kH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7ca0b9a-91aa-45b2-98cf-d6134502a2ec_793x632.png)
+[![](images/4051e315adef0732.png)](images/372397c40a9d4544.png)
 
 this 30% bitcoin / 70% cash sleeve compounded at 21% a year, with 20% volatility and a 37% max drawdown.
 
@@ -216,7 +216,7 @@ but there’s another problem hiding here.
 
 you can see that here. here’s the rolling realised volatility of that fixed 30/70 allocation.
 
-[![](images/95aeb627f9a65906.png)](https://substackcdn.com/image/fetch/$s_!32rj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13d51e46-e068-455e-b683-667c6e012f68_799x456.png)
+[![](images/95aeb627f9a65906.png)](images/6d76c16c354f009c.png)
 
 that fixed weight allocation had 60 day rolling annualised vol as low as 6% and as high as 43%.
 
@@ -261,7 +261,7 @@ this is sometimes called **volatility targeting.**
 
 and, if we do this, we can smooth out the volatility of our holdings.
 
-[![](images/1be053f9beb7262f.png)](https://substackcdn.com/image/fetch/$s_!DTBh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F327aa2a9-7351-462d-a1f8-d9c11f9fff39_821x455.png)
+[![](images/1be053f9beb7262f.png)](images/6b2790a1bb120a1c.png)
 
 the grey line shows the 60 day realised vol of the static 30/70 allocation - *see how it drifts away from the 20 vol target?*
 
@@ -273,7 +273,7 @@ but it puts about 65% of rolling 60 day windows in the 15-25 vol band, vs only 4
 
 . . .
 
-[![](images/2e45b71a88db6489.png)](https://substackcdn.com/image/fetch/$s_!phxN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa6c4272-e1d8-449f-ab9f-052e38a9526b_802x633.png)
+[![](images/2e45b71a88db6489.png)](images/fad36dfa13bf2c45.png)
 
 the blue line shows the volatility targeted bitcoin allocation.
 
@@ -335,15 +335,15 @@ then you’d scale that little mixture to your total risk budget for weird monet
 
 here’s what the allocations would have looked like over time, targeting 20 vol. (i’ve used gld as the gold proxy here.)
 
-[![](images/a062794ebe708f89.png)](https://substackcdn.com/image/fetch/$s_!ow35!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff682d76c-95a0-4836-970e-e6a72c58a6d1_802x455.png)
+[![](images/a062794ebe708f89.png)](images/e8182bb015712666.png)
 
 so our question here becomes:
 
 > ***if we are willing to take about 20% risk, is there a more efficient way to spend that risk budget than bitcoin alone?***
 
-[![](images/5e46ac4ecd8451d7.png)](https://substackcdn.com/image/fetch/$s_!widj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F74c45333-363f-4c2f-b7ea-c3d3aceb7dc1_790x463.png)
+[![](images/5e46ac4ecd8451d7.png)](images/22afcbc22b7eada4.png)
 
-[![](images/cfc5b64f4cede217.png)](https://substackcdn.com/image/fetch/$s_!Of6L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2530950-7df3-496f-8fa2-a37776b741f9_823x633.png)
+[![](images/cfc5b64f4cede217.png)](images/fc90bd11354aeb7b.png)
 
 * the bitcoin/gold sleeve returned 29.5% with a 1.27 sharpe ratio.
 * the bitcoin only sleeve returned 24.4% with a 1.08 sharpe ratio.
@@ -382,9 +382,9 @@ so we can try a really simple trend rule like this:
 * if that 12 month return is positive, keep the normal bitcoin allocation
 * if it is zero or negative, hold only 25% of the normal bitcoin allocation.
 
-[![](images/3d67d233c9d27d1b.png)](https://substackcdn.com/image/fetch/$s_!MZly!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F849f5499-2f2a-4d7c-8b20-1f801e4f2fb0_813x450.png)
+[![](images/3d67d233c9d27d1b.png)](images/ed1cd31283a3cd4e.png)
 
-[![](images/ac93912bff8d6e35.png)](https://substackcdn.com/image/fetch/$s_!JYTm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fabca05e2-f9fc-4b64-9669-633532274599_789x622.png)
+[![](images/ac93912bff8d6e35.png)](images/c2a9d7114a1486f0.png)
 
 historically that trend rule:
 
@@ -426,7 +426,7 @@ lets put some costs in and discuss how you’d actually trade it.
 
 . . .
 
-[![](images/f9b126f8d4f61c02.png)](https://substackcdn.com/image/fetch/$s_!ughn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11077cae-f520-4eb5-b60d-89800e373721_793x597.png)
+[![](images/f9b126f8d4f61c02.png)](images/167667c3a91c6d32.png)
 
 costs reduce the total CAGR by 28bp.
 
@@ -436,7 +436,7 @@ but we should **always** try to reduce trading costs.
 
 one way to do this is to make decisions less often. for example, we might decide to only make trade decisions monthly.
 
-[![](images/17013e39c5e7ffe6.png)](https://substackcdn.com/image/fetch/$s_!WozS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F941d113d-6fb1-4741-a21a-1ad72c50477b_797x624.png)
+[![](images/17013e39c5e7ffe6.png)](images/38f58d400e478de6.png)
 
 that reduces our annual turnover by half and reduces the cost from 21bp to 12bp a year.
 
@@ -470,7 +470,7 @@ and do the same for gold.
 
 that is a 10% no-trade zone around each weekly target.
 
-[![](images/d6af944bf8fff9d2.png)](https://substackcdn.com/image/fetch/$s_!cRJl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Face3f7bb-41db-478a-8034-7f87ad909d20_810x637.png)
+[![](images/d6af944bf8fff9d2.png)](images/f7d2b2a5fcda6653.png)
 
 this 10% no-trade zone reduces turnover and trading costs by more than half.
 
@@ -484,7 +484,7 @@ btw there’s nothing magic about that 10% range.
 
 there’s just a balance to be made between the fact that wider bands reduce the cost drag, but worsen the tracking of the portfolio. and tighter bands increase the cost drag, but increase the tracking of the portfolio.
 
-[![](images/43c8d174d02f4990.png)](https://substackcdn.com/image/fetch/$s_!Fj6C!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb871372d-82e9-423e-836c-f1e30541599d_812x577.png)
+[![](images/43c8d174d02f4990.png)](images/c1bddbbaca19416a.png)
 
 i picked 10% here because it removes half the trading cost whilst still tracking our weights pretty well.
 
@@ -533,15 +533,15 @@ codex and i created a colab notebook to help if you want to do this trade.
 
 you enter the parameters you want:
 
-[![](images/6067cbf61b5a0683.png)](https://substackcdn.com/image/fetch/$s_!DaVL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0a14ce3-71d9-4ddb-a3d3-f57a9f5b3495_790x544.png)
+[![](images/6067cbf61b5a0683.png)](images/905f751d2f4ef8cf.png)
 
 and it will pull yahoo finance data and output the calculations and required exposures:
 
-[![](images/c176484c602096c9.png)](https://substackcdn.com/image/fetch/$s_!9ZcW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff046ff5d-f49e-41d1-a88b-15eaa6b56ccd_557x721.png)
+[![](images/c176484c602096c9.png)](images/58b47eb7f698bed3.png)
 
 you can then enter your actual positions and prices you’re about to execute at and it will output a trade blotter for you *(and check that you are not executing at bad prices.)*
 
-[![](images/ee64c5326f2fad84.png)](https://substackcdn.com/image/fetch/$s_!WrYK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9fccb7fb-af48-43e7-b224-d10572b5262b_1287x441.png)
+[![](images/ee64c5326f2fad84.png)](images/b0fae817226be640.png)
 
 . . .
 

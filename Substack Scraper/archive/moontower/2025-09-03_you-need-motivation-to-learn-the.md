@@ -183,7 +183,7 @@ It opens:
 
 *In honor of the latest (always deeply, deeply unpopular) attempts to destroy tracking and gifted and talented programs, and other attempts to get children to actually learn things, I thought it a good time to compile a number of related items.*
 
-[![](images/5f2dc42199cac6c7.png)](https://substackcdn.com/image/fetch/$s_!WJOA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8afa37b-4e0f-48be-acc7-423286b96416_733x688.png)
+[![](images/5f2dc42199cac6c7.png)](images/2e9360ca8ad512c7.png)
 
 * Finally, if you’d like to learn more about Alpha directly they hold weekly info sessions online ([link](https://go.alpha.school/aa-info-session))
 

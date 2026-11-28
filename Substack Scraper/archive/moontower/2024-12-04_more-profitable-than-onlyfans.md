@@ -37,7 +37,7 @@ You’ve gotta read this employee handbook:
 
 It’s ~50 paragraphs long plus some pictures. Like this one:
 
-[![](images/e2d70b49a6b37287.png)](https://substackcdn.com/image/fetch/$s_!eeBc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7cf8900e-5d2c-4060-9444-5dfee91e95f5_405x507.png)
+[![](images/e2d70b49a6b37287.png)](images/e26f649895a6d9c7.png)
 
 What’s their special sauce? I have no idea but they aim to hire insanely talented people which they refer to a “T-shaped”. World class in one domain and then very high percentile across multiple disciplines.
 
@@ -47,7 +47,7 @@ By comparison, Jane Street has made close to $10B in each of the last few years 
 
 More perspective on how insane Valve is:
 
-[![](images/66b65fce67c450e6.png)](https://substackcdn.com/image/fetch/$s_!qTVM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3819a0c1-4bac-486e-a7a5-4b31a2909e70_443x406.png)
+[![](images/66b65fce67c450e6.png)](images/9f65009984e1df71.png)
 
 https://x.com/TrungTPhan/status/1833881502041641099
 
@@ -88,13 +88,13 @@ Highlights included:
 
 …and taking my 11-year-old scuba diving for the first time!
 
-[![](images/96c34888e64e4f1f.jpeg)](https://substackcdn.com/image/fetch/$s_!Whfs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd200a9f-2bec-49b9-9d0d-7488e1fd8ddd_1023x1535.jpeg)
+[![](images/96c34888e64e4f1f.jpeg)](images/3d0ed5510741c2df.jpeg)
 
 Oh, one last thing…
 
 This Egyptian hustle porn on papyrus in some tourist gift shop 💀
 
-[![Image](images/0401eacd677ef6f9.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!Nxtv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4476aca2-9951-430d-9679-5ef3551f1ee4_512x680.jpeg)
+[![Image](images/0401eacd677ef6f9.jpeg "Image")](images/c21e9ecab17bae59.jpeg)
 
 Stay Groovy
 

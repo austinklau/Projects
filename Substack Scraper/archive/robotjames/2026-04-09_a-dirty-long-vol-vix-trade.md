@@ -23,7 +23,7 @@ allow me a brief interlude from sports gambling content...
 
 it takes advantage of sticky customer positioning and dumb tourist trading in vix products.
 
-[![](images/7adb3e3650b5c20f.png)](https://substackcdn.com/image/fetch/$s_!vCGh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0be589fb-9ef7-4a61-afc7-99112aab0a0e_1107x559.png)
+[![](images/7adb3e3650b5c20f.png)](images/27fcc7dce1a1a491.png)
 
 rj's trading for dickheads is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
 
@@ -31,7 +31,7 @@ rj's trading for dickheads is a reader-supported publication. To receive new pos
 
 lopsided positioning can lead to predictable under or over-reaction effects that we can exploit.
 
-[![](images/b11a98e3e7079312.png)](https://substackcdn.com/image/fetch/$s_!JTcZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F626be261-7f7d-4c58-8289-334b7b667610_1157x786.png)
+[![](images/b11a98e3e7079312.png)](images/ab908f74193aa62a.png)
 
 one place that this can play out is in vix futures (and ETPs.)
 
@@ -43,11 +43,11 @@ vix futures are a lot of fun because:
 
 *. . . as we are about to see.*
 
-[![](images/08fd2fc5551b7717.png)](https://substackcdn.com/image/fetch/$s_!cTgS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F87b184bb-8c75-4f11-9675-f3f6c215fd01_831x531.png)
+[![](images/08fd2fc5551b7717.png)](images/4b19793adc0d3c9c.png)
 
 this trade revolves around a simple core idea, which is summarized by this fine piece of art:
 
-[![](images/2c1f72ca116f5f91.png)](https://substackcdn.com/image/fetch/$s_!L0rN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1e8e0ea-4533-4bba-8b33-12c0d55827e6_1135x841.png)
+[![](images/2c1f72ca116f5f91.png)](images/7b243fa339cc17fd.png)
 
 the vix complex, despite being relatively high profile, sure attracts a lot of dumb trading.
 
@@ -55,15 +55,15 @@ in particular, when really bad unexpected stuff happens, vix futures often trade
 
 there are a few reasons why this is the case but one of the most compelling is ***“idiots love systematically slamming vix futures esp on an uptick of vol.”***
 
-[![](images/ab1639bb3e733463.png)](https://substackcdn.com/image/fetch/$s_!sMKs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c464357-100f-4d07-9484-2384b4840277_1127x515.png)
+[![](images/ab1639bb3e733463.png)](images/9ab6c586aa199c47.png)
 
 we can quantify this by using spx options to determine whether vix futures look cheap or not. *(it’s all spx vol at the end of the day innit.)*
 
-[![](images/c31cfe95fee72837.png)](https://substackcdn.com/image/fetch/$s_!rRiD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72615845-d1ea-4f4f-aaa7-1f6848f33ca5_486x371.png)
+[![](images/c31cfe95fee72837.png)](images/5ba76cba4a3c1093.png)
 
 and we are going to turn this into a dead simple long volatility trade that gets long vix futures or etps when they look super cheap.
 
-[![](images/7adb3e3650b5c20f.png)](https://substackcdn.com/image/fetch/$s_!vCGh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0be589fb-9ef7-4a61-afc7-99112aab0a0e_1107x559.png)
+[![](images/7adb3e3650b5c20f.png)](images/27fcc7dce1a1a491.png)
 
 you can get 20% off an annual subscription to this esteemed newsletter here: <https://robotjames.substack.com/8d04d3e1>
 
@@ -84,7 +84,7 @@ with hands waving everywhere and finger very much in air, think of:
 
 visually, it looks like this:
 
-[![](images/2fe0ea9cf2fb669a.png)](https://substackcdn.com/image/fetch/$s_!zXQM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ea9ba81-ca99-4663-98c7-1311f96f71ef_987x420.png)
+[![](images/2fe0ea9cf2fb669a.png)](images/982eedddb215f805.png)
 
 > ***isn’t this a terribly biased shitty comparison tho?***
 
@@ -108,13 +108,13 @@ so here’s what we’re gonna do.
 
 we’re going to take the log of the 30 day constant maturity vix futures price divided by the vix3m level.
 
-[![](images/41a7be063ca621e4.png)](https://substackcdn.com/image/fetch/$s_!L1m4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f5e7643-8389-4a08-b372-2ed3a0a6fe10_681x350.png)
+[![](images/41a7be063ca621e4.png)](images/869fb942e2288d3d.png)
 
 then we’re going to standardize this by taking the zscore over a 252 day (1 year) lookback.
 
 effectively we are take the 252 day mean away from each observation and divide by the 252 day standard deviation.
 
-[![](images/2fb45c5f4ab8f4c9.png)](https://substackcdn.com/image/fetch/$s_!nY_q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b73d74b-1849-4336-8192-350ef330489b_689x341.png)
+[![](images/2fb45c5f4ab8f4c9.png)](images/5ae6e7af8b890df3.png)
 
 the number we get tells us how many standard deviations the current value of log(vx30/vix3m) is from it’s 252 day mean.
 
@@ -130,7 +130,7 @@ we:
 * then we group by the decile
 * and plot the mean next day log returns for being long vx30 for each decile group.
 
-[![](images/9aacb1a226a5e7df.png)](https://substackcdn.com/image/fetch/$s_!5f2R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b7d7293-62c4-4e5d-b066-f1d667fdb00b_970x507.png)
+[![](images/9aacb1a226a5e7df.png)](images/43e8696837f69be9.png)
 
 clearly there is some signal here!
 
@@ -140,7 +140,7 @@ when they look really rich, their future returns are the most negative.
 
 this holds up even if we lag it by one whole day.
 
-[![](images/d2cf0efedd448bd2.png)](https://substackcdn.com/image/fetch/$s_!iyE9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feb0eea84-c43e-4748-affc-0f44b244e830_930x468.png)
+[![](images/d2cf0efedd448bd2.png)](images/f62fc15fa3b34c9e.png)
 
 . . .
 
@@ -148,11 +148,11 @@ so now we have the basis for a very simple dirty trade.
 
 let’s just get long vix futures when the zscore of log(vx30/vix3m) goes belong some threshold. (and close it when it’s not anymore.)
 
-[![](images/58af4e9e0f937830.png)](https://substackcdn.com/image/fetch/$s_!QvNc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb15c50b-de4a-4772-b988-ed2365fac70e_1157x563.png)
+[![](images/58af4e9e0f937830.png)](images/3562d85c8f65f658.png)
 
 a dirty simulation looks like this.
 
-[![](images/45608e929ab4c1d3.png)](https://substackcdn.com/image/fetch/$s_!Caoc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F072660c5-a0f7-4926-aa15-fd9c3d7cba72_958x491.png)
+[![](images/45608e929ab4c1d3.png)](images/6192137ce62d24cc.png)
 
 it makes money.
 
@@ -160,7 +160,7 @@ and a cutoff of about -1.25 to -1.75 seems reasonable.
 
 it holds up very well if you wait a whole day before acting on the signal.
 
-[![](images/dea3ecd759cc15e5.png)](https://substackcdn.com/image/fetch/$s_!EHhd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0acc0a83-b4e9-478a-ba2d-c6ef8d100fa9_955x488.png)
+[![](images/dea3ecd759cc15e5.png)](images/879b38eb88de1256.png)
 
 so there you are.
 

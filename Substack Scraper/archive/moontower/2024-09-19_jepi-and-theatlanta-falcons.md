@@ -50,7 +50,7 @@ Draw inferences about:
 
 I’ll focus on JEPI because the findings are interesting and as you’ll see — there’s more to the story than QVR’s picture:
 
-[![](images/7b128c7d121e6574.png)](https://substackcdn.com/image/fetch/$s_!DFxm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b7869e8-6377-4b26-991f-dfcc2c01a92e_683x464.png)
+[![](images/7b128c7d121e6574.png)](images/f066d20562f03f14.png)
 
 Onwards…
 
@@ -121,17 +121,17 @@ When we compare the performance to SPY since July 2020 (I picked July because it
 
 Which is really just an indication of what we know — it’s less volatile than SPY. This is by constitution. It sells calls against a long position so JEPI is simply long less net delta. The vol ratio bounces around a range of 30-80% but the average is 61%. Said otherwise SPY is 2/3 more volatile than JEPI on average.
 
-[![](images/526bc5941c85a5a6.png)](https://substackcdn.com/image/fetch/$s_!ArXT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6ddae7a-3a3e-444d-820a-c408dbe5fa44_700x950.png)
+[![](images/526bc5941c85a5a6.png)](images/1b9f630307a07d04.png)
 
 But we want a better look at the risk/reward of JEPI relative to SPY despite the vol difference. Sharpe ratio is a conventional choice. This is rolling 1 year Sharpe (I don’t subtract the RFR from the numerator though) computed from daily logreturns. The chart starts in summer 2021 because the lookback is 1-year.
 
-[![](images/9cbb451f63658aed.png)](https://substackcdn.com/image/fetch/$s_!N-d-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb25e03cc-f248-4023-b413-46eeb72f39a4_695x474.png)
+[![](images/9cbb451f63658aed.png)](images/053fe28f7c64bb75.png)
 
 Not that JEPI performs better for the first couple years before giving up ground and finally being overtaken about 1 year ago.
 
 Let’s look at the up/down capture. Instead of using monthly data as its commonly reported, we will use more granular weekly returns with a rolling 1-year lookback.
 
-[![](images/5ff5aa96b0abc98b.png)](https://substackcdn.com/image/fetch/$s_!650t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f78e2c8-7054-4d05-894f-8c147fc68480_567x478.png)
+[![](images/5ff5aa96b0abc98b.png)](images/8ce6b04004d95d57.png)
 
 The individual legs of the ratio (up and down respectively) are far less than 1.0. That makes sense. JEPI is less volatile so it’s not going to go up as much as SPY or down as much. But the up/down ratio remains coherent since the lower volatility fact cancels out. You can see that the ratio starts off amazing, far greater than 1.0 but it starts to degrade and fall below 1.0 in July of 2022, about a year before the rolling Sharpe ratio succumbed to SPY.
 
@@ -139,7 +139,7 @@ Let’s look even closer.
 
 We’ll scale the JEPI returns up to SPY returns by the inverse of the trailing vol ratio (so if JEPI is half the vol of SPY we’ll double its return to mimic a equal-vol weighted allocation).
 
-[![](images/95d468e914486afb.png)](https://substackcdn.com/image/fetch/$s_!7BPw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1bd269c0-0386-458e-9e61-1fbfd3a351f9_869x528.png)
+[![](images/95d468e914486afb.png)](images/7b5be9b52bde845d.png)
 
 That healthy up/down capture is being driven by outperformance:
 
@@ -150,7 +150,7 @@ Make no mistake, JEPI was working quite well.
 
 What does it look like as it starts to degrade?
 
-[![](images/e8b472e61f57e53b.png)](https://substackcdn.com/image/fetch/$s_!KOgP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff520507a-3635-4b1c-9300-b72248aae614_868x529.png)
+[![](images/e8b472e61f57e53b.png)](images/b55e362674f0406d.png)
 
 The underperformance on the upside looks similar. If you squint maybe the underperformance seems to be a bit worse for the +4% weeks but it’s not hitting you over the head and the frequency of those weeks is still small.
 
@@ -168,7 +168,7 @@ This was a lot of AUM growth in one year (red box):
 
 https://ycharts.com/companies/JEPI/total\_assets\_under\_management
 
-[![](images/452c63d346a2f52d.png)](https://substackcdn.com/image/fetch/$s_!RgE-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feee03fd8-a310-4e7c-8b4f-6b0e6be135b5_531x341.png)
+[![](images/452c63d346a2f52d.png)](images/ca9a95e3b0b674db.png)
 
 https://etfdb.com/etf/JEPI/#fund-flows
 
@@ -207,7 +207,7 @@ I made up the numbers below, but it’s not that different from what a well-run 
 
 But they are expensive because who wouldn’t want a positive carry put option. That green outperformance region buys a lot of fallen assets at depressed prices. Your assets are up, while liabilities are down. Double win.
 
-[![](images/86b00582628ce664.png)](https://substackcdn.com/image/fetch/$s_!xi2V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd84ec04c-15b9-428e-b1d9-cb2146134795_873x532.png)
+[![](images/86b00582628ce664.png)](images/c49417d4a2b8a57b.png)
 
 Stay groovy
 

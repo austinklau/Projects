@@ -141,7 +141,7 @@ The answer is to take some extra days off when the opportunity cost is low, work
 
 If you have had a consistently profitable trading business, you’ll understand this chart.
 
-[![](images/aad2e5bf7c683a1e.png)](https://substackcdn.com/image/fetch/$s_!l_u2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b98305b-b8df-4efb-8490-6d2762262cdf_1216x688.png)
+[![](images/aad2e5bf7c683a1e.png)](images/ebffa78218791532.png)
 
 The blue line is a unitless version of “cheap/expensive”. It’s a sine wave with the occasional rogue amplitude. Your job is to surf it. Notice that your average buys and sells are not the bottoms or tops, but there is a consistent, albeit un-heroic, profit margin.
 

@@ -73,13 +73,13 @@ This stood out to me:
 
 Umm, the quiz:
 
-[![](images/96ff24b6bf6925f5.png)](https://substackcdn.com/image/fetch/$s_!Bn_W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f641710-213c-421c-b40d-97501b1cb576_864x1296.png)
+[![](images/96ff24b6bf6925f5.png)](images/9951c6ed13514e7b.png)
 
 With the growing zoo of money distractions (crypto, gambling, prediction markets) and the results on that quiz, I’m guessing a large swath of society is gonna feel like there’s a financial tapeworm in their wallets.
 
 I tweeted this a few days ago:
 
-[![](images/c93113231fd7827a.png)](https://substackcdn.com/image/fetch/$s_!Th8F!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6a5a0ea-205c-483e-a781-11801040bc0e_681x1309.png)
+[![](images/c93113231fd7827a.png)](images/5e9fd09eea0e5127.png)
 
 Let’s focus on evergreen financial hygeine. These were common themes I saw in the books Elm Wealth selected:
 

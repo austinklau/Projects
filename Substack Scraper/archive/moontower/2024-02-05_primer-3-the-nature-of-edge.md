@@ -93,7 +93,7 @@ It’s well understood that gaudy levels of wealth can be erected upon a foundat
 
 A helpful step in rewiring your investing brain to appreciate the meaning of "fair value" on the continuum of trading edge.
 
-[![](images/b04789be2e329812.png)](https://substackcdn.com/image/fetch/$s_!sIbA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77ca3b4d-5c0c-40c0-899f-ea8dee71d105_671x380.png)
+[![](images/b04789be2e329812.png)](images/9b5ee998b41aeb07.png)
 
 *Rough diagram of the relative value landscape*
 

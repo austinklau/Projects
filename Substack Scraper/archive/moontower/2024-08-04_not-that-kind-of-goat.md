@@ -27,7 +27,7 @@ Today’s letter is some unfiltered wistfulness.
 
 This week closed a memorably joyful July. It started with our vacation in Portugal and NJ with my side of the family celebrating my mother’s 70th. Then when we returned to CA we resumed our 3rd annual summer tradition — Cousins Camp.
 
-[![](images/76d92a45ccc5d1ed.png)](https://substackcdn.com/image/fetch/$s_!lKoT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b74f5f5-e357-45a6-b00b-a497d076ff3c_551x973.png)
+[![](images/76d92a45ccc5d1ed.png)](images/06b614cf96dc540b.png)
 
 3 years, 3 shirts
 
@@ -45,15 +45,15 @@ It’s hard to draw conclusions for why they love this so much. Jen is warm and 
 
 The parts of Cousins Camp after the studio are the stuff of everlasting summer memories. Marco polo, dinner al fresco, the constant singing. I taught them poker on Wednesday and they were hooked. My youngest niece is the sweetest, most innocent little girl. Turns out she has alligator’s blood. F’n wrecked the rest of the little punks in the tourney.
 
-[![](images/1a4433a7941bf299.png)](https://substackcdn.com/image/fetch/$s_!bG0d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F187bb469-de20-498d-8400-a35f4876af43_1278x977.png)
+[![](images/1a4433a7941bf299.png)](images/f30ae2bfcff2851a.png)
 
 This is next door. The only Giants I’m a fan of hail from New Jersey.
 
 We ended the week with a trip to one of those mini golf places with an arcade, bumper boats, laser tag and the family favorite — Go Karts. They let us close the place with just our family on the track for 3x the typical time slot. Sure we inhaled the equivalent of 10 packs of unfiltered Camels but that’s a fitting price for a 1960s summer.
 
-[![](images/eb82a1589065217a.jpeg)](https://substackcdn.com/image/fetch/$s_!9aku!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F25ebe37d-21de-4af6-ab7e-6e81a689491a_988x1317.jpeg)
+[![](images/eb82a1589065217a.jpeg)](images/0b51a28e5d4f5c5a.jpeg)
 
-[![](images/024d9b47f9a43b8d.png)](https://substackcdn.com/image/fetch/$s_!Hz_v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb205791a-71d4-4af0-9346-76c88cadee2b_1313x976.png)
+[![](images/024d9b47f9a43b8d.png)](images/f4ee326709e68eaf.png)
 
 The Sacramento cousins have now went home. The band is broken up after 2 weeks of slumber parties. They’ve all given their feedback on what they liked best and least so we can make next year even better.
 
@@ -71,7 +71,7 @@ On the ride home I gave them the answer and my [preferred explanation](https://m
 
 A little Excel before dinner and they could push a button and see how this worked for themselves:
 
-[![](images/340738f69b04a726.png)](https://substackcdn.com/image/fetch/$s_!KagI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe11299-9c8c-4a94-ba01-fdf1e78f9af0_785x531.png)
+[![](images/340738f69b04a726.png)](images/66a71486dcc1ff19.png)
 
 But the best part…my youngest niece, the sweet one who played the role of Teddy KGB in our poker story, was earnestly distraught to discover that the goal was NOT to win the goat. Switching is better than staying? Ok fine. But this, this was a bridge too far. What could be better than a goat?!
 
@@ -178,7 +178,7 @@ They don’t show their best.
 
 Act accordingly. There really is alpha in moontower.
 
-[![](images/6381a40bb336a6d8.png)](https://substackcdn.com/image/fetch/$s_!xjtE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3069a3f-5fce-4d10-9f29-a534d813e02d_338x459.png)
+[![](images/6381a40bb336a6d8.png)](images/2c6ad4dd8cb9236a.png)
 
 Really Carvana? After a few days my 17-year-old beater’s “value went up”.
 

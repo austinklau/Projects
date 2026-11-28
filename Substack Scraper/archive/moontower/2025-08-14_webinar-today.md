@@ -18,7 +18,7 @@ Reminder, today’s webinar is at 4pm EST. Details to join are below…
 
 It’s a nerdy topic — ***Understanding the Black-Scholes Equation***, but…given that I’m not a quant I’m gonna take a crack at explaining it the way I would have wanted it explained to me.
 
-[![](images/9bf057fe4a52da6d.png)](https://substackcdn.com/image/fetch/$s_!ybnb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2df73995-fca8-40f6-920d-18049886a20c_835x277.png)
+[![](images/9bf057fe4a52da6d.png)](images/c014b97d4378fa90.png)
 
 yuck 🤮
 

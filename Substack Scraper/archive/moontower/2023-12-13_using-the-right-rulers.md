@@ -154,7 +154,7 @@ Moontower readers will especially enjoy the *options* section in chapter 12.
 
 * *In the spring of 1973, the CBOE opened for business and the May-June issue of the Journal of Political Economy published the “Pricing of Options and Corporate Liabilities” by economists Fisher Black and Myron Scholes, who resorted to stochastic calculus and physics heat transfer equation to solve the problem.*
 
-[![notion image](images/8c5bc057eaa6d8eb.png "notion image")](https://substackcdn.com/image/fetch/$s_!0pi3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F57d32f5a-50f0-45ad-91c0-d33a513cc1b1_2000x2771.png)
+[![notion image](images/8c5bc057eaa6d8eb.png "notion image")](images/d3e1ba54be9c870a.png)
 
 * *The use of options in executive compensation gained momentum after a 1993 revision to the IRS code, which disallowed deductions for annual salaries greater than $1 million paid to CEOs of publicly traded firms and its four other most highly compensated executive officers. Beginning in 1994, any compensation over the million-dollar limit had to be performance-based to qualify for a tax deduction. Stock options became the tool of choice to satisfy this condition.*
 

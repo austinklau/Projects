@@ -37,7 +37,7 @@ A few weeks ago I said Adam was the best new substack I discovered in 2024. Incr
 
 Like most biases, it’s a useful shortcut. Without it you wouldn’t make it past breakfast as you debated the healthy choice. Here’s a bunch of examples of the switcheroo our minds do from ChatGPT. Notice how it’s one trick behind this zoo of biases.
 
-[![](images/79aa84f6e2a36a4a.png)](https://substackcdn.com/image/fetch/$s_!cwX2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8b7e922-9bc0-4152-9a77-9051382cb8c3_630x1031.png)
+[![](images/79aa84f6e2a36a4a.png)](images/751b65f498a2906b.png)
 
 This is one of those posts that I will need to re-read from time to time. Good thing it’s funny.
 

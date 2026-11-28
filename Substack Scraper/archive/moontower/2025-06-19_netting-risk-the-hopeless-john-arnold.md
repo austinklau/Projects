@@ -24,7 +24,7 @@ Behind the paywall, subs get an exclusive complimentary pass to the 3-hour commo
 
 Note Vivek’s [reply](https://x.com/VivekVRao1/status/1935356360549613760) (I won’t doxx who he is but many of you can guess):
 
-[![](images/d61724eba93c93e4.png)](https://substackcdn.com/image/fetch/$s_!3xZ_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fafcd2fd7-8bc8-4679-be4a-90efa80f599d_594x285.png)
+[![](images/d61724eba93c93e4.png)](images/b5ac2b33bdde436f.png)
 
 ---
 
@@ -114,7 +114,7 @@ Highlighting these excerpts that have to do with requisite trader skills and his
 
 Before we get into skills, a reminder from [SIG brass](https://blog.moontower.ai/5-takeaways-from-todd-simkin-on-the-alphamind-podcast/):
 
-[![](images/0190c995a98b321f.png)](https://substackcdn.com/image/fetch/$s_!qKvW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9164a16b-5354-436f-bf0a-6de7b85c3251_592x1329.png)
+[![](images/0190c995a98b321f.png)](images/f3e2baa7672db3fb.png)
 
 **COWEN: What do you feel is the skill you had that your other traders didn’t have to the same degree?**
 
@@ -154,7 +154,7 @@ This link will give access to the zoom webinar recording for free:
 
 **Overview**
 
-[![](images/0ba8af81b4a12505.png)](https://substackcdn.com/image/fetch/$s_!bgLE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F27a15470-d9a0-48f6-970b-d61dc23d0766_760x804.png)
+[![](images/0ba8af81b4a12505.png)](images/73aaecb5d3ac8121.png)
 
 Stay groovy
 

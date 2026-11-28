@@ -27,7 +27,7 @@ A message for the 6th year in a row:
 
 recommended this one. Steven Levitt (Freakonomics) interviewed the late Nobel Laureate, Robert Solow, months before he passed. There are great individual sections of the interview. Like Solow’s take on the modern state of academic economics. Or his service in WWII. My god, that whole section is amazing — Solow is such a mench. Which brings me to what I said to Gappy thanking him for the rec…
 
-[![](images/77636184d4df4d25.png)](https://substackcdn.com/image/fetch/$s_!I-pn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F34bd5d1d-32e2-4855-bbdf-0cadd7aac340_678x331.png)
+[![](images/77636184d4df4d25.png)](images/7f615322e8edd9ae.png)
 
 Listen to how Solow takes a question, appreciates its facets and breaks it down. Someone so wise whose able to rattle off enlightening answers at the same time conveying sincere humility at the limits of his knowledge. And he’s 98 when he does this interview! Then try listening to anyone in public leadership. Every single word that comes out of politicians’ mouths is self-interested propaganda. It’s exhausting for every public appeal to be to the lowest common denominator.
 
@@ -45,7 +45,7 @@ I just finished listening to this after taking it snippets while shuttling the k
 
 I almost never trade single stocks myself and I bought GOOG during the Liberation Day melee. Although not nearly enough. I sold it for $100 a share profit…in other words 1/3 LOWER than where we are today. If I heard that episode earlier I never would have sold. (I’m about to buy it again fthough — for my son’s account).
 
-[![](images/d5fcdf1af3582dcc.png)](https://substackcdn.com/image/fetch/$s_!U8S3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F66239465-8aaf-401c-8e6e-ad1693d6063b_1060x798.png)
+[![](images/d5fcdf1af3582dcc.png)](images/4c11ef8960861c0b.png)
 
 Putting the stock aside, the podcast is an amazing history of AI and filled with so many stories that are both fascinating and flat-out unsettling, especially when you realize how small the room is “where it happens”. I feel very much like a pawn.
 
@@ -150,11 +150,11 @@ My father passed away on May 19th, ending 2 years of profound suffering. The wei
 
 About a week after the funeral, on a Tuesday, just before we left for SFO to go to NY for my Cornell Reunion we swung by an open house that was around the corner from our rental. We needed to get to the plane, so we had to sprint through it. A month later we closed on that home. And it feels like home. We love it. The boys have their own room, the formal living room is a soundproofed rock & roll room because we ain’t formal, and we are building Yinh’s mom a beautiful ADU (architect’s rendering):
 
-[![](images/3f1a64baa21a2b30.jpeg)](https://substackcdn.com/image/fetch/$s_!Qnkk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05016812-b8f5-46ec-a035-946063029cf1_864x771.jpeg)
+[![](images/3f1a64baa21a2b30.jpeg)](images/f96104229d41c092.jpeg)
 
 Finally, 2 of my cousins’ had weddings that brought the extended family together multiple times this year, including a giant reunion in Sicily this summer. When Egyptians and Italians have a reception:
 
-[![](images/b5b9e7c57c868d2c.jpeg)](https://substackcdn.com/image/fetch/$s_!63a8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12344921-ca64-471b-9a64-f156a11328fb_4080x3072.jpeg)
+[![](images/b5b9e7c57c868d2c.jpeg)](images/cfb1ac882b3901c5.jpeg)
 
 I share the good things because I need to. Inside my brain there’s nothing but flaws. I just see the gaps between where I want things to be and where I am. To be a bit harsh, I think any good work requires this, but the side effect is unhealthy anxieties. I don’t know if it can be any other way.
 

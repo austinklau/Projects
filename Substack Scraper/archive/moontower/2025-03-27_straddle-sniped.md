@@ -39,11 +39,11 @@ The progression:
 
 First, the crypto sector has low implied vol compared to its own history while many other asset classes do not. So crypto is also low on a relative basis.
 
-[![](images/44d651a80ec88458.png)](https://substackcdn.com/image/fetch/$s_!HuEw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F949711ec-ea21-4349-9e52-950b1fe17035_1489x822.png)
+[![](images/44d651a80ec88458.png)](images/fd51fa13385ab50a.png)
 
 Zooming in on crypto only:
 
-[![](images/0a56d3472032a019.png)](https://substackcdn.com/image/fetch/$s_!Z2dl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe96e9923-6077-4174-a3f3-63208c86e204_1491x838.png)
+[![](images/0a56d3472032a019.png)](images/3f95a95219652f55.png)
 
 What’s interesting to me is that COIN is in a low vol percentile but also has a flat term structure. The steepness or ratio of 6m to 1m IV is flat. Usually, when vols get low, the term structure is ascending as you see in BTC for example. 6-month constant maturity IBIT vols are trading at a 1.16 ratio to the 1 month, which amounts to over 7 vol clicks. Looking at chain data (not constant maturity interpolation) it’s even steeper.
 
@@ -53,7 +53,7 @@ You can see the IVs on the left column with the implied forward vols in the matr
 
 In COIN, we see the flatter term structure (although a touch steeper and noiser in chain data bc of earnings months)
 
-[![](images/1fe41f82798756b3.png)](https://substackcdn.com/image/fetch/$s_!IgOa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae19c443-703e-45c8-bfab-fe532860310f_995x498.png)
+[![](images/1fe41f82798756b3.png)](images/3ca4c924df9758b4.png)
 
 I’m not interested in a relative value trade here but I’ll circle back to that a bit later. I’m just pointing out that the flattish term structure in COIN is unusual when vols are low and something like BTC term structure is more expected.
 
@@ -61,7 +61,7 @@ Let’s focus on COIN by itself.
 
 We know it’s in a low IV percentile, but there’s no notion of its VRP in that metric. How is the IV priced relative to how it moves? That’s the second step in the funnel.
 
-[![](images/a7be4ef4ad50743c.png)](https://substackcdn.com/image/fetch/$s_!lV3i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdef28950-c6b9-40b3-ae2f-930cccd90659_684x917.png)
+[![](images/a7be4ef4ad50743c.png)](images/00383e92438d35e6.png)
 
 COIN like IBIT and NVDA have negative VRPs…they are moving much more than their implied vols (the ratio of IV/RV -1 is negative). However, we are coming out of an especially high vol period, those names have a realized vol that is in the 75th percentile so the market’s implied pricing says RV will relax. We can see that in the fact that the average VRP is negative across this watchlist. But these names are heavily discounted even beyond that.
 
@@ -69,13 +69,13 @@ So far, I’m thinking COIN is still cheap, but it’s not a smoking gun. Realiz
 
 Another view:
 
-[![](images/54131e7786dd480a.jpeg)](https://substackcdn.com/image/fetch/$s_!8yFS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbdf9a302-6489-468c-9c9d-decf4d9cd3d1_1200x800.jpeg)
+[![](images/54131e7786dd480a.jpeg)](images/66a9629064296e79.jpeg)
 
 This is again using interpolated IV. It is very much on the low end of the range for 6-month vol. Admittedly, 180d realized is a very slow-moving metric and since it’s an overlapping time series (each day is the trailing 180), it’s low sample size. I like this chart mostly for the IV aspect, which gives us a sense of range and in this case certainly shows the low IV percentile.
 
 Let’s look at the vol cone:
 
-[![](images/50cb8944c82084fc.jpeg)](https://substackcdn.com/image/fetch/$s_!mH7c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd8ee9f9-1236-4e07-a43e-a59ef35ab065_1200x800.jpeg)
+[![](images/50cb8944c82084fc.jpeg)](images/38721b72d211f407.jpeg)
 
 This chart shows you the distribution of realized vols sampled from daily readings at various lookbacks over the past 3 years. Again, the long lookbacks by their nature are low sample size since so much of their daily readings are overlapping. We superimpose the IV term structure through the cone.
 
@@ -87,7 +87,7 @@ The December COIN IV is being priced at about 66 vol. Look at that IV compared w
 
 I also included IBIT’s realized vol. Knowing that the COIN Dec vol is about a 10 vol premium to IBIT Dec vol. It’s a small premium compared to how much COIN moves compared to IBIT:
 
-[![](images/2521969e1cb4b75b.png)](https://substackcdn.com/image/fetch/$s_!lWtI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f220249-99a6-49dc-a783-dc3c939147cf_918x1111.png)
+[![](images/2521969e1cb4b75b.png)](images/7dc63adf876cfab5.png)
 
 If you think IBIT vols are cheap, or even just fair, then COIN looks really cheap.
 
@@ -95,7 +95,7 @@ I don’t like the pair trade as there’s enough idiosyncratic risk in the rela
 
 [“Idio” or what I was taught as “risk remaining” is how much of the vol in COIN is unexplained by IBIT. The formula is sqrt(1-R²). For more on that, see *[From CAPM To Hedging](https://blog.moontower.ai/from-capm-to-hedging/)*]
 
-[![](images/784bd7085f811c82.png)](https://substackcdn.com/image/fetch/$s_!zu6X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0deb454-099d-425b-9222-85601656cfce_930x542.png)
+[![](images/784bd7085f811c82.png)](images/a90acc68188c80bc.png)
 
 At this point, I like the COIN vol on its own. Now what?
 
@@ -109,7 +109,7 @@ I think a fair vol would be somewhere around 72% based on median historical real
 
 I have no major view on skew or direction and I want maximum exposure to vega and gamma. I’ll buy the 0 delta straddle.
 
-[![](images/4e44668d5dca036e.png)](https://substackcdn.com/image/fetch/$s_!kKs-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4860431-1aec-41fa-9474-1ce93b70a430_1809x639.png)
+[![](images/4e44668d5dca036e.png)](images/83a4e5df45af4881.png)
 
 It’s a bit hard to see (try right-click “open image in new tab”) but I’ll point out noteworthy items on the December chain.
 
@@ -141,11 +141,11 @@ Mid-market on the call is 66.9% vol. A bit higher than the tools suggested which
 
 Fixed strike vol changes:
 
-[![](images/2f1ae1478f00b1bd.png)](https://substackcdn.com/image/fetch/$s_!btQ4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F93051945-efa5-4432-b20f-07e80868e516_1158x356.png)
+[![](images/2f1ae1478f00b1bd.png)](images/7798e2c094dfb95b.png)
 
 The Dec 230 straddle assuming 66.9% vol, the 4.45% rate we determined from the market itself, and a spot price of $192.82 using a European calculator, is worth $96.60
 
-[![](images/a6d37533ad359de5.png)](https://substackcdn.com/image/fetch/$s_!Hdby!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e3ea171-22cd-4a2c-b979-4bb1b767e5b5_498x301.png)
+[![](images/a6d37533ad359de5.png)](images/c7fddb74762f7ec9.png)
 
 one of my excel tools
 

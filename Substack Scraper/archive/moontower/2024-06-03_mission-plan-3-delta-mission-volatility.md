@@ -68,7 +68,7 @@ Let’s see how we can use the *Axe List* to construct directional bets.
 
 Our list from 4/9/2024:
 
-[![](images/31fe1ae924171ea8.png)](https://substackcdn.com/image/fetch/$s_!-vms!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5419e325-a656-46a7-947a-3f3653bdc5cb_351x284.png)
+[![](images/31fe1ae924171ea8.png)](images/592afc214cea5ca0.png)
 
 The general rule:
 

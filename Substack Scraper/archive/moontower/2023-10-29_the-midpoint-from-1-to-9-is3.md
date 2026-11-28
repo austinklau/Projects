@@ -55,7 +55,7 @@ The most pleasant thing happened. The kids that gravitated to this stuff were st
 
 I texted one of the parents:
 
-[![](images/e2aabdf5ec527218.png)](https://substackcdn.com/image/fetch/$s_!5UCT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e61a14b-dc2d-4f3a-9c59-e2f067ef9947_679x584.png)
+[![](images/e2aabdf5ec527218.png)](images/012e000fd39996fa.png)
 
 Putting aside the pure joy of watching a kid unlock, exponents and logs are fundamentally important operations like adding and subtracting. Our first formal introduction to them outside a math class is usually science (exponential growth/decay) but more prosaic to this audience is the topic of investing, specifically the idea of compound growth. It’s an idea you’d love to see people internalize as young as possible.
 
@@ -186,4 +186,4 @@ x could also be -243 since it's being raised to an even power.
 
 Method 2:
 
-[![](images/853f7cd9099b1308.png)](https://substackcdn.com/image/fetch/$s_!E-VE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2db761a0-e21a-4c14-aa46-1923a7317640_341x322.png)
+[![](images/853f7cd9099b1308.png)](images/a678b72ed886e459.png)

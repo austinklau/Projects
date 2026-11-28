@@ -19,7 +19,7 @@ Friends,
 
 A foolproof way to get engagement is post this thing on Twitter every couple months. Sometimes my mood is to hate on such dredging but in this case, screw it, let’s take this sucker apart and see how many things we can learn from it.
 
-[![](images/57c5dc01a047405c.png)](https://substackcdn.com/image/fetch/$s_!T2kM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc0f71c1-6642-4733-a431-53f7e1b2bea4_454x469.png)
+[![](images/57c5dc01a047405c.png)](images/c304599dca775227.png)
 
 https://x.com/DividendGrowth/status/1736073497812558163?s=20
 
@@ -40,7 +40,7 @@ We will say your “utils”, the made-up satisfaction units, are equal to the c
 
 Let’s start with the simplest chart.
 
-[![](images/88b68799ae636d3b.png)](https://substackcdn.com/image/fetch/$s_!FDRG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10121077-9002-4248-9773-ebda8fc7c7f6_800x654.png)
+[![](images/88b68799ae636d3b.png)](images/90fba17877321ac6.png)
 
 * As your wealth goes up by 100x from $10k to $1mm this function says you get “only” about 5x happier.
 * As your wealth goes up by 2,500x from $10k to $25mm this function says you get “only” about 13x happier.
@@ -51,7 +51,7 @@ But just as you want to look at long term investing returns on a log chart (comp
 
 Let’s transform the wealth axis to a log(wealth) axis by invoking 10x (ie $1,000 = 10*3*)
 
-[![](images/af011116fe02e559.png)](https://substackcdn.com/image/fetch/$s_!85cZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71f6870a-907f-4142-81a4-d4c5bc8185c3_547x397.png)
+[![](images/af011116fe02e559.png)](images/44d3c6887e3579ab.png)
 
 The underlying table:
 
@@ -81,7 +81,7 @@ It’s handy use log (base-2) for the utility axis because utility is growing by
 
 Here’s the log-log chart:
 
-[![](images/0414e8f93fc0fcfc.png)](https://substackcdn.com/image/fetch/$s_!dBBo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5dbed56-bbde-463e-b69e-7e2d0d20ec4c_719x448.png)
+[![](images/0414e8f93fc0fcfc.png)](images/7c0f982f8ffc1147.png)
 
 Observations:
 

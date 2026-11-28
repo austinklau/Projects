@@ -65,7 +65,7 @@ But let’s not put the cart before the horse. Let’s see if there’s interest
 
 First, a heads-up that Thursday’s *[using tick data for spot-vol correlations](https://moontower.substack.com/p/using-tick-data-for-spot-vol-correlations)* was enough masochism that I was told to back off:
 
-[![](images/8ab6bab02f853996.jpeg)](https://substackcdn.com/image/fetch/$s_!Jcv2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d17545e-97ad-4cb2-8752-ef770d4dd48f_523x679.jpeg)
+[![](images/8ab6bab02f853996.jpeg)](images/03a392bfd93155b7.jpeg)
 
 On to today’s masochism...
 
@@ -101,7 +101,7 @@ If the future was trading 7977.57, we’d say “the futures are trading over”
 
 This is an arbitrageable difference as a trading firm can sell the future, buy all the components, and book a theoretical profit that will become a real profit if their carry assumptions hold true. As a market-maker on the floor, I was not involved in index arbitrage this directly (although most of my clerking experience was much closer to these strategies).
 
-[![S&P Futures and Fair Value. | The Blue Collar Investor](images/6f9d6b20177cc488.jpeg "S&P Futures and Fair Value. | The Blue Collar Investor")](https://substackcdn.com/image/fetch/$s_!1sR1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0be96f4-fef9-4b7e-9e07-e1cbd83da855_507x293.jpeg)
+[![S&P Futures and Fair Value. | The Blue Collar Investor](images/6f9d6b20177cc488.jpeg "S&P Futures and Fair Value. | The Blue Collar Investor")](images/33def982fbcd47a5.jpeg)
 
 You have probably seen this kind of graphic on CNBC
 

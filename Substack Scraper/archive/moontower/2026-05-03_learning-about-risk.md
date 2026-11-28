@@ -84,13 +84,13 @@ Diversification works differently in good years than bad ones. In the class data
 
 I didn’t want to lean into the word correlation, but I noticed a different way to convey the same idea. The inter-quartile range (IQR) of annual returns was smallest in the worst years. This chart is rich with insight. Notice the IQR’s visually but also how the equal-weight portfolio performed relative to the individual stock and median stock returns each year:
 
-[![](images/8c9d05d99e1d4734.png)](https://substackcdn.com/image/fetch/$s_!ivwo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff49edf31-b78f-430a-9427-3c47ba41be78_1582x796.png)
+[![](images/8c9d05d99e1d4734.png)](images/44742b6e439e8fe7.png)
 
 These observations are non-CAPM ways to arrive at the familiar language of *diversifiable* risk (company-specific stuff you can eliminate for free) and *systematic* risk (market-wide stuff you can’t diversify away but do get paid to carry). The crash revealed which was which.
 
 **If we zoom out from stocks alone, we see a race where the leaders change each year**
 
-[![](images/9d664c3f25ef6752.png)](https://substackcdn.com/image/fetch/$s_!ElOz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F843ea3d1-ff07-4aaf-97ee-72ca36993380_1724x909.png)
+[![](images/9d664c3f25ef6752.png)](images/031e0e3e9ab59fe5.png)
 
 The Novel Investor quilt shows 15 years of annual returns ranked best to worst across 9 asset classes. The diversified portfolio, that gray-ish bar, never wins a year nor comes in last. Note commodities, gold and BTC are absent from the series.
 
@@ -146,11 +146,11 @@ If we rebalance each year back to an equal-weight portfolio, we “pull” the e
 
 This table is worth staring at:
 
-[![](images/2bee157d9d329146.png)](https://substackcdn.com/image/fetch/$s_!Jo1t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e8a4bb1-0e13-4220-8ba3-4ceb07d6926b_694x596.png)
+[![](images/2bee157d9d329146.png)](images/d8526861751c4ad3.png)
 
 Here’s a message one of the dads sent me after the class:
 
-[![](images/25ee54cfc768bf93.png)](https://substackcdn.com/image/fetch/$s_!-_vg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d02426c-dcc1-4ca7-bb89-854011eace49_556x255.png)
+[![](images/25ee54cfc768bf93.png)](images/c9f7d062d6124dbd.png)
 
 ---
 
@@ -168,15 +168,15 @@ If you just want inspiration for an idea, use the tool to compare the [Mag 10 in
 
 ⚠️Just push through the warning it spits off
 
-[![](images/2dd07d2e5677dd02.png)](https://substackcdn.com/image/fetch/$s_!jwu3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb4f7798-9165-4283-85bc-987c747678ac_1155x1111.png)
+[![](images/2dd07d2e5677dd02.png)](images/eeea3570e1207e9f.png)
 
 The output will includes metrics and charts:
 
-[![](images/671a3e5ff58ee2ae.png)](https://substackcdn.com/image/fetch/$s_!peFV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4bf77c35-d906-49a8-8345-927adf433766_2307x1066.png)
+[![](images/671a3e5ff58ee2ae.png)](images/af614ab3dbf2874c.png)
 
-[![](images/32da4081495d333d.png)](https://substackcdn.com/image/fetch/$s_!kIlc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0e7347f6-eccf-46ea-ae03-2131e8875595_1158x952.png)
+[![](images/32da4081495d333d.png)](images/285dc564cea4dc92.png)
 
-[![](images/aa4785c3cdc32bbb.png)](https://substackcdn.com/image/fetch/$s_!O9gf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffbd61069-b418-47f8-b419-1840ec546fa4_757x723.png)
+[![](images/aa4785c3cdc32bbb.png)](images/3cf4be9849ef82ef.png)
 
 **🖥️To run locally**
 

@@ -20,7 +20,7 @@ But it could be no other way.
 
 If you can statistically prove your strategy has alpha you also know exactly how to price it to take all the surplus. The market for making alpha is like any market — it equilibrates based on supply and demand. There’s more wealth out there in search of a return than the capacity to absorb which is why pod shop bosses feast.
 
-[![](images/70366e98d7ac0693.png)](https://substackcdn.com/image/fetch/$s_!4Vj9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7f28de-439e-4dac-8056-ca50e2c1da35_550x558.png)
+[![](images/70366e98d7ac0693.png)](images/cc1c9e496230b92c.png)
 
 I’m not knocking this. Their CAGR, ie returns net of vol drag, through insane market environments after fees are perfectly fine. In fact, it seems that the HF market is more efficient compared to the amount of over-earning for beta that went on in the early 2000s between the dot-com meltdown and the GFC. People that made several lifetimes of loot telling just-so stories to allocators who didn’t notice how Moneyball applied to their field.
 

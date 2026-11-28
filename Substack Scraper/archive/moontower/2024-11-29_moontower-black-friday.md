@@ -29,7 +29,7 @@ We're also excited to introduce a few new features that have been in the works f
 
 Many of our users don't use options actively, but want to be informed by options. So we have created the Cockpit - a cockpit view of the financial markets that's heavily informed by Moontower's proprietary options data.
 
-[![](images/da3b2bd69f37c0fa.png)](https://substackcdn.com/image/fetch/$s_!REtC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4893203d-5730-40bc-95d5-4f9055e83db7_3360x1816.png)
+[![](images/da3b2bd69f37c0fa.png)](images/db373df22812f3dc.png)
 
 If you're an existing Moontower Pro subscriber, you can now use the new chart by clicking [here](https://app.moontower.ai/cockpit).
 
@@ -37,7 +37,7 @@ If you're an existing Moontower Pro subscriber, you can now use the new chart by
 
 We have relaunched the Moontower Copilot - a GPT AI embedded with all Moontower content. The new version brings daily refreshes of all our content, chat history, and will enable us to integrate our options data into the Copilot (coming soon!).
 
-[![](images/c6dd9608278fb82e.png)](https://substackcdn.com/image/fetch/$s_!vihv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1ca810a9-a4b9-4880-8d57-1419b59b7acb_3360x1844.png)
+[![](images/c6dd9608278fb82e.png)](images/a76b82ee9e041785.png)
 
 [Click here](https://chat.moontower.ai/) to try it out.
 
@@ -47,7 +47,7 @@ By popular demand... we are also introducing a cheaper plan: $39 / month (billed
 
 The new plan is designed for those just getting started with options trading and want to learn, but are not yet ready to commit to our Pro subscription.
 
-[![](images/a8b2e26b6bb3fa61.png)](https://substackcdn.com/image/fetch/$s_!x8V9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F55bba694-a77f-47b5-8c00-92f26fb15518_1652x1054.png)
+[![](images/a8b2e26b6bb3fa61.png)](images/1b4673f006039e33.png)
 
 You can [sign up for the Starter Plan here](https://app.moontower.ai/select-plan) (and you can always upgrade to Pro if you'd like).
 

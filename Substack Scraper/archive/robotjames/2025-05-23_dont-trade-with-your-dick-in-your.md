@@ -45,7 +45,7 @@ markets are very efficient. *(which is a fancy way of saying it’s hard to make
 
 and you’re going to struggle to make money if you’re trying to trade with your dick in your hand, thinking you’re a genius.
 
-[![](images/5ec49e3f9b13af00.png)](https://substackcdn.com/image/fetch/$s_!ZO3F!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc97cef44-e669-44c8-ac3e-b2354cad533d_638x509.png)
+[![](images/5ec49e3f9b13af00.png)](images/7ae600de54410ded.png)
 
 you want to latch onto big, indisputable, observations like the one above. and like these:
 

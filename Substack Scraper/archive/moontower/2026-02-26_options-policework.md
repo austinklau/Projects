@@ -34,7 +34,7 @@ Below is a simple time series of:
 
 By lagging IV, we align it with the 30-day realized vol that was experienced in the subsequent month. We can see that the RV (faint green line) our friend experienced far exceeded the IV (dark blue line) of the straddle they sold.
 
-[![](images/28851410c1ef31db.png)](https://substackcdn.com/image/fetch/$s_!qVY2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6790a6a-8455-4464-a1a2-83598724a6fe_867x424.png)
+[![](images/28851410c1ef31db.png)](images/4a2e6e6e534d05a8.png)
 
 A chart like that is a handy compression, but since it is:
 
@@ -58,7 +58,7 @@ We will get down to the contract level, but first, we want to develop a sense of
 * NLR’s largest component, CCJ, is ~9% of the basket. It rallied a bit over 7% as well which is frankly underperforming the basket since CCJ is a higher vol than the ETF.
 * Its second largest component is DNN ~6% but lots of names in the basket are close to that size. DNN was up 14%…but its normally twice the vol of the ETF already.
 
-[![](images/7b5a0179ac70755b.png)](https://substackcdn.com/image/fetch/$s_!zKHu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a195cf5-18d1-4a78-88d5-e87e4950f153_1129x745.png)
+[![](images/7b5a0179ac70755b.png)](images/8d394d3048ac7a72.png)
 
 In z-score space, the ETF and its 2 largest holdings all moved about the same amount.
 
@@ -70,7 +70,7 @@ All these clowns are riding in the same car. Its a 1-corr move, in a beginning-o
 
 The NLR option volume in the month preceding Jan 9th was not notable. There was a spike in puts traded on Jan 5th, but this was already after the largest single-day move happened
 
-[![](images/6fc097a5f6319faf.png)](https://substackcdn.com/image/fetch/$s_!YmZx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91573c16-d0dc-4fb7-b0f7-7afb33d07b7e_1853x506.png)
+[![](images/6fc097a5f6319faf.png)](images/d35b398fd95e953d.png)
 
 The largest component, CCJ, did not have any noteworthy volume in the prior month either.
 

@@ -57,15 +57,15 @@ Anyway, there’s a vesting period and no obvious way how he can monetize this w
 
 I’m kidding. I don’t think he can do such things. But also, if there’s a will there’s a way and I suppose a man named “Trump” ridin’ the mother of all heaters is some kind of cosmic onomatopoeia.
 
-[![](images/65543b78b1c8db2e.png)](https://substackcdn.com/image/fetch/$s_!uQLY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4c07b01-f642-4388-b350-1de9fc77e499_819x244.png)
+[![](images/65543b78b1c8db2e.png)](images/a83de10dda418416.png)
 
 Anyway, this brings me to 2 tweets I saw pretty close together on the timeline.
 
-[![](images/68020beae01cbf80.png)](https://substackcdn.com/image/fetch/$s_!GHNS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F09237273-2b8c-4aee-b32f-5b5eb89131f9_724x466.png)
+[![](images/68020beae01cbf80.png)](images/955317ea8bce7f42.png)
 
 https://x.com/JPATrades/status/1880618717966635301?t=ydG2c1cju6qiXFv1M3RM7A&s=19
 
-[![](images/bae590189232d299.png)](https://substackcdn.com/image/fetch/$s_!tfru!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1ce30f66-138f-4222-9f90-362df797263a_717x901.png)
+[![](images/bae590189232d299.png)](images/ea565f8d33d5ce50.png)
 
 https://x.com/edgefills/status/1880716333329080688
 

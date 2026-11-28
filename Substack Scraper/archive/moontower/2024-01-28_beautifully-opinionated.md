@@ -31,7 +31,7 @@ Friends,
 
 We are in the midst of doing private demos with professionals for initial rounds of feedback/iteration before we start inviting the waitlist to sign up for the beta. The feedback from pros has been incredibly flattering which is cool but also just serves as more fuel to make it better — I’d rather commit harikari than underdeliver. And I do caveat that it’s an MVP that we will iterate fast on. As [Emi](https://twitter.com/emigal) likes to remind me: “if you are pleased with your launch product, you shipped too late.”
 
-[![](images/924d67924d5293a6.png)](https://substackcdn.com/image/fetch/$s_!PP_i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70a6bf0e-6110-4a1e-b269-0ae1cd88752d_1024x1024.png)
+[![](images/924d67924d5293a6.png)](images/0ab9eab5649b1d5a.png)
 
 knob goals
 
@@ -150,7 +150,7 @@ I made up this example inspired by a demonstration in the book.
 
 Consider 2 investments that each have 10 possible discrete returns. The balanced one and the skewed one.
 
-[![](images/3db39de2c18395d1.png)](https://substackcdn.com/image/fetch/$s_!h58y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8314109f-368c-4048-aea9-d7a7f9a5a0a1_816x622.png)
+[![](images/3db39de2c18395d1.png)](images/a014a6f7a87036a4.png)
 
 Simple mean-variance metrics will mislead you into thinking the skewed asset is superior. It has a
 

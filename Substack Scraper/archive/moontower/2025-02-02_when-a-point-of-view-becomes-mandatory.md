@@ -200,7 +200,7 @@ I used the word “hustlers” for a lack of better word. It’s a bit low-res b
 
 When I asked followers to push back on the Fox’s tweet, this one did a great job of explaining why I think the value of smart is reaching a secular peak:
 
-[![](images/f010b695070f8c43.png)](https://substackcdn.com/image/fetch/$s_!wsRp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F362d6409-8123-48e9-b8fd-9eec41bc9329_715x1015.png)
+[![](images/f010b695070f8c43.png)](images/548d17c938407b60.png)
 
 https://x.com/optionsly/status/1885473842644344878
 

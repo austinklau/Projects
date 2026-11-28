@@ -30,7 +30,7 @@ You’re not gonna break outta that underclass clipping 10% per year amirite?
 
 I’m not here to judge whatever you think you need to do. The Moontower SOP, as always, is:
 
-[![It's Dangerous to Go Alone - by Andrew R. Jones](images/9ed05d7593d76d62.jpeg "It's Dangerous to Go Alone - by Andrew R. Jones")](https://substackcdn.com/image/fetch/$s_!QTUf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4b668b9-a676-49a5-994c-9a335d86cb97_736x526.jpeg)
+[![It's Dangerous to Go Alone - by Andrew R. Jones](images/9ed05d7593d76d62.jpeg "It's Dangerous to Go Alone - by Andrew R. Jones")](images/69515545d0eee285.jpeg)
 
 I give you tools, you use them as you see fit.
 
@@ -83,7 +83,7 @@ The vol bonus comes from trending.
 
 If you step through a random walk where a stock can either go up or down X% you find that in most paths, the ones where we chop or recombine frequently (the paths fenced in red), your compounded return is less than if you simply added up all the daily returns and applied them to $100. Be careful: volatility doesn’t change your expectancy, only the distribution of return.
 
-[![](images/7cf40e83c854f412.png)](https://substackcdn.com/image/fetch/$s_!kdvv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb14faccd-f05b-4c65-86bb-6d04899ed809_595x438.png)
+[![](images/7cf40e83c854f412.png)](images/364ae4685a596502.png)
 
 The infrequent, large vol bonuses offset the frequent vol taxes to keep the expectancy the same, even though you “usually” suffer a vol tax.
 
@@ -169,7 +169,7 @@ I computed European-style option values using Black-Scholes for a range of strik
 
 Then I doubled the vol to 40% on each strike and computed the difference in option values:
 
-[![](images/9b5a83f19435c83f.png)](https://substackcdn.com/image/fetch/$s_!Te9c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9da3660-8bea-4651-bf13-c021b52bcce4_753x526.png)
+[![](images/9b5a83f19435c83f.png)](images/7e55c9f8a13ecb3b.png)
 
 The ATM options have the most vega and will be the most sensitive to vol so naturally they go up the most.
 
@@ -177,7 +177,7 @@ But remember, at 20% vol some of those OTM options would be close to worthless b
 
 If vol doubles instantly, your ROI on an ATM option is 100% but doubling the vol on an OTM option leads to comical ROIs:
 
-[![](images/5aeb65b12c9d978a.png)](https://substackcdn.com/image/fetch/$s_!KNdq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d17b4a4-9837-478c-8a6d-6e88baaa8105_742x661.png)
+[![](images/5aeb65b12c9d978a.png)](images/b4c47873f00cbc98.png)
 
 At the extremes, you get divide by zero errors as the return is infinite on a previously worthless option.
 

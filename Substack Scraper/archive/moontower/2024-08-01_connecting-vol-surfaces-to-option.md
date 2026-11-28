@@ -23,11 +23,11 @@ I cherry-picked points before the move and at a peak.
 
 In 4 business days, July 10th to July 16th, IWM rallied >10%
 
-[![](images/6e7022e663045514.png)](https://substackcdn.com/image/fetch/$s_!zolq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6950c95f-b164-4a73-9b02-8def93edf606_782x507.png)
+[![](images/6e7022e663045514.png)](images/94d7502587056f55.png)
 
 moontower.ai backend
 
-[![](images/8fab6d73c3884d4e.png)](https://substackcdn.com/image/fetch/$s_!nXHw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F138f49ee-5713-4825-993d-7525ed2aa493_702x599.png)
+[![](images/8fab6d73c3884d4e.png)](images/3727f419631b3c06.png)
 
 moontower.ai backend
 
@@ -51,7 +51,7 @@ The pre-work for this post was to use a European-style option calculator with th
 
 Sample of what this looks like on 7/10/24 with the IWM surface snapshotted with the stock at **$202.97**
 
-[![](images/630ad7583ee5e759.png)](https://substackcdn.com/image/fetch/$s_!7aVd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3490eec1-07ea-4bad-9ea1-db90ca415147_603x956.png)
+[![](images/630ad7583ee5e759.png)](images/f306d3ca09ee48a2.png)
 
 We will focus on:
 
@@ -67,7 +67,7 @@ We start super simple.
 
 Imagine 3 scenarios where you are bullish and buy calls on 7/10. In each scenario you choose a different option. Because of the giant rally in the next 4 days you are going to win on the delta, gamma, and expansion in IV. Remember the surface change:
 
-[![](images/8fab6d73c3884d4e.png)](https://substackcdn.com/image/fetch/$s_!nXHw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F138f49ee-5713-4825-993d-7525ed2aa493_702x599.png)
+[![](images/8fab6d73c3884d4e.png)](images/3727f419631b3c06.png)
 
 ![](images/a06018a5cb4f138b.png)
 
@@ -126,7 +126,7 @@ We didn’t even need to compute that z-score earlier in the post to know that a
 
 Here’s what happened on a **fixed strike basis** between the 2 vol surfaces from 7/10 to 7/16:
 
-[![](images/3ecc74007a5103ec.png)](https://substackcdn.com/image/fetch/$s_!kaF6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b23d40b-ae71-4bf7-871f-4f12faa55982_666x317.png)
+[![](images/3ecc74007a5103ec.png)](images/03e6a4eb5f8e3b23.png)
 
 Things to notice and rotate in your brain:
 

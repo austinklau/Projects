@@ -19,7 +19,7 @@ Friends,
 
 The cat is not quite out of the bag…
 
-[![](images/df95ab82ed582118.png)](https://substackcdn.com/image/fetch/$s_!iySc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5328a855-6ad9-407a-90b5-05c09d6be025_452x409.png)
+[![](images/df95ab82ed582118.png)](images/80fd48a059cc32a0.png)
 
 <https://x.com/KrisAbdelmessih/status/1747444060699394456?s=20>
 
@@ -200,11 +200,11 @@ The 100 just gets in the way of the intuition and is safe to ignore for our purp
 
 This decomposition is more satisfying visually. But before the grand reveal let’s just be thorough and validate that this calculation of delta matches what my B-S calculator says (it does).
 
-[![](images/ae8f6c0ecf9db71e.png)](https://substackcdn.com/image/fetch/$s_!gbF-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4ef0d69-eb6f-4357-afa1-e6cf2fd7c61c_259x300.png)
+[![](images/ae8f6c0ecf9db71e.png)](images/c87d269a832b4588.png)
 
 Let’s also remember what the chart of call delta by strike looks like:
 
-[![](images/8f5c6c16252031a3.png)](https://substackcdn.com/image/fetch/$s_!vd2E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ead2370-6ad1-495c-9ebb-c8ff0a85387e_781x443.png)
+[![](images/8f5c6c16252031a3.png)](images/5d5c5354abc642de.png)
 
 *<https://www.thefinanalytics.com/post/implied-volatility-skew-call-put-implied-volatility-spread>*
 
@@ -220,7 +220,7 @@ Notice:
 * It’s neat to think of delta as the ratio of a call price + the weighted strike to the stock price. **If you consider the price for an OTM call, you realize its delta is entirely driven by the ratio** ***weighted strike / stock price***
 * And for some completeness, this is a simple chart decomposing the call value into ***delta hedge** – **weighted strike*** (again assuming interest rates are zero)
 
-[![](images/1522237ed06c9eb7.png)](https://substackcdn.com/image/fetch/$s_!MJrA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64c790e0-d1d8-4354-9d53-69c41084e827_739x582.png)
+[![](images/1522237ed06c9eb7.png)](images/1596ee87e070fafb.png)
 
 Overall, this post is grout in your options thinking. It helps make connections between various concepts by showing you them from a different angle.
 

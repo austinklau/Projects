@@ -69,7 +69,7 @@ A few replies:
 
 Very flattered to be the contra on these notes I received after that thread:
 
-[![](images/97d3ee2fb1733f9e.png)](https://substackcdn.com/image/fetch/$s_!I9wd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a099717-5c64-486c-b172-e989fee46c98_470x524.png)
+[![](images/97d3ee2fb1733f9e.png)](images/6774b27c9888eb3f.png)
 
 ### A Senior Trader’s Take
 

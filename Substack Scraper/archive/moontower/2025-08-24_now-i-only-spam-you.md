@@ -43,7 +43,7 @@ Dan Davies gives a nice explanation and visual of unpredictable discontinuity in
 
 Notable short seller Andrew Left’s firm Citron Research gave his “all roads lead to $40” [pronouncement](https://x.com/CitronResearch/status/1958125729696059608) on X this week regarding  :
 
-[![TradingView chart](images/86c3ce4d8e0d712f.png "TradingView chart")](https://substackcdn.com/image/fetch/$s_!Fafx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb79cc7df-e348-4ec2-8b19-6087423627d6_822x604.png)
+[![TradingView chart](images/86c3ce4d8e0d712f.png "TradingView chart")](images/294ca112d211750e.png)
 
 Created with [TradingView](https://tradingview.com)
 
@@ -65,7 +65,7 @@ Tyler’s was drawn to a similar one before asking me:
 
 I looked it up. That one is similar, pays 7.5-1
 
-[![](images/c0783dff6e2b050b.jpeg)](https://substackcdn.com/image/fetch/$s_!-WTZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a13387e-9e26-4e46-be96-90280acabf9c_680x302.jpeg)
+[![](images/c0783dff6e2b050b.jpeg)](images/16b91ef6681061d0.jpeg)
 
 Put spreads, like any vertical spreads, are straightforward, risk-budgeted, ways to bet on an outcome by a specified expiration. Tyler followed a proper instinct — “Hey someone made a prediction, what odds are being offered by market prices?”
 
@@ -79,7 +79,7 @@ You can use [my simulator](https://claude.ai/public/artifacts/558aa654-e327-4140
 
 #### Another application of vertical spread: hedge binaries
 
-[![](images/9a71014e74e92c1a.png)](https://substackcdn.com/image/fetch/$s_!zAYH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff321937c-4df0-4a9b-9141-45ce60959a38_598x634.png)
+[![](images/9a71014e74e92c1a.png)](images/21e6954534c3aa2c.png)
 
 Between ERoz and Tyler I feel like I’ve been the options candyman this week. Say my name and I appear. Except you don’t even have to do it 5x.
 
@@ -98,7 +98,7 @@ I was asked if I had written anything on the impact of events on skew percentile
 
 Appreciation [thread](https://x.com/KrisAbdelmessih/thread/1958811355936694762) I wrote late Thursday nite when I noticed sub count crossed 20k:
 
-[![](images/e83b05d699a0e174.png)](https://substackcdn.com/image/fetch/$s_!MUBn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc6f5961d-19e8-4366-b124-5378a4dbeaea_178x315.png)
+[![](images/e83b05d699a0e174.png)](images/74f3a2fa1cd24aef.png)
 
 You people are sick. And I appreciate you for it.
 

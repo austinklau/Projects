@@ -31,7 +31,7 @@ One of the experiments I plan to do Khan Academy-style short-form where I show m
 
 Our little 10-year-old [artist](https://www.maxen-art.com/) has one of these USB Huion drawing tablets lying around.
 
-[![Huion Inspiroy H610X - Advanced Pen Tablet with 8192 Pressure Levels a – AL-NABAA](images/506b1bd59c2309f6.jpeg "Huion Inspiroy H610X - Advanced Pen Tablet with 8192 Pressure Levels a – AL-NABAA")](https://substackcdn.com/image/fetch/$s_!-EmZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf5df74a-a245-4eef-8b2b-e7806d582070_447x447.jpeg)
+[![Huion Inspiroy H610X - Advanced Pen Tablet with 8192 Pressure Levels a – AL-NABAA](images/506b1bd59c2309f6.jpeg "Huion Inspiroy H610X - Advanced Pen Tablet with 8192 Pressure Levels a – AL-NABAA")](images/89316b8c6a6d7ba3.jpeg)
 
 I can use that to draw up the explainers, but on what software? I checked out some popular recs like Xournal+ and Openboard but found neither of them immediately delightful and just another thing I’d need to get used to. I told Muse I wasn’t pleased with those recs.
 
@@ -41,7 +41,7 @@ I call an audible. I had very low expectations of what I was about to try. I tel
 
 It gives me the following hand-off to Claude Code:
 
-[![](images/b49ddd6439e26ad9.png)](https://substackcdn.com/image/fetch/$s_!LO1q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0aca835a-368c-4610-ad64-982d7bef63bf_1914x943.png)
+[![](images/b49ddd6439e26ad9.png)](images/529da6a51f15eb3a.png)
 
 I made it small so it fits here easily and in case you really care to look but like people recounting what happened at each round of a poker hand, almost nobody cares. The point is simply that you should be in the habit of asking the AI to write prompts for you when the problem you are trying to solve is unoriginal.
 
@@ -96,13 +96,13 @@ I nearly bottom-ticked the TIPs market with my trade [last week](https://moontow
 
 It’s already up 2% in one week or nearly 2 standard deviations. We’ll see if the yield holds as a high. The last time I bought TIPs, I also wrote about it in October 2023 and that high in yields held until just recently.
 
-[![](images/2e1ae86628a6227f.png)](https://substackcdn.com/image/fetch/$s_!OT1G!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9801beea-6821-4dfc-bd70-f9c48e56fb3f_1591x646.png)
+[![](images/2e1ae86628a6227f.png)](images/bafdc5d592038cd3.png)
 
 Anyway, a friend (and mentor!) who read my recent TIPs article reached out to say I should remind readers that I-bonds might be a better choice if their income is under certain thresholds because of the **education tax exclusion**. I-bonds, like TIPs, are state and local tax-exempt, but you can also avoid federal tax when used for qualified higher-education expenses.
 
 There are income limits:
 
-[![](images/b876ba8f6506d8c3.png)](https://substackcdn.com/image/fetch/$s_!OCgG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11633bb4-0c16-4ade-90d6-600666cf98cf_892x298.png)
+[![](images/b876ba8f6506d8c3.png)](images/644f78994304138f.png)
 
 I bought them for all the members of my household back in November 2021, when they paid 7.12%. I wrote up the details in *[I-Bonds For You](https://moontowermeta.com/i-bonds-for-you/).*
 
@@ -132,7 +132,7 @@ I bid 1.40 for 25 spreads and didn’t get any contracts until the futures drift
 
 The market was 1.40 / 1.50 with Bid size (15), ask size (771)
 
-[![](images/88fab9ec75e7ad42.webp)](https://substackcdn.com/image/fetch/$s_!6vI8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6b331da-5e14-41f6-86c2-b371e11ea600_1568x743.webp)
+[![](images/88fab9ec75e7ad42.webp)](images/895d2b18b0bc0d08.webp)
 
 I had been staring at the quote for a while before I even got a fill. After getting hit on 10 lots, I turned on a screen recorder for the next 2.5 hours (until 4pm ET, though the futures continue to trade for another hour)
 

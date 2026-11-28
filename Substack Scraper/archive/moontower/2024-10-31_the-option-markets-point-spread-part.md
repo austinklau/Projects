@@ -31,7 +31,7 @@ In part 1, *[the option market's point spread](https://moontower.substack.com/p/
 
 ***So in Black-Scholes world, if you buy a straddle for correctly priced vol your expectancy is zero, but you expect to lose 58% of the time!***
 
-[![](images/be4ae4cd45be90bc.png)](https://substackcdn.com/image/fetch/$s_!RMQM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3d88c33-4899-404a-9a54-0638ecfa4f06_717x274.png)
+[![](images/be4ae4cd45be90bc.png)](images/9f9b4cf576d05ab5.png)
 
 My teaser for this week’s post claimed:
 
@@ -137,7 +137,7 @@ Across our 43 names, the average ratio of volatility sampled *weekly* vs volatil
 
 By example, that means a stock that realized 10% volatility using daily returns for the past month, would have realized 9.4% volatility if we sampled weekly instead.
 
-[![](images/1ec5bc112fa430ba.png)](https://substackcdn.com/image/fetch/$s_!hhcM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F38924ca4-c91e-4803-b213-3926557e005b_289x1051.png)
+[![](images/1ec5bc112fa430ba.png)](images/bc479143eaa2ee94.png)
 
 Only 5 names had a realized vol that was higher when sampled weekly instead of daily.
 
@@ -188,11 +188,11 @@ We expect the options market to correct for this when the trend ratio is much gr
 
 Just looking at the bulk data across names (we limit the x-axis to 2 standard deviations on either side of mean of .94), there’s no relationship.
 
-[![](images/07e41081a6996e49.png)](https://substackcdn.com/image/fetch/$s_!NKdz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ac62114-9bc7-4ece-8ea0-6ac280c92839_991x786.png)
+[![](images/07e41081a6996e49.png)](images/5e289ca5180f9b32.png)
 
 Let’s look by name.
 
-[![](images/232119ae5f220a16.png)](https://substackcdn.com/image/fetch/$s_!2C4V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ffd93b5-90e0-41bb-a738-f7d93fb04ce9_1297x1063.png)
+[![](images/232119ae5f220a16.png)](images/5806872b36a8d595.png)
 
 This is a table of VRPs partitioned by trend ratio. The names that are mostly green have low VRPs and the red ones have had lots of volatility risk premium.
 
@@ -204,7 +204,7 @@ I did not expect this. My intuition is mostly tuned on commodities. I don’t se
 
 I have another idea. Since each name has its own mean VRP, let’s redo the table where each cell is a diff from the name’s own mean VRP.
 
-[![](images/3c6e99566194a970.png)](https://substackcdn.com/image/fetch/$s_!-GXM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c643883-35f7-4d63-baa4-ddb7d2fbc40e_1299x1063.png)
+[![](images/3c6e99566194a970.png)](images/8e15de3e2ae76b79.png)
 
 I’m getting the same feeling from this table especially in those broad indices. When the trend ratio has been much greater than 1, the VRP nosedives below its average. My suspicion is the vol is getting trashed on those steady “[frog-in-the-pan](https://alphaarchitect.com/2015/11/frog-in-the-pan-identifying-the-highest-quality-momentum-stocks/)” rallies.
 
@@ -220,7 +220,7 @@ One way we can assess if the options were cheap is to look ahead in time to see 
 
 This table once again partitions by trend ratio but now it displays the subsequent lagged VRP.
 
-[![](images/17e2bc53a2292b8e.png)](https://substackcdn.com/image/fetch/$s_!cS-1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65651200-b9c6-4752-90a8-bfff516d7081_1293x1066.png)
+[![](images/17e2bc53a2292b8e.png)](images/223f540f8d684c98.png)
 
 We do notice a preponderance of green amongst the XL sector indices suggesting the realized vols did in fact perform well vs the seemingly cheap IVs we spotted earlier.
 

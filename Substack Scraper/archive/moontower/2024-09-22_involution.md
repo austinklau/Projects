@@ -101,7 +101,7 @@ Is it as part of the **a** or the **b**?
 
 Since the **b** gets exponentiated (the historical term for this is “involution” or “involuted”) the tax term will have its largest impact there.
 
-[![](images/943488d7805826e9.png)](https://substackcdn.com/image/fetch/$s_!mX2k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea84e49f-978e-43c9-9349-7fff7fc57f48_640x768.png)
+[![](images/943488d7805826e9.png)](images/e93acd9c74ac166a.png)
 
 ### 
 
@@ -113,11 +113,11 @@ In Thursday’s paid post *[JEPI and the…Atlanta Falcons?](https://moontower.s
 
 This is the Global X SP500 covered call ETF. While JEPI manages $35B and has been around close to 5 years, XYLD was born in 2013 and manages $2.8B. It’s one of the largest derivative ETFs which shows just how big JEPI is!
 
-[![](images/160b864e40838649.png)](https://substackcdn.com/image/fetch/$s_!reI3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5bbd27a3-665b-4fe2-8609-b3132161194a_555x800.png)
+[![](images/160b864e40838649.png)](images/99ceceb01d6440a6.png)
 
 Like JEPI, it’s perfomance degraded by mid July 2022. The second chart shows XYLD weekly returns on the y-axis vs SPY returns.
 
-[![](images/989dd340f7692e3a.png)](https://substackcdn.com/image/fetch/$s_!oLzc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5e99a50-0285-490c-937e-e74c7cb926ea_550x375.png)
+[![](images/989dd340f7692e3a.png)](images/f64df2ae9c177e89.png)
 
 In this chart I note 2 things:
 
@@ -128,7 +128,7 @@ In this chart I note 2 things:
 
 JEPQ is JP Morgan’s ETF that overwrites Nasdaq calls. It currently manages over $16B. It has a shorter history than JEPI and it’s performed quite well. But I would pause before inferring this to being Nasdaq specific before reading below.
 
-[![](images/1375c60495367c87.png)](https://substackcdn.com/image/fetch/$s_!LY7F!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b60081d-1aec-45f5-aac1-a6f4cb3642b7_557x1184.png)
+[![](images/1375c60495367c87.png)](images/c0118d396377cf90.png)
 
 **QYLD**
 
@@ -136,11 +136,11 @@ This is the Global X version of a Nasdaq call-overwrite ETF. It manages $8B.
 
 Growth of $1 is not great relative to QQQ, but QYLD is also lower vol. So we look at the rolling sharpe. This has a longer history than JEPQ.
 
-[![](images/e1bee7cfdf741b3d.png)](https://substackcdn.com/image/fetch/$s_!AYMH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e570659-75d5-4e18-830b-a4972c602628_558x744.png)
+[![](images/e1bee7cfdf741b3d.png)](images/3ba787533af47e83.png)
 
 The sharp is often in line with QQQ but again has this skewed left tail to it where it can fall apart relatively. Zooming in on that Covid period, you see an extreme dip in the up/down capture driven by the up capture getting shelled plus the down capture spiking on that first Covid sell-off.
 
-[![](images/8e08c8c36eef236a.png)](https://substackcdn.com/image/fetch/$s_!jNRi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa16a49ef-03e7-4682-8d6b-7d95f045eec3_558x805.png)
+[![](images/8e08c8c36eef236a.png)](images/738486d845954b4f.png)
 
 The behavior of the second chart is a bit strange. There is steeper underperformance than I’d expect on the downside (after all, the delta should roughly go to 1 and simply mimic the index) and the put performance is a stronger on some of the larger up moves than I’d expect…heck, I’d expect underperformance.
 
@@ -150,7 +150,7 @@ On the up moves the calls which might have been too high to begin with massively
 
 This is just a guess and it’s a muddy one at that since we don’t see the same behavior in JEPQ and overall JEPQ has performed much better than QYLD and quite well on absolutely.
 
-[![](images/696561e9db688012.png)](https://substackcdn.com/image/fetch/$s_!2D7R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F74378c28-5bb8-42a0-a467-afbe43288b90_389x543.png)
+[![](images/696561e9db688012.png)](images/3b6fc80c558d5134.png)
 
 ETF Central as of 9/18/24
 
@@ -172,7 +172,7 @@ Just apply it at checkout:
 
 I gotta run — I only have hours to secure my spot in mathacademy’s Iron League. I can’t not be gamified.
 
-[![](images/eb264918dc50e8e2.png)](https://substackcdn.com/image/fetch/$s_!Qk7w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff964a947-fe9d-410c-9006-6a58d9f564e3_412x1333.png)
+[![](images/eb264918dc50e8e2.png)](images/bd58c53d5017a5c5.png)
 
 Stay Groovy
 

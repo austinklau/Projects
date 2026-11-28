@@ -124,7 +124,7 @@ A few selling points on this post:
 
 I fetched .50d IV’s for NVDA at end-of-day 1/17/25.
 
-[![](images/68538c569597434d.png)](https://substackcdn.com/image/fetch/$s_!mojJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F55a27deb-427d-4397-a78a-ae3789206e7d_1053x460.png)
+[![](images/68538c569597434d.png)](images/2a760cff080d1a16.png)
 
 This is an ugly term structure.
 
@@ -149,7 +149,7 @@ You’d be **buying**:
 
 Here’s the term structure again but we simply change the x-axis to DTE instead of expiry and annotate our naive buy and sell axes.
 
-[![](images/43ac39699bd629df.png)](https://substackcdn.com/image/fetch/$s_!n7kw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61c9be48-38d8-486a-8843-aff2124ce083_1064x514.png)
+[![](images/43ac39699bd629df.png)](images/e5faec3344d79ca7.png)
 
 The [forward vol matrix](https://www.moontower.ai/options-calculators/forward-volatility-options-calculator) is a granular way to get the same idea.
 
@@ -193,13 +193,13 @@ The goal of the guess is to see a smoother chart and matrix. Smoother. Real scie
 
 Based on simple guess-and-test (which is easy to do with the spreadsheet I’ll provide) I came up with an earnings straddle of 6.5%.
 
-[![](images/cbd5f32e0fa93805.png)](https://substackcdn.com/image/fetch/$s_!ftLu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff45a0cfe-201e-4f14-85bf-8bc08647ae6d_1135x611.png)
+[![](images/cbd5f32e0fa93805.png)](images/2278a1ac1e81feb3.png)
 
 The matrix looks much better (the smaller kinks are still present since we only dealt with one, albeit large event, but I’ll address that later. It’s easier to focus on one major thing at a time.)
 
 Notice how the 2/28 expiry, stripped of earnings, now follows a gentle up-sloping term structure instead of stickin’ up like a sword from a stone.
 
-[![](images/1374a4fc6b277651.png)](https://substackcdn.com/image/fetch/$s_!ZSNY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe5fa017-9f6f-4c6a-9278-eb8b2027f790_662x591.png)
+[![](images/1374a4fc6b277651.png)](images/261eb5d9b72882cc.png)
 
 [Bonus observation: power law functions handle vol term structures well. Remember a power function can be converted to a line using a log-log transformation where your variable Y is vol and X is DTE so you can fit a linear regression. You can start to imagine a wider infra where you have a well-defined event calendar, extract implied events sizes everywhere, and fit base vol term structures to identify kinks, ie buy and sell signals. As it dawns on the reader what relative value vol trading looks like. Throw in layers of execution topics and you can see the basic truth — there isn’t any magic sauce it’s just fastening a thousand submarine doors before the thing can go anywhere. And every day the state of the art of little door details inches up.]
 
@@ -207,11 +207,11 @@ Let’s see the chart if we try 5% and 8% earnings move respectively. The first 
 
 The second chart zooms in.
 
-[![](images/cea6e4875c909610.png)](https://substackcdn.com/image/fetch/$s_!ttYV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5086e108-ce60-4408-b36f-7ef185cbdeb5_668x935.png)
+[![](images/cea6e4875c909610.png)](images/90a31a886ead641e.png)
 
 And the matrices:
 
-[![](images/4ca5a2737800bed3.png)](https://substackcdn.com/image/fetch/$s_!Plal!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F93ca791e-f522-430f-b092-22fe6ea7e46f_1139x926.png)
+[![](images/4ca5a2737800bed3.png)](images/557b2bb24c9934ea.png)
 
 If you assume an 8% earnings move, the 2/28 expiry looks cheap. If you assume 5%, it looks rich. The first step is to find what makes the curve look well-behaved and then based on your view on base vol, earnings vol, or both you can isolate how you should trade it.
 
@@ -221,7 +221,7 @@ Even with the adjustment, I’d readily admit the term structure is pretty kinky
 
 Let’s step through some notable points on this chart. I’ll be clear in my explanation but I’ll do them a bit out of order.
 
-[![](images/cb0697ad20f3ef2e.png)](https://substackcdn.com/image/fetch/$s_!PNtH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7e8f31bf-0104-4b42-abc8-9a4511144691_663x597.png)
+[![](images/cb0697ad20f3ef2e.png)](images/1e26920fdc45f953.png)
 
 Point **#1**: This doesn’t stand out as being too cheap relative to the rest of the curve because there’s no reason to assume that upward sloping-term structures are “wrong”. But there’s a technical reason it might appear so low…these vols use a 365 day model. This snapshot is taken on Friday. Vols “appear” to go down on Fridays and shoot up on Mondays but its a sawtooth artifact of a model which treats every day equally. This is explained thoroughly in *[Understanding Variance Time](https://resources.moontower.ai/understanding-variance-time).*
 
@@ -267,9 +267,9 @@ I’ll leave you with a spreadsheet so you can play with an event size and see h
 
 Spreadsheet screenshots:
 
-[![](images/94785462f6ec5505.png)](https://substackcdn.com/image/fetch/$s_!HbV3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a1ffe2a-3744-45f2-b594-b11aa52ff938_683x1081.png)
+[![](images/94785462f6ec5505.png)](images/348ee1a93490b6e7.png)
 
-[![](images/c4ee8e1da0d088c6.png)](https://substackcdn.com/image/fetch/$s_!mCKQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32c13b81-6d8d-4168-af5d-6e72d96916aa_1141x665.png)
+[![](images/c4ee8e1da0d088c6.png)](images/95efb5b9c9166f3f.png)
 
 ### Final thoughts
 

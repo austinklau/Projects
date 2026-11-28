@@ -75,11 +75,11 @@ So good.
 
 One of the traders in our Discord was discussing exotic options in commodities markets. The topic of APOs or “average price options” came up because of this [tweet](https://x.com/IliaBouchouev/status/2016885154342457365?s=20):
 
-[![](images/7b06edadaf3811fe.png)](https://substackcdn.com/image/fetch/$s_!iaEF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F115793b9-2e95-4bb6-805b-4e8f00188615_670x261.png)
+[![](images/7b06edadaf3811fe.png)](images/bbac5163ccb5ae95.png)
 
 This is spot on. From [CME](https://www.cmegroup.com/markets/energy/crude-oil/west-texas-intermediate-wti-crude-oil-calendar-swap-futures.volume.options.html#optionProductId=2767):
 
-[![](images/bdbab822bf553f56.png)](https://substackcdn.com/image/fetch/$s_!HwNa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F011654fe-25c6-4cb3-8807-baf2be004037_1738x558.png)
+[![](images/bdbab822bf553f56.png)](images/44433259d3049300.png)
 
 To understand why producers like APOs (also known as “Asian” options\*) we should first understand what they are.
 
@@ -130,7 +130,7 @@ The bank desk does wear a trader hat in the act of facilitating this flow. They 
 
 I’ll wrap up with this blurb from my friend Mat. I found it interesting because I have sometimes thought that it’s a historical accident that the most popular options are American-style vanillas when you can see how cash-settled European or even Asian-style options would make more sense.
 
-[![](images/b90f7f036ec950a1.png)](https://substackcdn.com/image/fetch/$s_!a-je!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdfc34063-7ef5-443f-ba78-1729e529cb3d_652x1321.png)
+[![](images/b90f7f036ec950a1.png)](images/c469780ceaf57bcc.png)
 
 Stay groovy
 

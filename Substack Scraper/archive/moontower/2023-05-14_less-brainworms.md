@@ -31,7 +31,7 @@ It's getting harder to know what's true today. That's not news. Everything we re
 
 Your prism is a cope. Or a dishwasher — it saves you time. And because our minds are already inclined to take such shortcuts, the media just needs to keep bringing food to the cell. If horoscopes didn’t already exist, I’d accuse [XKCD](https://xkcd.com/719/) of leaking the partisan news business model:
 
-[![](images/b3f8e96d686dc430.png)](https://substackcdn.com/image/fetch/$s_!wwwu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc744e55-5e7c-4b12-82b4-edb33275433a_340x445.png)
+[![](images/b3f8e96d686dc430.png)](images/16cea5b8a90565f6.png)
 
 I have mixed feelings to report.
 
@@ -57,7 +57,7 @@ Happy Mother’s Day
 
 Here’s Devin from  on Twitter:
 
-[![](images/9731622952b2b058.png)](https://substackcdn.com/image/fetch/$s_!48oa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d4915c7-cc6a-4a6d-b66e-5ed5aaaafbe1_457x799.png)
+[![](images/9731622952b2b058.png)](images/a5cd049e1c9a1210.png)
 
 The tweet reminded me of this detailed 2-part [takedown](https://johntreed.com/blogs/john-t-reed-s-real-estate-investment-blog/61651011-john-t-reeds-analysis-of-robert-t-kiyosakis-book-rich-dad-poor-dad-part-1) of Kiyosaki (who has really expanded his reach, parlaying his fame into the doom grift stratosphere).
 
@@ -73,7 +73,7 @@ Excerpt with the author’s emphasis:
 
 I decided to crowdsource books that teach real estate without a side-effect of brainworms:
 
-[![](images/f57fab097b14ccb6.png)](https://substackcdn.com/image/fetch/$s_!LxWR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0347f209-d611-409a-8a74-2e4bc7a2ab6d_462x280.png)
+[![](images/f57fab097b14ccb6.png)](images/0d2b248480bf584a.png)
 
 The [replies](https://twitter.com/KrisAbdelmessih/status/1653984327095705602?s=20) are full of thoughtful suggestions.
 

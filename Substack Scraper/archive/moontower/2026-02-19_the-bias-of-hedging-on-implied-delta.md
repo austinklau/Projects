@@ -28,7 +28,7 @@ I wouldn’t take this literally, the joke is bowing to the idea that if you hav
 
 Today, we give delta its due. Delta is god.
 
-[![](images/4730d8bc8420d9f7.png)](https://substackcdn.com/image/fetch/$s_!2l_h!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e340531-79c7-40aa-8eae-49b71793bbd2_1024x1024.png)
+[![](images/4730d8bc8420d9f7.png)](images/436dcc42d2322a0f.png)
 
 No matter what you think it is, you never quite understand it. The best we can do is understand how it will harm or help us based on the thing we can’t know in advance, but know will affect our p/l — **path**.
 
@@ -124,7 +124,7 @@ Of course, I had to make the cheatsheet now that I got a moment to focus on the 
 
 Let’s begin with the cheatsheet, memorialized at <https://delta-hedging.moontowermeta.com/>:
 
-[![](images/cdcb966f49e35dc1.png)](https://substackcdn.com/image/fetch/$s_!ioW_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F305eed15-1fcc-45fc-bbb4-c4d1e1343077_751x1282.png)
+[![](images/cdcb966f49e35dc1.png)](images/f8a8029b67294879.png)
 
 The sheet is self-explanatory, but there are biases we can anticipate. It’s what I referred to as “the doubling-down” in my response to the reader.
 

@@ -29,7 +29,7 @@ As of 7/21, Substack has a Pangram integration to scan for how much of a post is
 
 You can use it on the web from the [Substack inbox](https://substack.com/inbox). Click on a post, hit the 3 dots:
 
-[![](images/91943868f72756b7.png)](https://substackcdn.com/image/fetch/$s_!aJn3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c9da2f2-dd4f-4820-99ad-20627d6f4062_1599x1189.png)
+[![](images/91943868f72756b7.png)](images/65c9386243c95f4d.png)
 
 And voila:
 
@@ -91,7 +91,7 @@ Peter Yang shared his “No AI slop” skill which you can just tell your LLM to
 
 Major Ralph and Sam checking into work energy:
 
-[![](images/647520160687b5ea.jpeg)](https://substackcdn.com/image/fetch/$s_!eR5z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9729b66-cb88-4fbd-8e9d-4b29ff049e06_516x387.jpeg)
+[![](images/647520160687b5ea.jpeg)](images/918470b000565f7b.jpeg)
 
 ---
 
@@ -175,7 +175,7 @@ The option flow service above seems like it correctly identified that the trade 
 
 It’s hard to believe, but we have 2 weeks before school starts again. You get some depressingly small number of summers with your kids in the grand scheme of things and they’re just too short. We’re trying to pack it in. We saw The Odyssey this past week and Ed Sheeran last night at Levi’s. Our 13-year-old couldn’t come. He was living the Boys of Summer song…
 
-[![](images/75ca82fd4f4b10a3.jpeg)](https://substackcdn.com/image/fetch/$s_!FgD-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F298e5013-d65f-49a6-8366-1a4af6a8ac2e_2048x1536.jpeg)
+[![](images/75ca82fd4f4b10a3.jpeg)](images/861e0b0bf2cf2022.jpeg)
 
 His friend’s birthday was this weekend so the dad took this crew to Lake Tahoe. He sent us this picture to the parent chat yesterday morning. Yinh and I were in immediate sync. “One of the best photos we’ve ever seen”.
 

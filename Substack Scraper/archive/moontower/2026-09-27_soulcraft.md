@@ -17,7 +17,7 @@ wordcount: 3195
 
 **Programming note:** Moontower will be back next Sunday. I’ll be in Houston this week for HOOD Summit 2026, Robinhood’s annual investor and trader conference. If you’re going, come see me.
 
-[![](images/62aefa725c987f42.jpeg)](https://substackcdn.com/image/fetch/$s_!rMIp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8d519101-f6ca-4fba-9955-7d522d6afa58_1059x1412.jpeg)
+[![](images/62aefa725c987f42.jpeg)](images/8f2f6db8cc88a968.jpeg)
 
 Friends reunion in DFW area over Labor Day weekend. There was a station where you could have a custom cowboy hat made. Pretty neat party biz!
 
@@ -227,7 +227,7 @@ b) when the slope of a curve is 0 this is a maximum or minimum
 
 c)intuitively, we can reason that this is a growth curve is a hill with no bumps. Its slope starts positive and only ever gets smaller as you bet more, so it can hit zero exactly once, and when it does, you’re at the top. (the jargon version: this growth curve is concave: it bends downward everywhere from the max, with no inflection points)
 
-[![](images/25e49f0591e67886.png)](https://substackcdn.com/image/fetch/$s_!lxnH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45508e14-ba8e-4ea3-83ee-ff111b512458_960x385.png)
+[![](images/25e49f0591e67886.png)](images/969de74b79b197c0.png)
 
 We are still here:
 
@@ -251,7 +251,7 @@ We can prep that equation for differentiation by taking the log of both sides an
 
 Maximizing log(G) gives the same f as maximizing G, because log always rises when its input rises.
 
-[![](images/eb64b579a16cb592.png)](https://substackcdn.com/image/fetch/$s_!ADns!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41b57deb-a8fc-4075-a3e3-4766abfa2172_625x649.png)
+[![](images/eb64b579a16cb592.png)](images/c8d7beea096d7ab3.png)
 
 rapidtables.com
 

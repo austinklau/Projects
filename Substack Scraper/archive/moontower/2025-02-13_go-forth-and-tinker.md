@@ -26,15 +26,15 @@ A few notes on usage:
 * The copy online is read-only but just save a copy and then you have it. I may modify the online one when and if I feel like it.
 * The red boxes in the screencap are for user inputs. When in doubt, that neon blue font is for user input.
 
-[![](images/ea12cab142beac3d.png)](https://substackcdn.com/image/fetch/$s_!E-oy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e706113-7b20-457c-be8a-30da3a055d0a_934x970.png)
+[![](images/ea12cab142beac3d.png)](images/36e0790cb435bb6f.png)
 
-[![](images/9fe9df0184a771e3.png)](https://substackcdn.com/image/fetch/$s_!qx8n!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f437c70-1dc9-4bf8-b87d-d1d204ac80d1_531x357.png)
+[![](images/9fe9df0184a771e3.png)](images/dc5291f327fcc23c.png)
 
 A few charts you’ll find:
 
-[![](images/17415304a5cc017a.png)](https://substackcdn.com/image/fetch/$s_!EkYY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22619103-d49a-48cf-9629-7f53d15ae032_859x403.png)
+[![](images/17415304a5cc017a.png)](images/5653976c7fc8c3a1.png)
 
-[![](images/5261ec946806653f.png)](https://substackcdn.com/image/fetch/$s_!Dig-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32f230a1-ae4d-42c3-a819-78be6213c704_1117x831.png)
+[![](images/5261ec946806653f.png)](images/8468056e7e3a8ddb.png)
 
 If you open the VBA editor you’ll find a bunch of functions and scripts. Some are formulas like vega or Black-Scholes some are scripts that re-scale charts when you double-click them. Some aren’t even used but just kinda useful if you’re into VBA stuff.
 
@@ -68,7 +68,7 @@ Again, it’s view only but you can save a copy for yourself and do what you lik
 1. When you click the link it the link will open in your browser.
 2. ***Download a Copy***. (see pic)
 
-[![](images/ac1f654fce15c8b2.png)](https://substackcdn.com/image/fetch/$s_!Mo8x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcda63312-a0e0-4ed7-965d-e8da53655845_426x309.png)
+[![](images/ac1f654fce15c8b2.png)](images/6917db298133b053.png)
 
 Enjoy:
 

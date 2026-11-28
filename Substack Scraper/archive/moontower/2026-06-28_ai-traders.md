@@ -51,13 +51,13 @@ The closing is more of a prompt than a spoiler, so I share it as enticement:
 
 As for me, my leisure summer reading:
 
-[![](images/d14b9a9d2c49fa96.jpeg)](https://substackcdn.com/image/fetch/$s_!Nbyx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32505dee-b343-4874-9b34-e5cefd0a2363_3072x4080.jpeg)
+[![](images/d14b9a9d2c49fa96.jpeg)](images/1d9cfe5cc50bfdb0.jpeg)
 
-[![](images/0c50d910c4fa68d8.jpeg)](https://substackcdn.com/image/fetch/$s_!JfyL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd8d5af27-f9b9-4c32-b20b-4082023a947a_359x557.jpeg)
+[![](images/0c50d910c4fa68d8.jpeg)](images/6f2f2c1bd7e1b128.jpeg)
 
 Dominion fans, that book is not to be confused with:
 
-[![](images/9a50101c781c5bec.jpeg)](https://substackcdn.com/image/fetch/$s_!GV93!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a395a06-2db7-47f6-835f-bc8f1f0d04ff_353x566.jpeg)
+[![](images/9a50101c781c5bec.jpeg)](images/7d0f02e34d78edca.jpeg)
 
 And for podcasts, I've queued about 25 pods from Rest Is History. I just finished:
 

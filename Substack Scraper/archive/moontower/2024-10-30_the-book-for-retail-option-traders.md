@@ -19,7 +19,7 @@ Friends,
 
 Yesterday Andrew Mack and Euan Sinclair dropped their new book ***Retail Options Trading***.
 
-[![](images/678ece239c416101.png)](https://substackcdn.com/image/fetch/$s_!phUB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6bada203-4952-49b0-bcfc-172f44d2be3d_238x357.png)
+[![](images/678ece239c416101.png)](images/2c70bf565cec5c5f.png)
 
 If you are interested in the topic don't even hesitate, lift it, start reading while you’re at work.
 

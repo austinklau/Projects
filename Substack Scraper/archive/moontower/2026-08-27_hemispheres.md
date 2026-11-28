@@ -86,17 +86,17 @@ While I haven’t read McGilchrist, I’ve read enough substacks to know the lef
 
 I’ll risk conviction as a troglodyte and draw you the visual so you can embrace your whole damn brain.
 
-[![](images/30c695181d8d5198.png)](https://substackcdn.com/image/fetch/$s_!MldU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71be43b9-4d0a-40a3-92ef-ee75c9cdd3c3_1051x1233.png)
+[![](images/30c695181d8d5198.png)](images/edb1c827417c2294.png)
 
 Just to make this a bit more concrete, suppose you notice bitcoin and gold start moving together more as rates are rising. Your grey matter classifier labels the phenomenon “debasement” trade. A quant might incant a “factor” but either way there needs to be a translation of the pattern into “science” if we care to make a process out of market observations, if our responses to these patterns are to transcend gambling.
 
-[![](images/03909cb3e20b6d25.png)](https://substackcdn.com/image/fetch/$s_!9bNQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50141fa3-b887-4494-94cb-b9e3cdbe2c2e_1039x754.png)
+[![](images/03909cb3e20b6d25.png)](images/087bdc808146bf58.png)
 
 I had Claude whip up a stylized version of step #5’s correlation monitor. It has real data behind it, but it’s a very soft prototype because I made it for this post, not for actual prod. In fact, I retained some of the ways I was unhappy with it as a nitty-gritty example of tedium. (Annotated in the pic)
 
 The monitor shows twenty-six ETFs, so 325 pairs, on one screen. If you read the notes down the right in order, you see the sensor coming together, including the first thing I had to throw out.
 
-[![](images/cf86fcd1d77b43a9.png)](https://substackcdn.com/image/fetch/$s_!WLJ6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80c306c5-ec52-4238-9830-dc37cd2a4969_3120x2792.png)
+[![](images/cf86fcd1d77b43a9.png)](images/bf16a4cc82a73147.png)
 
 ## The discretionary brain today
 
@@ -136,7 +136,7 @@ The risk-reward on the trade is just cap distance over floor distance. Put 20% a
 
 We have a tool for screening equities and ETFs for attractive risk:reward measures in the option market. The screener is handy because it lets you filter on dozens of metrics (there are some canned screens as well that follow certain themes).
 
-[![](images/6a55e88f40e31d2a.png)](https://substackcdn.com/image/fetch/$s_!VUkr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F66157a37-2566-4b52-a1cc-3b5bf46ce07e_2121x771.png)
+[![](images/6a55e88f40e31d2a.png)](images/e7753990a387d9f8.png)
 
 We just added a **time series view** to the collars workflow.
 
@@ -148,7 +148,7 @@ Reward-risk: 2.93× (near the high for the year) against a 2.35× median and a f
 
 What’s driving the pricing: Skew flattened while ATM vol held up.
 
-[![](images/411fa527235c36f0.png)](https://substackcdn.com/image/fetch/$s_!o8fv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff726e4c8-6ed4-46b8-ad7e-69be8aa8c937_2098x640.png)
+[![](images/411fa527235c36f0.png)](images/cbfa5fef640ecb00.png)
 
 You can check out the app at [moontower.ai](https://moontower.ai/chat/new).
 

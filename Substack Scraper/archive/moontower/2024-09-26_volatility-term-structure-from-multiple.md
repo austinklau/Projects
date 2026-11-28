@@ -99,7 +99,7 @@ Just like we beta-weighting a basket of stocks allows us to group directional ex
 
 This is review from *[Understanding Vega Risk](https://blog.moontower.ai/understanding-vega-risk/)*:
 
-[![](images/886bfe79dc4831ef.png)](https://substackcdn.com/image/fetch/$s_!MUsv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0dcfcd60-05b1-4aac-92d1-100cb8d7d942_590x578.png)
+[![](images/886bfe79dc4831ef.png)](images/6e274e1efe9419ca.png)
 
 This kind of scaling allows us to summarize the position with a statement like:
 
@@ -129,7 +129,7 @@ Let’s see what we can discover by hackin’ on some data.
 
 We are used to looking at charts like this:
 
-[![](images/fd60eade5db6a968.png)](https://substackcdn.com/image/fetch/$s_!uhgi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a3d06ba-4231-4238-8ac0-ddcc7c7da86a_769x396.png)
+[![](images/fd60eade5db6a968.png)](images/c0eeeccb3e489d4d.png)
 
 via moontower.ai
 
@@ -143,7 +143,7 @@ Instead of a snapshot, a time series can help us capture all that motion. We are
 
 This is a daily time series of 10d, 30d, 90d, 6M IV. The darker blue line is the 10d IV and the sparkly blue line is the 6m IV. You can see how the 10d IV is itself quite volatile sometimes sagging below the 6m IV (“the droopy penis”) and sometimes shooting way above it into a backwardated or inverted term structure.
 
-[![](images/1a95d8bf51a10d5a.png)](https://substackcdn.com/image/fetch/$s_!HoXQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb89a101-6080-4f0d-a136-dc97ae481e38_792x597.png)
+[![](images/1a95d8bf51a10d5a.png)](images/f06cdeab7637de5a.png)
 
 moontower.ai backend
 
@@ -160,7 +160,7 @@ You can use the free moontower.ai [forward vol calculator](https://www.moontower
 
 The central point is that forward vol is another way to consider the difference in relative volatility between 2 expirations. Seeing things in multiple ways is the focus of this post.
 
-[![](images/9c8c5504f36010c2.png)](https://substackcdn.com/image/fetch/$s_!rzYd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a1aaee3-2e80-406f-876f-a0f842fd9842_682x595.png)
+[![](images/9c8c5504f36010c2.png)](images/71c141317e1b5430.png)
 
 moontower.ai backend
 

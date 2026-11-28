@@ -19,7 +19,7 @@ Friends,
 
 Today’s a long *Money Angle* so we’ll skip right to it after a chuckle.
 
-[![](images/cb0de4e8603e6c76.png)](https://substackcdn.com/image/fetch/$s_!DvSP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda93b8ef-c6f8-4a68-bb0a-fe43d465432c_456x724.png)
+[![](images/cb0de4e8603e6c76.png)](images/f96f35ffa0b1d358.png)
 
 ## Money Angle
 
@@ -86,7 +86,7 @@ Let’s examine a 30-year TIPs bond issued on February 28, 2023
 
    * The holder receives .75% of the adjusted principal value every 6 months from the dated date (every August and February 15th)
 
-[![](images/771dac9a0cdf9f70.png)](https://substackcdn.com/image/fetch/$s_!-x6H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ba4ba64-0f45-445e-a2f8-4dfd31ea5565_468x676.png)
+[![](images/771dac9a0cdf9f70.png)](images/cfdb877575cdf0fb.png)
 
 #### **Adjusting the principal**
 

@@ -43,7 +43,7 @@ and that’s not going to go well.
 
 cos he’s very good at playing tennis and you’re bad at it.
 
-[![](images/cb753be093791e83.jpeg)](https://substackcdn.com/image/fetch/$s_!wJuU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c86affc-30c3-4dac-81a7-a495f3949404_1200x681.jpeg)
+[![](images/cb753be093791e83.jpeg)](images/3c68e71984ce9157.jpeg)
 
 *(sorry to break it to you!)*
 
@@ -55,7 +55,7 @@ you need your side of the trade to be good and the other side of the trade to be
 
 at least on average, anyway.
 
-[![](images/bac142cba0b68ba5.jpeg)](https://substackcdn.com/image/fetch/$s_!rYkm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F609afce0-d07e-4d0a-a832-d4fe3106d064_1066x677.jpeg)
+[![](images/bac142cba0b68ba5.jpeg)](images/615815be6130f912.jpeg)
 
 take enough good trades, manage your risk sensibly, and everything else will look after itself over time.
 
@@ -69,7 +69,7 @@ and they’re smarter and faster than you.
 
 imagine an asset is offered at $90 but you think it’s worth $100 - someone is willing to sell it at a $10 discount, you think.
 
-[![](images/3224cd4142f837a7.png)](https://substackcdn.com/image/fetch/$s_!ej6A!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda5354e0-36d6-4f46-87ff-7a654fe76ad1_434x430.png)
+[![](images/3224cd4142f837a7.png)](images/5138dcc8b01b16df.png)
 
 maybe you can buy it at a $10 then?
 
@@ -81,7 +81,7 @@ it’s going to get bought quick and the opportunity will disappear.
 
 so you’ll likely miss the good trade.
 
-[![](images/5580021cfc0dc727.png)](https://substackcdn.com/image/fetch/$s_!FaKN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F310db59a-cb63-40c0-963e-c816718844a9_687x475.png)
+[![](images/5580021cfc0dc727.png)](images/b9cf534085e8f9f0.png)
 
 now, imagine that the same asset worth $91 is offered at $91 *(something like this would be the normal situation)*
 
@@ -91,7 +91,7 @@ now you’re wrong.
 
 now that $91 offer is unlikely to go anywhere quick.
 
-[![](images/77395cd5801ea643.png)](https://substackcdn.com/image/fetch/$s_!KMyi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d3cb431-c1e7-43cb-b2f7-3c28dd86255f_466x418.png)
+[![](images/77395cd5801ea643.png)](images/c753a872fa6e58a6.png)
 
 it’s likely to sit there for you to take
 
@@ -101,7 +101,7 @@ it’s not a terrible price, but it’s not a good price either.
 
 take a bunch of trades like this, and small losses along with fees are going to guarantee you a slow noisy death.
 
-[![](images/084f48ddf3699e82.png)](https://substackcdn.com/image/fetch/$s_!CE2L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F86fda50e-3110-4223-a02e-09d9d80b6a31_965x488.png)
+[![](images/084f48ddf3699e82.png)](images/35154166b420ac4a.png)
 
 financial markets are extremely competitive.
 
@@ -109,7 +109,7 @@ there’s no beginners market.
 
 you’re trading in that market in competition with best trader in the world. she’s going to take all the good prices and leave you with the rubbish ones.
 
-[![](images/ad01f46682abc292.png)](https://substackcdn.com/image/fetch/$s_!Fa-w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d02d871-67bb-4618-9942-921eb5d29b0b_822x394.png)
+[![](images/ad01f46682abc292.png)](images/91fe8d027a32a4ca.png)
 
 as a beginner and new entrant into the market, **you can’t go gung-ho into competing with the best at their own game.**
 
@@ -125,7 +125,7 @@ every day as traders, we must ask “how can i give myself the best chance of ma
 
 *(that’s the question to ask first, above all else)*
 
-[![](images/fe5681c98ab02897.png)](https://substackcdn.com/image/fetch/$s_!jfn7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc53eb30f-2ac6-4380-a03d-6ac7dbd4e8bd_865x431.png)
+[![](images/fe5681c98ab02897.png)](images/effe0f991f8cb32c.png)
 
 every day as traders, we must ask “how can i give myself the best chance of making money TODAY, given where I am TODAY?”
 
@@ -190,7 +190,7 @@ that’s never gonna happen.
 
 that’s like trying to beat djokovic at tennis but you brought a dildo instead of a racket and you’re retarded.
 
-[![](images/4de947fcf6b7da95.png)](https://substackcdn.com/image/fetch/$s_!nPML!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0c23d9e4-bcb9-40df-8802-bc83350a2ca5_770x486.png)
+[![](images/4de947fcf6b7da95.png)](images/c1095fd752d22f8f.png)
 
 rather, you want to be looking to do *useful things people value in as uncompetitive an arena as you can*.
 

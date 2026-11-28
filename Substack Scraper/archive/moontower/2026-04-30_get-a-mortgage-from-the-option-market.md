@@ -50,7 +50,7 @@ Anyway, once a giant “lender” like BOXX pokes its beak in the options market
 
 In early 2024, just months after BOXX launched the average daily notional volume on SPX box spreads was over $900 million. A year later, it had grown by 30% to over $1.2B. The CBOE has built an entire suite around the popularization of box spreads.
 
-[![](images/86e9847472f63bd0.png)](https://substackcdn.com/image/fetch/$s_!MU2U!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb66a4e6-c8e9-454b-b3e3-b060c0c9c461_1231x1103.png)
+[![](images/86e9847472f63bd0.png)](images/5cad1dd041f029e1.png)
 
 In addition to all the education (these are options after all), they’ve greased access to the box market via the **Quoted Spread Book**, launched June 2024. Cboe calls it QSB; I’ve always heard it as the “COB” or complex order book, which is the general way to interact with package orders in SPX.
 

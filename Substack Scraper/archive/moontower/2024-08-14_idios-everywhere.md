@@ -24,7 +24,7 @@ We shipped 2 more calculators to moontower.ai. They are free, shareable and embe
      
    A hedge ratio multiples the beta between the 2 assets by the dollar amounts. The main inputs are the volatilities of each asset (implied or realized depending on user preference) and a correlation.
 
-[![](images/75357813dd9791ab.png)](https://substackcdn.com/image/fetch/$s_!eBn_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11dce20e-a587-4b96-b3ad-e4d4de8cd8f0_360x432.png)
+[![](images/75357813dd9791ab.png)](images/e16ae8272fd2087d.png)
 
 In the example, you are hedging a $1mm long notional position in a 40% vol name. The annual standard deviation of P/L is $400k.
 
@@ -40,7 +40,7 @@ It’s true that correlations and vols themselves are volatile, so running large
 
 2. **[Options Binary Straddle Calculator](https://www.moontower.ai/options-calculators/binary-straddle)**
 
-[![](images/7f4710a9fb98d04e.png)](https://substackcdn.com/image/fetch/$s_!49KF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b8c6fb7-2a8a-402e-8c34-3ea721b6f6eb_339x419.png)
+[![](images/7f4710a9fb98d04e.png)](images/ec5420572b1ce6e6.png)
 
 If you believe an upcoming move reduces to 2 possible outcomes (FDA ruling, merger arb, election) and can estimate the probability of up vs. down, then the straddle price implies how much the asset is expected to move in either of the 2 directions.  
   

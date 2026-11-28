@@ -25,7 +25,7 @@ here’s another one. a day of the week effect in gold.
 
 look at this chart. it shows the close-to-close returns of gld (the gold etf) for each week day:
 
-[![](images/02948309059844ea.png)](https://substackcdn.com/image/fetch/$s_!4evU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c73224a-c809-4fe9-90ea-bc7e27008ffe_667x359.png)
+[![](images/02948309059844ea.png)](images/c5882d7a3a9ea077.png)
 
 . . .
 
@@ -43,7 +43,7 @@ but it’s also large enough to get curious about where it might come from.
 
 historically, if you’d done the dumb mechanical trade of getting long gld every friday you’d have made money.
 
-[![](images/e531c110d4f287a7.png)](https://substackcdn.com/image/fetch/$s_!dFVj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F736a05f6-ac82-4301-bead-8b6529f76439_767x526.png)
+[![](images/e531c110d4f287a7.png)](images/1976672c8e34a32c.png)
 
 rj's trading for dickheads is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
 
@@ -63,7 +63,7 @@ if we can gain an understanding of the flows that might cause this effect, we ga
 
 we’ll end up finding that, if we’re pickier about the trades we take, and we size up into the best trades, we can take less risk and improve our returns
 
-[![](images/8e43f348c2615101.png)](https://substackcdn.com/image/fetch/$s_!L9CE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcceadaf6-62f0-48e3-b6eb-337c0357cc89_767x384.png)
+[![](images/8e43f348c2615101.png)](images/7f7af39e03449f35.png)
 
 . . .
 
@@ -154,7 +154,7 @@ these definitions are deliberately simple. we’re just trying to describe a fai
 
 now, let’s categorize the market state using thursday’s completed prices and look at the return the following friday.
 
-[![](images/56407cd79b66f569.png)](https://substackcdn.com/image/fetch/$s_!vZGb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3652117-f8a5-416a-b6f5-aebf21c271c0_652x311.png)
+[![](images/56407cd79b66f569.png)](images/24a5b680562d6e6a.png)
 
 the average friday return goes from about 10 basis points to about 17bp in risk-off conditions. adding recent gold weakness gets it to 18bp.
 
@@ -174,7 +174,7 @@ so we read the data on wednesday’s close, calculate the signal, and simulate p
 
 here’s what that looks like.
 
-[![](images/fde36dbf104be0e8.png)](https://substackcdn.com/image/fetch/$s_!Wj2x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6fc61be8-f3f7-4d87-a2fe-996a5e5db0b1_666x310.png)
+[![](images/fde36dbf104be0e8.png)](images/65aea9f998f496fe.png)
 
 the simple risk-off filter survives. 15.6 basis points per trade after assumed costs, across 509 trades.
 
@@ -188,7 +188,7 @@ excellent question.
 
 if this is the case, the same signal should help on other weekdays too. let’s look at that.
 
-[![](images/a23d4926bddb0112.png)](https://substackcdn.com/image/fetch/$s_!Rt2c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24855a20-7237-42bc-b0ec-9af2928dfcc5_683x358.png)
+[![](images/a23d4926bddb0112.png)](images/07ac4a112e79d7e5.png)
 
 but we don’t see that at all.
 
@@ -210,7 +210,7 @@ we’ll use the comex gold futures-only report and its managed money category, w
 
 we take their reported short contracts and divide by the total open interest. that gives us an estimate of speculative short positioning relative to the size of the market *(spread positions are not included.)*
 
-[![](images/625b9e0921a7fd41.png)](https://substackcdn.com/image/fetch/$s_!Bf2X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f17a9fa-0757-419d-b73e-bb055959ba7a_561x291.png)
+[![](images/625b9e0921a7fd41.png)](images/b057ac002f6a1d47.png)
 
 the idea is straightforward. **more existing shorts might mean more potential buyers deciding they don’t want to stay short over the weekend.**
 
@@ -220,7 +220,7 @@ there’s another timing trap though. the normal report describes tuesday’s po
 
 so a thursday trade will require us to look at positions nine days ago. this is far from ideal!
 
-[![](images/0d289b11c5d4a52b.png)](https://substackcdn.com/image/fetch/$s_!HNYi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F074419e5-c52a-405f-8c77-9bc8ee8a2e12_682x381.png)
+[![](images/0d289b11c5d4a52b.png)](images/585eed23df7530c7.png)
 
 risk off fridays averaged 12, 10 and 27.6 basis points as we move from the least to most short positioning.
 
@@ -244,7 +244,7 @@ be aware that this uses information learned afterwards. it can help us understan
 
 we’re just tryin’ to gain understanding of the effect here.
 
-[![](images/3c328ceb6263c63a.png)](https://substackcdn.com/image/fetch/$s_!49in!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac2ea409-81a2-45c1-be06-30b5d32f5b20_673x305.png)
+[![](images/3c328ceb6263c63a.png)](images/f864f907cb5d2548.png)
 
 in weeks when managed money shorts declined, friday averaged about 17bp. when shorts stayed flat or rose, it averaged 2.8bp.
 
@@ -300,7 +300,7 @@ this one is pretty bleedin’ obvious to anyone who can use excel or pandas or t
 
 so we would expect it the effect to have decayed, i think.
 
-[![](images/5d49ea16cb7f1ce6.png)](https://substackcdn.com/image/fetch/$s_!HkU4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68e5b478-6b83-4017-a3aa-a99973426fdf_705x356.png)
+[![](images/5d49ea16cb7f1ce6.png)](images/c6816b32b23920ac.png)
 
 unfortunately, it has.
 
@@ -372,7 +372,7 @@ here are the mechanical trade rules:
 
 here’s a daily simulation trading gld at 1.5x to 3x equity, dependent on the cot report:
 
-[![](images/b3dc2c18b40464c4.png)](https://substackcdn.com/image/fetch/$s_!F1nN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F542a0628-23d8-4b64-9189-1cd265742850_768x480.png)
+[![](images/b3dc2c18b40464c4.png)](images/38568949438f1686.png)
 
 . . .
 

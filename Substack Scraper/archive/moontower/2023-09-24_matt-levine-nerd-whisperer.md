@@ -79,7 +79,7 @@ This week I published the next section:
 
 ***❓Where do investing returns even come from?*** ([Moontowermoney](https://moontowermoney.com/where-do-investing-returns-even-come-from))
 
-[![](images/0a0bd99c98fa304a.png)](https://substackcdn.com/image/fetch/$s_!Juq1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F355d6401-f436-48de-ae63-aa0d0b764c88_571x705.png)
+[![](images/0a0bd99c98fa304a.png)](images/564b2b0c6323666a.png)
 
 ## Money Angle for Masochists
 
@@ -87,7 +87,7 @@ Just a few screenshots for your ponderance:
 
 By [@EMinflationista](https://x.com/EMinflationista/status/1638920546313285633?s=20):
 
-[![](images/159b9e5db90e6677.png)](https://substackcdn.com/image/fetch/$s_!LN3Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F751478f6-4d2a-4fc5-a38d-36c3cf790abc_481x358.png)
+[![](images/159b9e5db90e6677.png)](images/03137c4c98e6bbfb.png)
 
 [I’ll never be allowed](https://x.com/KrisAbdelmessih/status/1704532910148321553?s=20) on a crony committee:
 

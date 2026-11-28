@@ -116,7 +116,7 @@ You pay IV premiums for all of these convexities. Vol risk premia for the stradd
 
 To a beginner, the zoo of option structures is overwhelming. Seriously look at this [page](https://www.optionseducation.org/strategies/all-strategies-en), the screenshot is only part of what I could capture:
 
-[![](images/452d2c89d782c1f1.png)](https://substackcdn.com/image/fetch/$s_!xU9E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F432ba68f-1a4f-44ff-95e0-11dc9b93e60f_850x1368.png)
+[![](images/452d2c89d782c1f1.png)](images/9c3f91f09066229b.png)
 
 It doesn’t even cover them all. There’s still jelly rolls, Christmas trees, rev/cons, diagonals, strips, “stupids”. I’m not kidding on that last one (it’s buying or selling a package of options in the same maturity but different strikes, so buying both the 700 and 650 puts as opposed to spreading them).
 
@@ -126,7 +126,7 @@ But if you understand that there are only 3 parameters we care about, then all o
 2. sugar (sweetener)
 3. acid (brightener)
 
-[![](images/a8e9bca0838467c7.png)](https://substackcdn.com/image/fetch/$s_!MvOh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97fca1e1-93a4-4ed1-bbf8-c77bbe7f1909_1503x1126.png)
+[![](images/a8e9bca0838467c7.png)](images/65af97973e72a026.png)
 
 If you prefer the cooking analogy, it’s *salt, fat, acid, heat*.
 
@@ -158,7 +158,7 @@ This was my response:
 
 *You can also talk to the agent about building a prompt for this and then make it an Automation.*
 
-[![](images/58394e11254ad8d0.png)](https://substackcdn.com/image/fetch/$s_!GtBa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c07a50f-2322-41fc-af19-5a1bdc1ad8d4_2158x846.png)
+[![](images/58394e11254ad8d0.png)](images/e081b62be8198ff5.png)
 
 Our [Trade Ideas](https://blog.moontower.ai/our-newest-feature-trade-ideas/) algo scores names based on how they stack up to various preset trade themes (ie “buy vol”, “sell vol”, “long calendar”) according to their parameters and what signatures we look for. You simply add the column for 25d call skew which tells you the percentile, and using the logic from my answer, find names where the parameters present attractive spreads.
 
@@ -166,7 +166,7 @@ You had to understand that the price of the option structures map to these 3 the
 
 And just to address the Automations thing, we have a new feature in our tool. An example of one of mine where the agent emails me on a schedule when a name with a strong “Buy Vol” score’s strike vols are down and vice versa:
 
-[![](images/4d9f4c21eedbd278.png)](https://substackcdn.com/image/fetch/$s_!0byz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77c38c71-bc04-4c8a-8994-2bff7b452811_1224x1288.png)
+[![](images/4d9f4c21eedbd278.png)](images/27f4a65dc1846a93.png)
 
 ---
 
@@ -176,7 +176,7 @@ The CA side of our family has a summer tradition called Cousins Camp that starte
 
 This is the first time it’s not a full week as the scheduling gods are not cooperating. We stuffed into this weekend from Friday morning through Sunday.
 
-[![](images/c300b434e63cb65d.png)](https://substackcdn.com/image/fetch/$s_!XLAa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdef8e019-60ef-4fab-b8ae-3e6506f9fb9e_776x998.png)
+[![](images/c300b434e63cb65d.png)](images/7ade5148f859b049.png)
 
 It’s 8 kids ranging from age 10 to 16 (the eldest drives now!)
 

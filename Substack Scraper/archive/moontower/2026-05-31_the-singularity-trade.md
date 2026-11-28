@@ -49,7 +49,7 @@ Recht, Nguyen, and Davies are all quantitatively minded scholars converging on n
 
 This week I taught Class 5 of the Investment Beginnings series I’ve been doing with the 12+ year olds.
 
-[![](images/40ca9a07d22979ab.jpeg)](https://substackcdn.com/image/fetch/$s_!wVlo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fb8ea49-ac0f-4161-81b9-458e7b3f6043_680x512.jpeg)
+[![](images/40ca9a07d22979ab.jpeg)](images/dd3eff2d318bdfec.jpeg)
 
 my little guy helping me set-up
 
@@ -63,7 +63,7 @@ And this next part blew people’s minds in the class, not to mention my own. A 
 
 We took them to dinner with my family and brought along my son’s good buddy so our visiting friend would know a few people before stepping into the class. I can’t gush enough about how nice this all was.
 
-[![](images/ce33fff092689b70.png)](https://substackcdn.com/image/fetch/$s_!P15B!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde22d5c7-7a0f-4254-9a26-abd5c740291a_1359x846.png)
+[![](images/ce33fff092689b70.png)](images/6eff89bfdc5ed04c.png)
 
 When Class 5 ended, a lot of parents came to talk to me and said all this kind stuff and gave me totally unnecessary, generous gifts (I would have done the same so I get it but also just feels like too much). The most important thing is how all these kids’ gears are turning. It feels like a no-brainer to really clean this up (I learned a lot from doing it and know how I’d mod it in the future) and turn it into something. Maybe a well-produced YT thing, but I’m stretched pretty thin. We’ll see, I guess. Famous last words.
 
@@ -152,7 +152,7 @@ But this is mostly resolved by [measuring distances in lognormal space](https://
 
 Just screenshot the formula in the post and treat Gemini like a calculator:
 
-[![](images/1a6157aa80d3a31b.png)](https://substackcdn.com/image/fetch/$s_!7r9M!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24735369-74f2-41a7-aa34-d3c420e5c4f4_725x758.png)
+[![](images/1a6157aa80d3a31b.png)](images/6057bdc580cf028a.png)
 
 This explains why calls that are 50% OTM calls are worth more than puts that are 50% OTM (even if the spot and forward were the same).
 
@@ -164,11 +164,11 @@ I’m old enough to remember when investment managers complained that the Fed dr
 
 Well, we’re in the opposite world.
 
-[![](images/23183e4be76a907e.png)](https://substackcdn.com/image/fetch/$s_!6oAO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8330c44e-60e6-4ad6-b837-9d0f6e3a367f_856x505.png)
+[![](images/23183e4be76a907e.png)](images/4dbd375dd55d6237.png)
 
 This is showing put skew falling and call skew rising in QQQ:
 
-[![](images/e4e3cc2fdbf4e896.png)](https://substackcdn.com/image/fetch/$s_!C1y-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F66cdda98-d2da-4399-be0c-1ed4b2f486c3_509x410.png)
+[![](images/e4e3cc2fdbf4e896.png)](images/00ae6aa896ed00f1.png)
 
 moontower.ai 5/29/26
 
@@ -178,7 +178,7 @@ This is front-and-center to the options market:
 
 A chart from the article shows the spread between the weighted avg stock vol in the SPX vs the index vol. It’s another proxy for cross-correlation as the index vol is dampened relative to the stock vols because the stocks are doing a great job diversifying each other.
 
-[![](images/0b540bbaaf22f34c.webp)](https://substackcdn.com/image/fetch/$s_!AEHv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1a2c24f-90dc-48c6-87f2-94d1ca2721fb_481x289.webp)
+[![](images/0b540bbaaf22f34c.webp)](images/e18abd4406a7002c.webp)
 
 A stretched relationship can get more stretched. But as it stretches, there is a mathematical reason why the spread would revert. Think of the limit. If 1 company achieved singularity and ate all the other companies, its weight would increase relatively as each dollar it made was a dollar less for the others until it was the index. This is NOT a tradable idea. That is a make-believe world. I’m only being pedantic to help you move the pieces around in your brain to help you see how they fit together.
 
@@ -207,7 +207,7 @@ You have pockets of extreme bullishness manifesting in options with cheap put sk
 * IPO issuance
 * Midterms (assuming Dems are the bear choice)
 
-  [![](images/fd05d6d23aaa352c.png)](https://substackcdn.com/image/fetch/$s_!wGcy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6af983a-bdcf-4ac9-86e1-0686b9e87e56_883x550.png)
+  [![](images/fd05d6d23aaa352c.png)](images/49db23ef7b3bcd98.png)
 
   polymarket on 5/29/26
 * elevated bond yields

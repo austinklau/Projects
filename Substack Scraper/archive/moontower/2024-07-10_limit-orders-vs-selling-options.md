@@ -22,7 +22,7 @@ I’m back in CA. Publishing shall resume on the regular schedule.
 
 Sharing a response to a DM more widely:
 
-[![Image](images/c4a605687569d451.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!slgA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb73c29b-183e-4b50-a0ad-e8e9edfe331e_842x1386.jpeg)
+[![Image](images/c4a605687569d451.jpeg "Image")](images/909336813a2fcda5.jpeg)
 
 To clarify, the assumption is you sold the put or placed the GTC limit order say today. Tomorrow, the stock **opens** down 15%.
 
@@ -53,7 +53,7 @@ These posts are all well-argued but also snortingly hilarious.
 
 About Adam:
 
-[![](images/35510088909e994a.png)](https://substackcdn.com/image/fetch/$s_!4HI_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F36f49323-9ecd-4bac-ba3b-5a73573aed05_668x1146.png)
+[![](images/35510088909e994a.png)](images/d7b09f8fbf2e4df2.png)
 
 ---
 

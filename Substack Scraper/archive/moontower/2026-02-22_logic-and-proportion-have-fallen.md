@@ -98,11 +98,11 @@ Oil vols and calls skews were up a lot this week as the expectation of the US st
 
 Polymarket implies only 38% chance that the U.S. does NOT strike Iran by March 31.
 
-[![](images/0c7132ecb09de0ed.png)](https://substackcdn.com/image/fetch/$s_!Do7o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb9cc7878-e642-4f79-add9-49ea21dea180_1333x623.png)
+[![](images/0c7132ecb09de0ed.png)](images/9a76f1e5975a1438.png)
 
 Risk reversals, which measure the premium of puts to calls, in USO have shot sharply negative this month.
 
-[![](images/3ca4ced48fb1ce6d.png)](https://substackcdn.com/image/fetch/$s_!ZH_Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d6b587c-0232-473c-929b-c5f3ee379185_1108x519.png)
+[![](images/3ca4ced48fb1ce6d.png)](images/f4cf3a116dfe8fa5.png)
 
 USO vols are elevated and strongly inverted across the term structure.
 
@@ -112,7 +112,7 @@ Implied vols until late March are ~53%.
 
 You already know to use the [free event volatility extractor](https://www.moontower.ai/options-calculators/event-volatility-extractor) to compute trading day volatility by removing an expected earnings move from an expiration. Let’s use the calculator in reverse. If we assume a typical trading day volatility of 30%, then if we were certain a strike were to occur, we guess-and-test our way to an 11.3% move size to make the term vol fair at 53%
 
-[![](images/078096bc9dc102b8.png)](https://substackcdn.com/image/fetch/$s_!3MJc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F57b4711e-7d45-422c-8f86-bf97fd4ba2be_956x562.png)
+[![](images/078096bc9dc102b8.png)](images/43abe091b35d155b.png)
 
 But this is not earnings. We don’t know if the “event” will occur. We can use the Polymarket probability of 62% that an attack will occur before the end of March. We’ll need to expand the equation we normally use to account for *p.*
 
@@ -168,7 +168,7 @@ I have zero insight on geopolitics so I’m just going to offer thoughts on pric
 * The dollar volume on these things is small but there are many papers supporting the “marginal trader hypothesis” that it only take a handful of active, well-informed traders to make a market more efficient. This is not suprising. If we played a mock trading game for even zero stakes it wouldn’t take long for you to see how quickly a market converges to a reasonable fair value.
 * The volatility risk premium across many liquid markets isn’t abnormal. The market either doesn’t care what oil and Polymarket says or a strike on Iran is not expected to have a material effect on the volatility of equity shares. However, defense names have implied vols in high percentiles (while PLTR vols are tanked btw)
 
-  [![](images/ae150256c95e8f23.png)](https://substackcdn.com/image/fetch/$s_!7aNp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11b4ab95-897a-4057-81ef-72da3cb5aa88_2119x1069.png)
+  [![](images/ae150256c95e8f23.png)](images/8eb0b75f03e761f8.png)
 
 Here’s my off-the-cuff impression of the 64% price:
 

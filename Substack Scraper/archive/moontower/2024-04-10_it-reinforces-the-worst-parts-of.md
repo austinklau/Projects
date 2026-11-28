@@ -69,7 +69,7 @@ I was in DC last week for Spring Break. The flight let me catch up on about 50 a
 
 My friend Ced sponsored today’s post:
 
-[![](images/4a8db3055b341774.png)](https://substackcdn.com/image/fetch/$s_!xbt2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F945aec3a-c44c-4490-9dab-5979445e4eb9_1000x523.png)
+[![](images/4a8db3055b341774.png)](images/29cabac92080f39f.png)
 
 **Commoncog: Learn Like Charlie Munger**
 
@@ -85,11 +85,11 @@ This is a free series of essays that draws from a theory of expertise called Cog
 
 DC was an overdue reunion of family and college friends. My friend Rebecca graciously called in a favor landing us a once-in-a-lifetime tour of the West Wing including the Oval Office (it’s the brightest room I’ve ever seen — lumen overload).
 
-[![](images/012b5adce9330f7a.jpeg)](https://substackcdn.com/image/fetch/$s_!Adkl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca1db405-2821-49fe-a9a1-5962c7462296_4032x3024.jpeg)
+[![](images/012b5adce9330f7a.jpeg)](images/7407056851a908b0.jpeg)
 
 Of course, the kids’ favorite part of the trip was Rebecca’s pups, Bix and Ahsoka
 
-[![](images/b507bce4d71ae26c.png)](https://substackcdn.com/image/fetch/$s_!JZ7Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3bc7f95c-8bf3-4344-ab1c-5552dd86c4d0_561x700.png)
+[![](images/b507bce4d71ae26c.png)](images/835df6dec429495e.png)
 
 Despite the rain and cold we loved our stay in DC. Could totally imagine living there if there wasn’t, well rain and cold. (As of today, I’ve lived 50 more days in CA than I did in my entire time in NYC — 12 years).
 

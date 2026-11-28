@@ -192,7 +192,7 @@ And of course there’s time scaling. To find an option that has double the gamm
 
 Keep flipping this stuff over in your head, it’s satisfying, and it thickens the myelin around whatever brain cells you sacrifice to options damage.
 
-[![](images/d2786d6e078a6399.jpeg)](https://substackcdn.com/image/fetch/$s_!zf3_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ce9c6b2-35ad-4518-ab3f-801b160c2c06_794x1412.jpeg)
+[![](images/d2786d6e078a6399.jpeg)](images/fd28851f4c0daccc.jpeg)
 
 If the 9-year-old can do it, so can you.
 

@@ -54,13 +54,13 @@ Var(*X*) = *E*[(*X* − μ)2] = *E*[*X*2] − (*E*[*X*])2
 
 I like to use actual numerals to understand these variable-heavy expressions. This graphic shows how these expressions tie out with an example.
 
-[![](images/ecd7887efbba4473.png)](https://substackcdn.com/image/fetch/$s_!4R_z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a943ff5-b5c3-4ffd-a63f-ed412be120e0_826x519.png)
+[![](images/ecd7887efbba4473.png)](images/5c23c06e1a54fb0d.png)
 
 This singular expression: Var(*X*)= *E*[*X*2] − (*E*[*X*])2 is the starting template to derive many useful formulas algebraically.
 
 Here I used it to derive the variance for a 3-asset portfolio. In the red boxes are my little reminders for the base expression (upper right) and how to expand a generic trinomial (bottom right).
 
-[![](images/6fdccaba40f19f38.png)](https://substackcdn.com/image/fetch/$s_!GJY2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F446b5d6e-a24a-4c84-b115-4423665073d5_1266x1009.png)
+[![](images/6fdccaba40f19f38.png)](images/5d5bdab3ffe23b4c.png)
 
 In working through this, you get used to the patterns from the algebra, noticing how many cross terms there will be. I figured once I did this for the trinomial, I’d see where each term lives in a covariance matrix for this relatively simple case of 6 total terms:
 
@@ -75,7 +75,7 @@ For example:
 
 **How correlation changes portfolio risk.** Split your money equally between two assets with the same volatility. At a correlation of 1, you get no reduction in volatility. At zero, variance is cut in half. At −1, the fluctuations cancel completely. You don’t need negative correlation to get a diversification benefit.
 
-[![](images/377ba884b3cb3e58.png)](https://substackcdn.com/image/fetch/$s_!kBLf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f9299f1-756b-474d-b6f9-9a285d011f79_936x684.png)
+[![](images/377ba884b3cb3e58.png)](images/054e70b8a15fbaa9.png)
 
 **Where inverse-variance weighting comes from.** For two uncorrelated assets, the minimum-variance portfolio weights each in proportion to the inverse of its variance. An asset with twice the volatility gets one-quarter as much weight. Allow covariance and the optimal weights change.
 
@@ -121,7 +121,7 @@ It’s the same point as the SUN/RAIN example in *[You Don’t See The Whole Pic
 
 Here’s the same comparison at a few correlations:
 
-[![](images/8239c33302fa581d.png)](https://substackcdn.com/image/fetch/$s_!lHha!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d64544c-cd56-47d9-86b9-78b90b2581d8_1105x489.png)
+[![](images/8239c33302fa581d.png)](images/d684caf8753ad92c.png)
 
 Even though the lower correlation lowers the return hurdle, it doesn’t eliminate it. (Appendix A derives the rule.)
 
@@ -133,7 +133,7 @@ Consider a hypothetical portfolio earning 12% with 20% volatility. Cash earns 2%
 
 Here’s what happens as we replace the original portfolio with the diversifier:
 
-[![](images/cce2db458e1c2353.png)](https://substackcdn.com/image/fetch/$s_!kxu9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe9aebb86-500d-459d-b339-4792db4885cf_1120x429.png)
+[![](images/cce2db458e1c2353.png)](images/d731994a89e96e5e.png)
 
 At 20%, excess return falls, but because volatility falls proportionally more, Sharpe improves, but at 50%, we’ve given up too much return for the additional reduction in volatility.
 
@@ -149,7 +149,7 @@ I fetched twenty years of monthly ETF returns, August 2006 through July 2026. Re
 
 Start with a portfolio that’s all SPY. Build six alternatives, each one 80% SPY plus 20% of a single candidate, rebalanced to those weights at every month-end. The 7 different portfolios:
 
-[![](images/00fd0a96f25ab879.png)](https://substackcdn.com/image/fetch/$s_!aTlF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7071be56-3431-4a0f-8eb7-93071d862bad_1120x708.png)
+[![](images/00fd0a96f25ab879.png)](images/097b9525d26e18e2.png)
 
 One objection before the results. Nobody knew gold’s twenty-year correlation with SPY in 2006. These are full-sample numbers, computed once across all 240 months, and they use information that wasn’t available while the portfolio was being held.
 
@@ -201,7 +201,7 @@ There were 122 such months in our twenty-year sample.
 
 First, compare average returns and volatility across those 122 months. Then divide mean excess return by its standard deviation to get the conditional Sharpe.
 
-[![](images/2c56cf76b28c2f8e.png)](https://substackcdn.com/image/fetch/$s_!AuFA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5af3af3c-7958-4b3a-885a-3ed24f1c36fc_1125x460.png)
+[![](images/2c56cf76b28c2f8e.png)](images/3b610ebffaadce86.png)
 
 Both commodity allocations improved realized return per unit of volatility.
 
@@ -209,7 +209,7 @@ DBC barely changed portfolio volatility. USO increased it somewhat more. In both
 
 For comparison, here’s the same calculation when ten-year breakevens fell:
 
-[![](images/ae053c551bbc99a8.png)](https://substackcdn.com/image/fetch/$s_!KZV-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2454e6f-1150-43a0-9c64-a83e35d723fe_1090x427.png)
+[![](images/ae053c551bbc99a8.png)](images/b14dc7ab25593fec.png)
 
 When breakevens fell, adding commodities reduced average excess return and increased volatility. The direction of the result reversed.
 
@@ -352,7 +352,7 @@ For reference, all-240-month, unannualized Sharpes for the 60/40, DBC and USO po
 
 Monthly conditional Sharpes during rising breakevens:
 
-[![](images/d2145b58b21afde0.png)](https://substackcdn.com/image/fetch/$s_!zNCz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc91831fa-879a-4b2d-9290-b8ee467cf9f3_1090x465.png)
+[![](images/d2145b58b21afde0.png)](images/0c947676b0685f16.png)
 
 The five- and ten-year measures happen to select the same number of rising months, but not identical months. The split-sample results are stability checks, not independent out-of-sample validation.
 
@@ -360,7 +360,7 @@ The five- and ten-year measures happen to select the same number of rising month
 
 Blocks preserve some persistence in conditions and returns. We use a circular moving-block bootstrap, so blocks may wrap from the end of the dataset to its beginning. The 95% percentile interval spans the 2.5th to 97.5th percentiles of the resampled Sharpe differences.
 
-[![](images/e109793ad5490015.png)](https://substackcdn.com/image/fetch/$s_!BKks!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed6d45ac-6784-43c6-9bcf-12716fa80c0a_1095x484.png)
+[![](images/e109793ad5490015.png)](images/e46a54944597bfbd.png)
 
 Six months is the primary block length; three and twelve months are sensitivity checks, not an optimized choice.
 

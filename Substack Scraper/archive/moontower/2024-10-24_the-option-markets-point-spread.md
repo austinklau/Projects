@@ -64,7 +64,7 @@ It’s backward-looking because traders use history to handicap what volatility 
 
 Right now, is a great example of how option markets are also forward-looking. With the US elections approaching, there is an outsize chunk of 1-day variance waving to us from nearly every option term structure. This is TLT with the maturity dominated by the election highlighted:
 
-[![](images/0e39c8db511129ea.png)](https://substackcdn.com/image/fetch/$s_!OfJA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d4b0e37-bdb3-4d98-852d-cd219d607a52_852x430.png)
+[![](images/0e39c8db511129ea.png)](images/f2adb0eecaf37a02.png)
 
 moontower.ai
 
@@ -96,7 +96,7 @@ In the bottom panel, we toggle “Lag IV”.
 
 This lags the implied vol so we can see how IV tracked the *ensuing* realized vol. You are looking at the realized vol next to what the implied vol was a month ago (hence the “lag”).
 
-[![](images/3c221a1ff9784b62.png)](https://substackcdn.com/image/fetch/$s_!szr3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F86c8fea8-f75b-4e44-9f13-a17f0c38b1f9_904x808.png)
+[![](images/3c221a1ff9784b62.png)](images/e63d50bc869e5b7f.png)
 
 moontower.ai
 
@@ -114,7 +114,7 @@ I looked at closing data for the past year (10/11/23 to 10/16/24) to fetch 30d I
 
 ### Table
 
-[![](images/0f81022c823baf03.png)](https://substackcdn.com/image/fetch/$s_!eHwK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb8e8e6a-01df-4c73-a739-c3be8b7696ce_240x725.png)
+[![](images/0f81022c823baf03.png)](images/7fa9546a2fb43cab.png)
 
 The table shows the average VRP (as well as the standard deviation of the VRP) and the average lagged VRP which tells us the average premium/discount the implied vol had to the ensuing realized vol. To a sports bettor, this is like asking “how did the realized vol do against the spread?”
 
@@ -126,7 +126,7 @@ Observations:
 * Many of the foreign vols were much higher than the realized. HYG is always expensive but trades at an absolute low level of volatility. One thing to appreciate about volatility is that standard deviation is only one varietal of risk. In the presence of skew, focusing on standard deviation is misleading. The standard deviation of a balanced coin flip is 66% higher than a biased 90/10 coin flip. But would you conclude the balanced coin is riskier? See 🤡*[Skew Is A Hall of Mirrors](https://resources.moontower.ai/skew-is-a-hall-of-mirrors)*
 * Finally, note how well the average lagged VRP affirms the average VRP. If you average across all these names for the past year both the VRP and the lagged VRP (ie how the IV did compared to the ensuing realized) stood at an 8% premium to prior and eventual realized vols! The names below the slope =1 line have on average outrealized their implied vol.
 
-[![](images/860187b8041d78d7.png)](https://substackcdn.com/image/fetch/$s_!vn7D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5644ba13-ccf9-45f5-9a88-b1643e2d8c2a_975x640.png)
+[![](images/860187b8041d78d7.png)](images/c687d029f1af1e09.png)
 
 ### Crossing a 4-ft deep river
 
@@ -142,7 +142,7 @@ Let’s open up **SPY**.
 
 The x-axis is the VRP while the y-axis is the VRP that end up being realized over the next month. This is not well-behaved. There are times when the VRP is
 
-[![](images/ffa9cd49f75f4127.png)](https://substackcdn.com/image/fetch/$s_!nxVC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63ee89f9-4d8f-44ec-9832-02a24a12421a_806x462.png)
+[![](images/ffa9cd49f75f4127.png)](images/add938a862e6d4d4.png)
 
 * The upper left quadrant = “low VRP but realized ended up underperforming”
 * The lower left quadrant = “low VRP and realized outperformed the low already discounted IV”
@@ -153,15 +153,15 @@ We can zoom a bit further by halves.
 
 **When VRP is negative…and VERY negative:**
 
-[![](images/d24df764092770fa.png)](https://substackcdn.com/image/fetch/$s_!E5ZZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2c0ca4e-f39b-41ec-a6a5-c18b373a75a1_665x870.png)
+[![](images/d24df764092770fa.png)](images/6f1032df04436614.png)
 
 **When VRP is positive…and VERY positive:**
 
-[![](images/1c26140720ff9004.png)](https://substackcdn.com/image/fetch/$s_!zeey!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70042d8b-49d9-45a5-b298-7e94d7d15ba3_667x863.png)
+[![](images/1c26140720ff9004.png)](images/41bf31ebd620495c.png)
 
 And finally, the time series which shows how the serene surface behavior of averages is really a river of many depths:
 
-[![](images/2d3eb4220932e66f.png)](https://substackcdn.com/image/fetch/$s_!JGQq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F823448f0-9716-417b-ab45-741a85cbe864_801x622.png)
+[![](images/2d3eb4220932e66f.png)](images/217b46cf727efa45.png)
 
 * We see that when the VRP dips, it’s often the case that the realized VRP (red line) spikes meaning that the low VRP wasn’t low enough! Selling low VRP can absolutely payoff. The reason I added the IV line in there is because, low VRPs are often coincident with high volatility. Why? Because the market expects mean reversion back to more normal levels of volatility. What surprised me about this chart is how low VRPs even at low IVs failed to reward the option longs.
 * You can again see Aug 5th — when the red line or realized VRP goes sharply negative it shows how the realized vol was much higher than anything July anticipated. You can also see the VRP (blue line) collapse shortly after the stress as the options market discounted the previous elevated RV and looked ahead to more normal times.
@@ -169,9 +169,9 @@ And finally, the time series which shows how the serene surface behavior of aver
 
 Let’s do one more. **GLD**.
 
-[![](images/1d78483bf826df41.png)](https://substackcdn.com/image/fetch/$s_!ENA5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8230d23-c97c-4256-b3d0-a40d7eb9959b_663x433.png)
+[![](images/1d78483bf826df41.png)](images/2de7a5a0b8ec766f.png)
 
-[![](images/0d95b3be1c575940.png)](https://substackcdn.com/image/fetch/$s_!-j4R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F906d96d9-ee68-4b31-856c-2c2a4873da65_830x687.png)
+[![](images/0d95b3be1c575940.png)](images/577c93acf78f6221.png)
 
 I’ll narrate the numbered sections:
 

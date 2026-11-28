@@ -88,7 +88,7 @@ First, we start with an object-level observation that you’ve likely encountere
 
 *You may have seen a lot of charts like this recently:*
 
-[![](images/9dd0d3b1a68aa6ec.png)](https://substackcdn.com/image/fetch/$s_!kIjw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c27c372-2ad1-44b5-b8b1-7de57b52564a_955x803.png)
+[![](images/9dd0d3b1a68aa6ec.png)](images/10b9ec8f61e08b2d.png)
 
 *The conclusions people tend to draw from this chart are:*
 
@@ -112,7 +112,7 @@ James shows how simple it is to grab the data that would feed such a chart so we
 
 James starts the exploration by looking at monthly returns (instead of 10-year returns) vs CAPE.
 
-[![](images/b53f4cb1c944a0b3.png)](https://substackcdn.com/image/fetch/$s_!vSDW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F86b5b82d-11c9-4b45-9ff3-e111ad655409_489x413.png)
+[![](images/b53f4cb1c944a0b3.png)](images/b36966ee9eec219c.png)
 
 Let’s turn back to James for interpretation.
 
@@ -132,7 +132,7 @@ So James slices the data another way.
 
 *Plot the valuation metric itself…*
 
-[![](images/759d45c2b4c9a447.png)](https://substackcdn.com/image/fetch/$s_!3K5f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95c18177-5f15-4be0-a101-86700e406dfd_472x287.png)
+[![](images/759d45c2b4c9a447.png)](images/b277949b97880cc5.png)
 
 *whenever we see an effect, we should ask what other than our pet theory might be causing that effect to appear. In particular a lot has changed over that time period. The market looks nothing like what it did in 1900 today.*
 
@@ -146,7 +146,7 @@ He tries another manipulation:
 
 *For example, here I’ve standardized it as a 10yr rolling score. (Not necessarily cos I think that’s the right thing to do – I just want to make a point).*
 
-[![](images/86016517d4e0a4bc.png)](https://substackcdn.com/image/fetch/$s_!4jnP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2059efa8-c890-4633-8490-97213a01ada7_484x285.png)
+[![](images/86016517d4e0a4bc.png)](images/8b3457a76d73f0ff.png)
 
 *Now it looks a lot more stationary. It stays in the same range. It doesn’t drift off. **This is unsurprising cos we forced it to look like that.***
 
@@ -154,7 +154,7 @@ He tries another manipulation:
 
 Yet, another manipulation:
 
-[![](images/24dcc629d5c82804.png)](https://substackcdn.com/image/fetch/$s_!yWzf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F458500f1-43f6-4008-82b1-9f5afddf67dc_478x285.png)
+[![](images/24dcc629d5c82804.png)](images/c760b063fb4302a8.png)
 
 *Now, we can plot our next year’s returns vs this standardized z-score.*
 
@@ -221,7 +221,7 @@ You can play competitively, solo, or coop. The game is beautiful and stimulates 
 
 Zak taught me how to play and then cooked me.
 
-[![](images/9d7a344b034670ae.jpeg)](https://substackcdn.com/image/fetch/$s_!jRKC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0ef0484-44c9-407f-9731-482dc91547eb_710x728.jpeg)
+[![](images/9d7a344b034670ae.jpeg)](images/74a066de64a724dd.jpeg)
 
 Stay Groovy
 

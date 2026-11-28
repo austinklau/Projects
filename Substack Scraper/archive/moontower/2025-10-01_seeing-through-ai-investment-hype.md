@@ -55,7 +55,7 @@ I’ll let his own intro to the post do the talking:
 
 **A meta-thought**
 
-[![](images/d39aae7b9921121d.png)](https://substackcdn.com/image/fetch/$s_!G6CG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F293db90f-819a-42f0-8aaf-6ec6da1ea855_1024x1024.png)
+[![](images/d39aae7b9921121d.png)](images/3cefd5d51f9ec59a.png)
 
 As I was using ChatGPT to make the cartoon image for this post, I was having it generate a “word wall” representing AI hype — words like “10x cheaper”, “disruption”...
 

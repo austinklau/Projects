@@ -18,7 +18,7 @@ This week on The Options Trench I explained that I was going to buy TIPs. The vi
 
 **📺*****[Everything You Ever Needed to Know about TIPS Bonds](https://www.youtube.com/watch?v=Ws76uSkdllQ)***
 
-[![](images/e454a5a980e08938.png)](https://substackcdn.com/image/fetch/$s_!yUSv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2008b2ee-a3e0-4dc7-848b-e36967152748_1942x1198.png)
+[![](images/e454a5a980e08938.png)](images/8e7cc8f3c6bce7c9.png)
 
 Recent pricing:
 
@@ -26,7 +26,7 @@ Recent pricing:
 * 10y nominal **5.24%**, so 10y breakeven **2.33%**.
 * Look at this screenshot and you’ll notice, excluding the trailing 3 months, breakeven inflation looks cheap compared to the last few years. The CPI number from 10/14/26 suggest the prior few months might have been an anomaly. Yea, I like the TIPs much more than the nominals at these levels.
 
-  [![](images/4d5ac37ae35a0b8c.png)](https://substackcdn.com/image/fetch/$s_!fYcM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb0a9477-8c84-467a-86d0-6ed4d6b35a66_1572x826.png)
+  [![](images/4d5ac37ae35a0b8c.png)](images/6a09b2e4186f0719.png)
 
 While the video offers the rationale for buying them as well as how I’d manage the position from an asset allocation point-of-view, this post forces you to think like a portfolio manager stacking risk premiums.
 
@@ -89,7 +89,7 @@ Learn more about these variance ratios:
 
 We need a correlation between oil and Treasury notes to measure our portfolio vol. We will use IEF and USO as proxies. While we have tools in moontower that directly analyse [pairs](https://moontower.ai/compare), I just asked the agent, which is connected to the data:
 
-[![](images/adca4fa70e0ed23e.png)](https://substackcdn.com/image/fetch/$s_!sgRg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb282da6-7a2d-4d14-81ea-5e803883a92b_1087x1098.png)
+[![](images/adca4fa70e0ed23e.png)](images/1742e069ca15fdd5.png)
 
 From this, we can estimate a correlation of -.50
 
@@ -101,7 +101,7 @@ Ahh, this yields a more conservative assumption. Let’s use **-.20** correlatio
 
 Summary:
 
-[![](images/491de5c86ab389a3.png)](https://substackcdn.com/image/fetch/$s_!MYKB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b9ee616-b19f-413f-b834-9cfa38b03698_894x343.png)
+[![](images/491de5c86ab389a3.png)](images/d66b8edd2a95d666.png)
 
 ### Sizing
 
@@ -113,7 +113,7 @@ trading view CL forward curve
 
 The vol path here is stylized:
 
-[![](images/a2c2a3dc2ea21e52.png)](https://substackcdn.com/image/fetch/$s_!m72L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8545d9cc-a1f8-419d-a5bd-a2bc8385ec87_925x432.png)
+[![](images/a2c2a3dc2ea21e52.png)](images/06959114074fa799.png)
 
 The key takeaway is that your reward and risk are both increasing per unit of time as the position ages.
 
@@ -168,7 +168,7 @@ But there’s bad news. Remember, oil requires you to tolerate higher volatility
 
 Let’s watch the trade age and see how risk and reward cash out.
 
-[![](images/88b2ae27d2630577.png)](https://substackcdn.com/image/fetch/$s_!TRiG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd38140b2-819b-4b47-a937-6d759bfd2edc_898x372.png)
+[![](images/88b2ae27d2630577.png)](images/09e2d25b3595d7cd.png)
 
 **Risk path (no rebalancing)**
 
@@ -225,7 +225,7 @@ A static position lets risk build as oil picks up volatility. If you rebalance, 
 
 We’ll jump to the conclusion and explain below:
 
-[![](images/f82fe90a4f0b0ed1.png)](https://substackcdn.com/image/fetch/$s_!BOeS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe61913c2-af20-4240-b1f9-68d1b33be2d6_904x256.png)
+[![](images/f82fe90a4f0b0ed1.png)](images/86dd669eea440a4e.png)
 
 **Case 1: hold 2.69 contracts all year**
 
@@ -250,13 +250,13 @@ Oil put skew generally looks like equities, with OTM put implied vols trading at
 
 This is the 30-day .25 delta risk reversal for USO (purple line). Notice how the puts went to a large discount relative to the calls in 2026 as the skew inverted.
 
-[![](images/447e64941e061dda.png)](https://substackcdn.com/image/fetch/$s_!34o4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5bed5704-0baf-44d0-ae0c-b52cebc14de3_1021x589.png)
+[![](images/447e64941e061dda.png)](images/e920e134ddcc71bf.png)
 
 The further you go out in time in the futures options, the more typical the skew becomes with 1-year OTM puts trading at a premium to equivalent delta OTM calls. This makes sense as both longer-dated futures and options surfaces will reflect producer hedging flows.
 
 The war has created a spot up-vol up regime. This is a noisy fit, but it’s good enough to take us where we are going.
 
-[![](images/4c11bf0a8ffc8452.png)](https://substackcdn.com/image/fetch/$s_!sZjm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0287286c-e7aa-4092-a38f-7ad42bb8f491_900x589.png)
+[![](images/4c11bf0a8ffc8452.png)](images/75cacea13d130b72.png)
 
 We estimate an elasticity or beta to how much realized vol changes for changes in USO by regressing ln(USO 21-day realized vol) on ln(USO price) over 11 non-overlapping blocks. This yields a slope of **1.06.**
 
@@ -277,7 +277,7 @@ If the move happened in the last month of the 1-year holding period, the respect
 
 The asymmetry works to your advantage. An oil rally both enlarges the leg and raises its vol, so risk accelerates when the position is winning and vice versa.
 
-[![](images/5473c5f80aad25a6.png)](https://substackcdn.com/image/fetch/$s_!F72n!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcf54b31-5313-42d0-8faa-e0de401232a8_907x421.png)
+[![](images/5473c5f80aad25a6.png)](images/eebd8878872924ff.png)
 
 **\*Why approximately?**
 

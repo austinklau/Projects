@@ -94,7 +94,7 @@ This is a [complete answer](https://resources.moontower.ai/do-you-think-moontowe
 
 Jane Street just released iPhone and Android apps for their training game *Figgie*.
 
-[![](images/8cea7f80518c17be.png)](https://substackcdn.com/image/fetch/$s_!SW52!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa09e510-2369-45fe-8955-7aac1cfd3d2a_1721x894.png)
+[![](images/8cea7f80518c17be.png)](images/2e1b28e11d1cc190.png)
 
 [figgie.com](https://www.figgie.com/)
 

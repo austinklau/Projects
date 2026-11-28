@@ -27,7 +27,7 @@ in this article i show you a simple strategy which compares crypto to tradfi mar
 
 . . .
 
-[![](images/ddb688c34802d4ca.png)](https://substackcdn.com/image/fetch/$s_!aqQF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F78451944-c567-479a-8a4f-23658a147b84_895x451.png)
+[![](images/ddb688c34802d4ca.png)](images/7173bf7db6312619.png)
 
 over the course of the current trump presidency you would have made almost $25k profit betting $10k a trade.
 
@@ -83,7 +83,7 @@ here i’ve estimated it on a rolling basis using 40 days of returns with the fo
 beta = covariance(BTC_returns, QQQ_returns) / variance(QQQ_returns)
 ```
 
-[![](images/31e5f4b7d03deb93.png)](https://substackcdn.com/image/fetch/$s_!vhIk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe851e17f-85f8-4eb9-96ca-8eeae1ddeeb7_1006x462.png)
+[![](images/31e5f4b7d03deb93.png)](images/2d6dc658c499f16d.png)
 
 > *currently, if qqq moves a certain amount, then we expect btc to move 1.5x more than that.*
 
@@ -125,7 +125,7 @@ residual = +1%
 * a negative residual means that btc was weaker than expeceted
 * zero means that the btc move was exactly what we expected
 
-[![](images/3a460ad2da36a4f8.png)](https://substackcdn.com/image/fetch/$s_!j3YK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5adce9ae-6e14-4062-becd-b311a480d9b5_1062x472.png)
+[![](images/3a460ad2da36a4f8.png)](images/a7c7ede646c99e69.png)
 
 next we ask *“is this difference big or small compared to normal?”*
 
@@ -145,7 +145,7 @@ this tells how many standard deviations away from “normal” the btc move is v
 * -1 somewhat weak
 * -2 very weak (unusual)
 
-[![](images/489e05eb9c1b9e71.png)](https://substackcdn.com/image/fetch/$s_!7_4F!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F688d0187-acd7-489b-ad04-ba6108e6e459_999x450.png)
+[![](images/489e05eb9c1b9e71.png)](images/0799d6c9c7c2d8bf.png)
 
 . . .
 
@@ -155,13 +155,13 @@ that’s when we think insiders might be bidding up bitcoin to do something sus.
 
 we’ll define that condition as zscore >= 1.5 so we get a few trades
 
-[![](images/e6fbf5c139bc65db.png)](https://substackcdn.com/image/fetch/$s_!yON4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5023d4e0-5e52-4140-b92c-c9ff947313f6_768x423.png)
+[![](images/e6fbf5c139bc65db.png)](images/9a26e14d082adeba.png)
 
 . . .
 
 we can simulate what it would be like holding until upro long until the next day’s close when the zscore of the residual is 1.5 or higher.
 
-[![](images/e4d08d92753dcf3d.png)](https://substackcdn.com/image/fetch/$s_!NALJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c4a04d4-124c-4903-948d-97e8a4075cb4_895x451.png)
+[![](images/e4d08d92753dcf3d.png)](images/bf3fb8d806fc783e.png)
 
 a simple idea and a simple trade.
 

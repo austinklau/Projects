@@ -164,7 +164,7 @@ if the result is a draw or a crystal palace win, then you’ll lose your stake. 
 
 *but what would your profit need to be on a win to make the long term expectation of the bet zero?*
 
-[![](images/1659343164b31c56.png)](https://substackcdn.com/image/fetch/$s_!3YNf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1afc5825-c7b3-4a0b-8bc8-0db54e0432ce_1537x473.png)
+[![](images/1659343164b31c56.png)](images/ab217ea9e2229a78.png)
 
 the answer is $1,900.
 
@@ -192,7 +192,7 @@ but they all directly *imply* *a probability* of the bet paying out.
 
 here you can see the dollar profit from a bet as a function of the probability of the outcome you bet on occurring.
 
-[![](images/ccd1ae6849b15c8f.png)](https://substackcdn.com/image/fetch/$s_!aCNy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc679527d-4056-47f3-9bfa-7cd6389ee022_1008x511.png)
+[![](images/ccd1ae6849b15c8f.png)](images/455f4a9e1bf345c8.png)
 
 for a bet with an implied probability of paying out of 5%, the “odds” might be expressed like this.
 

@@ -91,7 +91,7 @@ But that I can sit here in an air-conditioned house on a 90-degree day typing co
 
 I guess I feel like I owe it to the universe to be curious about its ways even if it’s a Sisyphean fantasy to close the comprehension deficit. Looking forward to continuing:
 
-[![](images/98eac99bb73cc3dc.webp)](https://substackcdn.com/image/fetch/$s_!A2Sh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5fb9a2f3-54b3-4f3a-aa56-627218766154_245x375.webp)
+[![](images/98eac99bb73cc3dc.webp)](images/3274897c57c874fd.webp)
 
 ---
 

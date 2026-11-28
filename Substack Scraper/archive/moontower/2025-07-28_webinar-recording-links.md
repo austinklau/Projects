@@ -16,7 +16,7 @@ Friends,
 
 Last week, I recorded 2 live educational option sessions for QuantInsider clients and paid subs of the moontower substack.
 
-[![](images/d09834e5fcb7bc4f.png)](https://substackcdn.com/image/fetch/$s_!CeuA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae07aa37-0546-48d8-8aa0-ccca366f0dc6_754x990.png)
+[![](images/d09834e5fcb7bc4f.png)](images/5379961f74d7844a.png)
 
 **You can now access the recordings.**
 

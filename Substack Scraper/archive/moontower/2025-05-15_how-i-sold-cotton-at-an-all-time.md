@@ -32,7 +32,7 @@ Today, we are going to cover #2. Along the way I expect several bonus “oh that
 
 Cotton futures have peculiar price limit [rules](https://www.ice.com/publicdocs/rulebooks/futures_us/10_Cotton.pdf). The daily price limit depends on future’s price on the prior trading day.
 
-[![](images/dd7142e98ece909e.png)](https://substackcdn.com/image/fetch/$s_!uMRW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fccc6db3f-f3a2-4518-b6cb-632f382f92f6_697x289.png)
+[![](images/dd7142e98ece909e.png)](images/2a06afc4608428da.png)
 
 If a cotton future is 70 cents, its daily price limit is 3 cents. If 2 or more of the first 5 delivery months close **limit bid**, then the limit is expanded by 1 penny. And this effect can chain every day with the limit capping at 7 cents regardless of the futures price.
 
@@ -44,7 +44,7 @@ Pricing a cotton straddle that cannot necessarily be delta-hedged (ie replicated
 
 **1️⃣**I used ChatGPT to refresh me on the cotton planting cycle.
 
-[![](images/7c8c3df3e7ef154b.png)](https://substackcdn.com/image/fetch/$s_!Vn_n!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F696fa09b-0c89-46d2-bcf9-fbef6083c931_1071x642.png)
+[![](images/7c8c3df3e7ef154b.png)](images/78edaf885d83829d.png)
 
 How does this affect futures trading?
 
@@ -92,7 +92,7 @@ So when a future went limit up, you need to know where all the non-limit futures
 
 This is a screenshot of the actual spreadsheet I had on a tablet computer that I held in the pit:
 
-[![](images/5232a86fc33d3fed.png)](https://substackcdn.com/image/fetch/$s_!cvo8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b7fa825-0d67-41c1-ad31-fbcd7c4a6982_2001x852.png)
+[![](images/5232a86fc33d3fed.png)](images/8d1844587cea82c2.png)
 
 If you can zoom in you’ll see the RTD links to my X-Trader software, ie TT
 

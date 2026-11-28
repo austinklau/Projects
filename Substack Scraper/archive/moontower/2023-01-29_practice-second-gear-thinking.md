@@ -59,7 +59,7 @@ Your parenting approach is a personal mold to fit within the contours of your st
 
 Every time I see this ad I want to swing copywriters right into the sun. GFY.
 
-[![](images/86a3e1e66fe5f180.png)](https://substackcdn.com/image/fetch/$s_!Dnd1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e7af50d-7e1e-43b7-be76-04f518bde5f6_500x718.png)
+[![](images/86a3e1e66fe5f180.png)](images/599fac1dee9c75e7.png)
 
 ---
 

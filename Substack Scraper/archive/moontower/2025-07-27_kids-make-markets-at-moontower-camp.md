@@ -77,7 +77,7 @@ For example, when the market closes and we tally the sum of how many kids were i
 
 It’s “open outcry” like a trading pit.
 
-[![](images/b5df7f3a4327ee52.png)](https://substackcdn.com/image/fetch/$s_!Tnyd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F455a299a-a38d-4cbd-a47f-ef85a49dc0c8_603x420.png)
+[![](images/b5df7f3a4327ee52.png)](images/4052a21faacdf910.png)
 
 We played many rounds with examples like:
 
@@ -113,7 +113,7 @@ If you pays 10 in the Tesla market and sell 6 in the Cybertruck market you have 
 
 In the ELI5 vid [published this week](https://youtu.be/PonxldXM9mQ), I explained how the options market provides a rich understanding of a stock’s distribution and therefore its risk. Using the chart below, I gave an example of 2 stocks, both $100, that had very different return profiles:
 
-[![](images/5fc198e22a190a86.png)](https://substackcdn.com/image/fetch/$s_!Fwp8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67a059e4-a7b6-4cde-8f63-4af617977b55_990x625.png)
+[![](images/5fc198e22a190a86.png)](images/0e3e1c1dac4b4782.png)
 
 The orange stock has much more upside but it’s also far more likely to lose the bulk of its value. In the video, I explain how the option chain reveals this.
 
@@ -123,7 +123,7 @@ My friend Stefan texted me after watching it…
 
 I’ll share my answer in a moment, but he got 95% of the way there in the text he followed up with before I even got to respond:
 
-[![](images/1f5e82d134cac52e.png)](https://substackcdn.com/image/fetch/$s_!nAlW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5198d11c-4df1-4a9a-8b8f-b2fd129be1f9_1936x1123.png)
+[![](images/1f5e82d134cac52e.png)](images/3ca8eca1b914227b.png)
 
 That was a chart ChatGPT gave him based on logreturns. The clue is the vol…diversified index vol was 13.5% and for the tech stock it was 63%.
 
@@ -137,7 +137,7 @@ This is very informative because your compounded expected return is **highly sen
 
 This was my text back to him:
 
-[![](images/7f0f8ce24e6b553b.png)](https://substackcdn.com/image/fetch/$s_!o4iO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9752e5a4-1199-43d1-91b7-636d241fc41c_1021x259.png)
+[![](images/7f0f8ce24e6b553b.png)](images/5d72fce4a08d7452.png)
 
 [I’m grateful that he texted me so I can feel like I matter, but really you can just ask ChatGPT while I kick rocks. Funny enough I’ve gotten texts where people show that LLMs cite moontower. A patronizing pat on the head before I’m fully ingested into the substrate of electric intelligence.
 
@@ -149,7 +149,7 @@ If you do care about more detail, see *[Geometric vs Arithmetic Mean in the Wild
 
 2 weeks of Cousins Camp has come to an end. The kids all presented business ideas Shark Tank style to 10 adults. They had 90 seconds to give an elevator pitch seeking capital for startup costs. They subjected to all the typical questions about margins, target market, the problem they are solving and so forth.
 
-[![](images/51841ee5686bb819.png)](https://substackcdn.com/image/fetch/$s_!PYLN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe14c5c2b-9f78-4de9-aa0c-07bf8a471843_1342x910.png)
+[![](images/51841ee5686bb819.png)](images/3b971b1d5b06ed15.png)
 
 I enthusiastically backed 3 startups — an animal cafe where you can hang out with otters (overdue in the US if you ask us), a “we’ll take care of your pets and plants when you’re away” kinda biz, and a Kumon-like school for Financial Literacy. I wasn’t the best bid for that but my niece picked me for strategic reasons — moontower distribution. Smart kid :-)
 
@@ -157,7 +157,7 @@ The kids range from 9 to 14 so the experience ranged from cute to real. But my f
 
 When they came back from the studio every day it was biking (a few of them learned to do wheelies this week), hitting golf balls, trampoline, doing workouts with one of the dads, or playing hoops/knockout with me. After dinner they clean everything up cult-style before games or movies.
 
-[![](images/b6963d6be8ad9a90.png)](https://substackcdn.com/image/fetch/$s_!pLZx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e2a4660-ef59-4c83-9c98-be91427efac9_933x891.png)
+[![](images/b6963d6be8ad9a90.png)](images/27fe797be1d842c5.png)
 
 I’m always wistful when camp ends. The other parents would agree with me — it’s the best week of the year and we’re not even one of the kids. Watching them bond and seeing their personalities develop from year to year is unbeatable. It definitely takes planning to make it happen, but if you have ever thought about doing something like this it’s well worth the effort. And if you do it without having them go to a camp together during the day, you can use the budget to customize the entire camp experience (this is our plan for summer 2026, even though it requires more time/effort from the host family).
 

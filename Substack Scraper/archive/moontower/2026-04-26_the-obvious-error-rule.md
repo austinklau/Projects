@@ -28,7 +28,7 @@ Friends,
 
 From [@buccocapital](https://x.com/buccocapital/status/2045850982303547702?s=20) on Anthropic CEO’s insistence that AI is going to wipe out 50% of jobs.
 
-[![](images/4dae9987769a7b9d.png)](https://substackcdn.com/image/fetch/$s_!kucd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc087db1e-9ebc-46df-b32d-899dd1766283_450x340.png)
+[![](images/4dae9987769a7b9d.png)](images/04a485f917d19928.png)
 
 Bingo.
 
@@ -38,13 +38,13 @@ The caricature black-and-white thinker's retort is “Well, that’s how the coo
 
 A view from the comments:
 
-[![](images/1c58369e6da96fb8.png)](https://substackcdn.com/image/fetch/$s_!rjzL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00e43516-5c5a-4af1-be76-3aae2e3860c8_457x329.png)
+[![](images/1c58369e6da96fb8.png)](images/6a28cbbfd8135b4e.png)
 
 If Dario is right, society is gonna invoke an “obvious error”. That’s nice that you nerds figured all this out, but your optimization function didn’t know how to count human flourishing, and as far as we can tell, there’s a bunch of you who don’t even consider this a goal. It’s also creepy that you wouldn’t hide that. A gangster surprise strangles you from behind while you’re in the front seat. A supervillain tells you their whole plan to your face before they push the button.
 
 You’ve probably seen this floating around. Extinctionists? Good grief, look who these people are:
 
-[![Image](images/64e4e9599443031f.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!YKSq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d72f9b5-2ecf-4b69-b2c7-171203d46ac8_2500x1992.jpeg)
+[![Image](images/64e4e9599443031f.jpeg "Image")](images/ec628bbda3211c4e.jpeg)
 
 So does Dario even want to be right about 50% of people losing their jobs? If he’s wrong, he’ll have to just live with being a regular old billionaire. I don’t know if that’s enough for him. If he is sounding the alarm on the risk and not just pumping Anthropic’s products, then he actually is being a virtuous Cassandra and maybe he just sees himself on a runaway train of prisoner’s dilemma defection.
 
@@ -58,7 +58,7 @@ Visible law and order gets our attention, while real power funneled through shel
 
 But what’s jarring is that…well, it’s not even hard to trace.
 
-[![](images/5403149c9b56823c.png)](https://substackcdn.com/image/fetch/$s_!T7qm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feac9814e-a386-4e26-b40f-f160aaf194c4_442x733.png)
+[![](images/5403149c9b56823c.png)](images/e6e16a2d92d4e5a6.png)
 
 Or what about futures markets? Those centralized exchanges have lot level surveillance of every trade. Maybe they’re afraid to open their eyes because it’s right in front of them.
 
@@ -116,13 +116,13 @@ Remember that chart of CAR last week.
 
 So this was Thursday:
 
-[![TradingView chart](images/e36aef502818e03c.png "TradingView chart")](https://substackcdn.com/image/fetch/$s_!Wv40!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7e51f45-e157-4939-9caf-744e3908512b_822x604.png)
+[![TradingView chart](images/e36aef502818e03c.png "TradingView chart")](images/74044d8647013c39.png)
 
 Created with [TradingView](https://tradingview.com)
 
 Also, note that the change in the basis per expiry increased beyond October, meaning the implied carry cost is no longer negative.
 
-[![](images/759a75ec48fe7423.png)](https://substackcdn.com/image/fetch/$s_!G5Mj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8bd02087-4924-4baf-ac50-e570f3df64d5_1189x590.png)
+[![](images/759a75ec48fe7423.png)](images/8a4b7605ebb8026e.png)
 
 When a stock is hard-to-borrow, its options will imply a future price below the spot price, since a market-maker that is getting saddled with long calls, and short puts from the flow must short shares to hedge. The cost to borrow those shares is reflected in the synthetic futures (ie the option combo of long call/short put on the same strike).
 

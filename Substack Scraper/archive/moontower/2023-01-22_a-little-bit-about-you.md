@@ -79,21 +79,21 @@ Some preamble:
 
 1. *What personal shortcoming/insecurity comes to mind? (116 responses)*
 
-[![](images/7f1eef4d3169b6f9.png)](https://substackcdn.com/image/fetch/$s_!LmDR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9b41ac75-1777-4eff-a8ae-67b595a4ec2b_548x560.png)
+[![](images/7f1eef4d3169b6f9.png)](images/c9b79e00ea0d10cc.png)
 
 * Half of the reported shortcomings revolve around some version of low confidence or fear.
 * A quarter of the responses are matters of self-control whether it’s ADD, listlessness, a lack of discipline, or indecisiveness. An answer I didn’t see that could fit either next to or envelop many of these —”lack of meaning”. It can be hard to motivate unless the reason seems urgent or at least worthwhile. Kind of like the [dizziness of freedom](https://moontowermeta.com/the-dizziness-of-freedom/) I mentioned last week.
 * The remaining balance of insecurities are directly framed as difficulties in handling our own perceptions of others or being competitive (ie vanity/status games). The low confidence categories also have an interpersonal aspect but they are not framed directly in that way. They seem to have more of a component of self-esteem. It’s all interrelated but I tried to find a distinction. Basically “Am I frustrated with others or myself?”
 * Imposter syndrome is one of those fears that we hear a lot about. Like many fears, it’s adaptive to a point. One of my heroes (we are going to get to that word later), Sal Khan, has a brilliant framing of it you can borrow:
 
-  [![](images/7b31a31b7f677d7b.png)](https://substackcdn.com/image/fetch/$s_!Nt3b!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b7c7848-7e05-45ce-bafe-b27f3455d9e2_531x726.png)
+  [![](images/7b31a31b7f677d7b.png)](images/8e87625f7ef1f4f8.png)
 
   [That blurb is from my notes from one of the best interviews I listened to recently: *[Sal Khan On The Finding Mastery Podcast](https://moontowermeta.com/sal-khan-on-the-finding-mastery-podcast/)]*The idea of healthy imposter syndrome is best captured in Bardo during the hallucinogenic bathroom scene when the protagonist's father advises: “Take a swig of success, swish it around and spit it out, otherwise it will poison you.”
 
 2. *If you had no money concerns and purchased all the things you wanted and checked off every place on your travel bucket list (like imagine you won the lotto and several years have elapsed since), what would you do with your time?  
    (150 responses)*
 
-   [![](images/ecc0f63b411a974e.png)](https://substackcdn.com/image/fetch/$s_!ucXf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81b0fd53-98ab-493d-a132-d5d0ed486feb_442x326.png)
+   [![](images/ecc0f63b411a974e.png)](images/f96c3b26dd25fb57.png)
 
    Other than the 5 people who want to specifically design houses, this was not shocking. Sadly, but also not shocking, **only** 3% answered, “what I’m doing now”.   
      
@@ -105,7 +105,7 @@ Some preamble:
      
    3. *What's stopping you from being more like your hero? (83 responses)*
 
-   [![](images/3ea25e4fba0f589c.png)](https://substackcdn.com/image/fetch/$s_!OR-S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8545e3d9-d0fd-4a7b-93ee-0411a1f7379b_384x323.png)
+   [![](images/3ea25e4fba0f589c.png)](images/38529b423d04efb2.png)
 
    I will start by admitting that this question is poorly posed. The word “hero” conjures worship, cults, Aquaman. There were only 83 real responses because “I’m an adult — I don’t have heros”. Fair enough. Yinh had the same reaction and I projected my own connotation of that word on everyone else.   
      
@@ -130,7 +130,7 @@ Some preamble:
 
   Book recs that showed up more than once:
 
-[![](images/e960f3aaa3a5ef2a.png)](https://substackcdn.com/image/fetch/$s_!O9ny!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc635247-9512-4477-b1a3-3914b84127e8_218x349.png)
+[![](images/e960f3aaa3a5ef2a.png)](images/37c227ca27251831.png)
 
 And to wrap this up, you should know that 45% of you have seen *Dazed & Confused* and the rest of you buried a dagger in my heart.   
   

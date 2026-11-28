@@ -195,7 +195,7 @@ If you can buy a 2-week $3 strike put for a penny you’d have edge to this prob
 
 We can extend the reasoning above to construct useful tables based on a range of assumptions about the *“probability of MSTU going to zero with a year”.*
 
-[![](images/f34618346fd043a9.png)](https://substackcdn.com/image/fetch/$s_!6ELN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa81cd0d9-6c0c-4d8d-8e40-03c4b41a36a2_373x604.png)
+[![](images/f34618346fd043a9.png)](images/f140d82c277a0284.png)
 
 Let’s step through an example.
 
@@ -227,7 +227,7 @@ I fetched fitted end-of-day put prices for MSTU options from 9/24/24 to 1/6/25, 
 * The color coding corresponds to expiry buckets in calendar days (ie 1-10, 11-20, etc)
 * I added a penny to all the premiums. So an option fitted to be $0 is marked at $.01
 
-[![](images/7c344064f1bb759d.png)](https://substackcdn.com/image/fetch/$s_!wEqG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b692bd2-49c4-47e4-af25-a29f34603c04_710x653.png)
+[![](images/7c344064f1bb759d.png)](images/75a1420d59afe9c6.png)
 
 Right away 2 things stand out:
 
@@ -238,7 +238,7 @@ So the intuition about the near-dated being better bang for the buck seems corre
 
 Let’s fix the scaling. Log base 2 compresses this range nicely and is easy to interpret (every tick mark doubles the payoff).
 
-[![](images/2e523959029283b9.png)](https://substackcdn.com/image/fetch/$s_!P1ki!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a55bb77-a5c2-4c04-b5b8-48f5cae0f90a_709x656.png)
+[![](images/2e523959029283b9.png)](images/8116104ff925150f.png)
 
 Ahh, much better. Now we see a smooth descent of payout ratios. To be clear, a y-value of 10 is 2¹⁰ or a payoff ratio of 1024-1. An 11 is 2048-1, and so forth.
 
@@ -264,7 +264,7 @@ So we divide the payoffs by the number of times you must trade per year.
 
 We don’t need to use log scaling for the strategy level chart.
 
-[![](images/0ec40a60c1b5ab78.png)](https://substackcdn.com/image/fetch/$s_!KDyH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F75f6b2e0-81b3-4166-947c-3a8040e8942c_972x627.png)
+[![](images/0ec40a60c1b5ab78.png)](images/f9f15f1d83e027ac.png)
 
 The way to read this is if you think the annual probability is greater than say 20% (see the horizontal dashed lines) than all opportunities above the line are positive expectancy. There’s a lot more opportunity in the nearer-dated confirming the original intuition but every now and again it looks like a 2-3 month put gets fairly cheap.
 

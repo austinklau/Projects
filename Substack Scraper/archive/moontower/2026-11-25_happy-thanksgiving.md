@@ -66,7 +66,7 @@ I’ll [add](https://x.com/KrisAbdelmessih/status/2123154100896649236?a=GRqv-TL2
 
 My [quick take](https://x.com/KrisAbdelmessih/status/2124927251200520494?a=_G9DjvMSU7_7AlC7sm8&s=20) on NVDA:
 
-[![](images/c986504f2800398b.png)](https://substackcdn.com/image/fetch/$s_!eqmE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e8e8a64-0bf5-4b0e-ae0f-53bc2b2a3b45_684x961.png)
+[![](images/c986504f2800398b.png)](images/842063f815c36387.png)
 
 One reaction I got to that was a commenter mentioning that NVDA realized vol was so elevated and therefore the options were cheap. Well, besides that fact that options are forward-looking, I think it’s more important to realize that the volatility that transpired occurred without knowledge that the US government would intervene to restore Jensen. You can play with historical numbers all you want, but that’s why I use the word “qualitative” in that post. That data unfolded in a different context and the job of a speculator is to make money on the future by seeing the present clearly. How much to update on new information is an art, but I’d update pretty hard on what just happened as far as the political will to put a floor on this thing.
 
@@ -78,7 +78,7 @@ That said, that will is not all-powerful. I’d expect the far left tail puts to
 
 The kids are off all week so we are relishing the cozy evenings and liberal bedtimes.
 
-[![](images/d7ce32ad86dc6ce8.png)](https://substackcdn.com/image/fetch/$s_!K8mb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf603bb7-004e-4501-8ddb-7a96eb3da979_657x1063.png)
+[![](images/d7ce32ad86dc6ce8.png)](images/516056a5d8912b9b.png)
 
 https://www.instagram.com/stories/kris\_to\_the\_max/4037230660082370613/
 

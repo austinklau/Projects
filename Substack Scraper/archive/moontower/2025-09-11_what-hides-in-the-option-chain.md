@@ -44,7 +44,7 @@ Relevant background info:
 
 What do you notice:
 
-[![](images/13dcb577b3e66451.png)](https://substackcdn.com/image/fetch/$s_!NVPx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e66f665-487e-4bdf-b861-14597a8b7c44_556x403.png)
+[![](images/13dcb577b3e66451.png)](images/f3451c2f871a720f.png)
 
 Don’t start all nerd mastermind. Instead observe. These markets are wide!
 
@@ -56,11 +56,11 @@ Ok, here are 2 columns that should help:
 
 IVM = “IV Mid”
 
-[![](images/3bd7fe909c803f6e.png)](https://substackcdn.com/image/fetch/$s_!O8X-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd80a95c5-b48f-4466-820f-c14c163c7d70_775x408.png)
+[![](images/3bd7fe909c803f6e.png)](images/4545a07e4ecc84ad.png)
 
 Categorically, the call IVs are greater than the put IVs on the same strike.
 
-[![](images/e9dba6701e389516.png)](https://substackcdn.com/image/fetch/$s_!S31r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F023d4285-7fb3-425e-bf08-74b529b1980d_765x588.png)
+[![](images/e9dba6701e389516.png)](images/1de44b4594ec5b56.png)
 
 It’s safe to assume the stock is $108.50 as I indicated in the setup.
 
@@ -80,13 +80,13 @@ Instead of imposing a rate, let’s try something else. We will require that put
 
 This table is a handy way to start:
 
-[![](images/5d4bbfa03abbcc6f.png)](https://substackcdn.com/image/fetch/$s_!Z_g4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F382522fb-e380-40e1-8008-4cafbace179c_1282x481.png)
+[![](images/5d4bbfa03abbcc6f.png)](images/8a37ab2c8d1c32b7.png)
 
 I highlighted the 110-strike because it’s closest to the $108.50 spot price.
 
 The right-most column shows the implied yield of each strike. By computing an implied yield the call and put IVs are forced to be the same but I left the stale ones in the table for the sake of this chart:
 
-[![](images/122a29c67d05b69f.png)](https://substackcdn.com/image/fetch/$s_!yxDB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff63de255-f0c8-4ec7-a9f2-b7f467f2b7c1_810x547.png)
+[![](images/122a29c67d05b69f.png)](images/c63b971250074efb.png)
 
 It demonstrates that a difference in call and put IVs is another way of saying the implied yield or cost of carry on each strike is different.
 
@@ -104,7 +104,7 @@ Looking at our rate curve…we still have a puzzle.
 
 Experienced traders know why, but just to bring it along gradually, here’s another table that will look very familiar to anyone with an ETF, index, or options arbitrage background:
 
-[![](images/3308e0580f4b0539.png)](https://substackcdn.com/image/fetch/$s_!wwQy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9ed33d6-8ee8-4b7a-939d-1e2fa8d2bc31_684x490.png)
+[![](images/3308e0580f4b0539.png)](images/6ccf946178a1aa09.png)
 
 Computing the implied market by calculating the implied synthetic stock futures bid and offer.
 
@@ -130,7 +130,7 @@ To give you a flavor of how you impose an implied rate on the strikes across the
 
 **The tightest market**
 
-[![](images/48254d22e706b415.png)](https://substackcdn.com/image/fetch/$s_!HM9z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e3010d6-959c-442d-a47e-7d6d931b2f64_718x636.png)
+[![](images/48254d22e706b415.png)](images/24a4def9449577e3.png)
 
 We cobble together the best bid and offer from any of the strikes to imply a yield. I don’t love this method for actually estimating the rate, but it’s the fastest way to spot an arb! Look at all the implied rates…the 75 strike really sticks out like sore thumb. If you hit the call bid and lift the put offer you have synthetically sold the stock at $109.80. If you buy the shares for $108.50, borrowing to finance them until expiry in 43 days, you will have legged a “conversion” trade for a fat profit.
 
@@ -148,7 +148,7 @@ We can just choose to look at a range of strikes near-the-money. We can weight t
 
 Anyway, there are enough choices involved that no 2 firms compute vol surfaces starting with implied rates in exactly the same way. There’s no benefit to bogging down on a specific method for this post so I’m just going to impose the 11.65% rate from the 110-strike and re-compute IVs.
 
-[![](images/b009d97a309f8d98.png)](https://substackcdn.com/image/fetch/$s_!FSiD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3ed412f-1160-42ca-bd5f-f2f409187d37_799x547.png)
+[![](images/b009d97a309f8d98.png)](images/c15294a1828b53c9.png)
 
 With the single rate, the call and put IVs come closer together especially for the near-the-money options. The deep OTM options are going to stay a problem because a $3 wide market on a .15 delta option is just a lot of vol points of noise. [The vega on those options is much smaller than ATM, so $3 represents more vol width.]
 
@@ -158,7 +158,7 @@ Usually when you look at a surface, it’s just a single vol curve through all t
 
 If you don’t want to dismiss all the information from the ITM option on the strike, you could weight the IV inversely to the market widths or even to the options’ contribution to the straddle price on the strike. Here’s the vol curves using the OTM method and the Inverse Contribution To Straddle method:
 
-[![](images/7c744c14f88d3e1b.png)](https://substackcdn.com/image/fetch/$s_!JfUb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f610b5e-56fb-4e98-944f-4c41e00911dd_808x552.png)
+[![](images/7c744c14f88d3e1b.png)](images/7fe4f7bbae73f189.png)
 
 Looks like a “W”.
 

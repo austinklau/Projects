@@ -107,7 +107,7 @@ We include a *control tab* for sourcing the relevant data. All of Alexander’s 
 
 That’s why I like ot have a control tab which triages which sources are MANUAL, API, or SCRAPED.
 
-[![](images/748c51dcc2b547c4.png)](https://substackcdn.com/image/fetch/$s_!XOGo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F018f37fa-6a4c-40f1-99d0-6345a6c97967_1240x774.png)
+[![](images/748c51dcc2b547c4.png)](images/aba70e76cc877261.png)
 
 **Google App Scripts**
 
@@ -131,13 +131,13 @@ Alexander + Claude leapfrogged a lot of work. But there’s still plenty of room
 
 For example, when it comes to COT I use the fantastic tools on the CME website which aggregate both futures and options positioning.
 
-[![](images/ee5ae1daa81979b3.png)](https://substackcdn.com/image/fetch/$s_!CBQB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a9e4bb3-c258-46ee-8eb0-fcef362eca19_1013x844.png)
+[![](images/ee5ae1daa81979b3.png)](images/602f92a4f39434a8.png)
 
 I also added leveraged ETF tickers and logic that estimates how much silver there is to buy/sell based on their daily rebalances and even a first pass at computing market impact (see appendix).
 
 Finally, I included a placeholder picture to compute the implied term structure from the SLV options term structure by backing out hard-to-borrow rates.
 
-[![](images/a0504e00a164827d.png)](https://substackcdn.com/image/fetch/$s_!0Dv9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf4503f2-3b39-4c60-8754-fe19aeb30486_1189x590.png)
+[![](images/a0504e00a164827d.png)](images/3a6336f61f7f6837.png)
 
 from moontower data infra
 
@@ -173,8 +173,8 @@ I’m not an expert on this. I implemented a simple formula but because it’s t
 
 The simple model:
 
-[![](images/71f350e8d03dbc80.png)](https://substackcdn.com/image/fetch/$s_!OvJb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5940e90-be4a-4c14-9e74-a30fc6e763ba_889x399.png)
+[![](images/71f350e8d03dbc80.png)](images/2354ac5ddacc87e9.png)
 
 Implemented:
 
-[![](images/e625d385db0ebcc8.png)](https://substackcdn.com/image/fetch/$s_!0NcA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0fe72eea-9a4b-4070-b4ab-e496f2ea39e5_1651x619.png)
+[![](images/e625d385db0ebcc8.png)](images/76bd53f80b2c8103.png)

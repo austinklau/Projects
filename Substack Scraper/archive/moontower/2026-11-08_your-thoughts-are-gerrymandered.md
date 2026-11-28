@@ -52,7 +52,7 @@ So here are a smattering of thoughts that you will make what you want of:
 * You want what you want and only then do you retrofit coherence. A trader would notice this before a commentator because a trader’s greatest battles are with p/l. P/L is an agent of Reality over enough trials.
 * The relationship of logic and conclusion is flipped everywhere where reality isn’t the judge. If you need a bridge to stand, you need logic. If you want to cut taxes, logic is a luxury, a tool at best. Remember, the conclusion was born before there was a logic to it, and it will survive once the logic has been refuted, rehabilitated, repackaged, and refuted again.
 
-  [![](images/d036781c37b2f21b.png)](https://substackcdn.com/image/fetch/$s_!ro1U!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6ff9445-0a12-4d5d-bd6f-41f369d07ef3_781x588.png)
+  [![](images/d036781c37b2f21b.png)](images/0579e72d66770d13.png)
 
 Anyway, this is what I think our nature is. It’s not evil, it’s just a neutral adaptation. It survives because it works. I don’t care about, nor recommend, your adoption of this perspective. For all I know, it’s a form of self-protection, while I tell myself thinking it comes from observation. Either way, it does explain why political disputes just sound like people arguing over their favorite color.
 
@@ -76,7 +76,7 @@ When I’m working in my Writing Projects folder, I can then call upon Matt Levi
 
 Breakdown:
 
-[![](images/79ca24787a421979.png)](https://substackcdn.com/image/fetch/$s_!YHYz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa07c2796-c6e3-45e5-adc2-7a26d9ebd410_2280x1614.png)
+[![](images/79ca24787a421979.png)](images/3d52b7e74024d4cc.png)
 
 ***The problem with commodity investing*** | [15 min read](https://brunoschwalbach.substack.com/p/the-problem-with-commodity-investing)
 
@@ -124,7 +124,7 @@ Basically, the urge to keep tracking error low is a constraint that makes you un
 
 My timing could not have been (accidentally) better on the topic of dispersion. I scheduled *[what if the “singularity” trade cracks?](https://moontower.substack.com/p/what-if-the-singularity-trade-cracks)* to go out Thursday am which happened to be after a giant rally and before a giant bloodbath which was accompanied by:
 
-[![Image](images/73c2aa3da94f0127.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!qKXr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d402a15-ebfa-4900-af8b-76ab5853b572_864x1923.jpeg)
+[![Image](images/73c2aa3da94f0127.jpeg "Image")](images/e2121c6badb77abe.jpeg)
 
 ## From My Actual Life
 
@@ -132,11 +132,11 @@ A thought I shared on Instagram ([follow](https://www.instagram.com/kris_to_the_
 
 Here are the questions for the first homework I gave here:
 
-[![Image](images/b3206efa893b2ed7.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!45GW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16a14a88-5180-431b-94a3-d3af840bcdb0_862x848.jpeg)
+[![Image](images/b3206efa893b2ed7.jpeg "Image")](images/f7abefe2fe42f3a5.jpeg)
 
 And finally, we finally got our chance to see Gary Gulman live as he performed his “Grandiloquent” theater show in San Rafael Saturday night.
 
-[![](images/b1bab7b45b347124.png)](https://substackcdn.com/image/fetch/$s_!BUrf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3645bb7-5a73-41a6-8bfd-ac74a4b360db_742x1234.png)
+[![](images/b1bab7b45b347124.png)](images/4f458da92461fd80.png)
 
 Gary’s style combines a unique pacing, a performative vocabulary, with rare mix of high-brow literary references + pop culture-infused storytelling.
 

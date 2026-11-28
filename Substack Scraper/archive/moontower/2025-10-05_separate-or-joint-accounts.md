@@ -33,7 +33,7 @@ You will recall a March issue titled *[Moontower Unite](https://moontower.substa
 
 Jamie texts me again a few days ago with a link to her Facebook:
 
-[![](images/4596ad552d8ced31.png)](https://substackcdn.com/image/fetch/$s_!nqif!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5e92279-6a0f-405d-8300-f1a0def533cb_613x1050.png)
+[![](images/4596ad552d8ced31.png)](images/427237423d6b73bb.png)
 
 After admitting she’s been sobbing for 2 straight days, Jamie followed up to send a thank you to all you readers and followers.
 
@@ -70,7 +70,7 @@ I could go on, but it’s one of those things that you either think sounds cool 
 
 Oh and a fun thing I just learned yesterday as we were chatting about our guests with good friends who live in Texas, who also had a memorable bond with their Japanese students: this summer when visiting Japan for their son’s baseball tourney, their students’ whole family flew to see them and watch the games!
 
-[![](images/d2a374500f59008e.jpeg)](https://substackcdn.com/image/fetch/$s_!nIpU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61c5dd26-a69e-4464-8653-c033cf3542b2_1600x1200.jpeg)
+[![](images/d2a374500f59008e.jpeg)](images/5978e0a4365bb16b.jpeg)
 
 ---
 
@@ -172,11 +172,11 @@ Seeing your partnership from the facet of money is a reminder that you didn’t 
 
 16 years from this day…
 
-[![](images/3e33839c4e567206.jpeg)](https://substackcdn.com/image/fetch/$s_!T1No!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F809e6034-5b09-4d0e-a114-78b2d7c2c0f4_863x866.jpeg)
+[![](images/3e33839c4e567206.jpeg)](images/48f785153fd0c152.jpeg)
 
 I get this…
 
-[![](images/6c0b71f21ad60b3a.jpeg)](https://substackcdn.com/image/fetch/$s_!btBz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F493eabe4-5d31-436c-86b7-e18d460abe6b_680x519.jpeg)
+[![](images/6c0b71f21ad60b3a.jpeg)](images/d9b06464063d966c.jpeg)
 
 That’s me and my 9-year-old playing on a stage together for the first time.
 

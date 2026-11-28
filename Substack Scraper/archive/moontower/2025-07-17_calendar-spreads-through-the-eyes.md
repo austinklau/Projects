@@ -22,7 +22,7 @@ Deciding which calls to buy was tricky. So tricky it inspired this post.
 
 The heart of the conundrum lives in this snapshot from 4/23/25:
 
-[![](images/3a230b201748a669.png)](https://substackcdn.com/image/fetch/$s_!EeN9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85b3150b-1748-4675-b56e-e7fc14e6458e_1117x786.png)
+[![](images/3a230b201748a669.png)](images/ef683e3b901a6f6a.png)
 
 That is the constant maturity IV term structure, visually depicting a steep term structure. The implied forwards table below it gives a more granular view.
 
@@ -40,7 +40,7 @@ Well, the stock went up about 15% that month…but expired just below my long st
 
 A 15% move in a month corresponds to a 52% vol move (.15 x √12) but I picked the wrong strike. Path is Anton Chigurh’s coin.
 
-[![TradingView chart](images/2a719290bb75cace.png "TradingView chart")](https://substackcdn.com/image/fetch/$s_!u4-k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff359df20-230b-42cb-aa43-e6f21459c32f_822x579.png)
+[![TradingView chart](images/2a719290bb75cace.png "TradingView chart")](images/3cd3da160d201b17.png)
 
 Created with [TradingView](https://tradingview.com)
 
@@ -121,7 +121,7 @@ We will also assume the stock only goes up. We get the random return and assume 
 
 Bringing step 1 and step 2 together is an example of a single draw:
 
-[![](images/cfbcb6559ce4c22a.png)](https://substackcdn.com/image/fetch/$s_!HJkM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01d7ff57-25b2-4a57-bbcb-cda33b060ce0_642x634.png)
+[![](images/cfbcb6559ce4c22a.png)](images/e8391cafeb431332.png)
 
 💡**Quiz question**
 
@@ -139,15 +139,15 @@ Each day we start with a delta-hedged position on the $100 strike. We are short 
 
 We can understand how this works for both long and short legs by just zooming in on M1 as an example.
 
-[![](images/2040d20b0f5c953d.png)](https://substackcdn.com/image/fetch/$s_!bTQA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81d0593f-505e-4056-9e74-251831c914e5_1450x586.png)
+[![](images/2040d20b0f5c953d.png)](images/a380b35b5a495ae7.png)
 
-[![](images/e419378d60514c49.png)](https://substackcdn.com/image/fetch/$s_!jd4i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F839e16aa-1a7a-469f-91b0-79b0d4bbfbbc_912x406.png)
+[![](images/e419378d60514c49.png)](images/d763d18a02b889a4.png)
 
 Being short M1 at 19.2% IV while it realized 16.1% (20% vrp) yielded a profit of about 11 cents. You can see the messy p/l path and this is with the strike resetting to ATM each day which sterilized the stock path!
 
 Doing the same procedure on M2, we can see the breakdown:
 
-[![](images/d5ae194961374a3e.png)](https://substackcdn.com/image/fetch/$s_!I2NN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F550138c9-d2ae-4f77-b0a4-30241b59b29e_763x408.png)
+[![](images/d5ae194961374a3e.png)](images/f948199a0fd73b0f.png)
 
 The long leg broke even while the short won. Although the win was driven by very small moves towards expiration.
 
@@ -161,7 +161,7 @@ Which is exactly why nobody get outs alive from the fact being short where lands
 
 Here’s another draw, this one snatches defeat from the jaws of victory…
 
-[![](images/8b7cfa4190f4bdd8.png)](https://substackcdn.com/image/fetch/$s_!yxbv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8336a25-4feb-4363-8aab-510b1ed7666f_762x531.png)
+[![](images/8b7cfa4190f4bdd8.png)](images/27cd96d230187881.png)
 
 Healthy VRP. Sitting pretty with a cumulative profit 1 day before expiry and boom a 2.3% pop in the stock. A bit over 2 st devs. On that day you make 1/2 the move in share p/l because you do have the .50 delta hedge but the call you are short goes from $.57 to $2.30. Your M2 options have far less firepower so they only mitigate about 1/4 of the day’s loss.
 

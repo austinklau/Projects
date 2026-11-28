@@ -39,7 +39,7 @@ I reached out to him when I first discovered the site and made my interest in wh
 
 He hadn’t heard it put that way before.
 
-[![](images/97832e5834e59f03.png)](https://substackcdn.com/image/fetch/$s_!Z_Vq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda1e030-9973-457f-95cf-a70bda5870c2_804x615.png)
+[![](images/97832e5834e59f03.png)](images/814e43820a159678.png)
 
 I harp on this stuff. You’ve seen it on my [affirmations](https://notion.moontowermeta.com/unlock-others) page.
 

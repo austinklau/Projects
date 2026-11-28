@@ -36,7 +36,7 @@ Let’s do some simplistic hand-wavey math to get a sense of proportion for how 
 
 Assuming individual stocks were i.i.d. (“independent and identically distributed”) with expected mean monthly return of 0 and standard deviation of 10% (10% \*√12 ~ 35% annual estimate of single stock volatility) then conditional on a stock being down its expected loss is 6.75%
 
-[![](images/8c6ba8a6e0a17e6c.png)](https://substackcdn.com/image/fetch/$s_!Lwpb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc80cfa19-711c-456a-bc66-fe96d0aa4f23_2013x1101.png)
+[![](images/8c6ba8a6e0a17e6c.png)](images/e45728e3fb63f084.png)
 
 This is symmetrical. Given that a stock is up the average expected return is +6.75%. We are just using arithmetic returns.
 
@@ -125,7 +125,7 @@ The output will:
    ![](images/6b7c72bc436d801a.png)
 2. Return a summary in the browser of the simulation results
 
-   [![](images/1809498af2055b29.png)](https://substackcdn.com/image/fetch/$s_!E-6k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5e66148-fb9a-4b4a-a693-69c5496c49ea_381x278.png)
+   [![](images/1809498af2055b29.png)](images/47497ee8014b2b37.png)
 
 ### Stepping through the tax-loss harvesting (TLH) simulation
 
@@ -219,15 +219,15 @@ Example of stitched together images of pivot tables to investigate:
 
 * This one allowed me to see crystallized losses by month. You can see how they decline over time. That’s because as the market rises the further stocks are above their cost basis which means less opportunity for harvesting. This would be much more pronounced if there you did not employ shorting.
 
-[![](images/b582dc8a288c2a4d.png)](https://substackcdn.com/image/fetch/$s_!gQOf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3006dc4d-a45f-42a9-9ecb-13e68c84c1cd_955x669.png)
+[![](images/b582dc8a288c2a4d.png)](images/9e6cd432a8427185.png)
 
 * This table lets you see price paths
 
-  [![](images/70ecf2da6d55ee95.png)](https://substackcdn.com/image/fetch/$s_!90oo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5407e6cd-635a-48b9-8ced-4674ac39b9ca_1690x827.png)
+  [![](images/70ecf2da6d55ee95.png)](images/13f262c89e2815bc.png)
 
 * Position and portfolio values over time
 
-  [![](images/a5f2ce7b5841c642.png)](https://substackcdn.com/image/fetch/$s_!IC-O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd58c759d-4b8a-4c28-b099-55f3f3b3243f_1693x928.png)
+  [![](images/a5f2ce7b5841c642.png)](images/9784b6b6b8e25084.png)
 
 I hope some of you will get your hands dirty with this as well. I want to know what I’m missing or flat-out misunderstanding. Even placing sane error bars around the real-world considerations would be helpful.
 

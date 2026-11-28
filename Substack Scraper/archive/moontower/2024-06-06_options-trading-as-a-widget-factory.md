@@ -47,7 +47,7 @@ Call it $2mm per month. Maybe you take a few weeks off and the desk is less prod
 
 Annual expectancy is $24mm.
 
-[![](images/df1f422689bd56fa.webp)](https://substackcdn.com/image/fetch/$s_!Lj-i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4ed83e5-4274-4e97-a3b6-8ad9d4610cf3_1792x1024.webp)
+[![](images/df1f422689bd56fa.webp)](images/6d335fb10681d1e9.webp)
 
 the option business as widgets
 

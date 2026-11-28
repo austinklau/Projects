@@ -16,13 +16,13 @@ Friends,
 
 EWY, the South Korea ETF, was an interesting source of disagreement in our Discord about whether the vol was expensive or not. This is the IV vs trailing RV:
 
-[![](images/8acf7efc24f5c680.png)](https://substackcdn.com/image/fetch/$s_!YpRu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3687971-d825-4a1a-a196-f818a802fb2c_1377x414.png)
+[![](images/8acf7efc24f5c680.png)](images/2d4c5c8747a8af7a.png)
 
 Based on realized vol calcs using daily sampling, IV approaching 50% looks rich.
 
 But EWY had been grinding up since the beginning of the year. (It tanked along with the dollar this week after the Iran strikes.)
 
-[![](images/12759e3eb32fc0e9.png)](https://substackcdn.com/image/fetch/$s_!rOpG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5b2a5dc4-9ed2-411c-861a-2b158444c340_1368x915.png)
+[![](images/12759e3eb32fc0e9.png)](images/f9c9058ad614f085.png)
 
 It was up 25% in February alone.
 
@@ -113,7 +113,7 @@ If all 20 days contributed equally to variance, VCR would be 1/20 = 5%.
 
 Snooping ahead for a moment, the median VCR across 35 liquid ETFs for the past decade is about 25%. **This means one day typically explains a quarter of the whole month’s variance. A major departure from the uniform case. The real world is lumpy.**
 
-[![](images/31a3a82bcd42d4f3.png)](https://substackcdn.com/image/fetch/$s_!DNL7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05c55fcc-79c8-4362-ba8d-6ce0be2c426c_1904x1424.png)
+[![](images/31a3a82bcd42d4f3.png)](images/344e0d0d9cd68ac6.png)
 
 ## Boiling vs jumpy frogs
 
@@ -127,7 +127,7 @@ The details of all the calcs and code are in this notebook:
 
 Here’s a high-level summary:
 
-[![](images/0e1f115718d6cc06.png)](https://substackcdn.com/image/fetch/$s_!nK6M!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1408e781-917e-4e06-b01a-9240aac3b98c_1536x650.png)
+[![](images/0e1f115718d6cc06.png)](images/2fba483bca0b6c83.png)
 
 Across all tickers, we can see that the median trend ratio is ~95%. In other words, volatility sampled weekly is about 5% less than if you sample daily. More frequent sampling over the same time window generally leads to higher vol computations, so this is not a surprising result.
 
@@ -135,29 +135,29 @@ If VRPs are typically 10-15%, then VRPs are about 1/2 to 1/3 larger if you sampl
 
 On the other hand, we can see that VCRs have a strong positive skew. The median VCR is ~25%, meaning it’s normal for 1 out of 20 days to comprise 25% of the total variance! It’s never the case that the distribution is truly uniform, but there’s about a 1 in 20 chance that a single day can comprise 50% of the variance. Remember, there are no single stocks in this universe, so earnings are not a factor. If interested, you could change the tickers in the notebook to study single stocks.
 
-[![](images/cff3c2b353d8cc0e.png)](https://substackcdn.com/image/fetch/$s_!5vuW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e66d322-5020-4229-b2cd-9a687908cfe1_2144x584.png)
+[![](images/cff3c2b353d8cc0e.png)](images/0302966c2a4e7088.png)
 
 **What’s normal at the ticker level?**
 
 Trend Ratios by ticker:
 
-[![](images/d33b0a254811161b.png)](https://substackcdn.com/image/fetch/$s_!PjnO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20b1a6b7-33b9-4b51-8a19-8496e7b71500_1904x944.png)
+[![](images/d33b0a254811161b.png)](images/e9466629db660dcb.png)
 
 Commodities seem to exhibit more trending behavior than equities, but the overall feels compact with a range of TRs from .9 to 1
 
 VCRs by ticker:
 
-[![](images/5509684f98dd34af.png)](https://substackcdn.com/image/fetch/$s_!Gp2r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffae4760f-1d75-4578-a63a-7b250b25f734_1904x944.png)
+[![](images/5509684f98dd34af.png)](images/74addd8802a599cc.png)
 
 It seems like SLV and FXY have had about 10 to 20% higher VCRs than the typical name suggesting they are more prone to a single jumpy move in their return stream. Because we are looking at the median VCR I don’t think the recent SLV chaos is skewing the data. If I exclude SLV data from June 2025 until now, the median VCR only drops from 29.5% to 29.4%.
 
-[![](images/cbb8f9000b551936.png)](https://substackcdn.com/image/fetch/$s_!4fFX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ac54fec-a15c-4ad5-83c9-b08f4ac26cc6_1910x1424.png)
+[![](images/cbb8f9000b551936.png)](images/a553116f8e164609.png)
 
 #### Classification
 
 Split TR and VCR at their medians to get a blunt classification framework:
 
-[![](images/0ea3e5b8c79b53c7.png)](https://substackcdn.com/image/fetch/$s_!vr9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb565fb87-96be-4008-b974-80e38f730b9f_1664x944.png)
+[![](images/0ea3e5b8c79b53c7.png)](images/033ab651aba0f0be.png)
 
 Summary:
 
@@ -181,7 +181,7 @@ I’m specifically interested if daily sampled vol exhibits any tendencies. I so
 
 The pattern is monotonic and the direction of change is what I’d expect.
 
-[![](images/660aa9fd38115cfe.png)](https://substackcdn.com/image/fetch/$s_!iAnm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd900561c-86df-4b20-bd4e-727cb691159a_832x1324.png)
+[![](images/660aa9fd38115cfe.png)](images/26de5d9d9aeb208f.png)
 
 In Q1 (lowest TR, most choppy) forward daily RV declines. To be fair, I had no expectation about whether it would increase or decline, merely that as we increase the TR, the subsequent RV would increase.
 
@@ -195,7 +195,7 @@ The daily estimator was understating the expectation of the next period’s vol 
 
 This is the histogram of the percent vol increase in the subsequent period for the 5th quintile of trend ratio:
 
-[![](images/3fb144c419251d74.png)](https://substackcdn.com/image/fetch/$s_!s3k3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feb56e123-28ba-403b-9271-f1d9f75e6101_319x324.png)
+[![](images/3fb144c419251d74.png)](images/b98045c7cfa20406.png)
 
 Be careful, the standard deviation of that vol change is huge. This is all the quintiles:
 
@@ -209,7 +209,7 @@ High VCR predicts vol *decline*, holding TR constant. This is partly mechanical.
 
 To examine how VCR may interact with TR, we construct a heatmap. Each cell shows the median percent change in daily RV from the current 20-day window to the next, broken out by TR (columns) and VCR (rows).
 
-[![](images/20c043968d57048e.png)](https://substackcdn.com/image/fetch/$s_!TnoN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec1f0f99-faf5-4b09-b85b-98629b734b3b_1644x1064.png)
+[![](images/20c043968d57048e.png)](images/fd4e2472a684afe2.png)
 
 **Reading left to right (TR axis):** Higher TR predicts vol increase, and this holds within nearly every VCR row. Look at the 15-20 VCR row: it goes from roughly flat at low TR to +11% at high TR. The pattern repeats row by row.
 

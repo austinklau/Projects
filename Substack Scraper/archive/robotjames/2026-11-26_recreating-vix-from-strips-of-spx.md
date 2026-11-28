@@ -23,7 +23,7 @@ despite being a high-profile market, vix derivatives still trade quite inefficie
 
 allow me to re-use this picture to illustrate why.
 
-[![](images/2c1f72ca116f5f91.png)](https://substackcdn.com/image/fetch/$s_!L0rN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1e8e0ea-4533-4bba-8b33-12c0d55827e6_1135x841.png)
+[![](images/2c1f72ca116f5f91.png)](images/7b243fa339cc17fd.png)
 
 ...
 
@@ -31,7 +31,7 @@ in the previous article, i showed you that, if you want to trade vix, **you need
 
 in fact, we showed that just having a calendar was enough to find edge in vx futures.
 
-[![Image](images/b617cc3363de877b.png "Image")](https://substackcdn.com/image/fetch/$s_!6Wug!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe18518f8-81a5-4ac2-af11-5c687331e023_542x393.png)
+[![Image](images/b617cc3363de877b.png "Image")](images/f49fc9390f0bb0aa.png)
 
 . . .
 
@@ -168,7 +168,7 @@ so there are two different time measurements in the vix calculation, for differe
 
 which is kinda annoying. but it is what cboe says it is.
 
-[![](images/c9f683c0713ed1d2.png)](https://substackcdn.com/image/fetch/$s_!wd8Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b319f96-f588-4132-b8c2-2f9036f87875_791x256.png)
+[![](images/c9f683c0713ed1d2.png)](images/3c638302987c28f8.png)
 
 . . .
 
@@ -194,7 +194,7 @@ this is called a **cubic spline**. it’s just a smooth curve between two points
 
 it ends up looking like this.
 
-[![](images/24011c2baf719660.png)](https://substackcdn.com/image/fetch/$s_!Jm_m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe337d751-94ac-40fb-b818-19ee208ab456_813x348.png)
+[![](images/24011c2baf719660.png)](images/0791633873418ca6.png)
 
 cboe clamps the spline to a permitted corridor to stop the spline being kinky.
 
@@ -279,7 +279,7 @@ dividends push the forward price **down** cos the stock owner collects them befo
 
 . . .
 
-[![](images/56fc9e58a0eac36e.png)](https://substackcdn.com/image/fetch/$s_!lSil!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F34162633-2a2d-48b4-b1a3-692150e590b1_806x491.png)
+[![](images/56fc9e58a0eac36e.png)](images/0dcba78d70a76bbf.png)
 
 . . .
 
@@ -291,7 +291,7 @@ we take a call and a put with the same strike on the expiration we care about.
 
 if we buy the call and sell the put, at expiry, their payoff is a straight line.
 
-[![](images/b38101485fa93d68.png)](https://substackcdn.com/image/fetch/$s_!QTdC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f7bbe38-0c4d-4668-a0ff-b223cf139e72_823x442.png)
+[![](images/b38101485fa93d68.png)](images/e312870c8731809c.png)
 
 this has the same payoff as a forward struck at k.
 
@@ -322,7 +322,7 @@ cos at the true forward, the call and put are worth the same.
 
 in reality they will never match perfectly, so we take the closest available pair. K\* is a practical forward-atm proxy.
 
-[![](images/5cabea5cd92e67ab.png)](https://substackcdn.com/image/fetch/$s_!NGDR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Febeb05d0-26f5-4f08-bdb9-a2650ebc1781_809x451.png)
+[![](images/5cabea5cd92e67ab.png)](images/c82b1950c7231b6e.png)
 
 ![](images/e55368b1836eca1f.png)
 
@@ -438,7 +438,7 @@ yeah.
 
 the 1/K2 weighted portfolio has flat sensitivity to changes in implied variance at a wide range of index prices. which is exactly what we want.
 
-[![](images/15aee866122c7903.png)](https://substackcdn.com/image/fetch/$s_!Uhbx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a368b02-0e7a-4f34-a0a3-9a21368d8316_804x470.png)
+[![](images/15aee866122c7903.png)](images/7cf113d03cd640d6.png)
 
 *(it fecks out on the tails cos our example has no strikes beyond 70 and 130)*
 
@@ -479,7 +479,7 @@ W₃₀ = 0.2736389685 × 0.0022388657 + 0.7263610315 × 0.0029806221 = 0.002777
 30-day annualised variance = W₃₀ × 525,600 / 43,200 = 0.0337947257
 ```
 
-[![](images/cf25655e93256bcc.png)](https://substackcdn.com/image/fetch/$s_!RO7Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa16d0435-d501-48a4-b94e-34d9917a743d_801x525.png)
+[![](images/cf25655e93256bcc.png)](images/5c1f42dde1033e13.png)
 
 . . .
 

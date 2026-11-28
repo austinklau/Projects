@@ -146,7 +146,7 @@ It’s just “how often you win” minus “how often you lose.” It’s just 
 
 The graphic shows how you can think of the odds (the denominator) as shrinking or inflating q, as you collapse your thinking to a comparison of p vs q.
 
-[![](images/b0887eef644090ee.png)](https://substackcdn.com/image/fetch/$s_!Mbw5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb50212df-04cc-4914-9000-9fa29e06cffb_738x940.png)
+[![](images/b0887eef644090ee.png)](images/355cc472c341303f.png)
 
 #### **A word on b**
 
@@ -164,7 +164,7 @@ Set f\* = 0 and you get p = 1/(1+b).
 
 Read the table as a menu of the hit rates you’re allowed to have. At b = 24 you can be wrong 24 times out of 25 and still be flat. At b = 0.25 you can be right four out of five and still be flat
 
-[![](images/f4ac2ef86b194178.png)](https://substackcdn.com/image/fetch/$s_!XnEn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff23527de-8716-490f-a2a4-cc9e08afcc32_921x538.png)
+[![](images/f4ac2ef86b194178.png)](images/f5fc748b5ff10e01.png)
 
 #### Applying to real life: when is Kelly the right tool?
 

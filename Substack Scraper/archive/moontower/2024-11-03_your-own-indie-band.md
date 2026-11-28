@@ -93,15 +93,15 @@ Why?
 
 *These pics show the negative VRP and negligible event premium assuming 35% fair base vol (which comes from eyeballing the USO vol term structure).*
 
-[![](images/05ce3fcc4d45fd84.jpeg)](https://substackcdn.com/image/fetch/$s_!qNQu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7abec9c-cc99-4135-88e9-e62094ae3a42_2475x748.jpeg)
+[![](images/05ce3fcc4d45fd84.jpeg)](images/e1e912f3d3a4502d.jpeg)
 
 moontower.ai
 
-[![](images/5c6a8259e3b4d8a3.jpeg)](https://substackcdn.com/image/fetch/$s_!B7ym!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F208c8eef-b12a-4ff0-ac54-0f82b25a5c87_1288x681.jpeg)
+[![](images/5c6a8259e3b4d8a3.jpeg)](images/8cc6772a11a88202.jpeg)
 
 *While that explains the how and why of covering the position, let’s understand the p/l attribution of the position while I held it. We do this with the same type of charts I've been showing post-mortems with.*
 
-[![](images/0b9e23fde86213fc.jpeg)](https://substackcdn.com/image/fetch/$s_!xhCg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7846dcc6-1e1b-4aff-9bea-21def5360d46_680x507.jpeg)
+[![](images/0b9e23fde86213fc.jpeg)](images/8e10717ce1957d3d.jpeg)
 
 *I'll narrate where your eyes should go so it’s easier to learn.*
 
@@ -109,7 +109,7 @@ moontower.ai
 
 *See the yellow boxes on the red line:*
 
-[![](images/1b2bdfab6af2514e.jpeg)](https://substackcdn.com/image/fetch/$s_!6H3X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc86c51c6-434d-465b-b047-7a298ea1d066_680x507.jpeg)
+[![](images/1b2bdfab6af2514e.jpeg)](images/d2945a1b2f28aa5a.jpeg)
 
 *Every day we can see the contribution to the hedged p/l from 2 components:*
 
@@ -118,7 +118,7 @@ moontower.ai
 
 *The yellow boxes are examples of the daily decomposition.*
 
-[![](images/40169a43b670211f.jpeg)](https://substackcdn.com/image/fetch/$s_!k1MH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0681f22-21c8-4c17-893d-d3b39ad81df8_680x507.jpeg)
+[![](images/40169a43b670211f.jpeg)](images/3c86cd3c49329a25.jpeg)
 
 *Look what happened on Friday 10/25’s big down move...the hedged p/l was still positive. Yes, you got hammered on the realized p/l but vol got slammed! The put skew was in fact unjustified. The down move was what I call **stabilizing** to the market*
 
@@ -160,7 +160,7 @@ There are a lot of people who sound like they get vol trading. In fact I can’t
 
 We were a a “generic Brooklyn indie band album cover” for Halloween.
 
-[![](images/758ac22ba269415f.jpeg)](https://substackcdn.com/image/fetch/$s_!5LJ7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6cc20d0-8d6a-4ff0-9e81-cd272e1b2d87_1290x1854.jpeg)
+[![](images/758ac22ba269415f.jpeg)](images/8e15b8bbb7553863.jpeg)
 
 Stay Groovy
 

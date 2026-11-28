@@ -16,7 +16,7 @@ Friends,
 
 Today is a stream of consciousness that’s been stewing the last couple of weeks in light of both this chart…
 
-[![TradingView chart](images/b8308da0642785c2.png "TradingView chart")](https://substackcdn.com/image/fetch/$s_!AGn3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365ff050-2a62-4ce7-9998-2f33c32ef5b1_822x604.png)
+[![TradingView chart](images/b8308da0642785c2.png "TradingView chart")](images/3637421030b7655b.png)
 
 Created with [TradingView](https://tradingview.com)
 
@@ -164,7 +164,7 @@ Correlations are gonna start picking up, which means, all else equal, volatility
 
 Both implied and realized correlations have been in the toilet for years outside of Liberation Day 2025 and March 2026 Iran bombing episodes.
 
-[![](images/bee3eae7d3347634.png)](https://substackcdn.com/image/fetch/$s_!E2ZD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F668937bf-7f19-4bc3-8586-a2af0253f5df_909x643.png)
+[![](images/bee3eae7d3347634.png)](images/bb122e743356384b.png)
 
 Thinking correlations are going to pick up is definitely an underdog call. And of course it is, my “if” conjunction had 3 bullets. Still, none of them relies on a true macro shock like the source of the 2 spikes in the past 2 years, so you get those ever-present possibilities on top of the more routine repricing scenarios.
 
@@ -172,13 +172,13 @@ Given the low levels of implied correlation, I’m not sure how many structural 
 
 The market has woken up to this. Here's the 1-year 25Δ risk reversal for the Mag 10 this year:
 
-[![](images/2f7b1599ac19cf98.png)](https://substackcdn.com/image/fetch/$s_!fbBa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F28d7120d-cbe4-420f-a59a-a453c7662305_1690x1820.png)
+[![](images/2f7b1599ac19cf98.png)](images/78f1b155ac166700.png)
 
 The March–April peak is the Iran war breaking out. Everything got bid at once, which is what a macro scare looks like.
 
 **Since October, every name is rising again, and TSLA, AMD, PLTR and META flipped from calls over puts to puts over calls. NVDA is above its war peak.**
 
-[![](images/8dd8e403d4b4e9c2.png)](https://substackcdn.com/image/fetch/$s_!78QR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52c10da3-0680-4029-8ead-249370bde520_2160x2166.png)
+[![](images/8dd8e403d4b4e9c2.png)](images/3b771c52b73df205.png)
 
 If your desk is short correlation, and it does finally reprice higher as the “singularity vs everything else tug-of-war” ceases to dampen vol at the index level, then the short-term p/l hickey will probably be offset by the expansion of opportunity in a world where relative value trading returns.
 

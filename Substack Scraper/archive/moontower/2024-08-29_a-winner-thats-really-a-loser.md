@@ -61,13 +61,13 @@ I pulled up moontower.ai and several views told me the vol seemed high.
 
 Cross-sectionally:
 
-[![](images/cddb013c8484e408.png)](https://substackcdn.com/image/fetch/$s_!fgo5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f04cdae-1d0a-450e-926d-2b7859078ee9_2174x761.png)
+[![](images/cddb013c8484e408.png)](images/31f5ad5c7f94f7d8.png)
 
 The 30-day IV was elevated and with 1m-6m term slope “in line” other names with high implied vols I simply zero’d in on the 3m or October expiry.
 
 Now I wanted to look cross-sectionally at how the options were “carrying”. I was looking for high VRP.
 
-[![](images/ff17f818b94b3ba4.png)](https://substackcdn.com/image/fetch/$s_!Kmul!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed59ef0a-ec13-42e8-b728-4c7447d8a2dd_2420x766.png)
+[![](images/ff17f818b94b3ba4.png)](images/f5f4a71500f8d6db.png)
 
 Cross-sectionally or relative to other names, the VRP didn’t stand out as excessive. It’s smack dab in the center of the chart. But there are 2 pieces of context swirling in my head:
 
@@ -78,7 +78,7 @@ On a relative basis I’m satisfied that IWM vol looks rich.
 
 Let’s now examine IWM compared to its own history:
 
-[![](images/67902bf2cffe922f.png)](https://substackcdn.com/image/fetch/$s_!SMvY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F017bb5ab-fbc1-4844-bff8-458c010df3ff_1205x450.png)
+[![](images/67902bf2cffe922f.png)](images/637868d2634eb906.png)
 
 Getting confirmation.
 
@@ -86,13 +86,13 @@ That VRP is on the high end not just absolutely but also relative to the RV perc
 
 Let’s look at the time series:
 
-[![](images/20f98d1d01be1a7e.png)](https://substackcdn.com/image/fetch/$s_!XsfQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c3bf91e-89c9-441d-a8e4-05048bdd1d77_1220x447.png)
+[![](images/20f98d1d01be1a7e.png)](images/0912993496a6c340.png)
 
 The 90d vol was a tad high relative (the October options were about 21% vol even a bit higher than what you see in this snapshot) to the realized vol sustained over rolling 3-month periods over the past year. This is not strongly confirming but it definitely doesn’t detract from the case we’ve built thus far.
 
 One last check…what about if we zoom out to a 3-year lookback:
 
-[![](images/35076d844ae01f3a.png)](https://substackcdn.com/image/fetch/$s_!krmh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0fe844d5-e4d2-4bd3-8fc1-b635f0578caf_1217x455.png)
+[![](images/35076d844ae01f3a.png)](images/7bfc58770dc8907c.png)
 
 Selling vol at 21% is not attractive from this view with the IV being below the median rolling 3-month realized vol since 2021.
 
@@ -140,7 +140,7 @@ This table is straightforward.
 * option greeks and vols come from moontower.ai
 * p/l data assumes you hedge daily based on the marks and greeks
 
-[![](images/6ff827b617c5a9da.png)](https://substackcdn.com/image/fetch/$s_!ivCx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F190155d0-64ac-496b-a621-7b13b20bb325_1229x592.png)
+[![](images/6ff827b617c5a9da.png)](images/1f69d7391dc5605b.png)
 
 **General observations before we discuss p/l**
 
@@ -154,7 +154,7 @@ On a daily delta-hedged basis, this trade lost $1.60 per contract. Considering t
 
 Charted:
 
-[![](images/b78f0896c6f71bef.png)](https://substackcdn.com/image/fetch/$s_!wIA3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe52ff6cc-0e2c-4d52-865d-41cb0b9a4757_1073x553.png)
+[![](images/b78f0896c6f71bef.png)](images/1e628c5d0436fd08.png)
 
 From the simplest perspective — I sold vol at 21% and it realized close to 29%. There’s no redeeming aspect to this. Was I unlucky? Sure, being short almost any option going into the August 5th volquake hurts.
 
@@ -174,7 +174,7 @@ To measure more fairly in this 8/7/24 scenario, let's assume instead of selling 
 
 3) The cumulative delta-neutral p/l chart bottoms out in sync with the largest move (3 consecutive down days with a magnitude greater than 3% each). If you would have sold the 220 call on 8/5 when it was a 30d and hedged daily **you would have made money for the next 2 weeks even though the stock rallied back nearly 10% back to the strike!**
 
-[![](images/9bdce309c2e84198.png)](https://substackcdn.com/image/fetch/$s_!bf25!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff645e4a3-9885-44a1-976a-5a5a79728b63_920x475.png)
+[![](images/9bdce309c2e84198.png)](images/f3b9d9fe7ce83167.png)
 
 This is because the down leg saw the 220 call IV go from 21% to 29.6%, while the upleg saw the IV roundtrip back from 29.6% to 21% again.
 
@@ -200,7 +200,7 @@ In moontower.ai we now have a toggle that lets you see the time series of IV vs 
 
 This uses 50d IV. You can still see how the RV ramped up above the IV (this is using 90d RV to compare to 90d IV so its not as dramatic as the analysis above which showed the impact of the shorter window 29% RV on a 3-month 21% vol option. Plus the option I sold was not “constant maturity” but a regular option that becomes a shorter maturity with time).
 
-[![](images/a6b7885e9b9b1191.png)](https://substackcdn.com/image/fetch/$s_!sypZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb50b22b0-e61d-434e-b3c9-6e7a9ed55117_1216x481.png)
+[![](images/a6b7885e9b9b1191.png)](images/50849a568b69f219.png)
 
 We have the ability in our backend to simulate a delta-hedged option through time using actual market prices. It’s on the roadmap to create a front-end GUI for everyone.
 

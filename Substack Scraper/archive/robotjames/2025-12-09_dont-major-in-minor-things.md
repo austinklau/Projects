@@ -25,11 +25,11 @@ i see it on twitter all the time.
 
 well-meaning beginner traders are spending time worrying about stupid shit that will never work in a million years.
 
-[![](images/4fbfbf83634299a9.png)](https://substackcdn.com/image/fetch/$s_!n-KF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F054ccaae-6d9b-43f0-a72f-dfda13fadd6d_546x569.png)
+[![](images/4fbfbf83634299a9.png)](images/9b46e39c8c4b32fd.png)
 
 or they’re spending time on niche inference or portfolio construction techniques that are only, at best, relevant at scale.
 
-[![](images/aa3536077e58bcda.png)](https://substackcdn.com/image/fetch/$s_!nGG-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33842912-3179-4bf1-9e4c-52352706cecd_547x436.png)
+[![](images/aa3536077e58bcda.png)](images/1fd03f8b8093112a.png)
 
 you don’t wanna worry about anything other than:
 

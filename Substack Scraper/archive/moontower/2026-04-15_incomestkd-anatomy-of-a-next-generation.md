@@ -57,7 +57,7 @@ The data reflects this. Single-stock option volume has roughly doubled since 201
 
 Figure 2. Total annual options contract volume, 1973–2025. Volume has more than tripled since 2015, with every year since 2020 setting a new record. On track for 15.2 billion contracts in 2025. Source: Cboe, OCC
 
-[![](images/47f4e73e96eafd2b.jpeg)](https://substackcdn.com/image/fetch/$s_!R4PP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e10448c-3a00-495c-95c8-8c4f8520335a_580x246.jpeg)
+[![](images/47f4e73e96eafd2b.jpeg)](images/e0053b62235ac855.jpeg)
 
 Figure 3. Average daily options volume by product type, 2016–2025. Note the explosive growth in FLEX options (dark bar, left axis): 10-year annual growth of 32.5%, from 84K daily contracts in 2016 to 1.4M in 2025. Source: Cboe
 
@@ -133,11 +133,11 @@ The core income engine. The fund sells short-dated options across the vol surfac
 
 The charts below via moontower.ai illustrate this variation using one year of data for GLD and IBIT.[16]
 
-[![](images/2460f913db7b6845.jpeg)](https://substackcdn.com/image/fetch/$s_!O7j1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F326c5e45-cb11-468d-9b41-606af3bac0fb_580x375.jpeg)
+[![](images/2460f913db7b6845.jpeg)](images/574de27b447f018f.jpeg)
 
 Figure 4. IBIT: Realized volatility percentile (x-axis) plotted against the volatility risk premium (y-axis). The fattest premiums cluster in the lower-left, not the upper-right.
 
-[![](images/c715a5647d6e8268.jpeg)](https://substackcdn.com/image/fetch/$s_!4TCm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b663298-42cb-4ad5-a8f6-8d228c095d45_580x374.jpeg)
+[![](images/c715a5647d6e8268.jpeg)](images/18a53647a2430438.jpeg)
 
 Figure 5. GLD: Same construction. Gold’s vol surface is more compressed, offering thinner but more consistent premium.
 
@@ -199,7 +199,7 @@ Having spent over 20 years as a proprietary vol trader, the opportunity to trade
 
 David Swensen’s framework for considering the surface area of skill applies here.[22] Active management tends to add value when there is sufficient dispersion in outcomes for skill to manifest.
 
-[![](images/e4e9ab5b85a67104.jpeg)](https://substackcdn.com/image/fetch/$s_!rVBk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ce00fdc-aed9-4aec-bc7c-56489d13a4d1_580x362.jpeg)
+[![](images/e4e9ab5b85a67104.jpeg)](images/9ad6aeaa264c4464.jpeg)
 
 Figure 8. Manager return dispersion by asset class (source: Cambridge Associates). Wider bars indicate more surface area for skill.
 

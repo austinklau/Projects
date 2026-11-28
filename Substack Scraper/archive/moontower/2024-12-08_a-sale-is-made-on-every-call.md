@@ -27,11 +27,11 @@ Friends,
 
 The recent Economist lead article:
 
-[![](images/e796366be89373e4.png)](https://substackcdn.com/image/fetch/$s_!8woH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F44dbe1cb-1802-43ac-9abe-67db95b97bc8_864x1872.png)
+[![](images/e796366be89373e4.png)](images/0a51c6030ffe0f10.png)
 
 Meanwhile in reality:
 
-[![](images/9eb4e7a72fa927c7.png)](https://substackcdn.com/image/fetch/$s_!c_0s!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff1c785d2-01ac-4867-aec6-56a916fe93e0_862x898.png)
+[![](images/9eb4e7a72fa927c7.png)](images/8fbfa61af13d23b9.png)
 
 I know it’s quaint in 2024 AD to let reality get in the way of a good story but this is what we know:
 
@@ -73,7 +73,7 @@ On a related note, I owe you a thank you. Crossed 15k this week. The letter resu
 
 Most importantly thank you for the privilege of not letting me talk to myself any longer than I already do.
 
-[![](images/669ac50ad7841d19.png)](https://substackcdn.com/image/fetch/$s_!rmtQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ac27c5f-4403-465b-803a-dd96778c280e_1476x1080.png)
+[![](images/669ac50ad7841d19.png)](images/d4b81ef7f60f30f2.png)
 
 ---
 
@@ -87,7 +87,7 @@ Kris Longmore at Robot Wealth whose incredibly enlightening and generous story I
 
 If anyone asks me about BTC I’ll discuss my frustration with this dynamic in the option market (that’s a tell by the way):
 
-[![](images/9481e48a49b4aaf1.png)](https://substackcdn.com/image/fetch/$s_!qrxO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04dd2e34-69b0-453e-92ed-f863762f5353_721x705.png)
+[![](images/9481e48a49b4aaf1.png)](images/d59b0ec26d1c904b.png)
 
 In English, the tweet shows how IBIT is trading richer via the options than the cash price of IBIT shares. That means if you buy the IBIT synthetic future via the options you'll underperform just buying IBIT. Likewise if you short the synthetic you will outperform an IBIT short.
 

@@ -19,7 +19,7 @@ Friends,
 
 Rich Roll interviewed Alex Honnold last year while he was promoting the Nat Geo film *The Devil’s Climb*. The film chronicles Alex and his good friend and inspiration Tommy Caldwell’s 2,600 bike ride from CO to Alaska to summit the Devil’s Thumb.
 
-[![](images/c2b55bf2f7efce80.jpeg)](https://substackcdn.com/image/fetch/$s_!tLwn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F96365cb9-9d4e-46e2-9e1f-34eb669ba1ae_640x390.jpeg)
+[![](images/c2b55bf2f7efce80.jpeg)](images/594e367b1ee3cd4c.jpeg)
 
 [credit](https://smileysproject.blogspot.com/2011/07/devils-thumb-via-east-ridge.html)
 

@@ -24,7 +24,7 @@ Some tweets I sent regarding my activity today:
 
 *this is my prep list going into the day but it evolves depending on how surfaces move. i try to match my risk on/risk off trades simultaneously with a small bias on balance to sell vol on spikes and buy on spot rallies*
 
-[![Image](images/25db4a9bbdc08f2f.png "Image")](https://substackcdn.com/image/fetch/$s_!zlJV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8dff0c9-3a11-4281-a119-ebcc1cc27fce_680x414.png)
+[![Image](images/25db4a9bbdc08f2f.png "Image")](images/1cfcb0bf7e5f2675.png)
 
 scratch pad i made in excel
 

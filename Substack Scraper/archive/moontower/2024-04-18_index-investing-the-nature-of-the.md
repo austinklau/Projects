@@ -98,7 +98,7 @@ Look how (St Dev of the MAD/MAD) declines as you lengthen the sampling period. I
 
 This is the same idea behind a popular option trader tool: the vol cone (explained in *[Understanding Vega Risk](https://moontower.ai/blog/understanding-vega-risk))*
 
-[![](images/44d2f146a8c99ffe.jpeg)](https://substackcdn.com/image/fetch/$s_!8wcf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa37e1a37-1e9d-4407-80e8-0f418677d0c0_1200x800.jpeg)
+[![](images/44d2f146a8c99ffe.jpeg)](images/a4a9a49e85390982.jpeg)
 
 QQQ realized vol cone via moontower.ai
 
@@ -152,7 +152,7 @@ But then we remember — if we filter for moves greater than 1 st dev we are als
 
 Here’s the full table with me highlighting points of interest. Observations follow.
 
-[![](images/3a97bd6eabafd65f.png)](https://substackcdn.com/image/fetch/$s_!DVbn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faed571e7-9e47-41bc-a41a-a74aa82a4e7e_770x916.png)
+[![](images/3a97bd6eabafd65f.png)](images/2a3ba2422bd5a9b2.png)
 
 **Observations:**
 
@@ -164,7 +164,7 @@ Here’s the full table with me highlighting points of interest. Observations fo
 
 Let’s pause for pictures.
 
-[![](images/547948095415882a.png)](https://substackcdn.com/image/fetch/$s_!RB50!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5661b2bf-6315-4d52-a42b-002fbbe73f04_822x594.png)
+[![](images/547948095415882a.png)](images/9f0dd345f06d6e57.png)
 
 * The peak of the distribution is centered around the mean monthly return of .77% reflecting the upward drift
 * The shoulder region between 1 and 2 st devs (sd = 5.64%) has less density than the normal curve predicts.
@@ -172,7 +172,7 @@ Let’s pause for pictures.
 
 Here’s the same picture zoomed in so the range cuts off tails beyond 20%:
 
-[![](images/435143a1a56e3727.png)](https://substackcdn.com/image/fetch/$s_!QQgL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa5c59a73-825c-47aa-bff4-fb6c34d41bb3_721x592.png)
+[![](images/435143a1a56e3727.png)](images/b8193b429b9a885d.png)
 
 The zoomed in pic makes the left skew, upward bias, and taller peaks around the mean more visible.
 

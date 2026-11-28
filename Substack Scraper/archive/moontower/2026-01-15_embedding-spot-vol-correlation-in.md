@@ -54,7 +54,7 @@ Ok, time for less words and more F9.
 
 I grabbed a SPY IV curve from earlier this week. 31 DTE.
 
-[![](images/06a9ea1b1791dd8b.png)](https://substackcdn.com/image/fetch/$s_!EyQv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58b422b3-e9d5-4b66-ad3b-b7a044c73379_711x559.png)
+[![](images/06a9ea1b1791dd8b.png)](images/64612fb16ac11c83.png)
 
 The spot price was $695.27 at the snapshot time but we are just going to keep things simple by ignoring any cost of carry and saying that spot is $695. I just wanted a sensible IV curve for demonstration purposes.
 
@@ -62,7 +62,7 @@ The ATM IV on the $695 strike is 12.40%
 
 Fetching the strike vols and using a vanilla Black-Scholes calculator with 0% cost of carry and 31 DTE, we get this self-explanatory table:
 
-[![](images/c36af5667ffcb133.png)](https://substackcdn.com/image/fetch/$s_!p_qh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc61b330c-47b0-459a-a769-992331dbfcfd_383x538.png)
+[![](images/c36af5667ffcb133.png)](images/f4a3e85f095c8e84.png)
 
 #### The Naive POV
 
@@ -102,7 +102,7 @@ Oil options were booming along with open interest in “paper barrels” as Gold
 
 Option selling. Especially calls.
 
-[![](images/8c09e8fd2922c101.png)](https://substackcdn.com/image/fetch/$s_!9PnT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F785ecb21-f5f0-485d-ae8f-b1943c590007_456x279.png)
+[![](images/8c09e8fd2922c101.png)](images/0bb4824093ffc8d4.png)
 
 Absent any political turmoil, resting call offers piled on the order books, vol coming in on every uptick as the futures climbed higher throughout the decade.
 
@@ -158,11 +158,11 @@ A -1.0 vol slope corresponds to a “constant breakeven” regime. If the stock 
 
 This is a table of vol paths for different vol slope parameters:
 
-[![](images/79628994d5ac7fc0.png)](https://substackcdn.com/image/fetch/$s_!PdBb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ee29d76-bc97-4193-8865-950d24ad6573_711x498.png)
+[![](images/79628994d5ac7fc0.png)](images/d4536aacc9436752.png)
 
 Keep in mind that the vol path is only for ATM vol. You can think of the ATM region of a smile sliding up and down a ramp of slope -1.0, -3.0, and so forth.
 
-[![](images/98da6fdbe28d99ec.png)](https://substackcdn.com/image/fetch/$s_!nut_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20732b82-e155-4c85-bf21-7de63ea3e661_706x553.png)
+[![](images/98da6fdbe28d99ec.png)](images/89143b5118af32ba.png)
 
 💡Notice that all of these ATM vol paths suggest a lower vol ATM vol at say the $675 strike than the actual smile implies. That is really a separate discussion, since skew is not really a “predictor” of vol anymore than a back-month future is a predictor of spot price. It is just a value that clears the market so it has risk-premiums embedded. It’s just another example of “[real-world probabilities do not equal risk-neutral probabilities](https://resources.moontower.ai/real-world-vs-risk-neutral-worlds)”. Even if that’s not satisfying, you could think of the skew as needing to average any number of price paths approaching a strike. If we drop $40 overnight, ATM IV is going to be higher than what the current $40 OTM put vol. If it takes 2 weeks, maybe not.
 
@@ -170,7 +170,7 @@ SPY skew is quite steep compared to most assets. A vol path that is tangent to t
 
 Zooming in on the strikes that are $5 around the ATM $695 strike:
 
-[![](images/438f1a8aed2b8a75.png)](https://substackcdn.com/image/fetch/$s_!carP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d10a520-2d10-4eed-ac29-b274b9fdc0c0_701x550.png)
+[![](images/438f1a8aed2b8a75.png)](images/c4a6f8d6e649eb4b.png)
 
 #### How vol paths affect your delta
 
@@ -180,7 +180,7 @@ We are going to make a simplification, which is to assume that for a small spot 
 
 Let’s zoom in on the 695 call in the case when SPY goes up $1.
 
-[![](images/097707c02e228d94.png)](https://substackcdn.com/image/fetch/$s_!_Gcy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff30a5be8-fcef-4562-a163-ec4c91b2ac1e_587x311.png)
+[![](images/097707c02e228d94.png)](images/a519de9118b67842.png)
 
 In the naive model, the 695 call goes up by its delta or $.507
 
@@ -208,11 +208,11 @@ The vol slope parameter can be thought of as a vol beta. As in, what’s the bet
 
 Running the regression for the past year in moontower.ai shows a VXX/SPY beta of -3.25:
 
-[![](images/ddfedc85e30e029b.png)](https://substackcdn.com/image/fetch/$s_!XbOr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fc025a3-d9d0-4291-9597-08a3df571147_1039x1078.png)
+[![](images/ddfedc85e30e029b.png)](images/27a7666facd18522.png)
 
 The rolling one-month beta is more volatile and would correspond to vol slopes between -1.5 to -5
 
-[![](images/e67de03cd320efc5.png)](https://substackcdn.com/image/fetch/$s_!2E0J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6eb22bc-7650-4f99-ab7e-5ce82a133971_966x369.png)
+[![](images/e67de03cd320efc5.png)](images/21a9fc994c9abf35.png)
 
 **Related video:**
 

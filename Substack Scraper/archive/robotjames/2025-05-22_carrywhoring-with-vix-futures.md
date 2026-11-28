@@ -29,14 +29,14 @@ if the market thinks vix is going to go up, the futures will likely already be t
 * sellers won't sell low if it's likely to go up.
 * buyers will be happy to buy higher if it's likely to go up.
 
-[![](images/5e8281347625acbf.jpeg)](https://substackcdn.com/image/fetch/$s_!_ujW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc632d6e6-e854-493f-b296-1bf31f7f0d11_680x350.jpeg)
+[![](images/5e8281347625acbf.jpeg)](images/92c7c9bb51a89f18.jpeg)
 
 if the market thinks vix is going to go down, the futures will likely already be trading at a discount.
 
 * buyers won't buy high if it's likely to go down.
 * sellers will be happy to sell lower if it's likely to go down.
 
-[![](images/e39cc3751c5b9f5a.jpeg)](https://substackcdn.com/image/fetch/$s_!3HUp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F89355d2d-be65-4f2a-a9cd-216cd12fbcf5_680x350.jpeg)
+[![](images/e39cc3751c5b9f5a.jpeg)](images/c08ebfe43c7ec395.jpeg)
 
 to trade vix futures, it's not enough to be able to predict vix moves.
 
@@ -48,7 +48,7 @@ to trade vix futures, it's not enough to be able to predict vix moves.
 
 you might be right, but you have no trade.
 
-[![](images/bcf414a253eda636.jpeg)](https://substackcdn.com/image/fetch/$s_!zN2-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dc300f7-9047-46e3-b15c-9d238410f7f3_680x384.jpeg)
+[![](images/bcf414a253eda636.jpeg)](images/1c26f30fe484d66c.jpeg)
 
 **in trading, it's not enough to be right.**
 
@@ -68,7 +68,7 @@ so long vix would tend to be a high potential reward, low potential downside tra
 
 and short vix, the opposite.
 
-[![](images/80a92c4b322cbfc8.jpeg)](https://substackcdn.com/image/fetch/$s_!EoGY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77e071e0-7919-4e35-955e-2bca7cf3ec44_680x348.jpeg)
+[![](images/80a92c4b322cbfc8.jpeg)](images/d7f2f74ba29f0339.jpeg)
 
 vix is also negatively correlated to global risk.
 
@@ -90,7 +90,7 @@ because shorts demand a premium for taking on the less attractive risk profile.
 
 and buyers are happy to pay up for the more attractive risk profile.
 
-[![](images/eb2e7c229d8ac1bd.jpeg)](https://substackcdn.com/image/fetch/$s_!P96Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F68784730-1717-4fc3-b5e0-870beb419146_680x374.jpeg)
+[![](images/eb2e7c229d8ac1bd.jpeg)](images/2107dc1b72cd5744.jpeg)
 
 so, even without "being able to predict the vix better than the market" there is maybe a trade for us, if we are willing to take on risk that others want to avoid.
 
@@ -117,7 +117,7 @@ sometimes we appear to be well rewarded for taking short vix futures positions:
 * future trading at 23
 * 1 point expected risk premium
 
-[![](images/ec2c58b312df72c9.jpeg)](https://substackcdn.com/image/fetch/$s_!56Yc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0da3b029-ac8a-4a47-8055-cd27d71e99b8_680x386.jpeg)
+[![](images/ec2c58b312df72c9.jpeg)](images/eaf2e3db415790c1.jpeg)
 
 sometimes we don't appear to be rewarded:
 
@@ -126,7 +126,7 @@ sometimes we don't appear to be rewarded:
 * future trading at 22
 * zero expected risk premium.
 
-[![](images/362563d8d0fa3372.jpeg)](https://substackcdn.com/image/fetch/$s_!Eb6X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F204f560a-0984-433e-ba59-9afea07f12d5_680x366.jpeg)
+[![](images/362563d8d0fa3372.jpeg)](images/4b8e168a86dd2193.jpeg)
 
 sometimes it appears that a long vix futures is expected to be rewarded:
 
@@ -135,7 +135,7 @@ sometimes it appears that a long vix futures is expected to be rewarded:
 * future trading a 45
 * -1 point expected risk premium
 
-[![](images/57a9817848c18fc5.jpeg)](https://substackcdn.com/image/fetch/$s_!wBov!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F99c1bc2c-7d22-48e9-b37f-8789a54ca652_680x391.jpeg)
+[![](images/57a9817848c18fc5.jpeg)](images/829baa65384272dd.jpeg)
 
 **so - this suggests a systematic carry trade that looks something like this.**
 
@@ -186,7 +186,7 @@ honestly, the first one is probably good enough to get you started.
 
 g﻿ood luck and be careful out there.
 
-[![](images/071f3fa917bcac80.jpeg)](https://substackcdn.com/image/fetch/$s_!BVwu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00226df1-e52b-48ef-8bee-1847b03ae69a_680x383.jpeg)
+[![](images/071f3fa917bcac80.jpeg)](images/0a2bd8eb66df0f46.jpeg)
 
 .﻿..
 

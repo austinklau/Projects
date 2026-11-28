@@ -41,13 +41,13 @@ The AI story is in a parallel vacuum, indifferent to relics like discount rates 
 
 Concerned with inflation, I dust off some old posts, like *[What I Learned About TIPs](https://blog.moontower.ai/what-i-learned-about-tips/)* which I wrote when I bought when breakevens shrunk to about 2.2% (green box).
 
-[![](images/c9f613575ddcb45a.png)](https://substackcdn.com/image/fetch/$s_!UNXY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2895bc30-1a41-4420-b62b-025a1683adf6_1960x631.png)
+[![](images/c9f613575ddcb45a.png)](images/372b6bf04873f429.png)
 
 (When breakevens are skinny, TIPs are relatively cheap compared to nominal bonds, and when they are fat, they are relatively expensive. The way to think of that is if you buy TIPs at say 2% breakevens, then you are better off with the TIPs if CPI realizes more than 2% and vice versa.)
 
 Breakevens are currently matching 3-year highs so TIPs don’t look attractive on a relative basis, but that’s only one lens. The real driver of my decision to buy TIPs in Oct 2023 was the absolute real rate which was ~2.45% which still stands as the peak for most investors under age 40’s working life.
 
-[![](images/a4659271c2a780cb.png)](https://substackcdn.com/image/fetch/$s_!Oakz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd1feb229-7e39-444a-ad52-55b34da31c0d_1227x771.png)
+[![](images/a4659271c2a780cb.png)](images/1ae384d18927fa42.png)
 
 Remember that’s 245 bps of return above inflation for no risk and if you hold them in an IRA, no tax drag. Historically speaking, equity *real* returns have been in the range of 3-6%, but recent years have been quite a run of heads. Whether the coin is biased now is a question for someone smarter than I. But I digress.
 
@@ -57,7 +57,7 @@ So I dust off yet another post, this one from 2 years ago: *[Inflation Replicato
 
 This is the out-of-sample performance since I published the post (green line).
 
-[![](images/434a6560e706b12f.png)](https://substackcdn.com/image/fetch/$s_!5ils!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e0f8504-5f67-43b9-82a4-385f7a02612e_1472x695.png)
+[![](images/434a6560e706b12f.png)](images/109c0550ce1fe179.png)
 
 That portfolio is a set-and-forget inflation hedge if you don’t like TIPs.
 
@@ -91,7 +91,7 @@ We are pairing oil and bonds together because high oil prices are a major driver
 
 They are coupled antagonistically. Look at the correlation of TLT (longer-dated bond ETF) and USO, which holds prompt WTI futures.
 
-[![](images/b263dc6c73a191dc.png)](https://substackcdn.com/image/fetch/$s_!-PS2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f1e2319-aa3c-41b3-9537-085dc1a10959_918x346.png)
+[![](images/b263dc6c73a191dc.png)](images/40294dc56d20ef53.png)
 
 moontower.ai
 
@@ -188,7 +188,7 @@ To understand the risk, we must stress-test correlation. We fix S and vary ρ.
 
 [Risk should really be treated like a matrix since changes in the correlation will coincide with the vol of the legs moving, thus changing the vol ratio between them. For example, if the war relaxes and the correlation heads back towards 0, oil prices likely fall, bonds likely rally. That’s ambiguous for the p/l, but since oil’s vol is the one that’s more stretched from “normal” you are underweight the falling asset which is good. However, the increased correlation means total portfolio risk is more than you intended]
 
-[![](images/258b27e764e29233.png)](https://substackcdn.com/image/fetch/$s_!LTwa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf227187-2a36-43c7-86d1-4b4371ac4b70_838x358.png)
+[![](images/258b27e764e29233.png)](images/7552879c18d93c49.png)
 
 Your portfolio risk doubles if corr goes back to 0.
 
@@ -224,11 +224,11 @@ Be careful. 291 contracts on an $84 stock is $2.44mm of gross notional, even if 
 
 TLT’s 1-month risk reversal is at the 94th percentile of the trailing year. The put skew is rich, call skew is depressed.
 
-[![](images/fb95ffa4daab0ddf.png)](https://substackcdn.com/image/fetch/$s_!xdGL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a8040d5-75cd-4c9b-959f-b64c576442a4_1652x945.png)
+[![](images/fb95ffa4daab0ddf.png)](images/50d9e92b019241a0.png)
 
 montower.ai skew percentiles (puts on x-axis, calls on y-axis)
 
-[![](images/677890e4ea26581b.png)](https://substackcdn.com/image/fetch/$s_!hHTu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F87ba9d95-8073-46b2-b480-249bcf977f04_809x401.png)
+[![](images/677890e4ea26581b.png)](images/e8939f8ced160c6b.png)
 
 moontower.ai
 
@@ -252,7 +252,7 @@ A more subtle risk is how your exposure changes on the oil leg even without opti
 
 The 1-month rollup from M2 to M1 is twice as steep as the 1-month rollup from M6 to M5.
 
-[![](images/88ae3fd5074ddf59.png)](https://substackcdn.com/image/fetch/$s_!mrLx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed4c0463-c47b-4254-bd93-e906f8474059_831x501.png)
+[![](images/88ae3fd5074ddf59.png)](images/198d416bf84f882c.png)
 
 CL futures via TradingView
 

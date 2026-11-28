@@ -143,7 +143,7 @@ Excerpts from their latest letter, ***[DERIVATIVE INCOME…? DEFENSIVE EQUITY…
 
 ***The term “outcome-oriented investing” started to be used many years ago, to allow managers to explain away poor performance relative to simple, suitable benchmarks and strategy substitutes.** In Figure 1 we show how a simple strategy substitute of 50% S&P 500 TR + 50% Generic 1M T-Bill Return has recently outperformed notable JP Morgan strategies, tickers JHEQX, JP Morgan Hedged Equity and JEPI, JP Morgan Equity Premium Income ETF. Note the dashed blue and green lines underperforming the 50/50 strategy substitute*
 
-[![](images/9b3c83845c851704.png)](https://substackcdn.com/image/fetch/$s_!IqQH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81f65967-1a0c-464c-a6ee-e372f0bb1f90_940x1135.png)
+[![](images/9b3c83845c851704.png)](images/217ece2af4ae5ef2.png)
 
 ***The market through option pricing is punishing investors of these products and giving opportunity for more skilled traders to achieve true alpha for investment programs**. As a reminder, in decades past these types of strategies had the potential to outperform generic equity benchmarks. Today, however, not even a reduced benchmark hurdle of a 50/50 benchmark seems to be easily outperformed. The massive trade flow, supporting hundreds of billions in AUM growth without a doubt, is contributing to a large and still growing structural dislocation in options markets.*
 

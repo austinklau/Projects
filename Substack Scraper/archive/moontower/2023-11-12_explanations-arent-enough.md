@@ -107,7 +107,7 @@ The tricky bit about compounding is appreciating how small changes in the rate o
 
 If you start investing at age 30 with $100k, and compound growth at 8% per year instead of 7%, you will have 45% more wealth by age 70.
 
-[![notion image](images/7760bf1892fab439.png "notion image")](https://substackcdn.com/image/fetch/$s_!t7Wy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9fd0150f-6fc9-4537-96d3-6573c2c76ecd_2000x1552.png)
+[![notion image](images/7760bf1892fab439.png "notion image")](images/7ab1087b793d9b61.png)
 
 This is a cold splash of water when you consider how many forces conspire to knock at least 1-2% off your investment returns:
 
@@ -143,7 +143,7 @@ More generally:
 
 If you lose *X*%, you must earn X/(1−*X*)% to return your money.
 
-[![notion image](images/31677d4820822151.png "notion image")](https://substackcdn.com/image/fetch/$s_!0ILJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2f74bed-8309-4605-aab3-08d4148b6d15_2000x1134.png)
+[![notion image](images/31677d4820822151.png "notion image")](images/44eedb5a52c9ab6d.png)
 
 2 key things to note:
 
@@ -193,9 +193,9 @@ Extra $25 bucks and a week wait and voila custom low Blazer 77s. Would have put 
 
 [Customize your own](https://www.nike.com/t/custom-nike-blazer-low-77-by-you/1698106987863). It’s a pretty quick, fun process. You can customize many of the Nike styles. Could be the perfect gift idea with the holidays around the corner.
 
-[![](images/b8d1f7ae35468278.jpeg)](https://substackcdn.com/image/fetch/$s_!hWAf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72addbf5-28d8-4d6c-8c6f-b7311243e794_2000x1505.jpeg)
+[![](images/b8d1f7ae35468278.jpeg)](images/b3307db28582e3cf.jpeg)
 
-[![](images/a4bfe048872b7489.jpeg)](https://substackcdn.com/image/fetch/$s_!hOdX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6da035c-a57b-4cae-874c-59f6756776b5_2000x1505.jpeg)
+[![](images/a4bfe048872b7489.jpeg)](images/9806ffe006737254.jpeg)
 
 Stay groovy ☮️
 

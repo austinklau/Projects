@@ -34,7 +34,7 @@ in this article, i’m going to show you exactly how to do that.
 
 we’re going to start with a really simple dumb calendar effect in bonds *(green line),* then we’re going to dig into it, understand it, and then ultimately build a much better trading strategy *(blue line)* based on that understanding.
 
-[![](images/39aa50f61cb1d301.png)](https://substackcdn.com/image/fetch/$s_!4M9I!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb817a591-968b-4c90-9274-7b9a07efc6af_1017x458.png)
+[![](images/39aa50f61cb1d301.png)](images/f2ef95b24f399c5d.png)
 
 unlevered this strategy would have returned almost 4000% over the last 20 years, betting full-stack on each trade, and trading less than twice a month on average.
 
@@ -116,7 +116,7 @@ long-duration treasury bonds have historically:
 
 i’ve proxied the effect here with the tlt etf.
 
-[![](images/2b42611dc48d0c30.png)](https://substackcdn.com/image/fetch/$s_!hBaI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8116eb5e-1e74-4a30-96e5-03e0eba49a1f_1300x600.png)
+[![](images/2b42611dc48d0c30.png)](images/310d9edba65af81a.png)
 
 from this observation alone, we might propose a very simple trading strategy, which i’ve mentioned many times before:
 
@@ -126,7 +126,7 @@ from this observation alone, we might propose a very simple trading strategy, wh
 
 with no leverage, and assuming conservative round trip costs, that looks like this:
 
-[![](images/527ac8f5669d79e3.png)](https://substackcdn.com/image/fetch/$s_!xQJh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe1d2cbe9-7c3d-41db-80b1-172925dc9341_1404x589.png)
+[![](images/527ac8f5669d79e3.png)](images/d541ebbf3cd76c7c.png)
 
 you might think this is proof enough that this trade is good.
 
@@ -235,11 +235,11 @@ we actually don’t see either of those things:
 
 the strategy actually does worse on-average at year-end...
 
-[![](images/8258672e081e66d4.png)](https://substackcdn.com/image/fetch/$s_!PlbQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffdfebde5-58a2-42e8-ada7-d40948fb1a42_1193x588.png)
+[![](images/8258672e081e66d4.png)](images/710aac510d82c28c.png)
 
 and it does worse when SPY has sold off month-to-date...
 
-[![](images/844253184113403c.png)](https://substackcdn.com/image/fetch/$s_!Sox_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a7c1111-a655-4951-82c5-a493ca4901e2_1204x584.png)
+[![](images/844253184113403c.png)](images/44571f36dc622e35.png)
 
 this doesn’t necessarily mean that window dressing doesn’t have any impact.
 
@@ -350,13 +350,13 @@ we can sort each month into five buckets by the size of the month-end rebalancin
 
 then we look at the returns of tlt *(orange)* and spy *(blue)* and long spy / short tlt *(green)* for each of those rebalancing strength buckets.
 
-[![](images/e09f2f7186382ab3.png)](https://substackcdn.com/image/fetch/$s_!EFh_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3e8212c-9a59-4ed0-9708-3693cf626bfa_1101x519.png)
+[![](images/e09f2f7186382ab3.png)](images/c29da4b49206aafa.png)
 
 this is interesting.
 
 the green bars show clear evidence of an end of month rebalancing effect between stocks and bonds. *(we already knew that: see the post below)*
 
-[![](images/0869df3b03aff45e.png)](https://substackcdn.com/image/fetch/$s_!Ncse!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f66c78b-d46f-454b-a8cd-290f62c22b71_1101x519.png)
+[![](images/0869df3b03aff45e.png)](images/ecffd7918da7d09f.png)
 
 . . .
 
@@ -366,7 +366,7 @@ the green bars show clear evidence of an end of month rebalancing effect between
 
 but, if rebalancing were the whole effect, we’d expect to see the orange bars *(tlt returns)* show a clear positive relationship with rebalance pressure - but they do not.
 
-[![](images/143802fa30cb3838.png)](https://substackcdn.com/image/fetch/$s_!puKs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe223539f-7cb8-4ef4-b58a-bbe4f2ec40b1_1101x519.png)
+[![](images/143802fa30cb3838.png)](images/b463734ddb5f4ec2.png)
 
 month-end tlt returns are positive even when when we see strong month-end selling pressure from rebalancing.
 
@@ -376,11 +376,11 @@ so, clearly, rebalancing pressure is not the full story.
 
 we can also look at the first five days of the next month in the same day, where we expect the impact that the rebalance had to revert.
 
-[![](images/7a7eece473efa740.png)](https://substackcdn.com/image/fetch/$s_!--d4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3d874395-c8db-4714-8122-d140e0372579_1088x534.png)
+[![](images/7a7eece473efa740.png)](images/b46fddd972e3604a.png)
 
 see an almost monotonic positive relationship in the green spy-tlt bars (see big green arrow.)
 
-[![](images/0c31408758bdf028.png)](https://substackcdn.com/image/fetch/$s_!3ns7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F90ae02f6-ab0e-47ce-ac23-1b857a44a3ab_743x370.png)
+[![](images/0c31408758bdf028.png)](images/83c284891516139a.png)
 
 **so, there’s extremely clear evidence of a rebalancing effect reversion between spy and tlt.**
 
@@ -388,7 +388,7 @@ see an almost monotonic positive relationship in the green spy-tlt bars (see big
 
 **but we also see start of month tlt returns being negative in nearly all quintiles**, even when the the EOM bond selling pressure is high and we’d expect reversion at the start of the month *(see orange doodles.)*
 
-[![](images/1534ecfad5fd2cb0.png)](https://substackcdn.com/image/fetch/$s_!QYDt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa80286ca-9198-4103-8853-8409aa120091_726x370.png)
+[![](images/1534ecfad5fd2cb0.png)](images/f69171a73029c1c8.png)
 
 this is consistent with there being a constant bond bid at the end of the month, which reverts at the start of the month - **completely separate from rebalancing effects.**
 
@@ -424,7 +424,7 @@ so, for each window, we recalculate the 60/540 rebalance pressure using spy and 
 
 so conceptually:
 
-[![](images/ad4623eb46b4d087.png)](https://substackcdn.com/image/fetch/$s_!1HG6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d792fc6-6ec6-4b2b-b904-118f4db0ece8_877x497.png)
+[![](images/ad4623eb46b4d087.png)](images/da884206f8b1034e.png)
 
 then we compare the relationships by doing a simple linear regression.
 
@@ -499,7 +499,7 @@ to create a trading strategy, we need to come up with some cutoffs to estimate �
 
 to do that, i plotted a histogram of the 60/40 spy/ief rebalance pressure and shaded the quintiles.
 
-[![](images/9b7300fb2e8dfe01.png)](https://substackcdn.com/image/fetch/$s_!itzJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3acbbe65-fc4e-4793-8f43-68611cb36d43_1153x767.png)
+[![](images/9b7300fb2e8dfe01.png)](images/139be0ab98421c4c.png)
 
 and, because round numbers are good, i came up with the following:
 
@@ -529,7 +529,7 @@ so operationally:
 
 the trade *(blue)* looks like this if you bet full stack on each trade:
 
-[![](images/af0f4c2bc6caa584.png)](https://substackcdn.com/image/fetch/$s_!GWPz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc101d9ff-d69c-4c8e-b4b4-63436dc73c38_1072x575.png)
+[![](images/af0f4c2bc6caa584.png)](images/22fbf46adb531f61.png)
 
 this strategy isn’t in the market that much, so you could lever it up with futures or leveraged etfs for greater returns.
 
@@ -539,7 +539,7 @@ i made a colab notebook to make it easy to trade it: <https://colab.research.goo
 
 run this at any time and it’ll show you the positions you should be in over the next 12 days:
 
-[![](images/cbbe100cbdb2cc61.png)](https://substackcdn.com/image/fetch/$s_!m8G9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42c206c4-6087-4b50-9c7f-04700d625678_736x412.png)
+[![](images/cbbe100cbdb2cc61.png)](images/8c32d5daaa013ed7.png)
 
 *(right now it’s showing everything as flat cos it’s the middle of the month.)*
 

@@ -52,7 +52,7 @@ then we sort them into then buckets
 
 finally, we plot the mean total volatility-adjusted log returns *(from price change + funding)* for each bucket over the following week.
 
-[![](images/0b20ece5f15c49d5.png)](https://substackcdn.com/image/fetch/$s_!gdaj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8c03c92-e621-458c-9dc8-ca16e662b457_862x525.png)
+[![](images/0b20ece5f15c49d5.png)](images/65f3753c37700241.png)
 
 we see:
 
@@ -72,7 +72,7 @@ each week we simply wanna be:
 
 targeting each position to 2 vol (annualised)
 
-[![](images/7a1d32ec32955f9e.png)](https://substackcdn.com/image/fetch/$s_!_I8h!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70e841f0-a0e8-44df-bb47-8497218ee7e6_772x441.png)
+[![](images/7a1d32ec32955f9e.png)](images/8d7bd679d46fe974.png)
 
 . . .
 
@@ -185,7 +185,7 @@ once you have a way to rank the perps *(or just eyeball for which ones volume lo
 
 here’s the toy strategy i simulated:
 
-[![](images/151f5dc200b09df1.png)](https://substackcdn.com/image/fetch/$s_!v8F0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc773a9d2-3530-442a-aa10-1db2cd8aa30e_730x442.png)
+[![](images/151f5dc200b09df1.png)](images/930ead4b25bdda86.png)
 
 and here’s what that simulated strategy does:
 

@@ -14,6 +14,8 @@ wordcount: 659
 
 **Programming note:**
 
+**Programming note:**
+
 I’ll be taking some summer family time for the next 2 weeks. The paid posts will still be sent out, but no Wednesdays or Sundays.
 
 ---
@@ -52,7 +54,7 @@ So this officer decided to start the K9’s trail right next to the house. That 
 
 The dude did not escape by the creek. He had been hiding right under everyone’s nose about 50 feet from my sideyard for over an hour. The majestic dog took less than 5 minutes to track him down.
 
-[![](images/fc96b4beb8a4ed22.png)](https://substackcdn.com/image/fetch/$s_!uZB7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F92e69153-2bd6-4fbd-8435-11a89480813c_622x736.png)
+[![](images/fc96b4beb8a4ed22.png)](images/e14616651c834f4a.png)
 
 I don’t think I consciously thought “guardrail against groupthink” but we felt uneasy about the suggestion that the suspect was already gone (actually it was Yinh who questioned that theory most and expressed that to me before I went snooping around) so when this officer was piecing together the events, it felt natural to just stay quiet to see where this goes.
 

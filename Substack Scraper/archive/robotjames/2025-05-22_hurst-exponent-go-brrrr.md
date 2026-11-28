@@ -45,13 +45,13 @@ we look at Russell 1000 constituents since 1999.
 
 we estimate vol as the sd of close-to-close log returns \* sqrt(252) for each stock, each year.
 
-[![](images/cd6b149e7b1785cb.png)](https://substackcdn.com/image/fetch/$s_!ebXq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2e5e24c-7df3-40cf-9789-eca8f69c9264_538x302.png)
+[![](images/cd6b149e7b1785cb.png)](images/ab19472ab5b80676.png)
 
 we create a scatterplot. a point for each stock for each year.
 
 vol on the y-axis and its vol the previous year on x-axis.
 
-[![](images/27b94e4516e015c9.png)](https://substackcdn.com/image/fetch/$s_!FA4_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83d8adff-18ad-4f83-87f6-c0c3470ee595_442x439.png)
+[![](images/27b94e4516e015c9.png)](images/0eb3760168ccc893.png)
 
 there's a clear relationship. The assumption WAS reasonable
 
@@ -61,7 +61,7 @@ stocks with lower vol last year are more likely to have lower vol this year.
 
 i put a green arrow on the chart, just in case you're confused.
 
-[![](images/e78e1fba05282eb3.png)](https://substackcdn.com/image/fetch/$s_!vhkH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F07f2e5ce-a312-420d-955e-49f29a0d3286_442x439.png)
+[![](images/e78e1fba05282eb3.png)](images/f3ba2eca0ca0b5d1.png)
 
 .﻿..
 
@@ -73,7 +73,7 @@ is that reasonable, or wishful thinking?
 
 are returns persistent over that horizon?
 
-[![](images/746648fc9f1d8798.png)](https://substackcdn.com/image/fetch/$s_!pLfG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52a40314-4934-4b47-91dd-d33c2ceba4ed_792x446.png)
+[![](images/746648fc9f1d8798.png)](images/af98d2da1974a8ad.png)
 
 same procedure... we calculate annual returns for each stock. then we scatterplot.
 
@@ -81,7 +81,7 @@ each point is an annual observation for one stock.
 
 annual returns on the y-axis. annual returns the previous year on the x-axis.
 
-[![](images/245b5b919ee5b90d.png)](https://substackcdn.com/image/fetch/$s_!nPVe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16eaaef3-dd85-4b78-bf46-f943e56d0714_439x425.png)
+[![](images/245b5b919ee5b90d.png)](images/b4abafb0080feee1.png)
 
 it's not such a reasonable assumption to be making.
 
@@ -89,7 +89,7 @@ most assets lack clear and obvious persistence of returns. (also referred to as 
 
 To make trend-following work will require some skill. you can't generally assume the stuff that went up will carry on going up.
 
-[![](images/931095d315b5c17a.png)](https://substackcdn.com/image/fetch/$s_!6ach!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff602724e-3068-411f-b355-b066a2c8c62f_439x425.png)
+[![](images/931095d315b5c17a.png)](images/b3eccc82a0e6d977.png)
 
 .﻿..
 
@@ -103,7 +103,7 @@ To make trend-following work will require some skill. you can't generally assume
 
 reasonable assumption or wishful thinking?
 
-[![](images/daf268cca71a6168.png)](https://substackcdn.com/image/fetch/$s_!zZwf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd465e9c8-8bfc-4c60-bc5e-1e2b91421854_344x317.png)
+[![](images/daf268cca71a6168.png)](images/75d37c74583094f6.png)
 
 same procedure...
 
@@ -111,7 +111,7 @@ first "hurst Exponent Go brrrr" over daily log returns for each stock each year.
 
 *(btw - there's probably some sample size bias in that simple function - but all my samples are the same size everywhere, so it'll be similar everywhere)*
 
-[![](images/b05ecfc1e96a33b3.png)](https://substackcdn.com/image/fetch/$s_!lcgE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d88b768-dad7-4e23-840d-7dddc070f457_470x413.png)
+[![](images/b05ecfc1e96a33b3.png)](images/6239fb788d03fd6a.png)
 
 now scatterplot.
 
@@ -119,7 +119,7 @@ each point an observation for a stock for a year. (no overlaps)
 
 hurst exponent on the y-axis. Hurst exponent last year on the x-axis.
 
-[![](images/16257fec480960ed.png)](https://substackcdn.com/image/fetch/$s_!eWUZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23c42f1c-c12a-4291-8533-3ae605b4c384_441x430.png)
+[![](images/16257fec480960ed.png)](images/9dc4e855d0120825.png)
 
 there's no real evidence of any kind of persistence here.
 

@@ -140,7 +140,7 @@ b) Gamma
 
 Suppose I sell 10 1-month straddles at 24% vol in a $50 stock. My option [greeks](https://www.cboe.com/education/tools/options-calculator/):
 
-[![](images/5da1e5b1c00b4d14.png)](https://substackcdn.com/image/fetch/$s_!YHnM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe844a8ab-eedc-4564-8df3-e08327a5ca05_600x264.png)
+[![](images/5da1e5b1c00b4d14.png)](images/bcd54b2cfd63f482.png)
 
 Greeks per straddle and cumulative for 10 straddle position
 
@@ -232,7 +232,7 @@ The straddle is worth $1.05
 
 Greeks:
 
-[![](images/2639621fbe7ea8e6.png)](https://substackcdn.com/image/fetch/$s_!evfO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb116840c-cf6d-440b-8b5c-d5e2db794834_586x262.png)
+[![](images/2639621fbe7ea8e6.png)](images/242c40adb6cf5e63.png)
 
 Greeks with only 5 days 'til expiry and the stock at the strike
 
@@ -263,7 +263,7 @@ This is my simple prescription:
 1. For typical stock and vol moves (say less than 2 standard deviations), the greeks are a great guide to p/l fluctuations
 2. For large moves, use a shock framework
 
-[![](images/4ef9922959ac747d.png)](https://substackcdn.com/image/fetch/$s_!XLO5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2412e06-8b61-48a5-a6a0-c2ce6d8d95de_545x327.png)
+[![](images/4ef9922959ac747d.png)](images/4ac8ecdd2faf5e1e.png)
 
 Scenarios shocks work better for estimating p/l over large moves. Greeks are useful for "local" changes.
 

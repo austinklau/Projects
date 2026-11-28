@@ -52,7 +52,7 @@ To make a fairer comparison, here’s the same analysis with everything measured
 2. **Standardize.** Price SPY as a 20-vol, $100 stock with no carry, keeping its own skew shape. A +45% skew puts the put at 1.2252× the ATM vol and the call at 0.7748× — so on a 20 vol, a **24.50 put against a 15.50 call**.
 3. **Move one thing at a time.**
 
-   [![](images/5614b6f157618d98.png)](https://substackcdn.com/image/fetch/$s_!tZ7I!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F063027df-682e-49d6-8c84-ddd3b52f7845_1042x706.png)
+   [![](images/5614b6f157618d98.png)](images/32ce5b86141e3c61.png)
 
 When vol rises, both wings widen *together*. The put strike drops from 88.04 to 87.15 and the call strike rises from 111.32 to 112.67. Deeper floor, further cap. The two effects largely offset, no real effect on risk-reward.
 
@@ -60,7 +60,7 @@ When skew steepens, the wings move in *opposite* directions. The put you’re bu
 
 ### Observations
 
-[![Two panels, five ETFs each. Left: change in risk-reward from a one standard deviation move in normalized skew and in ATM vol. Right: floating bars showing how far risk-reward travelled across each parameter's full four-year observed range.](images/1a7bffa8a6c45a5c.png "Two panels, five ETFs each. Left: change in risk-reward from a one standard deviation move in normalized skew and in ATM vol. Right: floating bars showing how far risk-reward travelled across each parameter's full four-year observed range.")](https://substackcdn.com/image/fetch/$s_!Yslj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8af5bf12-9032-473c-a466-0c6b177f54b2_2190x840.png)
+[![Two panels, five ETFs each. Left: change in risk-reward from a one standard deviation move in normalized skew and in ATM vol. Right: floating bars showing how far risk-reward travelled across each parameter's full four-year observed range.](images/1a7bffa8a6c45a5c.png "Two panels, five ETFs each. Left: change in risk-reward from a one standard deviation move in normalized skew and in ATM vol. Right: floating bars showing how far risk-reward travelled across each parameter's full four-year observed range.")](images/89e9d8d8305eb4a7.png)
 
 Left, how muh a normal move changes the risk-reward. Right, the full four-year range of each parameter, converted into risk-reward.
 
@@ -77,7 +77,7 @@ The right panel takes each parameter’s full four-year range rather than a typi
 
 This is 8/17/26 and despite 1-year SPY puts being relatively low and calls being relatively high, the juice never gets worth the squeeze. The r:r is still roughly what it always is over the past several years.
 
-[![](images/caa9b06a7df0e241.png)](https://substackcdn.com/image/fetch/$s_!b9Jc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5cb9abd2-53df-4201-86b9-55560c62bbbb_1998x663.png)
+[![](images/caa9b06a7df0e241.png)](images/1ddb36de54dfcc52.png)
 
 moontower.ai
 
@@ -87,7 +87,7 @@ Calling back to our time series, IWM skew spans −0.21 to +0.18. And TLT, whose
 
 #### 3) How much does risk-reward move?
 
-[![](images/7ea573284158fb10.png)](https://substackcdn.com/image/fetch/$s_!XQr7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14debc1a-15da-4404-92a1-282b83809133_1129x460.png)
+[![](images/7ea573284158fb10.png)](images/342c571493e3f308.png)
 
 We already hinted at this, but SPY spends half its life inside a band a quarter of a turn wide. Equity indices in general don’t exhibit a lot of variation with respect to the risk-reward of collars compared to bonds and gold.
 
@@ -104,7 +104,7 @@ A scatterplot with a color channel carries three variables at once, which sacrif
 
 Below are four years of the twelve-month collar on five liquid ETFs, with vol and skew as the axes and risk-reward as the color. Green is that ticker’s best quartile, orange its worst.
 
-[![Five scatter panels, one per ETF, with ATM implied vol on the horizontal axis and normalized skew on the vertical, dots colored green for the name's best quartile of risk-reward, grey for the middle half and orange for the worst quartile.](images/a62d95eb2e5a1d29.png "Five scatter panels, one per ETF, with ATM implied vol on the horizontal axis and normalized skew on the vertical, dots colored green for the name's best quartile of risk-reward, grey for the middle half and orange for the worst quartile.")](https://substackcdn.com/image/fetch/$s_!tHZC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F08c8093f-2e31-4aa7-aad9-b195ff96d038_2175x1350.png)
+[![Five scatter panels, one per ETF, with ATM implied vol on the horizontal axis and normalized skew on the vertical, dots colored green for the name's best quartile of risk-reward, grey for the middle half and orange for the worst quartile.](images/a62d95eb2e5a1d29.png "Five scatter panels, one per ETF, with ATM implied vol on the horizontal axis and normalized skew on the vertical, dots colored green for the name's best quartile of risk-reward, grey for the middle half and orange for the worst quartile.")](images/b25202afc5f947b7.png)
 
 Quartiles are each name’s own, so green means a good collar *for that ticker* — GLD’s worst quartile still beats SPY’s best
 
@@ -116,7 +116,7 @@ We need to rotate the axes and color code to see that.
 
 Using the same data, we shift risk-reward to the vertical axis and skew becomes the color.
 
-[![Five scatter panels, one per ETF, with ATM implied vol on the horizontal axis and risk-reward on the vertical, dots colored green for the name's flattest quartile of skew, grey for the middle half and orange for the steepest quartile.](images/829f26830ffeddea.png "Five scatter panels, one per ETF, with ATM implied vol on the horizontal axis and risk-reward on the vertical, dots colored green for the name's flattest quartile of skew, grey for the middle half and orange for the steepest quartile.")](https://substackcdn.com/image/fetch/$s_!u4CS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9af39762-0484-42f5-ae1c-b1bfbec92fb6_2175x1350.png)
+[![Five scatter panels, one per ETF, with ATM implied vol on the horizontal axis and risk-reward on the vertical, dots colored green for the name's flattest quartile of skew, grey for the middle half and orange for the steepest quartile.](images/829f26830ffeddea.png "Five scatter panels, one per ETF, with ATM implied vol on the horizontal axis and risk-reward on the vertical, dots colored green for the name's flattest quartile of skew, grey for the middle half and orange for the steepest quartile.")](images/1de668cf030745f1.png)
 
 Green is the flattest quartile of that ticker’s own skew, orange the steepest.
 

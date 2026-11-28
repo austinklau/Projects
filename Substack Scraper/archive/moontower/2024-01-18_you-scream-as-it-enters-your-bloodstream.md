@@ -25,7 +25,7 @@ The verse belongs to Masta Killa on Wu-Tang’s *Da Mystery of Chessboxin’*
 
 The lyrics:
 
-[![](images/a65ba50c89f90005.png)](https://substackcdn.com/image/fetch/$s_!oBq5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4afd1b4b-78d6-43b5-9e49-f4b5ce98ac4d_316x415.png)
+[![](images/a65ba50c89f90005.png)](images/b87319e9db19e894.png)
 
 One of the reasons this I’ve always been drawn to the verse is the clever self-referential maneuver — the bold lyric “***the flow, changes like a chameleon…**”* telegraphs the change in cadence you hear in the highlighted lyric “*Disguised like a lie…”*
 
@@ -43,7 +43,7 @@ I’ll share a few lengthy excerpts. VGR sticks a straw into 2 culture war memes
 
 The first:
 
-[![](images/620fa62a829ca714.jpeg)](https://substackcdn.com/image/fetch/$s_!NwKk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c562f87-3fc3-4762-9812-eaec9d5617b3_640x906.jpeg)
+[![](images/620fa62a829ca714.jpeg)](images/b5379125804de6f7.jpeg)
 
 [**emphasis** mine]
 
@@ -59,7 +59,7 @@ The second meme:
 
 In picture form:
 
-[![](images/0574b24ab76443d9.jpeg)](https://substackcdn.com/image/fetch/$s_!pF6G!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a06fa73-2287-41de-9dc3-2a6f1a3f6b68_460x575.jpeg)
+[![](images/0574b24ab76443d9.jpeg)](images/3808a697257ee505.jpeg)
 
 > *The hurt/hurt cycle meme has its own pair of implied archetypes. Instead of Pareto Lions versus Foxes or Chads vs. Virgins, we have hurt people vs. healed people. People in need of therapy (who do unto others as was done unto them, with interest) versus people who, in therapytalk, "do the work" to heal themselves and supposedly arrest the perpetuation of intergenerational trauma with their saintly inward-directed courage. On a global historical scale, we’re talking Gandhis and MLKs leading enlightened healer armies to keep the arc of the moral universe bent towards justice.*
 >

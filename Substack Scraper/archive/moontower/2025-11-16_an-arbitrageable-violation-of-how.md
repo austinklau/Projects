@@ -19,11 +19,11 @@ Friends,
 
 The largest firms in the world's capex doesn’t lie. They’re all-in on AGI. Since the so-called hyperscalers are also a historically [disproportionate share](https://www.virtus.com/assets/files/9fy/concentration_risk_in_action_5061.pdf) of the SPUs, they are dragging the entire economy into that bet.
 
-[![](images/244b6014e8cda176.png)](https://substackcdn.com/image/fetch/$s_!udVy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7442c834-e9bb-4fe3-be34-b9afed5be7ec_933x421.png)
+[![](images/244b6014e8cda176.png)](images/8ac6506b30e6b38a.png)
 
 The “dog with a mouthful of bumper” outcome is they are right and actually eat the whole economy, only to be murdered by their own bunker guards. The irony of using Sama’s ChatGPT to query this:
 
-[![](images/82d940a1dac40acc.png)](https://substackcdn.com/image/fetch/$s_!8O6v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb66e8e30-bcb4-4429-9618-8a3437802c9d_903x297.png)
+[![](images/82d940a1dac40acc.png)](images/ba84aac70b810d67.png)
 
 OpenAI’s fundraising appetite and valuation requires AGI to be a thing, whereas a company like META will survive as a going concern and may even get stronger despite the capex blowing a big hole in their balance sheet temporarily if AGI is not a thing. Yann LeCun, META’s chief scientist and Turing award recipient, is leaving the company. He’s critical of the “scaling hypothesis” which claims that if you just keep throwing compute and data at the models, they will become “intelligent”. He doesn’t see how causal reasoning would ever emerge from pattern-matching even if it’s the most superior pattern-matching the world has ever seen.
 
@@ -62,7 +62,7 @@ There’s this vocal VC named Keith Rabois who aggressively cheerleads his compa
 
 Here’s a tweet from investor [@compound248](https://x.com/compound248/status/1988595495451893763/photo/1):
 
-[![](images/9e68bf1f319ab867.png)](https://substackcdn.com/image/fetch/$s_!HIRf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F833003a0-8d77-458f-88c9-b19694642307_904x1342.png)
+[![](images/9e68bf1f319ab867.png)](images/84032c26922b5204.png)
 
 We wouldn’t talk about this in the Masochists section because this is fairly basic financial reasoning. The type that really needs to obvious to everyone in a society is flirting with a simulcrum of the movie *Rat Race*. But it’s appropriate to spell out the opportunity here in gambling terms.
 

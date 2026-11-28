@@ -79,7 +79,7 @@ This is a good place to stop to consider the forces driving a long calendar spre
 
 Your p/l performance tradeoff looks like this:
 
-[![](images/e8903ff8a1475680.png)](https://substackcdn.com/image/fetch/$s_!vP7y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F845933f7-a471-436e-8a92-afbb8de3d578_741x727.png)
+[![](images/e8903ff8a1475680.png)](images/5f5f79b62f399471.png)
 
 For a given VRP, you make more money the cheaper the calendar spread is. This is highly stylized, it’s basically a scribble— the true tradeoff curves may not even be lines.
 
@@ -93,7 +93,7 @@ In the simple accounting for a calendar spread, M2 has less theta than M1. But i
 
 If M2 is a large enough premium to M1, M2 will actually have more theta than M1 **until M1 gets close til expiry**. You can still win being long such a time spread because if the stock only makes very small moves compared to its IV as M1 expiry approaches you will collect the larger M1 theta just as it hits the steeper section of its decay.
 
-[![](images/e8defa0663bac86b.png)](https://substackcdn.com/image/fetch/$s_!FmmY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb644f7f-01a0-4013-9fbc-e8c4e12996b1_847x697.png)
+[![](images/e8defa0663bac86b.png)](images/3734d97b9c390ace.png)
 
 Investopedia
 
@@ -141,9 +141,9 @@ Let’s run this sim and go through the output.
 
 Setup:
 
-[![](images/7ce80d1cd3af872c.png)](https://substackcdn.com/image/fetch/$s_!nF4T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda6069f9-1458-497d-81d3-d50ca39cd24d_1414x1219.png)
+[![](images/7ce80d1cd3af872c.png)](images/c5b4f28965fba771.png)
 
-[![](images/5b6996bf833c1840.png)](https://substackcdn.com/image/fetch/$s_!4-vy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc38c828-9f44-4366-8e82-089b596655c4_1423x730.png)
+[![](images/5b6996bf833c1840.png)](images/39232b9b6beacc93.png)
 
 5000 trials…the trade has a mean p/l of -.09 with a st dev of .35 (so -.26 sharpe). It wins 44% of the time and a skewed left tail. It would perform better presumably if the VRP was fatter or if it didn’t have to pay a 2 vol point premium for M2. This lays the groundwork for the next sim a tinkerer might want to run — “What M2 and M1 were the same vol so there was no IV rolldown, how does that look?”
 
@@ -156,13 +156,13 @@ Let’s do it. New sim parameters:
 
 **M2 position type:** `long call`**M2 DTE:** `40`**Vol Steepness (as %):** `0 ←—— We changed this from 10 to 0!`
 
-[![](images/2b2a44b10b585b35.png)](https://substackcdn.com/image/fetch/$s_!Enpc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F616b3162-9de6-4f26-9493-7bb2557af4a0_1432x745.png)
+[![](images/2b2a44b10b585b35.png)](images/78187db27e781218.png)
 
 Now we’re talkin! We win 3/4 of the time, .66 sharpe and while the left tail extends to a larger magnitude, the right tail has more mass.
 
 It’s instructive to look at the details of any single trial out of the 5000 runs.
 
-[![](images/21c80871f2f49469.png)](https://substackcdn.com/image/fetch/$s_!CHz7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F151c3e3b-a31d-4d21-a6ff-f65bfcfb57a0_1447x1171.png)
+[![](images/21c80871f2f49469.png)](images/6244351caaafe30f.png)
 
 The table showing each day is larger than I can show in the screenshot but includes “shadow theta” and every other variable that goes into the computation so you can learn it yourself. (You can even make a copy of the app right from the UI if you wanted to customize it).
 
@@ -170,7 +170,7 @@ In the path summary, you can see that even though we draw returns from a 16% vol
 
 If we look at the stock price path we’ll know why:
 
-[![](images/4d4aeb8ab9b2f0b8.png)](https://substackcdn.com/image/fetch/$s_!hJvm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F711702c9-990c-4cfe-8151-041fc57f6389_336x1057.png)
+[![](images/4d4aeb8ab9b2f0b8.png)](images/056ae2bf0be426f9.png)
 
 The return on the last 3 days, especially the last day, when gamma AND theta are maximized were smaller than implied daily moves of 18.4%/ 16 or 1.15%
 

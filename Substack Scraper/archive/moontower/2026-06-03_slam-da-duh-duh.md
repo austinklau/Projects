@@ -112,7 +112,7 @@ That’s my favorite stuff because it’s about the nitty-gritty of trading but 
 
 Finally, I was chatting with an oil trader about this interview and he recommended a book I immediately lifted:
 
-[![](images/37d19ef17e6c0ddf.webp)](https://substackcdn.com/image/fetch/$s_!bgZe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa867bfc0-750c-479b-875e-8fb49cd72a21_293x445.webp)
+[![](images/37d19ef17e6c0ddf.webp)](images/9bb7aa42eccf4fa2.webp)
 
 Stay groovy
 

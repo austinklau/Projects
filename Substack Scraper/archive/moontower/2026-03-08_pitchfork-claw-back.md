@@ -85,7 +85,7 @@ I was at a local book fair last week where you dump as many books as you can fit
 
 I picked up this 1957 classic by C. Northcote Parkinson. I was familiar with his eponymous law, which states "work expands so as to fill the time available for its completion".
 
-[![Image](images/3e55206e11787a20.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!CVPR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0de0303f-72bc-4d40-b5b4-8455ca92dbbb_1920x1920.jpeg)
+[![Image](images/3e55206e11787a20.jpeg "Image")](images/682077e88867a550.jpeg)
 
 This entire book is an extraordinary, laugh-out-loud, pull-no-punches satire. Parkinson would have been an absolute master at Twitter. The law itself is satire wrapped around a specific observation. The way he formalizes the argument is pure art, even ending with an insane equation (he constructs hilarious equations throughout making the book feel like a tongue-in-cheek treatise on social physics).
 
@@ -173,9 +173,9 @@ The derivation:
 
 *While we want the straddle, let’s start with the **ATF call option.***
 
-[![Image](images/51b86d5e08127f91.png "Image")](https://substackcdn.com/image/fetch/$s_!tORQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb988161a-b92f-4f10-9c0a-b50ae18b3947_575x272.png)
+[![Image](images/51b86d5e08127f91.png "Image")](images/0f5a1cef4c53371a.png)
 
-[![Image](images/9bb846069f5b02cd.png "Image")](https://substackcdn.com/image/fetch/$s_!5LxZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fccf968f4-1ec2-400d-9978-a8a3eb2d03ca_594x689.png)
+[![Image](images/9bb846069f5b02cd.png "Image")](images/2d44114a185f9708.png)
 
 *We established 3 identities that occur at-the-forward:*
 
@@ -203,7 +203,7 @@ The derivation:
 
 *Let’s bring this all together into a picture:*
 
-[![Image](images/4540b609b6f0d92e.jpeg "Image")](https://substackcdn.com/image/fetch/$s_!xWOv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F92a6648a-6885-43a7-b846-4820c133a608_680x455.jpeg)
+[![Image](images/4540b609b6f0d92e.jpeg "Image")](images/4c56caf9241145f8.jpeg)
 
 **Understanding the picture**
 
@@ -225,7 +225,7 @@ The volatility, which is computed just like a standard deviation, gives large mo
 
 It will cost you .80 of the standard deviation to buy a fairly priced straddle. Let’s plug that into a normal curve’s [cumulative distribution function](https://homepage.divms.uiowa.edu/~mbognar/applets/normal.html):
 
-[![Image](images/0a04f79cbafe1075.png "Image")](https://substackcdn.com/image/fetch/$s_!KWW5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F827fd3c9-04bf-490d-be18-23561423f030_523x352.png)
+[![Image](images/0a04f79cbafe1075.png "Image")](images/02536b9c8f277a0d.png)
 
 💡**Theoretically, if the straddle is fairly priced:**
 

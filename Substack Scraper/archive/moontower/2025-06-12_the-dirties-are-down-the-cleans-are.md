@@ -30,7 +30,7 @@ moontower.ai Volatility Visualizer
 
 An eager beaver [wanted the answer key](https://x.com/goc_87/status/1929579143345078712):
 
-[![](images/082b5e42c61262fc.png)](https://substackcdn.com/image/fetch/$s_!jL_U!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F77a5bf05-09cd-4cc1-a1a9-d7e1816a4a9c_480x556.png)
+[![](images/082b5e42c61262fc.png)](images/7856e5830ba57b24.png)
 
 I wouldn’t share Tina’s answer key even if I had it. And I don’t. But understanding how to answer my “interview” question is definitely a prerequisite to Tina’s process.
 
@@ -181,7 +181,7 @@ I suspect Tina’s dashboard said vol was much closer to unchanged than up over 
 
 …except there’s this giant elephant in the room.
 
-[![](images/40f3d80b50e2e2e0.png)](https://substackcdn.com/image/fetch/$s_!7y8W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe87617f2-64cc-4151-ba50-c66573c300af_367x389.png)
+[![](images/40f3d80b50e2e2e0.png)](images/d93b04c1a3f74619.png)
 
 #### **How much vol should come out of the surface after the meeting?**
 
@@ -191,7 +191,7 @@ It looks like there was a small amount of event vol baked in. I’d estimate abo
 
 The picture below is the result of changing the move size until you get a relatively smooth vol term structure.
 
-[![](images/0f56b6cb853ec819.webp)](https://substackcdn.com/image/fetch/$s_!k1wo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd10af034-48ab-481d-a82b-43d024cf00a3_1617x1032.webp)
+[![](images/0f56b6cb853ec819.webp)](images/f8b12205ea0bea33.webp)
 
 The smooth vol term structure imputes a dirty, event-extracted or base vol of ~ 35%
 
@@ -258,11 +258,11 @@ It’s a pretty amazing synthesis tool, auto-generating a study guide, briefing,
 
 Some screenshots of Notebook LM:
 
-[![](images/aa40db934e6b807b.png)](https://substackcdn.com/image/fetch/$s_!lx4b!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2e8ea8a-a1d5-4018-8eb3-0d035f42a524_693x767.png)
+[![](images/aa40db934e6b807b.png)](images/ce4aeb8306a2777c.png)
 
 The mind map with just a few toggles open:
 
-[![](images/500a77ca34cd459b.png)](https://substackcdn.com/image/fetch/$s_!duCY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa635b9d2-cd72-4e57-8e9e-00fc74272841_8910x4240.png)
+[![](images/500a77ca34cd459b.png)](images/9ac417ec12c5123f.png)
 
 That’s a wrap for today…
 

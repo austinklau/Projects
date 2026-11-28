@@ -56,13 +56,13 @@ We can examine this by starting with a market observation that points to expensi
 
 Let’s start with this chart of 30d constant maturity implied vol vs trailing 30d realized vol in HYG.
 
-[![](images/aca9775469b31a19.png)](https://substackcdn.com/image/fetch/$s_!3-IL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F803b01ab-c396-4ca0-bb6d-bdf084cc1ac2_1009x556.png)
+[![](images/aca9775469b31a19.png)](images/5681298d3601c614.png)
 
 We can see that absent the Liberation Day period last year and the current Iran stress, IV maintains a steady premium to RV. Also note that realized vol is typically below 5% annualized. This is a low-vol ETF.
 
 Another way to look at this is to turn that relationship into a ratio representing the percent premium of IV to RV and call that the volatility risk premium (VRP). We do that below as a scatterplot with the 30-day RV percentiled over the past year.
 
-[![](images/5b3908a68c5047de.png)](https://substackcdn.com/image/fetch/$s_!g7LY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5d8d96a5-efc9-4329-9616-8a81b86dab92_1075x562.png)
+[![](images/5b3908a68c5047de.png)](images/80b00907abe0c025.png)
 
 It shows the premium is often around 40 to 100%, and it’s fattest when the realized vol is very low. This is indicative of IV’s habit of pricing in mean reversion. When realized vol gets very low, the IV doesn’t chase it all the way down. It’s stickier as the market doesn’t extrapolate the low vol periods to persist. Same when the market gets very volatile. The premium narrows as the market doesn’t bid the IV up “too high” as it expects the elevated realized vol to subside.
 
@@ -121,7 +121,7 @@ Holding that ratio premium fixed at 20%, look at what the variance edge (IV² �
 
 [example of variance edge per contract for baseline is 60² − 50² = 1,100 units]
 
-[![](images/560d57ab68cf9b3f.png)](https://substackcdn.com/image/fetch/$s_!6NhF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1be145b3-8367-4ecf-937c-d254e7c0677c_987x532.png)
+[![](images/560d57ab68cf9b3f.png)](images/ed9e0f5b958be589.png)
 
 The variance edge per contract collapses as vol falls. When you scaled notional by 5x in the 10-vol name to match theta, you are capturing much less variance edge for the same risk.
 
@@ -143,7 +143,7 @@ Plugging in: IV\_low = 10 × √(1 + 1100 / (10 × 50)) = 10 × √(1 + 2.2) = 1
 
 So the 10-vol name needs to trade at 17.9 vol or a 79% ratio premium to RV to deliver the same theta-neutral variance edge as the 50-vol name at a 20% premium.
 
-[![](images/b17bba1a4500d25a.png)](https://substackcdn.com/image/fetch/$s_!VGx1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9458f762-d14d-445c-8616-a9cb157d93e1_979x519.png)
+[![](images/b17bba1a4500d25a.png)](images/b8350d46f90d6874.png)
 
 A 10-vol name trading at 12 vol (20% premium) looks identical to the 50-vol name on a ratio chart. In variance-edge terms, it’s delivering **less than a tenth** of the expected profit, even after upsizing to theta-neutral scaling.
 
@@ -159,7 +159,7 @@ It works quite well for comparing edge, at least until you get to much lower vol
 
 The table shows the spread needed for variance-edge equivalence across the vol spectrum. It’s pretty constant from 25 to 100 vol names.
 
-[![](images/bf922ca9e3e4bde9.png)](https://substackcdn.com/image/fetch/$s_!2q-f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9430d724-7080-447f-8025-5c04727f4839_970x495.png)
+[![](images/bf922ca9e3e4bde9.png)](images/e522aeb12b881a5a.png)
 
 The ratio needed to equate the variance edge went from 20% to 79% to 132%. It makes low-vol names look rich when they’re structurally disadvantaged in variance-edge terms.
 
@@ -193,7 +193,7 @@ It returns the **minimum IV the low-vol name needs to trade at for the trade to 
 
 I was only able to do the algebra myself until step 6. It was fun to do, like a little puzzle. But then it was depressing to be old and stuck and not even remember quadratic form.
 
-[![](images/b6dec8e2134c79a7.png)](https://substackcdn.com/image/fetch/$s_!kKyS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbcbce24c-f395-461f-aed4-1e9baa69997d_532x1297.png)
+[![](images/b6dec8e2134c79a7.png)](images/3912b123cdbf8a65.png)
 
 Stay groovy
 

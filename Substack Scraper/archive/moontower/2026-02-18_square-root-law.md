@@ -37,11 +37,11 @@ I’m not an expert on this. I implemented a simple formula, but because it’s 
 
 The simple model:
 
-[![](images/71f350e8d03dbc80.png)](https://substackcdn.com/image/fetch/$s_!OvJb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5940e90-be4a-4c14-9e74-a30fc6e763ba_889x399.png)
+[![](images/71f350e8d03dbc80.png)](images/2354ac5ddacc87e9.png)
 
 Implemented:
 
-[![](images/e625d385db0ebcc8.png)](https://substackcdn.com/image/fetch/$s_!0NcA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0fe72eea-9a4b-4070-b4ab-e496f2ea39e5_1651x619.png)
+[![](images/e625d385db0ebcc8.png)](images/76bd53f80b2c8103.png)
 
 ---
 
@@ -49,7 +49,7 @@ Implemented:
 
 Screenshot of a playable prototype below. Just started playtesting. This version is really just the game’s stock engine. I have an option add-on but the prototype is in Excel but want to get the stock part dialed in before playtesting that.
 
-[![](images/7ae22644df1f742d.png)](https://substackcdn.com/image/fetch/$s_!5Oe7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed22a89f-b326-4ed9-8f81-3fd5199fbcf6_2410x1050.png)
+[![](images/7ae22644df1f742d.png)](images/39dd2a82e5c7b27e.png)
 
 ---
 

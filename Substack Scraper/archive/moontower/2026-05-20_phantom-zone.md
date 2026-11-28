@@ -68,7 +68,7 @@ The article then goes on to talk about the student body's fascination with getti
 
 This is scrambling people’s brains. Here’s :
 
-[![](images/570bd43bd7884859.png)](https://substackcdn.com/image/fetch/$s_!ZOIG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5be56aaa-7b23-469f-b2b2-67187fa9a57f_452x495.png)
+[![](images/570bd43bd7884859.png)](images/43058eb767e93a27.png)
 
 I would think that tech people have had plenty of practice coping since this has been going on for awhile even if the numbers are bigger now. Being in finance and watching more than a fair share of idiots get rich has given me plenty of perspective. But it’s exactly to not think of the idiots getting rich, but of all the great people who didn’t.
 

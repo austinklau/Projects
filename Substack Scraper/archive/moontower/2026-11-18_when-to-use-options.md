@@ -58,7 +58,7 @@ From the description:
 
 *Ryan Resch, former Assistant General Manager and VP of Basketball Operations for the Phoenix Suns, joins guest host Jimmy Soni on Infinite Loops to explore what happens to competitive advantage when every team has the same data, and why the real edge comes from the questions you ask of it. Ryan traces his path from a cold email to Baylor coach Scott Drew to nearly a decade in the Suns front office and his current work leading data and AI in private equity.*
 
-[![](images/8fbb9f4704b04312.png)](https://substackcdn.com/image/fetch/$s_!X99Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc338afbe-2a92-4767-974f-2a6292f9f423_804x1315.png)
+[![](images/8fbb9f4704b04312.png)](images/9de11cdfdc269e52.png)
 
 #### Animal Farm
 
