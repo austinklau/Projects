@@ -1,0 +1,85 @@
+# Rebuilds Option_Trainer/market.js (real ETF option snapshot) just after
+# each NYSE close and commits it to main, which redeploys GitHub Pages.
+#
+# GitHub cron is UTC and ignores daylight saving, so it fires at both 20:17
+# and 21:17 UTC (4:17pm ET in summer and in winter). The gate step only lets
+# a run through between 4pm and 6pm New York time, and `snapshot.py --scheduled`
+# then skips market holidays and days whose close is already in market.js.
+# Run it by hand from the Actions tab with "Run workflow" (that skips the gate).
+
+name: Refresh ETF option snapshot
+
+on:
+  schedule:
+    - cron: "17 20 * * 1-5"
+    - cron: "17 21 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: etf-snapshot
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Only run just after the close (New York time)
+        id: gate
+        run: |
+          h=$(TZ=America/New_York date +%H)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$h" = "16" ] || [ "$h" = "17" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "New York hour is $h - outside the after-close window, skipping."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.go == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.go == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install yfinance
+        if: steps.gate.outputs.go == 'true'
+        run: python -m pip install --quiet yfinance
+
+      - name: Build snapshot
+        if: steps.gate.outputs.go == 'true'
+        working-directory: Option_Trainer
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python snapshot.py
+          else
+            python snapshot.py --scheduled
+          fi
+
+      - name: Commit and push if it changed
+        id: commit
+        if: steps.gate.outputs.go == 'true'
+        run: |
+          git add Option_Trainer/market.js
+          if git diff --cached --quiet; then
+            echo "market.js unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "ETF snapshot $(TZ=America/New_York date +%F) close"
+          git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # Pushes made with the workflow token may not start a Pages rebuild on
+      # their own, so ask for one explicitly.
+      - name: Request a GitHub Pages build
+        if: steps.commit.outputs.pushed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds"
