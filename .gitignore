@@ -1,0 +1,6 @@
+# Secrets
+Substack Scraper/cookie.txt
+
+# Python
+__pycache__/
+*.pyc
