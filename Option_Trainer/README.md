@@ -21,24 +21,75 @@ Each level's Drill runs in two modes, toggled in the drill panel:
   mantissa (no backing out the answer as "925 × 10ᵏ"); sign / complement traps
   where they apply.
 
-Stats are namespaced per level **and** drill mode (`localStorage` key
-`atm-by-hand-v3`, migrates v2 → quiz). Pure static site, no build step.
+And it draws problems from one of two sources, also toggled in the drill panel:
+
+- **Random** — spot, days and vol picked from fixed grids (the original drill).
+- **Real ETFs** — a real ticker's spot, a real listed expiry and its real
+  implied vol, from the snapshot in `market.js`. L1 uses the ATM-forward
+  IV with K = spot. L2 picks a real listed OTM strike at *its own* IV, so the
+  skew shows up, and the reveal prints the ATM vol against the strike's vol.
+  Grading is still Black–Scholes at that IV with r = q = 0: the vol is
+  real, while carry and dividends are left out on purpose. A ticker picker
+  under the toggles switches names on and off (saved per browser).
+
+Stats are namespaced per level, drill mode **and** source (`localStorage` key
+`atm-by-hand-v3`, slots like `2.quiz.real`; migrates v2 → quiz). Source and
+ticker choices live under `obh-prefs-v1`. Pure static site, no build step.
 Installable as an offline PWA.
+
+## Real ETF data
+
+`snapshot.py` reads `tickers.txt` and writes `market.js`:
+
+```
+python3 -m pip install yfinance     # one time
+python3 snapshot.py                 # all tickers in tickers.txt
+python3 snapshot.py --only SPY TLT  # refresh some, keep the rest
+```
+
+To add or drop a name, edit `tickers.txt` (ticker, then an optional label)
+and re-run. The app shows whatever tickers `market.js` holds, so no code
+changes are needed.
+
+For each ticker it keeps about eight expiries targeting 5, 10, 21, 42, 63, 126,
+189 and 252 trading days. Each expiry gets the ATM-forward IV and up to 24
+OTM strikes within 2σ. IVs are Black-76 on the forward implied by put-call
+parity, discounted at the 13-week T-bill (`^IRX`). Prices are bid/ask mids;
+when the market is one-sided, the last trade is used, but only if it printed
+in the snapshot session. IVs that jump off their neighbours on the smile are
+dropped.
+
+A GitHub Action (`.github/workflows/refresh-etf-snapshot.yml` at the repo
+root) does this automatically: it runs `snapshot.py --scheduled` at 4:17pm New
+York time each weekday and commits `market.js` to `main`, which redeploys
+Pages. `--scheduled` skips market holidays and days already snapshotted. To
+refresh by hand from GitHub, use Actions → *Refresh ETF option snapshot* →
+*Run workflow*.
+
+If you run it yourself, do it during market hours, or soon after the close, on a trading day. After
+the close and on weekends, thin chains (LQD, HYG, XLRE, IEI) lose their quotes,
+and those tickers come back with fewer expiries and noisier vols. Commit
+`market.js` along with the rest; the service worker fetches it network-first,
+so a new snapshot shows up on the next open.
 
 ## Files
 
 | file | purpose |
 |---|---|
 | `index.html` | the whole app (engine, UI, styles) |
+| `market.js` | real ETF snapshot (spot, expiries, strike IVs), written by `snapshot.py` |
+| `snapshot.py` | pulls option chains via yfinance into `market.js` |
+| `tickers.txt` | which ETFs `snapshot.py` pulls, one per line |
 | `manifest.webmanifest` | PWA metadata |
 | `sw.js` | service worker — caches everything for offline use |
 | `icon-192.png` / `icon-512.png` / `apple-touch-icon.png` | app icons |
 
 ## Run locally
 
-Service workers need HTTP, not `file://`. Any static server works, e.g.
-`npx serve` or VS Code Live Server. Opening `index.html` directly still runs
-the app (just without offline caching).
+Just open `index.html` — both Random and Real ETFs work from `file://`
+(`market.js` loads as a plain script, not via `fetch`). Only the offline
+service worker needs HTTP; any static server works for that, e.g.
+`python3 -m http.server`, `npx serve` or VS Code Live Server.
 
 ## Deploy (GitHub Pages)
 

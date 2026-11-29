@@ -154,6 +154,19 @@
   .drillctl { display: flex; flex-wrap: wrap; gap: 8px 12px; margin-bottom: 16px; }
   .drillctl .scaletoggle { margin-bottom: 0; }
 
+  /* real-ETF ticker picker */
+  .tkpick { margin: -4px 0 14px; font-family: var(--mono); font-size: .72rem; color: var(--muted); }
+  .tkpick summary { cursor: pointer; width: fit-content; }
+  .tkpick summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .tkchips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 9px; }
+  .tkchip {
+    font-family: var(--mono); font-size: .72rem; padding: 4px 9px;
+    border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer;
+  }
+  .tkchip[aria-pressed="true"] { background: var(--accent-bg); border-color: var(--accent); color: var(--accent-ink); }
+  .tkall { margin-top: 7px; }
+  .tkall button { font-family: var(--mono); font-size: .7rem; background: none; border: 0; color: var(--muted); text-decoration: underline; cursor: pointer; padding: 0 10px 0 0; }
+
   /* flashcard rows */
   .mcrow { display: block; padding: 14px 0; border-top: 1px solid var(--line); }
   .rows .mcrow:first-child { border-top: 0; }
@@ -455,9 +468,11 @@
 
   <div id="app"></div>
 
-  <footer>v2 &middot; ATM + moneyness &middot; vol skew comes next &middot; session stats saved in this browser</footer>
+  <footer>v3 &middot; ATM + moneyness &middot; real ETF snapshots in Drill &middot; session stats saved in this browser</footer>
 </div>
 
+<!-- real-ETF snapshot (window.MARKET_DATA); a script so it loads on file:// too -->
+<script src="market.js"></script>
 <script>
 (function () {
   "use strict";
@@ -595,7 +610,8 @@
   /* ---------- stats (namespaced level.drillType, e.g. "2.flashcard") ---------- */
   var L1KEYS = Q_L1.map(function (q) { return q.key; });
   var L2KEYS = Q_L2.map(function (q) { return q.key; });
-  var STAT_KEYS = ["1.quiz", "1.flashcard", "2.quiz", "2.flashcard"];
+  var STAT_KEYS = ["1.quiz", "1.flashcard", "2.quiz", "2.flashcard",
+                   "1.quiz.real", "1.flashcard.real", "2.quiz.real", "2.flashcard.real"];
   function zero() { return { n: 0, hits: 0, bias: 0 }; }
   function freshEntry() { return { session: 0, q: {} }; }
   function keysForSlot(k) { return k.charAt(0) === "2" ? L2KEYS : L1KEYS; }
@@ -619,7 +635,18 @@
     return freshStats();
   }
   function saveStats(s) { try { localStorage.setItem(LS_KEY, JSON.stringify(s)); } catch (e) {} }
-  function statSlot() { return state.level + "." + state.drillType; }
+  function statSlot() { return state.level + "." + state.drillType + (state.source === "real" ? ".real" : ""); }
+
+  /* ---------- per-browser prefs: problem source + tickers switched off ---------- */
+  var PREF_KEY = "obh-prefs-v1";
+  function loadPrefs() {
+    try { var p = JSON.parse(localStorage.getItem(PREF_KEY)); if (p && typeof p === "object") return p; } catch (e) {}
+    return {};
+  }
+  function savePrefs() {
+    try { localStorage.setItem(PREF_KEY, JSON.stringify({ source: state.source, off: state.tickersOff })); } catch (e) {}
+  }
+  var PREFS = loadPrefs();
   function curStats() { return state.stats[statSlot()]; }
 
   /* ---------- multiple-choice (flashcard) generation ---------- */
@@ -711,7 +738,7 @@
     }
     return shuffle(picks.slice(0, 5));
   }
-  function problemId() { var p = state.problem; return [p.S, p.D, p.sig, p.K, p.type].join("|"); }
+  function problemId() { var p = state.problem; return [p.tk || "", p.S, p.D, p.sig, p.K, p.type].join("|"); }
   function ensureChoices(m) {
     var scale = state.drillScale;
     if (state.mc && state.mc.pid === problemId() && state.mc.scale === scale) return;
@@ -733,7 +760,10 @@
   function strikeIncr(S) { return S < 25 ? 0.5 : S < 100 ? 1 : S < 250 ? 5 : 10; }
   function same(a, b) { return a && b && a.S === b.S && a.D === b.D && a.sig === b.sig && a.K === b.K && a.type === b.type; }
 
-  function newProblem(prev) { return state.level === 2 ? newProblemL2(prev) : newProblemL1(prev); }
+  function newProblem(prev) {
+    if (state.source === "real") return newProblemReal(prev);
+    return state.level === 2 ? newProblemL2(prev) : newProblemL1(prev);
+  }
   function newProblemL1(prev) {
     var p;
     do { p = { S: pick(SPOTS), D: pick(DAYS), sig: pick(VOLS) / 100, K: null, type: "call" }; }
@@ -760,6 +790,64 @@
     return p;
   }
 
+  /* ---------- real ETF snapshot (market.js, written by snapshot.py) ----------
+     Loaded with a plain <script src="market.js"> tag rather than fetch(), so it
+     also works when index.html is opened straight from disk (file://). */
+  var MARKET = null, MARKET_ERR = null;
+  (function readMarket() {
+    var d = window.MARKET_DATA;
+    var list = ((d && d.tickers) || []).filter(function (t) {
+      return t && t.tk && t.spot > 0 && t.exps && t.exps.length;
+    });
+    if (list.length) MARKET = { asof: d.asof, generated: d.generated, tickers: list };
+    else MARKET_ERR = d ? "market.js has no usable tickers &mdash; re-run snapshot.py."
+                        : "No market.js next to index.html &mdash; run snapshot.py to build it (see README).";
+  })();
+  function realPool() {
+    if (!MARKET) return [];
+    var off = state.tickersOff;
+    return MARKET.tickers.filter(function (t) { return off.indexOf(t.tk) < 0; });
+  }
+  function assign(a, b) { var o = {}, k; for (k in a) o[k] = a[k]; for (k in b) o[k] = b[k]; return o; }
+  function round3(x) { return Math.round(x * 1000) / 1000; }
+
+  // L1: the real spot, a real listed expiry, its ATM implied vol (K = S, as in L1).
+  // L2: a real listed OTM strike at its own implied vol, aimed at one of the XBUCKETS.
+  function newProblemReal(prev) {
+    var pool = realPool();
+    if (!pool.length) return null;
+    var p = null, guard = 0;
+    while (guard++ < 40) {
+      var t = pick(pool), e = pick(t.exps), S = t.spot;
+      var base = { tk: t.tk, name: t.name || "", exp: e.date, asof: t.asof, atm: round3(e.atm), S: S, D: e.d };
+      if (state.level === 1) {
+        p = assign(base, { sig: round3(e.atm), K: S, type: "call" });
+      } else {
+        var type = Math.random() < 0.5 ? "call" : "put";
+        var sqT = Math.sqrt(e.d / DPY);
+        var cands = e.k.filter(function (r) { return type === "call" ? r[0] > S : r[0] < S; })
+          .map(function (r) { return { K: r[0], iv: r[1], x: Math.abs(Math.log(r[0] / S)) / (r[1] * sqT) }; })
+          .filter(function (c) { return c.x >= 0.12 && c.x <= 1.75; });
+        if (!cands.length) continue;
+        var target = pick(XBUCKETS);
+        var best = cands.reduce(function (a, c) { return Math.abs(c.x - target) < Math.abs(a.x - target) ? c : a; });
+        p = assign(base, { sig: round3(best.iv), K: best.K, type: type });
+      }
+      if (!same(p, prev)) break;
+    }
+    return p;
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function fmtDate(iso) {
+    if (!iso) return "";
+    var d = new Date(iso + "T00:00:00Z");
+    return isNaN(d) ? iso : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+  }
+
   /* ---------- state ---------- */
   var state = {
     level: 1,                // 1 = ATM, 2 = moneyness
@@ -774,6 +862,9 @@
     notionalMM: 100,         // strike notional, $mm
     drillScale: "unit",      // drill answers/grading: "unit" | "notl"
     answerScale: "unit",     // scale in force at the last Check
+    source: PREFS.source === "real" ? "real" : "synthetic",   // drill problems: random | real ETFs
+    tickersOff: Array.isArray(PREFS.off) ? PREFS.off : [],    // real-mode tickers switched off
+    tkOpen: false,           // ticker picker expanded
     stats: loadStats()
   };
   state.problem = newProblem(null);
@@ -1076,9 +1167,24 @@
     return model(p.S, p.D, p.sig, p.K, p.type);
   }
 
+  function realNotice() {
+    if (MARKET_ERR) return MARKET_ERR;
+    return "Every ticker is switched off &mdash; pick at least one above.";
+  }
+  function renderDrillEmpty() {
+    app.innerHTML = '' +
+      '<div class="panel statspanel">' + statsStrip() + '</div>' +
+      '<div class="panel"><span class="eyebrow">Real ETFs</span>' + drillCtlHTML(state.drillType === "flashcard", state.drillScale) +
+        '<p class="placeholder">' + realNotice() + '</p></div>';
+    wireDrillCtl();
+    wireReset();
+  }
+
   function renderDrill() {
     var p = state.problem;
+    if (!p) { renderDrillEmpty(); return; }
     var L2 = state.level === 2;
+    var real = !!p.tk;
     var flash = state.drillType === "flashcard";
     var m = drillModel();
     var revealed = state.phase === "revealed";
@@ -1088,14 +1194,26 @@
     }
     var scale = revealed ? state.answerScale : state.drillScale;
 
+    var expiryTxt = p.D + "d · " + f(m.T, 2) + "y";
     var facts = L2
       ? [["Spot", f(p.S, 2)], ["Strike", f(p.K, 2) + " " + p.type],
-         ["Expiry", p.D + "d · " + f(m.T, 2) + "y"], ["Vol", f(p.sig * 100, 1) + "%"]]
-      : [["Spot", f(p.S, 2)], ["Expiry", p.D + "d · " + f(m.T, 2) + "y"], ["Vol", f(p.sig * 100, 1) + "%"]];
+         ["Expiry", expiryTxt], ["Vol", f(p.sig * 100, 1) + "%"]]
+      : [["Spot", f(p.S, 2)], ["Expiry", expiryTxt], [real ? "ATM vol" : "Vol", f(p.sig * 100, 1) + "%"]];
+    if (real) facts.unshift(["Ticker", esc(p.tk)]);
     var dealFacts = '<div class="deal-facts" style="--n:' + facts.length + '">' + facts.map(function (x) {
       return '<div class="fact"><span class="fl">' + x[0] + '</span><span class="fv">' + x[1] + '</span></div>';
     }).join('') + '</div>';
-    var dealSub = '<p class="dealsub">strike notl $' + fmtMM(state.notionalMM) + 'mm = ' +
+    var skewTxt = "";
+    if (real && L2 && revealed && p.atm) {
+      var sk = (p.sig - p.atm) * 100;
+      skewTxt = ' &middot; ATM vol ' + f(p.atm * 100, 1) + '% &rarr; this strike ' + f(p.sig * 100, 1) + '% (' +
+        (sk >= 0 ? "+" : "−") + f(Math.abs(sk), 1) + ' pts skew)';
+    }
+    var realSub = real
+      ? '<b>' + esc(p.tk) + '</b>' + (p.name ? ' ' + esc(p.name) : '') + ' &middot; expires ' + fmtDate(p.exp) +
+        ' &middot; market as of ' + fmtDate(p.asof) + ' close' + skewTxt + '<br>'
+      : '';
+    var dealSub = '<p class="dealsub">' + realSub + 'strike notl $' + fmtMM(state.notionalMM) + 'mm = ' +
       Math.round(contracts(m)).toLocaleString("en-US") + ' opts' +
       (L2 && revealed ? ' &middot; <span class="otm">' + f(m.x, 2) + 'σ ' + moneyWord(m) + '</span>' : '') + '</p>';
 
@@ -1107,17 +1225,9 @@
 
     var ctl = revealed
       ? '<p class="scalenote">' + (flash ? "Flashcard" : "Quiz") + ' &middot; graded ' +
-          (scale === "notl" ? "per " + notlLabel() + " strike notional" : "per unit") + '.</p>'
-      : '<div class="drillctl">' +
-          '<span class="scaletoggle" role="group" aria-label="Drill type">' +
-            '<button data-dt="quiz" aria-pressed="' + (!flash) + '">Quiz</button>' +
-            '<button data-dt="flashcard" aria-pressed="' + flash + '">Flashcard</button>' +
-          '</span>' +
-          '<span class="scaletoggle" role="group" aria-label="Answer scale">' +
-            '<button data-scale="unit" aria-pressed="' + (scale === "unit") + '">Per unit</button>' +
-            '<button data-scale="notl" aria-pressed="' + (scale === "notl") + '">Per ' + notlLabel() + '</button>' +
-          '</span>' +
-        '</div>';
+          (scale === "notl" ? "per " + notlLabel() + " strike notional" : "per unit") +
+          (real ? ' &middot; Black&ndash;Scholes at the market IV, r = q = 0' : '') + '.</p>'
+      : drillCtlHTML(flash, scale);
 
     app.innerHTML = '' +
       '<div class="panel statspanel">' + statsStrip() + '</div>' +
@@ -1136,29 +1246,16 @@
         '</div>' +
       '</div>' +
       (revealed
-        ? '<div class="panel"><span class="eyebrow">The mental path</span>' + derivation(m) + '</div>'
+        ? '<div class="panel"><span class="eyebrow">The mental path' +
+            (real ? ' &mdash; ' + esc(p.tk) + ' ' + fmtDate(p.exp) + ' ' + (L2 ? f(p.K, 2) + ' ' + p.type : 'ATM') : '') +
+            '</span>' + derivation(m) + '</div>'
         : '');
 
     if (revealed) {
       document.getElementById("next").addEventListener("click", nextProblem);
     } else {
       document.getElementById("check").addEventListener("click", checkDrill);
-      Array.prototype.forEach.call(app.querySelectorAll(".drillctl [data-scale]"), function (b) {
-        b.addEventListener("click", function () {
-          if (state.drillScale === b.getAttribute("data-scale")) return;
-          state.drillScale = b.getAttribute("data-scale");
-          state.answers = {}; state.mc = null;   // picks/inputs no longer valid in the new scale
-          renderDrill();
-        });
-      });
-      Array.prototype.forEach.call(app.querySelectorAll(".drillctl [data-dt]"), function (b) {
-        b.addEventListener("click", function () {
-          if (state.drillType === b.getAttribute("data-dt")) return;
-          state.drillType = b.getAttribute("data-dt");
-          state.answers = {}; state.mc = null;
-          renderDrill();
-        });
-      });
+      wireDrillCtl();
       if (flash) {
         Array.prototype.forEach.call(app.querySelectorAll(".mcopt"), function (b) {
           b.addEventListener("click", function () {
@@ -1173,11 +1270,101 @@
         if (first) first.focus();
       }
     }
+    wireReset();
+  }
+  function wireReset() {
     var reset = document.getElementById("reset-stats");
     if (reset) reset.addEventListener("click", function () {
       state.stats[statSlot()] = freshEntry();
       ensureKeys(state.stats);
       saveStats(state.stats); renderDrill();
+    });
+  }
+
+  function drillCtlHTML(flash, scale) {
+    var real = state.source === "real";
+    return '<div class="drillctl">' +
+        '<span class="scaletoggle" role="group" aria-label="Problem source">' +
+          '<button data-src="synthetic" aria-pressed="' + (!real) + '">Random</button>' +
+          '<button data-src="real" aria-pressed="' + real + '">Real ETFs</button>' +
+        '</span>' +
+        '<span class="scaletoggle" role="group" aria-label="Drill type">' +
+          '<button data-dt="quiz" aria-pressed="' + (!flash) + '">Quiz</button>' +
+          '<button data-dt="flashcard" aria-pressed="' + flash + '">Flashcard</button>' +
+        '</span>' +
+        '<span class="scaletoggle" role="group" aria-label="Answer scale">' +
+          '<button data-scale="unit" aria-pressed="' + (scale === "unit") + '">Per unit</button>' +
+          '<button data-scale="notl" aria-pressed="' + (scale === "notl") + '">Per ' + notlLabel() + '</button>' +
+        '</span>' +
+      '</div>' +
+      (real && MARKET ? tickerPickerHTML() : '');
+  }
+  function tickerPickerHTML() {
+    var off = state.tickersOff;
+    var on = MARKET.tickers.filter(function (t) { return off.indexOf(t.tk) < 0; }).length;
+    var chips = MARKET.tickers.map(function (t) {
+      var isOn = off.indexOf(t.tk) < 0;
+      return '<button class="tkchip" data-tk="' + esc(t.tk) + '" aria-pressed="' + isOn + '"' +
+        (t.name ? ' title="' + esc(t.name) + '"' : '') + '>' + esc(t.tk) + '</button>';
+    }).join('');
+    return '<details class="tkpick"' + (state.tkOpen ? ' open' : '') + '>' +
+      '<summary>Tickers &middot; ' + on + ' of ' + MARKET.tickers.length + ' &middot; market as of ' + fmtDate(MARKET.asof) + '</summary>' +
+      '<div class="tkchips">' + chips + '</div>' +
+      '<div class="tkall"><button data-tkall="on">all</button><button data-tkall="off">none</button></div>' +
+    '</details>';
+  }
+  function freshProblem() {
+    state.problem = newProblem(null);
+    state.phase = "input"; state.answers = {}; state.mc = null;
+  }
+  function wireDrillCtl() {
+    function each(sel, fn) { Array.prototype.forEach.call(app.querySelectorAll(sel), fn); }
+    each(".drillctl [data-scale]", function (b) {
+      b.addEventListener("click", function () {
+        if (state.drillScale === b.getAttribute("data-scale")) return;
+        state.drillScale = b.getAttribute("data-scale");
+        state.answers = {}; state.mc = null;   // picks/inputs no longer valid in the new scale
+        renderDrill();
+      });
+    });
+    each(".drillctl [data-dt]", function (b) {
+      b.addEventListener("click", function () {
+        if (state.drillType === b.getAttribute("data-dt")) return;
+        state.drillType = b.getAttribute("data-dt");
+        state.answers = {}; state.mc = null;
+        renderDrill();
+      });
+    });
+    each(".drillctl [data-src]", function (b) {
+      b.addEventListener("click", function () {
+        if (state.source === b.getAttribute("data-src")) return;
+        state.source = b.getAttribute("data-src");
+        savePrefs();
+        freshProblem();
+        renderDrill();
+      });
+    });
+    var pickEl = app.querySelector(".tkpick");
+    if (pickEl) pickEl.addEventListener("toggle", function () { state.tkOpen = pickEl.open; });
+    function tickersChanged() {
+      savePrefs();
+      // the selection applies from the next problem, unless the current one was just switched off
+      var p = state.problem;
+      if (!p || state.tickersOff.indexOf(p.tk) >= 0) freshProblem();
+      renderDrill();
+    }
+    each(".tkchip", function (b) {
+      b.addEventListener("click", function () {
+        var tk = b.getAttribute("data-tk"), i = state.tickersOff.indexOf(tk);
+        if (i >= 0) state.tickersOff.splice(i, 1); else state.tickersOff.push(tk);
+        tickersChanged();
+      });
+    });
+    each("[data-tkall]", function (b) {
+      b.addEventListener("click", function () {
+        state.tickersOff = b.getAttribute("data-tkall") === "on" ? [] : MARKET.tickers.map(function (t) { return t.tk; });
+        tickersChanged();
+      });
     });
   }
 
@@ -1320,7 +1507,8 @@
       return '<span class="chip">' + shortName(q.key) + ' <b>' + rate + '%</b>' + bias + '</span>';
     }).join("");
     return '<div class="stats">' +
-      '<span class="session">L' + state.level + ' &middot; ' + state.drillType + ' &middot; session ' + ls.session + '</span>' + chips +
+      '<span class="session">L' + state.level + ' &middot; ' + state.drillType +
+        (state.source === "real" ? ' &middot; real ETFs' : '') + ' &middot; session ' + ls.session + '</span>' + chips +
       '<button class="reset" id="reset-stats">reset</button></div>';
   }
   function shortName(k) {
@@ -1510,9 +1698,9 @@
   });
 
   document.addEventListener("keydown", function (ev) {
-    if (ev.key !== "Enter" || state.mode !== "drill") return;
+    if (ev.key !== "Enter" || state.mode !== "drill" || !state.problem) return;
     var tag = (ev.target && ev.target.tagName) || "";
-    if (tag === "BUTTON") return;
+    if (tag === "BUTTON" || tag === "SUMMARY") return;
     ev.preventDefault();
     state.phase === "revealed" ? nextProblem() : checkDrill();
   });

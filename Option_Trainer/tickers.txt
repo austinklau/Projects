@@ -1,0 +1,33 @@
+# Tickers for Real ETF mode. One per line: TICKER, then an optional label.
+# Lines starting with # are ignored. Add or remove lines, then re-run
+#   python3 snapshot.py
+# to rebuild market.json. The app picks up whatever tickers the file holds.
+
+# Equity index
+SPY   S&P 500
+QQQ   Nasdaq-100
+IWM   Russell 2000
+
+# Rates and credit
+IEI   3-7y Treasuries
+IEF   7-10y Treasuries
+TLT   20y+ Treasuries
+LQD   IG corporates
+HYG   High-yield corporates
+
+# Metals
+GLD   Gold
+SLV   Silver
+
+# Sector SPDRs
+XLB   Materials
+XLC   Communication services
+XLE   Energy
+XLF   Financials
+XLI   Industrials
+XLK   Technology
+XLP   Consumer staples
+XLRE  Real estate
+XLU   Utilities
+XLV   Health care
+XLY   Consumer discretionary

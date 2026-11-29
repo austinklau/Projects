@@ -1,6 +1,6 @@
 /* Options by Hand - offline service worker.
    Bump CACHE when index.html or assets change so clients refresh. */
-var CACHE = "options-by-hand-v11";
+var CACHE = "options-by-hand-v12";
 var CORE = [
   "./",
   "./index.html",
@@ -33,6 +33,22 @@ self.addEventListener("activate", function (e) {
 self.addEventListener("fetch", function (e) {
   var req = e.request;
   if (req.method !== "GET") return;
+
+  /* market.js (real-ETF snapshot): network first so a fresh snapshot shows
+     on the next open; fall back to the cached copy offline. Kept out of CORE
+     so a missing file can't break install. */
+  if (new URL(req.url).pathname.slice(-10) === "/market.js") {
+    e.respondWith(
+      fetch(req).then(function (res) {
+        if (res && res.ok) {
+          var copy = res.clone();
+          caches.open(CACHE).then(function (c) { c.put(req, copy); });
+        }
+        return res;
+      }).catch(function () { return caches.match(req, { ignoreSearch: true }); })
+    );
+    return;
+  }
 
   e.respondWith(
     caches.match(req).then(function (cached) {
